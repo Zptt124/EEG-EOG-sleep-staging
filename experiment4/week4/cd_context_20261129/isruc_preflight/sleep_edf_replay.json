@@ -1,0 +1,60 @@
+{
+  "passed": true,
+  "scope": "Sleep-EDF training cache only",
+  "archive_commit": "76779eac317b7d219da9c62841e184ecb08bc869",
+  "source_sha256": {
+    "09_extract_shared_cache.py": "05302313663a685b4e0234a6144b4ac298857a16b6856b4fe1e3455f35eb841d",
+    "04_extract_features.py": "94d2b18ebf09179cf1055b26021f337657996d40512564921c6d195269040e3a",
+    "w4d_common.py": "b059b56047919b0dee7b270583cb54b469462bc5064c9def979717bd161bd041",
+    "w4d_model.py": "2fe7384c0391865c6a84d46da34bfd603c00b73fe06089feda4546d851661d9b"
+  },
+  "checkpoint_sha256": "21c8514ea7761ef383d70b3e26ac19ea33ad0e7ccacfe690812ad359b0118e5b",
+  "historical_index_sha256": "1ac6de0ae3dd13ab8ce2344f45aceac7049a9571ebfd27db3776b52ce7fac19b",
+  "cache_info_sha256": "392122c602030d8dcfa903a8d5a5f55fd582f0e09dc6d086248c86bac4267bdf",
+  "shape": [
+    3,
+    384
+  ],
+  "dtype": "float32",
+  "atol": 1e-05,
+  "rtol": 0.0001,
+  "torch": "2.7.1+cu126",
+  "numpy": "1.26.4",
+  "gpu": "NVIDIA GeForce RTX 4060 Laptop GPU",
+  "script_sha256": "963067356a4fa45f97deeda01eaad4d494cb8e545c7e03d59c50998e5a0a9709",
+  "samples": [
+    {
+      "record_id": "SC4001",
+      "epoch_index": 961,
+      "cache_row": 0,
+      "input_sha256": "430c4105cc116524f692680b061cbace2f807dd6d2959e468884674381bc416a",
+      "feature_sha256": "3ba18a5f1a55981a30f752ed74cf9ac0e427a2943a6e835c846166fd5f2bbd8a",
+      "reference_sha256": "3ba18a5f1a55981a30f752ed74cf9ac0e427a2943a6e835c846166fd5f2bbd8a",
+      "bitwise_equal": true,
+      "max_abs_error": 0.0,
+      "dimensions_over_tolerance": 0
+    },
+    {
+      "record_id": "SC4412",
+      "epoch_index": 1560,
+      "cache_row": 66468,
+      "input_sha256": "997bcf4e0853d1aa317e902f26cf9cf4acc6539690a15a69b1ed54432877b532",
+      "feature_sha256": "07013af9d7aff7b15fdac876cfb7a92daa6d7cd09d5aafdb2c4c104857f530a9",
+      "reference_sha256": "07013af9d7aff7b15fdac876cfb7a92daa6d7cd09d5aafdb2c4c104857f530a9",
+      "bitwise_equal": true,
+      "max_abs_error": 0.0,
+      "dimensions_over_tolerance": 0
+    },
+    {
+      "record_id": "SC4822",
+      "epoch_index": 2109,
+      "cache_row": 132937,
+      "input_sha256": "1cb4895b9edf14c35b5062e11fdde3d92a3f544c420f27a468abe097cecb872b",
+      "feature_sha256": "744602633b41bbade1db608c8a47569a776bf2afa647657f289b337ad1047639",
+      "reference_sha256": "744602633b41bbade1db608c8a47569a776bf2afa647657f289b337ad1047639",
+      "bitwise_equal": true,
+      "max_abs_error": 0.0,
+      "dimensions_over_tolerance": 0
+    }
+  ]
+}
