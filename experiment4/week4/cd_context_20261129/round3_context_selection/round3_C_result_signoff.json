@@ -1,0 +1,134 @@
+{
+  "round": 3,
+  "status": "closed_after_C_and_D_result_signoff",
+  "scope": "Sleep-EDF development set, exploratory",
+  "C": {
+    "approved": true,
+    "recorded_by": "Codex on behalf of C at the user's request",
+    "time": "2026-11-29T16:17:13+08:00",
+    "reviewed_commit": "d6704c0d8668c6dfe932630a5aa61be8938b3661",
+    "release": "https://github.com/Zptt124/EEG-EOG-sleep-staging/releases/tag/c-cd-round3-ctxkcenter-v01-20261129",
+    "main_table_sha256": "6a47a3517b4adf166bcc5781e91c637786578e3494f8153190dadf73bdf68dfe",
+    "main_results_sha256": "74157591840f2b9e1b3916ace35729cb47a2bc3ff76f6315fec9922a894339ac",
+    "spotcheck_receipt_sha256": "a097a096ca258d2fe181f214d72770584f2279c0cb328f6c4ad4c2fa759d9109"
+  },
+  "D": {
+    "approved": true,
+    "commit": "48d953530aef40eaf797fadebef5818290a0277b",
+    "time": "2026-11-29T15:55+08:00",
+    "signoff_sha256": "8544a201598dbbf44129610295218fbe23ce6b2d9382c26ab514577007fc12d0",
+    "results_sha256": "54670e452055b1cb5f2caf187beb6e246a1b2a4e169946ea5af00da87bff99a8"
+  },
+  "comparison": {
+    "locked_analysis_and_reported_robustness_match": true,
+    "independent_point_estimates_and_plan_decisions_match": true,
+    "independent_bootstrap_seed": 20261129,
+    "locked_bootstrap_seed": 0,
+    "max_independent_ci_endpoint_delta_pp": 0.021137823137825418,
+    "contrasts": {
+      "ctxcoverage - ctxkcenter": {
+        "mean_pp": 0.727323864431684,
+        "ci95_pp": [
+          -0.06542280194878976,
+          1.540755312157086
+        ],
+        "plan_decision": "幅度未定",
+        "independent_d_ci95_pp": [
+          -0.06100751129131585,
+          1.5442257832480693
+        ],
+        "absolute_endpoint_deltas_pp": [
+          0.004415290657473911,
+          0.003470471090983196
+        ]
+      },
+      "ctxcoverage - coverage": {
+        "mean_pp": 0.030677884286522874,
+        "ci95_pp": [
+          -0.451234191929918,
+          0.5248410544017951
+        ],
+        "plan_decision": "差异在 ±1 pp 实践带内",
+        "independent_d_ci95_pp": [
+          -0.45545701416014284,
+          0.5232578250452253
+        ],
+        "absolute_endpoint_deltas_pp": [
+          0.004222822230224854,
+          0.0015832293565697375
+        ]
+      },
+      "ctxcoverage - random": {
+        "mean_pp": 1.5639564214195905,
+        "ci95_pp": [
+          0.6515668073750344,
+          2.509185283914809
+        ],
+        "plan_decision": "达到独立验证跟进门槛",
+        "independent_d_ci95_pp": [
+          0.6659569364442235,
+          2.5303231070526344
+        ],
+        "absolute_endpoint_deltas_pp": [
+          0.014390129069189128,
+          0.021137823137825418
+        ]
+      },
+      "ctxkcenter - random": {
+        "mean_pp": 0.8366325569879063,
+        "ci95_pp": [
+          0.15288524079616742,
+          1.542739471977945
+        ],
+        "plan_decision": "幅度未定",
+        "independent_d_ci95_pp": [
+          0.14487806010558404,
+          1.523737476132191
+        ],
+        "absolute_endpoint_deltas_pp": [
+          0.008007180690583371,
+          0.019001995845754127
+        ]
+      },
+      "coverage - random": {
+        "mean_pp": 1.5332785371330677,
+        "ci95_pp": [
+          0.5902807501102326,
+          2.527158598231514
+        ],
+        "plan_decision": "达到独立验证跟进门槛",
+        "independent_d_ci95_pp": [
+          0.6060286738153238,
+          2.5208619669341896
+        ],
+        "absolute_endpoint_deltas_pp": [
+          0.01574792370509115,
+          0.006296631297324495
+        ]
+      }
+    }
+  },
+  "cross_machine": {
+    "C_replays_D": {
+      "01_01": {
+        "agreement": 1.0,
+        "mismatches": 0,
+        "centers": 41498,
+        "macro_f1_delta_pp": 0.0,
+        "passes": true
+      },
+      "30_10": {
+        "agreement": 1.0,
+        "mismatches": 0,
+        "centers": 41498,
+        "macro_f1_delta_pp": 0.0,
+        "passes": true
+      }
+    },
+    "D_replays_C": {
+      "reported_in_D_signoff": "cross-machine replay of C's pre-assigned units ctxkcenter 01_01 and 30_10: 0 / 41,498 mismatches each"
+    }
+  },
+  "protocol_deviation": "D reported completing new V fits before C's pre-score sign-off and reported no new comparisons before sign-off.",
+  "stop_rule": "Do not vary selection configurations on these 16 development evaluators after round 3."
+}
