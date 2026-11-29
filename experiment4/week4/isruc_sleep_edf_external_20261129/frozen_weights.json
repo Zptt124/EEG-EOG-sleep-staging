@@ -1,0 +1,3125 @@
+{
+  "config_sha256": "a8ac7467e1e88d19046c71672c01a0dbf376c28ccb06da623650683e29c01536",
+  "weights": {
+    "01_01_coverage_b05_k1_seed0": {
+      "config_sha256": "a8ac7467e1e88d19046c71672c01a0dbf376c28ccb06da623650683e29c01536",
+      "development_replay_exact": true,
+      "effective_additions": 300,
+      "fit_seconds": 2.114,
+      "sha256": "102d1638d722b0c08bcf11d921a4f90efb638c2fd382f88874f294ebd859e227",
+      "training_centers": 1500,
+      "training_sha256": "649015b928dcaf749fe577bc63fe301db150f5a5243913f86a0e762cd825b1c1",
+      "unit": "01_01_coverage_b05_k1_seed0"
+    },
+    "01_01_coverage_b08_k1_seed0": {
+      "config_sha256": "a8ac7467e1e88d19046c71672c01a0dbf376c28ccb06da623650683e29c01536",
+      "development_replay_exact": true,
+      "effective_additions": 480,
+      "fit_seconds": 7.857,
+      "sha256": "670e6c167501130033990d122cf44795266729b8d1fc5123466c151f776bc17c",
+      "training_centers": 1680,
+      "training_sha256": "7fa07dfcf41651694f03c6ef79bd0787f78305aed2674c7f7162a2f937297f65",
+      "unit": "01_01_coverage_b08_k1_seed0"
+    },
+    "01_01_kcenter_b08_k1_seed0": {
+      "config_sha256": "a8ac7467e1e88d19046c71672c01a0dbf376c28ccb06da623650683e29c01536",
+      "development_replay_exact": true,
+      "effective_additions": 480,
+      "fit_seconds": 4.755,
+      "sha256": "f2eb976d41bd94c8193cb1b5631afc021b6a6016a7a7bd6f13b9d8a49ec32599",
+      "training_centers": 1680,
+      "training_sha256": "61ffa1209abc0c015756284444b7c1bae7e2c6bec114eb6c19fe1e00ea33f381",
+      "unit": "01_01_kcenter_b08_k1_seed0"
+    },
+    "01_01_kcenter_b10_k1_seed0": {
+      "config_sha256": "a8ac7467e1e88d19046c71672c01a0dbf376c28ccb06da623650683e29c01536",
+      "development_replay_exact": true,
+      "effective_additions": 599,
+      "fit_seconds": 2.61,
+      "sha256": "7ace3f5db03aee5438d08e7294bbf4955f65d990f8db0e9d3652b52fc089f779",
+      "training_centers": 1799,
+      "training_sha256": "a50d664cd90c6acb31afb1fd0273ddae5d368c71cf78e5ac2ad2d66b04dc74e9",
+      "unit": "01_01_kcenter_b10_k1_seed0"
+    },
+    "01_02_coverage_b05_k1_seed0": {
+      "config_sha256": "a8ac7467e1e88d19046c71672c01a0dbf376c28ccb06da623650683e29c01536",
+      "development_replay_exact": null,
+      "effective_additions": 300,
+      "fit_seconds": 1.843,
+      "sha256": "57a2f2b99d52d568ad15ac2da17ec408cd76296160df07c44c23e751aef1a781",
+      "training_centers": 1500,
+      "training_sha256": "a261348ca469f8aa4dc474e570eb0ce802aa22f91dbf20a507c9ffd0885082c1",
+      "unit": "01_02_coverage_b05_k1_seed0"
+    },
+    "01_02_coverage_b08_k1_seed0": {
+      "config_sha256": "a8ac7467e1e88d19046c71672c01a0dbf376c28ccb06da623650683e29c01536",
+      "development_replay_exact": null,
+      "effective_additions": 480,
+      "fit_seconds": 2.265,
+      "sha256": "f9f48cb347c4d0d88e9e26ee16ad155ebdc11b797c7e1c61c8b2551236344445",
+      "training_centers": 1680,
+      "training_sha256": "512224a26f599bd8c43736addf08eb47aae0c9032d7ff666d66d58170b92f276",
+      "unit": "01_02_coverage_b08_k1_seed0"
+    },
+    "01_02_kcenter_b08_k1_seed0": {
+      "config_sha256": "a8ac7467e1e88d19046c71672c01a0dbf376c28ccb06da623650683e29c01536",
+      "development_replay_exact": null,
+      "effective_additions": 480,
+      "fit_seconds": 2.422,
+      "sha256": "3725c3adcb324694d215003882da8b641d7aa513789a582469f257c7352551bb",
+      "training_centers": 1680,
+      "training_sha256": "248f7187671b0330e3b643e0ce24bf8ea6e656cf2836ea6d6cc068f55fd42cdb",
+      "unit": "01_02_kcenter_b08_k1_seed0"
+    },
+    "01_02_kcenter_b10_k1_seed0": {
+      "config_sha256": "a8ac7467e1e88d19046c71672c01a0dbf376c28ccb06da623650683e29c01536",
+      "development_replay_exact": null,
+      "effective_additions": 599,
+      "fit_seconds": 2.518,
+      "sha256": "8c5a4aacb7e41a5dedf7bb6b3c58e06f7d31c822bebdb8d72aabc6307f97fae1",
+      "training_centers": 1799,
+      "training_sha256": "58defdf2f314bffbbf4298b9d7c258f05a32aa4610f8b85d7c4c14614e0e2f4e",
+      "unit": "01_02_kcenter_b10_k1_seed0"
+    },
+    "01_03_coverage_b05_k1_seed0": {
+      "config_sha256": "a8ac7467e1e88d19046c71672c01a0dbf376c28ccb06da623650683e29c01536",
+      "development_replay_exact": null,
+      "effective_additions": 300,
+      "fit_seconds": 1.776,
+      "sha256": "ce631799fc8eab23c219660367bfc53f2bb7a2d27ab21572e0a4d62879a8f2a1",
+      "training_centers": 1500,
+      "training_sha256": "a90d98a6580b41bdc74eb0d27ac63616f66534aded569451d1a20cf3ff7d6326",
+      "unit": "01_03_coverage_b05_k1_seed0"
+    },
+    "01_03_coverage_b08_k1_seed0": {
+      "config_sha256": "a8ac7467e1e88d19046c71672c01a0dbf376c28ccb06da623650683e29c01536",
+      "development_replay_exact": null,
+      "effective_additions": 480,
+      "fit_seconds": 2.497,
+      "sha256": "165da8e201210ec8c5198b9cdb676372e5d893db44ba7bd9a0c2ead566ee661d",
+      "training_centers": 1680,
+      "training_sha256": "f5aa0ddf3b16b07db75f7503210a003fbff7f695d6370856a7a0ff63de5ef2bc",
+      "unit": "01_03_coverage_b08_k1_seed0"
+    },
+    "01_03_kcenter_b08_k1_seed0": {
+      "config_sha256": "a8ac7467e1e88d19046c71672c01a0dbf376c28ccb06da623650683e29c01536",
+      "development_replay_exact": null,
+      "effective_additions": 479,
+      "fit_seconds": 2.208,
+      "sha256": "2c9d64f857ec0dfbec0ba4d691229274f5c0be04b46932945e99af7f595ccf6f",
+      "training_centers": 1679,
+      "training_sha256": "a1d0e3c3d96fa8e87fa72b90eded6d66b1f914d374ec82eb41ce6d7b1fcd3ce5",
+      "unit": "01_03_kcenter_b08_k1_seed0"
+    },
+    "01_03_kcenter_b10_k1_seed0": {
+      "config_sha256": "a8ac7467e1e88d19046c71672c01a0dbf376c28ccb06da623650683e29c01536",
+      "development_replay_exact": null,
+      "effective_additions": 599,
+      "fit_seconds": 2.359,
+      "sha256": "19bb47b317471effc092696ac74cfd7ffff66cbe3fcdc2f6db34a3ec83c747ed",
+      "training_centers": 1799,
+      "training_sha256": "d1092120e5f019323bf0c33f5ac885b0c95519fb01a668110695563a0c0296da",
+      "unit": "01_03_kcenter_b10_k1_seed0"
+    },
+    "02_01_coverage_b05_k1_seed0": {
+      "config_sha256": "a8ac7467e1e88d19046c71672c01a0dbf376c28ccb06da623650683e29c01536",
+      "development_replay_exact": null,
+      "effective_additions": 300,
+      "fit_seconds": 1.993,
+      "sha256": "c1ae2f4e47194fe4c6adea41fef11e70a31221c242430cfe1e0c1f114bbfd1dd",
+      "training_centers": 1500,
+      "training_sha256": "f45be7ea8adb1a2bf7d2a7db76a8fe7b3e212ebc34496587d384ec091e1b60d7",
+      "unit": "02_01_coverage_b05_k1_seed0"
+    },
+    "02_01_coverage_b08_k1_seed0": {
+      "config_sha256": "a8ac7467e1e88d19046c71672c01a0dbf376c28ccb06da623650683e29c01536",
+      "development_replay_exact": null,
+      "effective_additions": 480,
+      "fit_seconds": 2.141,
+      "sha256": "63d13c852b8f942e54ebd51ccdb2edc94bd871ef04a135959feb32f5c2ee632b",
+      "training_centers": 1680,
+      "training_sha256": "47c6524f60bcb07564f2c4cb9ba809221006390e5bc1527581364741fe1730ac",
+      "unit": "02_01_coverage_b08_k1_seed0"
+    },
+    "02_01_kcenter_b08_k1_seed0": {
+      "config_sha256": "a8ac7467e1e88d19046c71672c01a0dbf376c28ccb06da623650683e29c01536",
+      "development_replay_exact": null,
+      "effective_additions": 480,
+      "fit_seconds": 2.381,
+      "sha256": "7fa3a2c26711ac5b21040ac15803ebf2b8ec878d2589e222a28d9c0eaf0d0250",
+      "training_centers": 1680,
+      "training_sha256": "94b8bbc8bf6966dfe299386e357f35acb55149a6685eb01bc73b200ab7133cda",
+      "unit": "02_01_kcenter_b08_k1_seed0"
+    },
+    "02_01_kcenter_b10_k1_seed0": {
+      "config_sha256": "a8ac7467e1e88d19046c71672c01a0dbf376c28ccb06da623650683e29c01536",
+      "development_replay_exact": null,
+      "effective_additions": 600,
+      "fit_seconds": 2.641,
+      "sha256": "bd5741a7498324a02ba09105a0bed7afb557881fa8b5c24fabad2f55ce8ff3ee",
+      "training_centers": 1800,
+      "training_sha256": "ef47ec7251acf6a2fe1092e6d258d784c9ca1452f9a00892ebd69cdb26185a63",
+      "unit": "02_01_kcenter_b10_k1_seed0"
+    },
+    "02_02_coverage_b05_k1_seed0": {
+      "config_sha256": "a8ac7467e1e88d19046c71672c01a0dbf376c28ccb06da623650683e29c01536",
+      "development_replay_exact": null,
+      "effective_additions": 300,
+      "fit_seconds": 1.876,
+      "sha256": "217d50205ed5b6ca7a913d0ea7419f67d5e0cc5264ba717d94063d4e32eb063b",
+      "training_centers": 1500,
+      "training_sha256": "8496d471b3543532f5e0dd5c667607b09a2c5cf3348b8db8adee4bdea489b3ad",
+      "unit": "02_02_coverage_b05_k1_seed0"
+    },
+    "02_02_coverage_b08_k1_seed0": {
+      "config_sha256": "a8ac7467e1e88d19046c71672c01a0dbf376c28ccb06da623650683e29c01536",
+      "development_replay_exact": null,
+      "effective_additions": 480,
+      "fit_seconds": 2.188,
+      "sha256": "1ed561227d2a42f2983dcf42e31585f87330d3108e061e2d17e83a31f6348cb2",
+      "training_centers": 1680,
+      "training_sha256": "c4f86f15fa0c41ee71c38fe28e6935775184a81866323ccdc2ffc30730599a5c",
+      "unit": "02_02_coverage_b08_k1_seed0"
+    },
+    "02_02_kcenter_b08_k1_seed0": {
+      "config_sha256": "a8ac7467e1e88d19046c71672c01a0dbf376c28ccb06da623650683e29c01536",
+      "development_replay_exact": null,
+      "effective_additions": 480,
+      "fit_seconds": 2.266,
+      "sha256": "674eb33be87dd29df5e54b111cf769838f22a9382e777938ab52a09ec85a9822",
+      "training_centers": 1680,
+      "training_sha256": "6b277e411c18e6a909889e2d27058a0f7ca6f85fd41e9e87496acd66aab1ae2e",
+      "unit": "02_02_kcenter_b08_k1_seed0"
+    },
+    "02_02_kcenter_b10_k1_seed0": {
+      "config_sha256": "a8ac7467e1e88d19046c71672c01a0dbf376c28ccb06da623650683e29c01536",
+      "development_replay_exact": null,
+      "effective_additions": 600,
+      "fit_seconds": 2.324,
+      "sha256": "e0a9eaa5f88215a38e342289f87b1db7af2e344ae464055da828d20a750e8840",
+      "training_centers": 1800,
+      "training_sha256": "a595a3ffde49c2faf7774eda5be34d9a050edf5b86e572ff606959a63bfc57bd",
+      "unit": "02_02_kcenter_b10_k1_seed0"
+    },
+    "02_03_coverage_b05_k1_seed0": {
+      "config_sha256": "a8ac7467e1e88d19046c71672c01a0dbf376c28ccb06da623650683e29c01536",
+      "development_replay_exact": null,
+      "effective_additions": 300,
+      "fit_seconds": 1.865,
+      "sha256": "3d5570357a147dab867537a18700377b515b4f8718e5e5ead359b0108c9db298",
+      "training_centers": 1500,
+      "training_sha256": "c5d8c9e63a4ef43a5b3e6920854c96954daaec34eb80c8129fb5970436fb5616",
+      "unit": "02_03_coverage_b05_k1_seed0"
+    },
+    "02_03_coverage_b08_k1_seed0": {
+      "config_sha256": "a8ac7467e1e88d19046c71672c01a0dbf376c28ccb06da623650683e29c01536",
+      "development_replay_exact": null,
+      "effective_additions": 480,
+      "fit_seconds": 2.167,
+      "sha256": "6c648e72982df222ffeba5fed3f5ceb5d31b2ffb0751a2b715ea2602c0d6c39c",
+      "training_centers": 1680,
+      "training_sha256": "7a90f06c7f2b89933cc6c3d0a7aa159d7fc925c798385d0c28b4bb64cd32b1d8",
+      "unit": "02_03_coverage_b08_k1_seed0"
+    },
+    "02_03_kcenter_b08_k1_seed0": {
+      "config_sha256": "a8ac7467e1e88d19046c71672c01a0dbf376c28ccb06da623650683e29c01536",
+      "development_replay_exact": null,
+      "effective_additions": 480,
+      "fit_seconds": 2.199,
+      "sha256": "88e6ed2e9222f75fecf5591f307c1ed22a7c7c40ead953af6a7c8ad9d6606fc9",
+      "training_centers": 1680,
+      "training_sha256": "a62aec8b80fdc636b60ff6553749c091b7a387ee6d468813991bd293dc243c79",
+      "unit": "02_03_kcenter_b08_k1_seed0"
+    },
+    "02_03_kcenter_b10_k1_seed0": {
+      "config_sha256": "a8ac7467e1e88d19046c71672c01a0dbf376c28ccb06da623650683e29c01536",
+      "development_replay_exact": null,
+      "effective_additions": 600,
+      "fit_seconds": 2.321,
+      "sha256": "e0d359fdca03a923288ff1c88f4ab9fc1188128971ee3c64f48bb1bc09b07b36",
+      "training_centers": 1800,
+      "training_sha256": "7481e79bbe5c3592dacdb4cc1192571db86819d70018a38c077f17bbb706a101",
+      "unit": "02_03_kcenter_b10_k1_seed0"
+    },
+    "03_01_coverage_b05_k1_seed0": {
+      "config_sha256": "a8ac7467e1e88d19046c71672c01a0dbf376c28ccb06da623650683e29c01536",
+      "development_replay_exact": null,
+      "effective_additions": 300,
+      "fit_seconds": 1.905,
+      "sha256": "c1fbf2587da7a2dfaf0633f1594f636e06892944ca0871a7fc4cccafca187c9f",
+      "training_centers": 1500,
+      "training_sha256": "9a2103baa19c66a6c219edae594a115e2caca7c1188f6da5012c95ad55530bc6",
+      "unit": "03_01_coverage_b05_k1_seed0"
+    },
+    "03_01_coverage_b08_k1_seed0": {
+      "config_sha256": "a8ac7467e1e88d19046c71672c01a0dbf376c28ccb06da623650683e29c01536",
+      "development_replay_exact": null,
+      "effective_additions": 480,
+      "fit_seconds": 2.22,
+      "sha256": "5b1c8f16e7c2463bb93b867fa98eb35f54a9885cf3c66db92c612e29e57391cf",
+      "training_centers": 1680,
+      "training_sha256": "ab7e817086bb37cc317aad297314b7f0e86dc342652dae899e5d328a414a337d",
+      "unit": "03_01_coverage_b08_k1_seed0"
+    },
+    "03_01_kcenter_b08_k1_seed0": {
+      "config_sha256": "a8ac7467e1e88d19046c71672c01a0dbf376c28ccb06da623650683e29c01536",
+      "development_replay_exact": null,
+      "effective_additions": 480,
+      "fit_seconds": 2.191,
+      "sha256": "79837f467a030b0d63843add4db57460f5516aebdb2bbf19e91ebeedac01d465",
+      "training_centers": 1680,
+      "training_sha256": "89dfb5b328c841a8700699421b3ec9f0d2df0b1490797be444e5849c3c3c2998",
+      "unit": "03_01_kcenter_b08_k1_seed0"
+    },
+    "03_01_kcenter_b10_k1_seed0": {
+      "config_sha256": "a8ac7467e1e88d19046c71672c01a0dbf376c28ccb06da623650683e29c01536",
+      "development_replay_exact": null,
+      "effective_additions": 600,
+      "fit_seconds": 2.36,
+      "sha256": "f7ca31e61f0ea3bae31e694f4dff5fd98da11241217b8c3623c546f8673927fe",
+      "training_centers": 1800,
+      "training_sha256": "2b3a4900db0cc2d36787b0eed00f9697e48af375d3522972008aa997068a224d",
+      "unit": "03_01_kcenter_b10_k1_seed0"
+    },
+    "03_02_coverage_b05_k1_seed0": {
+      "config_sha256": "a8ac7467e1e88d19046c71672c01a0dbf376c28ccb06da623650683e29c01536",
+      "development_replay_exact": null,
+      "effective_additions": 300,
+      "fit_seconds": 2.249,
+      "sha256": "bd323f62e90df37a7e8bb0618769ff559b557999825cd3ecf375e4b7a4be056a",
+      "training_centers": 1500,
+      "training_sha256": "d32bf91185b7c734fee90d3a24767bdc29dc67574c7020982c844b2ed17fce21",
+      "unit": "03_02_coverage_b05_k1_seed0"
+    },
+    "03_02_coverage_b08_k1_seed0": {
+      "config_sha256": "a8ac7467e1e88d19046c71672c01a0dbf376c28ccb06da623650683e29c01536",
+      "development_replay_exact": null,
+      "effective_additions": 480,
+      "fit_seconds": 2.191,
+      "sha256": "391f7e31e2d82a1e9277ca32cff4fa3e87969097e61344abe992941a67746cb3",
+      "training_centers": 1680,
+      "training_sha256": "b02e0d74e61181d7c0d5daa0214a50313b91b94d48662cca9288379702fd9e77",
+      "unit": "03_02_coverage_b08_k1_seed0"
+    },
+    "03_02_kcenter_b08_k1_seed0": {
+      "config_sha256": "a8ac7467e1e88d19046c71672c01a0dbf376c28ccb06da623650683e29c01536",
+      "development_replay_exact": null,
+      "effective_additions": 480,
+      "fit_seconds": 2.156,
+      "sha256": "ff0c529c6057b2c0027ae82b9381bc67d42dba732fc48d4fe70e5e40c857d4b3",
+      "training_centers": 1680,
+      "training_sha256": "06e8554f760885ea8ecc4564c6edbdda5983faddde0ed1be34405ec8906be751",
+      "unit": "03_02_kcenter_b08_k1_seed0"
+    },
+    "03_02_kcenter_b10_k1_seed0": {
+      "config_sha256": "a8ac7467e1e88d19046c71672c01a0dbf376c28ccb06da623650683e29c01536",
+      "development_replay_exact": null,
+      "effective_additions": 600,
+      "fit_seconds": 2.522,
+      "sha256": "e5931af818e67777fc44a8d07db59878ed2b976f231b08931254a978ce5a664a",
+      "training_centers": 1800,
+      "training_sha256": "7db85a2950456b04af4e700de6eda8e753c45b8f5a29042dbf1dacd22359af7a",
+      "unit": "03_02_kcenter_b10_k1_seed0"
+    },
+    "03_03_coverage_b05_k1_seed0": {
+      "config_sha256": "a8ac7467e1e88d19046c71672c01a0dbf376c28ccb06da623650683e29c01536",
+      "development_replay_exact": null,
+      "effective_additions": 300,
+      "fit_seconds": 1.813,
+      "sha256": "617529fd32f4b22f68294c52a90c6db9b49cc780dde8bb1e1da40164b0b7a8b3",
+      "training_centers": 1500,
+      "training_sha256": "9dbc1b2e7cda719105084990b59ba2fc4697d53e830841053e46c14df8f3d93a",
+      "unit": "03_03_coverage_b05_k1_seed0"
+    },
+    "03_03_coverage_b08_k1_seed0": {
+      "config_sha256": "a8ac7467e1e88d19046c71672c01a0dbf376c28ccb06da623650683e29c01536",
+      "development_replay_exact": null,
+      "effective_additions": 480,
+      "fit_seconds": 2.4,
+      "sha256": "5f0b9dc50f1ed8ebdc870a058365c659e548e1f066f388e91aee0e5ec9e135cf",
+      "training_centers": 1680,
+      "training_sha256": "7680e18dfb5ee85bee1ba4a9a327a29e25640850c65807d03eea9756ffe832a1",
+      "unit": "03_03_coverage_b08_k1_seed0"
+    },
+    "03_03_kcenter_b08_k1_seed0": {
+      "config_sha256": "a8ac7467e1e88d19046c71672c01a0dbf376c28ccb06da623650683e29c01536",
+      "development_replay_exact": null,
+      "effective_additions": 480,
+      "fit_seconds": 2.291,
+      "sha256": "5a117ae093538d6f8380859d6356e046771a59de1e241d8a07b0b8cf25234506",
+      "training_centers": 1680,
+      "training_sha256": "197ca669fb6767526dceae56edf48ce255a1d8d856b728687447cc05231505d1",
+      "unit": "03_03_kcenter_b08_k1_seed0"
+    },
+    "03_03_kcenter_b10_k1_seed0": {
+      "config_sha256": "a8ac7467e1e88d19046c71672c01a0dbf376c28ccb06da623650683e29c01536",
+      "development_replay_exact": null,
+      "effective_additions": 600,
+      "fit_seconds": 2.253,
+      "sha256": "6c6d3479e167960572a82050c60ac885bd8299134b1cc065ea2b6dc9b79736f4",
+      "training_centers": 1800,
+      "training_sha256": "6400f26a36141da20752e4d8271b2518722dc8fba591291f6f6a3efd5a5a2dc9",
+      "unit": "03_03_kcenter_b10_k1_seed0"
+    },
+    "05_01_coverage_b05_k1_seed0": {
+      "config_sha256": "a8ac7467e1e88d19046c71672c01a0dbf376c28ccb06da623650683e29c01536",
+      "development_replay_exact": null,
+      "effective_additions": 300,
+      "fit_seconds": 2.434,
+      "sha256": "9b047c9c9ef122ad9ea64d7da5a2f40317bdead70c3aed0da9c2241a9c5f71c5",
+      "training_centers": 1500,
+      "training_sha256": "48109597f667ac86e120164d26148eafa236f7c0f48645f212185af8ad578f0c",
+      "unit": "05_01_coverage_b05_k1_seed0"
+    },
+    "05_01_coverage_b08_k1_seed0": {
+      "config_sha256": "a8ac7467e1e88d19046c71672c01a0dbf376c28ccb06da623650683e29c01536",
+      "development_replay_exact": null,
+      "effective_additions": 480,
+      "fit_seconds": 2.509,
+      "sha256": "6f98565ece3d1ab27de7431a53321a79577d52384af79d79c5ee5da9c58cc6a3",
+      "training_centers": 1680,
+      "training_sha256": "c93058d08d2f95a1ebc343338ea3d456802bfac3a4c90ba7fa6a07e3fca476d5",
+      "unit": "05_01_coverage_b08_k1_seed0"
+    },
+    "05_01_kcenter_b08_k1_seed0": {
+      "config_sha256": "a8ac7467e1e88d19046c71672c01a0dbf376c28ccb06da623650683e29c01536",
+      "development_replay_exact": null,
+      "effective_additions": 480,
+      "fit_seconds": 2.476,
+      "sha256": "7e94abbf6785a32c0138b93c311b11e57651273e6734e88e8435a0d0ebf21a94",
+      "training_centers": 1680,
+      "training_sha256": "7353099816970386abc49e2558da6549ac4d7f52559b10f4a9c4fe8ede250376",
+      "unit": "05_01_kcenter_b08_k1_seed0"
+    },
+    "05_01_kcenter_b10_k1_seed0": {
+      "config_sha256": "a8ac7467e1e88d19046c71672c01a0dbf376c28ccb06da623650683e29c01536",
+      "development_replay_exact": null,
+      "effective_additions": 600,
+      "fit_seconds": 2.589,
+      "sha256": "4e8351741f29a3aa6c3203f90fbaf8ec61de39c7df990e9c5838b95680c9ef18",
+      "training_centers": 1800,
+      "training_sha256": "1de2be4d4794f91b89536da8800c73c0ccdb60e2db61f23d3d7fbd12a75570a7",
+      "unit": "05_01_kcenter_b10_k1_seed0"
+    },
+    "05_02_coverage_b05_k1_seed0": {
+      "config_sha256": "a8ac7467e1e88d19046c71672c01a0dbf376c28ccb06da623650683e29c01536",
+      "development_replay_exact": null,
+      "effective_additions": 299,
+      "fit_seconds": 1.943,
+      "sha256": "8367eadb41cb61ec5e2b78bb35ffb51422fb73cbfeee5d4252cb5a04277a427c",
+      "training_centers": 1499,
+      "training_sha256": "a0ac372468a0cedc19656c75c2c2d41ac63700773c2c3ee36a463ccb77a4c334",
+      "unit": "05_02_coverage_b05_k1_seed0"
+    },
+    "05_02_coverage_b08_k1_seed0": {
+      "config_sha256": "a8ac7467e1e88d19046c71672c01a0dbf376c28ccb06da623650683e29c01536",
+      "development_replay_exact": null,
+      "effective_additions": 479,
+      "fit_seconds": 2.415,
+      "sha256": "50036bffdf4034549443ccd976da5d799e4f5ae1bae9cb60ad4ae4aa23278f8c",
+      "training_centers": 1679,
+      "training_sha256": "a6608d9f523abaa7198b8a980a18f64f76bf9c5f092115136d3596f03942c9b0",
+      "unit": "05_02_coverage_b08_k1_seed0"
+    },
+    "05_02_kcenter_b08_k1_seed0": {
+      "config_sha256": "a8ac7467e1e88d19046c71672c01a0dbf376c28ccb06da623650683e29c01536",
+      "development_replay_exact": null,
+      "effective_additions": 479,
+      "fit_seconds": 2.373,
+      "sha256": "70c10cf986213a816b7bcaafeb1fb84c70edc4e997212e0bfb64160e65a60962",
+      "training_centers": 1679,
+      "training_sha256": "a61c9df6aacc751e49b653c3490d41767241da174f343c46eafb15e1b04b46cd",
+      "unit": "05_02_kcenter_b08_k1_seed0"
+    },
+    "05_02_kcenter_b10_k1_seed0": {
+      "config_sha256": "a8ac7467e1e88d19046c71672c01a0dbf376c28ccb06da623650683e29c01536",
+      "development_replay_exact": null,
+      "effective_additions": 599,
+      "fit_seconds": 2.4,
+      "sha256": "b574bcd7b8409691f2834f5fd09aedd3bda4762ad8429cb68b545a21ff4bc5f8",
+      "training_centers": 1799,
+      "training_sha256": "a6c4520a3df6285026d67a390ff303b2e5eb23a5de4d5ac354d6c93ed095f5a2",
+      "unit": "05_02_kcenter_b10_k1_seed0"
+    },
+    "05_03_coverage_b05_k1_seed0": {
+      "config_sha256": "a8ac7467e1e88d19046c71672c01a0dbf376c28ccb06da623650683e29c01536",
+      "development_replay_exact": null,
+      "effective_additions": 299,
+      "fit_seconds": 1.854,
+      "sha256": "470885387918b8aefc5a40e5849c213724c2baf7ce1372fa434c076b2334f581",
+      "training_centers": 1499,
+      "training_sha256": "c4049a01b4fa78c9d460aa778731fb63ac92985dc580323fb8d1404a214850cd",
+      "unit": "05_03_coverage_b05_k1_seed0"
+    },
+    "05_03_coverage_b08_k1_seed0": {
+      "config_sha256": "a8ac7467e1e88d19046c71672c01a0dbf376c28ccb06da623650683e29c01536",
+      "development_replay_exact": null,
+      "effective_additions": 479,
+      "fit_seconds": 2.316,
+      "sha256": "7188a0efdc91dd89852201813a641217bec4840e47b0208fdc3574a4b731cc51",
+      "training_centers": 1679,
+      "training_sha256": "f33a44197832db615ca138bffd70cee397ccb13c44021527150c4f167f05d276",
+      "unit": "05_03_coverage_b08_k1_seed0"
+    },
+    "05_03_kcenter_b08_k1_seed0": {
+      "config_sha256": "a8ac7467e1e88d19046c71672c01a0dbf376c28ccb06da623650683e29c01536",
+      "development_replay_exact": null,
+      "effective_additions": 479,
+      "fit_seconds": 2.345,
+      "sha256": "216b3cdc5d54804bd46a7dd9c5626335fdd2390c64bbe2d99c6b69cdf7346a7c",
+      "training_centers": 1679,
+      "training_sha256": "4156d61c325a0f97fa3eaeb471ef61801497eec66be8fbbc72259d4a400ac5f5",
+      "unit": "05_03_kcenter_b08_k1_seed0"
+    },
+    "05_03_kcenter_b10_k1_seed0": {
+      "config_sha256": "a8ac7467e1e88d19046c71672c01a0dbf376c28ccb06da623650683e29c01536",
+      "development_replay_exact": null,
+      "effective_additions": 599,
+      "fit_seconds": 2.278,
+      "sha256": "4a20d1fcbecae65937c4e5100d0675648ed125d53184ddf2287526203aaf33bc",
+      "training_centers": 1799,
+      "training_sha256": "8f3ed89a98e44d5e8b17e874424fd019dfd61d3082f98c4d61060095236b514a",
+      "unit": "05_03_kcenter_b10_k1_seed0"
+    },
+    "07_01_coverage_b05_k1_seed0": {
+      "config_sha256": "a8ac7467e1e88d19046c71672c01a0dbf376c28ccb06da623650683e29c01536",
+      "development_replay_exact": null,
+      "effective_additions": 300,
+      "fit_seconds": 2.149,
+      "sha256": "a5b8106f873e3e70969466a5e7d802bd9d8a02805bc9ceee73002717019caf1b",
+      "training_centers": 1500,
+      "training_sha256": "4b45be9b23cbeac3c4e16470f9fa86849db9f587fc160605ce60dd2226f87ee2",
+      "unit": "07_01_coverage_b05_k1_seed0"
+    },
+    "07_01_coverage_b08_k1_seed0": {
+      "config_sha256": "a8ac7467e1e88d19046c71672c01a0dbf376c28ccb06da623650683e29c01536",
+      "development_replay_exact": null,
+      "effective_additions": 480,
+      "fit_seconds": 2.172,
+      "sha256": "af202ef2b49afb81f6cb1faa49cd8732f7c21a0de81aa2146517ea240196a726",
+      "training_centers": 1680,
+      "training_sha256": "b95f3c11709d3a9b662f9c98d789c8a889193ec41c8ee390a5acbd37c59b5298",
+      "unit": "07_01_coverage_b08_k1_seed0"
+    },
+    "07_01_kcenter_b08_k1_seed0": {
+      "config_sha256": "a8ac7467e1e88d19046c71672c01a0dbf376c28ccb06da623650683e29c01536",
+      "development_replay_exact": null,
+      "effective_additions": 477,
+      "fit_seconds": 2.202,
+      "sha256": "9d68cdb45f4619b7a282996c0efd41a97c0342f7dfcbae2f47c1ca9401bcd25d",
+      "training_centers": 1677,
+      "training_sha256": "9ea3420b5069f09b1f852babe0c98fa4ddba13d66e71adcfe0d476509ead6b08",
+      "unit": "07_01_kcenter_b08_k1_seed0"
+    },
+    "07_01_kcenter_b10_k1_seed0": {
+      "config_sha256": "a8ac7467e1e88d19046c71672c01a0dbf376c28ccb06da623650683e29c01536",
+      "development_replay_exact": null,
+      "effective_additions": 597,
+      "fit_seconds": 2.437,
+      "sha256": "0ae59d1c2ce44c1a91ef7219abb237feca5cbdb38a9d17163683df7b2a38e13a",
+      "training_centers": 1797,
+      "training_sha256": "402f290c9740b750cbc01069359c0b63feed8c707efbf672589788104abb9193",
+      "unit": "07_01_kcenter_b10_k1_seed0"
+    },
+    "07_02_coverage_b05_k1_seed0": {
+      "config_sha256": "a8ac7467e1e88d19046c71672c01a0dbf376c28ccb06da623650683e29c01536",
+      "development_replay_exact": null,
+      "effective_additions": 300,
+      "fit_seconds": 1.96,
+      "sha256": "078a0e65e530c27f8820b2e36263ea74e7224c71ee8000251a722d5146f3096b",
+      "training_centers": 1500,
+      "training_sha256": "05351f0294f7f0b6c8b96aba6d57989a2ca0e8d9a4c5ddedb26216f26a7b356e",
+      "unit": "07_02_coverage_b05_k1_seed0"
+    },
+    "07_02_coverage_b08_k1_seed0": {
+      "config_sha256": "a8ac7467e1e88d19046c71672c01a0dbf376c28ccb06da623650683e29c01536",
+      "development_replay_exact": null,
+      "effective_additions": 480,
+      "fit_seconds": 2.194,
+      "sha256": "0f6d427a1b0daa89f19edf95e3e8faa468ef3afcf2f38f8ff3f3562fb42c2b79",
+      "training_centers": 1680,
+      "training_sha256": "3f9b99fb69b49c4fafa9ad364c179a5c3ab9b2fda19df00ddd81dd1962820631",
+      "unit": "07_02_coverage_b08_k1_seed0"
+    },
+    "07_02_kcenter_b08_k1_seed0": {
+      "config_sha256": "a8ac7467e1e88d19046c71672c01a0dbf376c28ccb06da623650683e29c01536",
+      "development_replay_exact": null,
+      "effective_additions": 480,
+      "fit_seconds": 2.251,
+      "sha256": "9b972690ea8078f0a34b3fba6210f5edfef6ddf7ebfe85bd5ca9a01303106308",
+      "training_centers": 1680,
+      "training_sha256": "f788167d80c6a07f7f9d8c316b946b6c3819c2dad3ee086a70eff32c2531b010",
+      "unit": "07_02_kcenter_b08_k1_seed0"
+    },
+    "07_02_kcenter_b10_k1_seed0": {
+      "config_sha256": "a8ac7467e1e88d19046c71672c01a0dbf376c28ccb06da623650683e29c01536",
+      "development_replay_exact": null,
+      "effective_additions": 600,
+      "fit_seconds": 2.476,
+      "sha256": "ea2e2410021ffc54a09a05d264110a4167f4f9230f4c9fef741aa6c15beb3da2",
+      "training_centers": 1800,
+      "training_sha256": "61411a834b408411c2fbaa8fbc9dba5b5e91bed9a95804d758c417184c952563",
+      "unit": "07_02_kcenter_b10_k1_seed0"
+    },
+    "07_03_coverage_b05_k1_seed0": {
+      "config_sha256": "a8ac7467e1e88d19046c71672c01a0dbf376c28ccb06da623650683e29c01536",
+      "development_replay_exact": null,
+      "effective_additions": 300,
+      "fit_seconds": 1.828,
+      "sha256": "cdebe322e6b4f8a24e73f925c894b0cfd7bcd9e3879f3b86c3bce8f8168969ac",
+      "training_centers": 1500,
+      "training_sha256": "2e6182efdb940ea122dc85eb6093403ea8c63b41135ab88a81435acdda79f0af",
+      "unit": "07_03_coverage_b05_k1_seed0"
+    },
+    "07_03_coverage_b08_k1_seed0": {
+      "config_sha256": "a8ac7467e1e88d19046c71672c01a0dbf376c28ccb06da623650683e29c01536",
+      "development_replay_exact": null,
+      "effective_additions": 480,
+      "fit_seconds": 2.279,
+      "sha256": "cfccc5635e2f5f79ee209bd19f04e946b35fed0023eb9907589e4c3b34305556",
+      "training_centers": 1680,
+      "training_sha256": "bf2df03cd87f4175c4d15623fc4f1d4e4c5f35310e375a7269ef310b42df17f0",
+      "unit": "07_03_coverage_b08_k1_seed0"
+    },
+    "07_03_kcenter_b08_k1_seed0": {
+      "config_sha256": "a8ac7467e1e88d19046c71672c01a0dbf376c28ccb06da623650683e29c01536",
+      "development_replay_exact": null,
+      "effective_additions": 480,
+      "fit_seconds": 2.235,
+      "sha256": "ea4f3eae579fdab6f0839fe98400c179f5ff0dc8ac380b9b567ceeea4ce333dd",
+      "training_centers": 1680,
+      "training_sha256": "e3a3ae7c5a3d1824937a23a611119fea1f0fc6264e55fe350b8c067d76b6d688",
+      "unit": "07_03_kcenter_b08_k1_seed0"
+    },
+    "07_03_kcenter_b10_k1_seed0": {
+      "config_sha256": "a8ac7467e1e88d19046c71672c01a0dbf376c28ccb06da623650683e29c01536",
+      "development_replay_exact": null,
+      "effective_additions": 599,
+      "fit_seconds": 2.449,
+      "sha256": "51bbe6750da573d7d2feec58e6407cc274938fc9e90e8b2a39570f4297d37b69",
+      "training_centers": 1799,
+      "training_sha256": "95cfbedecfd9818aea29b60f5684735fb747a11368e1d1a6b8a99f8c78ac50cf",
+      "unit": "07_03_kcenter_b10_k1_seed0"
+    },
+    "08_01_coverage_b05_k1_seed0": {
+      "config_sha256": "a8ac7467e1e88d19046c71672c01a0dbf376c28ccb06da623650683e29c01536",
+      "development_replay_exact": null,
+      "effective_additions": 300,
+      "fit_seconds": 1.891,
+      "sha256": "4e348915f2143162a7cdee7e5e66d4c325b192c6c0af8737d2a57ab1fcb0d12f",
+      "training_centers": 1500,
+      "training_sha256": "c0ffe1231a4945df3d3ec7fbbc364634c43d466712de3037b3403488bc571d4d",
+      "unit": "08_01_coverage_b05_k1_seed0"
+    },
+    "08_01_coverage_b08_k1_seed0": {
+      "config_sha256": "a8ac7467e1e88d19046c71672c01a0dbf376c28ccb06da623650683e29c01536",
+      "development_replay_exact": null,
+      "effective_additions": 480,
+      "fit_seconds": 2.206,
+      "sha256": "cf14b77a3d42e3821d92676e425d0978e0fc104b932e0eda0cb49c9fe04c15e8",
+      "training_centers": 1680,
+      "training_sha256": "904ea20fc833dce95a2ed2a1b3c2e832de750dd020ec097201151cb4738c6f14",
+      "unit": "08_01_coverage_b08_k1_seed0"
+    },
+    "08_01_kcenter_b08_k1_seed0": {
+      "config_sha256": "a8ac7467e1e88d19046c71672c01a0dbf376c28ccb06da623650683e29c01536",
+      "development_replay_exact": null,
+      "effective_additions": 480,
+      "fit_seconds": 2.219,
+      "sha256": "8f3505d7230c11e191b8eff68e98772ef634cdd1a33573ca1b1a078129f03472",
+      "training_centers": 1680,
+      "training_sha256": "d09c967feb4425043b6433ecf33bfc3e98c1272ab91a0495f7c4201c84e313e5",
+      "unit": "08_01_kcenter_b08_k1_seed0"
+    },
+    "08_01_kcenter_b10_k1_seed0": {
+      "config_sha256": "a8ac7467e1e88d19046c71672c01a0dbf376c28ccb06da623650683e29c01536",
+      "development_replay_exact": null,
+      "effective_additions": 600,
+      "fit_seconds": 2.309,
+      "sha256": "a798fe1a727128371b9528d9ca2fa6263f3aa7d2c717e76a3e1b5885b2e989b9",
+      "training_centers": 1800,
+      "training_sha256": "ec5ffca20cd6275a0e45043affd6f5f4c1468296255ee76cb96df638ea8da201",
+      "unit": "08_01_kcenter_b10_k1_seed0"
+    },
+    "08_02_coverage_b05_k1_seed0": {
+      "config_sha256": "a8ac7467e1e88d19046c71672c01a0dbf376c28ccb06da623650683e29c01536",
+      "development_replay_exact": null,
+      "effective_additions": 300,
+      "fit_seconds": 1.866,
+      "sha256": "6c53ad49e779acb7b61a60cce13de16b7a7f07d8f16d0667e37df42f0db19074",
+      "training_centers": 1500,
+      "training_sha256": "20b67252bc3404e53f6a75115e4ff78288453e628aa8a547b9e9774b3716d40c",
+      "unit": "08_02_coverage_b05_k1_seed0"
+    },
+    "08_02_coverage_b08_k1_seed0": {
+      "config_sha256": "a8ac7467e1e88d19046c71672c01a0dbf376c28ccb06da623650683e29c01536",
+      "development_replay_exact": null,
+      "effective_additions": 480,
+      "fit_seconds": 2.201,
+      "sha256": "cb32ca25aad74c58525b96ae425c5c2ccd8d90afe0430adb8b1a5078b24d7956",
+      "training_centers": 1680,
+      "training_sha256": "bf6897d71282dfd2763d4527dee31b98ab76969a8af7fafd92b572986de40092",
+      "unit": "08_02_coverage_b08_k1_seed0"
+    },
+    "08_02_kcenter_b08_k1_seed0": {
+      "config_sha256": "a8ac7467e1e88d19046c71672c01a0dbf376c28ccb06da623650683e29c01536",
+      "development_replay_exact": null,
+      "effective_additions": 480,
+      "fit_seconds": 2.153,
+      "sha256": "a1e43023c6b5aa44d532e7c7b947ba8f7547e134ad99a431c04e2f73d57ff46a",
+      "training_centers": 1680,
+      "training_sha256": "8524f46bc41f2d7746d8ad3713756e138b6e53fde5873fdb4a224155e7f57361",
+      "unit": "08_02_kcenter_b08_k1_seed0"
+    },
+    "08_02_kcenter_b10_k1_seed0": {
+      "config_sha256": "a8ac7467e1e88d19046c71672c01a0dbf376c28ccb06da623650683e29c01536",
+      "development_replay_exact": null,
+      "effective_additions": 600,
+      "fit_seconds": 2.354,
+      "sha256": "9afcb82c579878095c5febaedd22e800a17757c7137b6fd39ad2f5c587e9d72f",
+      "training_centers": 1800,
+      "training_sha256": "7817feb818bf76c7c209622ce31ff7db9564640baa670a87948475b14c56d466",
+      "unit": "08_02_kcenter_b10_k1_seed0"
+    },
+    "08_03_coverage_b05_k1_seed0": {
+      "config_sha256": "a8ac7467e1e88d19046c71672c01a0dbf376c28ccb06da623650683e29c01536",
+      "development_replay_exact": null,
+      "effective_additions": 300,
+      "fit_seconds": 1.84,
+      "sha256": "149346bdab9e4495e6ede1d255829821fb433bded407e554824dcc7de076f85a",
+      "training_centers": 1500,
+      "training_sha256": "8d166c99160edb4d8d427af16610a7dc89d350794e5e5c7909cc1deb101a23a9",
+      "unit": "08_03_coverage_b05_k1_seed0"
+    },
+    "08_03_coverage_b08_k1_seed0": {
+      "config_sha256": "a8ac7467e1e88d19046c71672c01a0dbf376c28ccb06da623650683e29c01536",
+      "development_replay_exact": null,
+      "effective_additions": 480,
+      "fit_seconds": 2.171,
+      "sha256": "1a261daf98640d2e9ced81781a4e387ad7b897373b3c55dc18f7b917174357c8",
+      "training_centers": 1680,
+      "training_sha256": "1a83151497af4434ddc887185bf4fd8a219bbe5898d1090376411f7bccd06452",
+      "unit": "08_03_coverage_b08_k1_seed0"
+    },
+    "08_03_kcenter_b08_k1_seed0": {
+      "config_sha256": "a8ac7467e1e88d19046c71672c01a0dbf376c28ccb06da623650683e29c01536",
+      "development_replay_exact": null,
+      "effective_additions": 480,
+      "fit_seconds": 2.156,
+      "sha256": "afc3dff8bea1ed7da1d2afa2a53d3f1965252b7044d0528a0546639de1d04548",
+      "training_centers": 1680,
+      "training_sha256": "a039c6ea5f5e8ed43aa20a87175825acd16768f9d9eeb9ee29b6ed69e915c532",
+      "unit": "08_03_kcenter_b08_k1_seed0"
+    },
+    "08_03_kcenter_b10_k1_seed0": {
+      "config_sha256": "a8ac7467e1e88d19046c71672c01a0dbf376c28ccb06da623650683e29c01536",
+      "development_replay_exact": null,
+      "effective_additions": 600,
+      "fit_seconds": 2.305,
+      "sha256": "0bd684c9d0c58d11b54e8769b440662a7c9cfa68044e4a46abcb3b184a3e7982",
+      "training_centers": 1800,
+      "training_sha256": "65e4529c61f4043c94cbe9aa7f67890e30c4daf4cfd2bda5e348a8fa165e686c",
+      "unit": "08_03_kcenter_b10_k1_seed0"
+    },
+    "09_01_coverage_b05_k1_seed0": {
+      "config_sha256": "a8ac7467e1e88d19046c71672c01a0dbf376c28ccb06da623650683e29c01536",
+      "development_replay_exact": null,
+      "effective_additions": 296,
+      "fit_seconds": 1.86,
+      "sha256": "5209875b5e7f83695247e05b57e38bb27fb1f189e9b2d6fba0e814dde963cbe9",
+      "training_centers": 1496,
+      "training_sha256": "2961899817d03e19ba4c1759f0acd5c7b2a57fd7e87485eabd21249379fa199d",
+      "unit": "09_01_coverage_b05_k1_seed0"
+    },
+    "09_01_coverage_b08_k1_seed0": {
+      "config_sha256": "a8ac7467e1e88d19046c71672c01a0dbf376c28ccb06da623650683e29c01536",
+      "development_replay_exact": null,
+      "effective_additions": 476,
+      "fit_seconds": 2.242,
+      "sha256": "21430c08ea201cf71a4e4f366ce28e2b327cfc389dc22bcbf34e1ed7e53ee737",
+      "training_centers": 1676,
+      "training_sha256": "f6f3dd0ea953a15019a5ab2c15e293fe97955837c7dfe4676838121fd1b9875a",
+      "unit": "09_01_coverage_b08_k1_seed0"
+    },
+    "09_01_kcenter_b08_k1_seed0": {
+      "config_sha256": "a8ac7467e1e88d19046c71672c01a0dbf376c28ccb06da623650683e29c01536",
+      "development_replay_exact": null,
+      "effective_additions": 424,
+      "fit_seconds": 2.07,
+      "sha256": "21aad068ebb3fa0a8ce81123596f0467748d3a723e5ee6f08e7eb6096125efdc",
+      "training_centers": 1624,
+      "training_sha256": "d56dae8dc3410fcf7882f25a626c4af83c9e9e8722d19bc00cf9c4246fb3f701",
+      "unit": "09_01_kcenter_b08_k1_seed0"
+    },
+    "09_01_kcenter_b10_k1_seed0": {
+      "config_sha256": "a8ac7467e1e88d19046c71672c01a0dbf376c28ccb06da623650683e29c01536",
+      "development_replay_exact": null,
+      "effective_additions": 542,
+      "fit_seconds": 2.225,
+      "sha256": "a260ed6274ec0f672a6f9d56337f288dc38ca7b27bf41cc56d5bf796be6710e4",
+      "training_centers": 1742,
+      "training_sha256": "a0d3d78324beff765f4e884b236d0cee3133c35562760e730008a156230f9b90",
+      "unit": "09_01_kcenter_b10_k1_seed0"
+    },
+    "09_02_coverage_b05_k1_seed0": {
+      "config_sha256": "a8ac7467e1e88d19046c71672c01a0dbf376c28ccb06da623650683e29c01536",
+      "development_replay_exact": null,
+      "effective_additions": 298,
+      "fit_seconds": 1.866,
+      "sha256": "cb83998629a0af97477eeaea4692f7a74527a79d8942f073d5249f5c1b6b41cd",
+      "training_centers": 1498,
+      "training_sha256": "d2b344ff9ea21d4346e5de3020881212754650ff923f6775416c1d82202e489e",
+      "unit": "09_02_coverage_b05_k1_seed0"
+    },
+    "09_02_coverage_b08_k1_seed0": {
+      "config_sha256": "a8ac7467e1e88d19046c71672c01a0dbf376c28ccb06da623650683e29c01536",
+      "development_replay_exact": null,
+      "effective_additions": 478,
+      "fit_seconds": 2.26,
+      "sha256": "ec741f1378638af303410acd942072e6e05d7d8576291039fee5cf6f52483e93",
+      "training_centers": 1678,
+      "training_sha256": "f6968646fbd188cc5f042182db89e7e1e1e61e503a4059f48ba2105b2830ffe9",
+      "unit": "09_02_coverage_b08_k1_seed0"
+    },
+    "09_02_kcenter_b08_k1_seed0": {
+      "config_sha256": "a8ac7467e1e88d19046c71672c01a0dbf376c28ccb06da623650683e29c01536",
+      "development_replay_exact": null,
+      "effective_additions": 382,
+      "fit_seconds": 2.018,
+      "sha256": "80bb0723e8a9702e9a9da2816d4f06a5b2ce94b4d8fc22e7dfcab2bb2283a84a",
+      "training_centers": 1582,
+      "training_sha256": "9ed823735eb38c5f58d70081b744a6fbda8cfbb8a52aefa3af9ce8dbbd2c444a",
+      "unit": "09_02_kcenter_b08_k1_seed0"
+    },
+    "09_02_kcenter_b10_k1_seed0": {
+      "config_sha256": "a8ac7467e1e88d19046c71672c01a0dbf376c28ccb06da623650683e29c01536",
+      "development_replay_exact": null,
+      "effective_additions": 502,
+      "fit_seconds": 2.201,
+      "sha256": "6f15ff155bf9153614874cc33ddc1acfb11ecc0bf45b5340ea68ef32bd692854",
+      "training_centers": 1702,
+      "training_sha256": "06374d7f016eca9403a59ad5d35f26dd29c0feae73bfde38093d9993b303f543",
+      "unit": "09_02_kcenter_b10_k1_seed0"
+    },
+    "09_03_coverage_b05_k1_seed0": {
+      "config_sha256": "a8ac7467e1e88d19046c71672c01a0dbf376c28ccb06da623650683e29c01536",
+      "development_replay_exact": null,
+      "effective_additions": 298,
+      "fit_seconds": 1.866,
+      "sha256": "13f748c13ab931a6a51f4ade896405b72883bf0feacc7610c1a7d2d574d08712",
+      "training_centers": 1498,
+      "training_sha256": "36e649f7345e46667b837a748085a153623bbc97a4b4658d271d6f9570d9aabf",
+      "unit": "09_03_coverage_b05_k1_seed0"
+    },
+    "09_03_coverage_b08_k1_seed0": {
+      "config_sha256": "a8ac7467e1e88d19046c71672c01a0dbf376c28ccb06da623650683e29c01536",
+      "development_replay_exact": null,
+      "effective_additions": 478,
+      "fit_seconds": 2.216,
+      "sha256": "51d571359eaf949f71026697ccf1f38036b239f01fb3e27c57ac1e750199848a",
+      "training_centers": 1678,
+      "training_sha256": "6adbfb2a8e2f9e5a8baa73ab69e797e1ef4bacf15aec07c7c6bbc3f392bc0c87",
+      "unit": "09_03_coverage_b08_k1_seed0"
+    },
+    "09_03_kcenter_b08_k1_seed0": {
+      "config_sha256": "a8ac7467e1e88d19046c71672c01a0dbf376c28ccb06da623650683e29c01536",
+      "development_replay_exact": null,
+      "effective_additions": 436,
+      "fit_seconds": 2.077,
+      "sha256": "e157a3961a827898c00a6ece23faf82886c051d860fcf9e1ad9c48fb2b322822",
+      "training_centers": 1636,
+      "training_sha256": "108d5c3eb5a6f46fc9d9c3a8f9a5676d93eb76b693d1bd4f7d8cbe2832c792a8",
+      "unit": "09_03_kcenter_b08_k1_seed0"
+    },
+    "09_03_kcenter_b10_k1_seed0": {
+      "config_sha256": "a8ac7467e1e88d19046c71672c01a0dbf376c28ccb06da623650683e29c01536",
+      "development_replay_exact": null,
+      "effective_additions": 556,
+      "fit_seconds": 2.134,
+      "sha256": "f0a14925b63faa1236f8008090393afd3e90296a1df7cb699f8fcaf53398e586",
+      "training_centers": 1756,
+      "training_sha256": "cb33629efa6422e16335700b9c4e26a8409cae73e8cb281a01fb7148dd182376",
+      "unit": "09_03_kcenter_b10_k1_seed0"
+    },
+    "10_01_coverage_b05_k1_seed0": {
+      "config_sha256": "a8ac7467e1e88d19046c71672c01a0dbf376c28ccb06da623650683e29c01536",
+      "development_replay_exact": null,
+      "effective_additions": 300,
+      "fit_seconds": 1.904,
+      "sha256": "ac1f737b4bb0b3e4fb0800836718f47ad87d1ea016711719fe07b2bd5049cd88",
+      "training_centers": 1500,
+      "training_sha256": "365d86987afcacc21398f79de049d49ad5e1d042bcfb9f856598ff57a265821c",
+      "unit": "10_01_coverage_b05_k1_seed0"
+    },
+    "10_01_coverage_b08_k1_seed0": {
+      "config_sha256": "a8ac7467e1e88d19046c71672c01a0dbf376c28ccb06da623650683e29c01536",
+      "development_replay_exact": null,
+      "effective_additions": 480,
+      "fit_seconds": 2.249,
+      "sha256": "20f54c7ac82a2ce6f58bf20e5a2424964ba3df10f64d77ff36d92c049ded05c5",
+      "training_centers": 1680,
+      "training_sha256": "95412ac3222d9dc45222d1f1c651ac7eaf856d4b54a58182ce6148bbec9fa572",
+      "unit": "10_01_coverage_b08_k1_seed0"
+    },
+    "10_01_kcenter_b08_k1_seed0": {
+      "config_sha256": "a8ac7467e1e88d19046c71672c01a0dbf376c28ccb06da623650683e29c01536",
+      "development_replay_exact": null,
+      "effective_additions": 479,
+      "fit_seconds": 2.238,
+      "sha256": "c6f5d89de52f896f26f3cce49db7728afa7fde14888f3d174149bb827ed09b1f",
+      "training_centers": 1679,
+      "training_sha256": "18df6c68e50b96259647e5fde209f1e57efe4ce91e296f9a501dac9c33b4f448",
+      "unit": "10_01_kcenter_b08_k1_seed0"
+    },
+    "10_01_kcenter_b10_k1_seed0": {
+      "config_sha256": "a8ac7467e1e88d19046c71672c01a0dbf376c28ccb06da623650683e29c01536",
+      "development_replay_exact": null,
+      "effective_additions": 599,
+      "fit_seconds": 2.364,
+      "sha256": "521c50c20b915a8c71b2396a61f2364eb0ae5cc887157d247d60fa7478072a68",
+      "training_centers": 1799,
+      "training_sha256": "361855ebf34aa3ba019247e8d26404726a637a34dfb2dbd25d9f69651175f493",
+      "unit": "10_01_kcenter_b10_k1_seed0"
+    },
+    "10_02_coverage_b05_k1_seed0": {
+      "config_sha256": "a8ac7467e1e88d19046c71672c01a0dbf376c28ccb06da623650683e29c01536",
+      "development_replay_exact": null,
+      "effective_additions": 300,
+      "fit_seconds": 1.911,
+      "sha256": "74554c1e92c0371021a7cef43935235702dc432422f3d0479ad2f6231d58668d",
+      "training_centers": 1500,
+      "training_sha256": "3b18b286d869c60b170d7581a26bdfd58738b1d6a3297cc8c315989f37875ff1",
+      "unit": "10_02_coverage_b05_k1_seed0"
+    },
+    "10_02_coverage_b08_k1_seed0": {
+      "config_sha256": "a8ac7467e1e88d19046c71672c01a0dbf376c28ccb06da623650683e29c01536",
+      "development_replay_exact": null,
+      "effective_additions": 480,
+      "fit_seconds": 2.219,
+      "sha256": "790387ea476c15b5fedf036063636b6ad813e53e74529afe06b4dbca31a9ad24",
+      "training_centers": 1680,
+      "training_sha256": "f9b2ae312e3389dd955c7b1feb123fbd8369623355700b61ac9b50b67c1ba603",
+      "unit": "10_02_coverage_b08_k1_seed0"
+    },
+    "10_02_kcenter_b08_k1_seed0": {
+      "config_sha256": "a8ac7467e1e88d19046c71672c01a0dbf376c28ccb06da623650683e29c01536",
+      "development_replay_exact": null,
+      "effective_additions": 480,
+      "fit_seconds": 2.176,
+      "sha256": "68e9f486e0d26a31358d66011cc8bf2bdb1c3cebb9f5ed4ba95447a665de14cc",
+      "training_centers": 1680,
+      "training_sha256": "3cc4430d2dabcc73c7fa2a1981245f451bb32c20109c07a018c8295b2fa432e7",
+      "unit": "10_02_kcenter_b08_k1_seed0"
+    },
+    "10_02_kcenter_b10_k1_seed0": {
+      "config_sha256": "a8ac7467e1e88d19046c71672c01a0dbf376c28ccb06da623650683e29c01536",
+      "development_replay_exact": null,
+      "effective_additions": 600,
+      "fit_seconds": 2.328,
+      "sha256": "793561ece1085ee48d3d3f0954e5753fc0cda61c5cc9b0282c869c3061d72b51",
+      "training_centers": 1800,
+      "training_sha256": "d6f51aa9d1eaa4a98bbea9275982f2771fb8e548f486934f56f55e7449db6aa3",
+      "unit": "10_02_kcenter_b10_k1_seed0"
+    },
+    "10_03_coverage_b05_k1_seed0": {
+      "config_sha256": "a8ac7467e1e88d19046c71672c01a0dbf376c28ccb06da623650683e29c01536",
+      "development_replay_exact": null,
+      "effective_additions": 300,
+      "fit_seconds": 1.917,
+      "sha256": "3eb1cc7b722a6aa1bd4e161d26b5a0de059fab99a69218b6d1e915d15f63cc77",
+      "training_centers": 1500,
+      "training_sha256": "9650add2a98a502b06828ffcde091d31ad4f0b31f61406808166c3dbb2697fa8",
+      "unit": "10_03_coverage_b05_k1_seed0"
+    },
+    "10_03_coverage_b08_k1_seed0": {
+      "config_sha256": "a8ac7467e1e88d19046c71672c01a0dbf376c28ccb06da623650683e29c01536",
+      "development_replay_exact": null,
+      "effective_additions": 480,
+      "fit_seconds": 2.153,
+      "sha256": "9558c00d736d0dcbe5ba5b695c8bdcabba35b90e07e9d02086a9cffd641703de",
+      "training_centers": 1680,
+      "training_sha256": "24910dd12079c4e21fe54c84faf3e23f14f94321bcb721cb17f8c8c6cff02a6e",
+      "unit": "10_03_coverage_b08_k1_seed0"
+    },
+    "10_03_kcenter_b08_k1_seed0": {
+      "config_sha256": "a8ac7467e1e88d19046c71672c01a0dbf376c28ccb06da623650683e29c01536",
+      "development_replay_exact": null,
+      "effective_additions": 479,
+      "fit_seconds": 2.158,
+      "sha256": "013cf4285d68846a1a522759f347359fba87edcfb1e2bdcdb418cfb971d81c09",
+      "training_centers": 1679,
+      "training_sha256": "14e94b6463be89331ec1b9e50d26ff27e3f922ac965e08061ea68b45e49e70f7",
+      "unit": "10_03_kcenter_b08_k1_seed0"
+    },
+    "10_03_kcenter_b10_k1_seed0": {
+      "config_sha256": "a8ac7467e1e88d19046c71672c01a0dbf376c28ccb06da623650683e29c01536",
+      "development_replay_exact": null,
+      "effective_additions": 599,
+      "fit_seconds": 2.316,
+      "sha256": "d021c8974135fcc6861b3b7c34361c879ed26a7c88cdfdd5dee49d1c1effec76",
+      "training_centers": 1799,
+      "training_sha256": "360bb8beae4c115706839ee3e30897e6875d39ae86fa40968a43ce5eb43f38a3",
+      "unit": "10_03_kcenter_b10_k1_seed0"
+    },
+    "11_01_coverage_b05_k1_seed0": {
+      "config_sha256": "a8ac7467e1e88d19046c71672c01a0dbf376c28ccb06da623650683e29c01536",
+      "development_replay_exact": null,
+      "effective_additions": 299,
+      "fit_seconds": 1.887,
+      "sha256": "b63e7bff6ab0a456949f9841dfdd365be9b1d00956168624f52375df003f6bcf",
+      "training_centers": 1499,
+      "training_sha256": "f03edc18bfa2b049a63967129e89621d2d5d8d1b3c84858708dfdb772b2c8ff1",
+      "unit": "11_01_coverage_b05_k1_seed0"
+    },
+    "11_01_coverage_b08_k1_seed0": {
+      "config_sha256": "a8ac7467e1e88d19046c71672c01a0dbf376c28ccb06da623650683e29c01536",
+      "development_replay_exact": null,
+      "effective_additions": 480,
+      "fit_seconds": 2.264,
+      "sha256": "c86538706537d49f0a450558c17290373455b8a0ee5840055bfc7fd0bafb9a4e",
+      "training_centers": 1680,
+      "training_sha256": "ead3ce5ed636f55b79965747ce3a8d1fd96d8c0fa3d8a703b438a1a45fdbf876",
+      "unit": "11_01_coverage_b08_k1_seed0"
+    },
+    "11_01_kcenter_b08_k1_seed0": {
+      "config_sha256": "a8ac7467e1e88d19046c71672c01a0dbf376c28ccb06da623650683e29c01536",
+      "development_replay_exact": null,
+      "effective_additions": 480,
+      "fit_seconds": 2.247,
+      "sha256": "260ba6b7cb06d01cc9ff6a945d9e99444da440e1fc2e11e5ee9b2b5706dec120",
+      "training_centers": 1680,
+      "training_sha256": "d72c6966d72499e7a1cd65b9629993f7b01fa5e8715e3b1774b744073f491bb6",
+      "unit": "11_01_kcenter_b08_k1_seed0"
+    },
+    "11_01_kcenter_b10_k1_seed0": {
+      "config_sha256": "a8ac7467e1e88d19046c71672c01a0dbf376c28ccb06da623650683e29c01536",
+      "development_replay_exact": null,
+      "effective_additions": 600,
+      "fit_seconds": 2.366,
+      "sha256": "2b9fa8e5b4296c07a3f61a89b560d7eb4cb828f513edf4e7767643e94e04ead8",
+      "training_centers": 1800,
+      "training_sha256": "d481011cb7256bfc48a1704d4a359f529c454d072df1cffe41c7eaf365bd01de",
+      "unit": "11_01_kcenter_b10_k1_seed0"
+    },
+    "11_02_coverage_b05_k1_seed0": {
+      "config_sha256": "a8ac7467e1e88d19046c71672c01a0dbf376c28ccb06da623650683e29c01536",
+      "development_replay_exact": null,
+      "effective_additions": 300,
+      "fit_seconds": 1.921,
+      "sha256": "5b1cd58938f9240288c0a026a3075feeecb8df74d476dc706dcf7a320be22bfd",
+      "training_centers": 1500,
+      "training_sha256": "c73d3065d33b01842d9df346153e67ff20236deae480ccea8ab94d5a4837b1a6",
+      "unit": "11_02_coverage_b05_k1_seed0"
+    },
+    "11_02_coverage_b08_k1_seed0": {
+      "config_sha256": "a8ac7467e1e88d19046c71672c01a0dbf376c28ccb06da623650683e29c01536",
+      "development_replay_exact": null,
+      "effective_additions": 480,
+      "fit_seconds": 2.189,
+      "sha256": "5a1819ba7b7c3c81ae4fba2d00c3189b455ddadd8c17f9955da06ddefce804df",
+      "training_centers": 1680,
+      "training_sha256": "19130ea1d4bb9e84547dade52b8ab7910dc2789c08b0782af170f7cc7d8576a2",
+      "unit": "11_02_coverage_b08_k1_seed0"
+    },
+    "11_02_kcenter_b08_k1_seed0": {
+      "config_sha256": "a8ac7467e1e88d19046c71672c01a0dbf376c28ccb06da623650683e29c01536",
+      "development_replay_exact": null,
+      "effective_additions": 480,
+      "fit_seconds": 2.2,
+      "sha256": "d98d7f50ab366284891c0798465107dd6650f58c5cbe7a9611da146b1aff16ec",
+      "training_centers": 1680,
+      "training_sha256": "68e65b129a5e54845f599a84c4a4a3bf5ca64444eaf77dbeb34912eb431b0633",
+      "unit": "11_02_kcenter_b08_k1_seed0"
+    },
+    "11_02_kcenter_b10_k1_seed0": {
+      "config_sha256": "a8ac7467e1e88d19046c71672c01a0dbf376c28ccb06da623650683e29c01536",
+      "development_replay_exact": null,
+      "effective_additions": 600,
+      "fit_seconds": 2.365,
+      "sha256": "73fa580b9a0dc19d9ede95e8ab33bf63cd71a555e32cfc240ecad35e19ff2b52",
+      "training_centers": 1800,
+      "training_sha256": "6a8f2c95953755eac12f8f5d8b94b585a8b8f23fb45146dd40026ad73a2df1c7",
+      "unit": "11_02_kcenter_b10_k1_seed0"
+    },
+    "11_03_coverage_b05_k1_seed0": {
+      "config_sha256": "a8ac7467e1e88d19046c71672c01a0dbf376c28ccb06da623650683e29c01536",
+      "development_replay_exact": null,
+      "effective_additions": 300,
+      "fit_seconds": 1.852,
+      "sha256": "94a068ed3334e6469c39b091103579cf9232a45879367d12b81bf5671c573f8e",
+      "training_centers": 1500,
+      "training_sha256": "04be4e6eced17978e5a1a9d1f7a17678ceb27a005eaf8287e8683a7d6694df55",
+      "unit": "11_03_coverage_b05_k1_seed0"
+    },
+    "11_03_coverage_b08_k1_seed0": {
+      "config_sha256": "a8ac7467e1e88d19046c71672c01a0dbf376c28ccb06da623650683e29c01536",
+      "development_replay_exact": null,
+      "effective_additions": 480,
+      "fit_seconds": 2.207,
+      "sha256": "6bc32ef2513254a2d4e88429f2fe019caf6c6fd51078f2cf931b73eb5112866b",
+      "training_centers": 1680,
+      "training_sha256": "f1a97c15645969cfaa6de435c50382ddf59b268a1e7a4024eab7f7e608e69897",
+      "unit": "11_03_coverage_b08_k1_seed0"
+    },
+    "11_03_kcenter_b08_k1_seed0": {
+      "config_sha256": "a8ac7467e1e88d19046c71672c01a0dbf376c28ccb06da623650683e29c01536",
+      "development_replay_exact": null,
+      "effective_additions": 480,
+      "fit_seconds": 2.211,
+      "sha256": "136796370560e2112108d46c9bcc16d77ef521e333423e8e6a44d1d90f13a643",
+      "training_centers": 1680,
+      "training_sha256": "64578635a3f2dfeecda0eaec929d7ce9e9c924c3f243cc5da8194d97c2bb167d",
+      "unit": "11_03_kcenter_b08_k1_seed0"
+    },
+    "11_03_kcenter_b10_k1_seed0": {
+      "config_sha256": "a8ac7467e1e88d19046c71672c01a0dbf376c28ccb06da623650683e29c01536",
+      "development_replay_exact": null,
+      "effective_additions": 599,
+      "fit_seconds": 2.38,
+      "sha256": "8ad8d54443508f23bb01ca2d0d933b2f3e61ab5ab0534a39349d6025e7d210a8",
+      "training_centers": 1799,
+      "training_sha256": "ae0bc078119e155b7b55ee313e882125dddc020819aa177d19d4d632032b08d0",
+      "unit": "11_03_kcenter_b10_k1_seed0"
+    },
+    "12_01_coverage_b05_k1_seed0": {
+      "config_sha256": "a8ac7467e1e88d19046c71672c01a0dbf376c28ccb06da623650683e29c01536",
+      "development_replay_exact": null,
+      "effective_additions": 300,
+      "fit_seconds": 1.922,
+      "sha256": "230df640a8efeee457e780d6ac49640edc238611ffe3a8d8866ab3a11b67c55a",
+      "training_centers": 1500,
+      "training_sha256": "a1e1522dee2851c4b6041655e507b18ddc589c9409ca82e6cb002769a9fd5e87",
+      "unit": "12_01_coverage_b05_k1_seed0"
+    },
+    "12_01_coverage_b08_k1_seed0": {
+      "config_sha256": "a8ac7467e1e88d19046c71672c01a0dbf376c28ccb06da623650683e29c01536",
+      "development_replay_exact": null,
+      "effective_additions": 480,
+      "fit_seconds": 2.164,
+      "sha256": "9696a4173c1e4835c153f8976b96f40db410d15e52a495477e5c49bd897a834c",
+      "training_centers": 1680,
+      "training_sha256": "9c51bcbd98210e1121ea9c0adb45d4f88e6bf07854cea539e85e0c616edf2ab6",
+      "unit": "12_01_coverage_b08_k1_seed0"
+    },
+    "12_01_kcenter_b08_k1_seed0": {
+      "config_sha256": "a8ac7467e1e88d19046c71672c01a0dbf376c28ccb06da623650683e29c01536",
+      "development_replay_exact": null,
+      "effective_additions": 480,
+      "fit_seconds": 2.179,
+      "sha256": "7b917a0305e5d5e0363dec8bf3fa3f4c448f223d19aed24a871042b872a470c5",
+      "training_centers": 1680,
+      "training_sha256": "3324bd284f11af7c89da947e9f78cdb140d04b78c906f4fd5a8584fd4f5b69c3",
+      "unit": "12_01_kcenter_b08_k1_seed0"
+    },
+    "12_01_kcenter_b10_k1_seed0": {
+      "config_sha256": "a8ac7467e1e88d19046c71672c01a0dbf376c28ccb06da623650683e29c01536",
+      "development_replay_exact": null,
+      "effective_additions": 600,
+      "fit_seconds": 2.357,
+      "sha256": "6cadae16cc87df6a409dc19b4149bdfccadb089b9c9425b633b724a8f9aca3ea",
+      "training_centers": 1800,
+      "training_sha256": "f171c289c25347670974d6f4ebe55c468a1d9ae18eee973072f52306414f5077",
+      "unit": "12_01_kcenter_b10_k1_seed0"
+    },
+    "12_02_coverage_b05_k1_seed0": {
+      "config_sha256": "a8ac7467e1e88d19046c71672c01a0dbf376c28ccb06da623650683e29c01536",
+      "development_replay_exact": null,
+      "effective_additions": 300,
+      "fit_seconds": 1.764,
+      "sha256": "cebb714ff6c3feafc79fd20175bad9499794535014360e37995681331c2375cf",
+      "training_centers": 1500,
+      "training_sha256": "e272ba5a2667950be1337a3765d5960d3e87fd00bdc3b7fec6619807824a5507",
+      "unit": "12_02_coverage_b05_k1_seed0"
+    },
+    "12_02_coverage_b08_k1_seed0": {
+      "config_sha256": "a8ac7467e1e88d19046c71672c01a0dbf376c28ccb06da623650683e29c01536",
+      "development_replay_exact": null,
+      "effective_additions": 480,
+      "fit_seconds": 2.343,
+      "sha256": "38aff712a4a3d6eb2a33b45bb73d9d5f689034156c9644390ca2412fbc9638a7",
+      "training_centers": 1680,
+      "training_sha256": "1ba845fe7686a05960af4dbc9f810b65bb64c2b224cade1dc88bdc34f1efc03a",
+      "unit": "12_02_coverage_b08_k1_seed0"
+    },
+    "12_02_kcenter_b08_k1_seed0": {
+      "config_sha256": "a8ac7467e1e88d19046c71672c01a0dbf376c28ccb06da623650683e29c01536",
+      "development_replay_exact": null,
+      "effective_additions": 480,
+      "fit_seconds": 2.167,
+      "sha256": "827f143148cea5d47e889fa942b7866c1d5eed232db3747cd594d94e57022c4f",
+      "training_centers": 1680,
+      "training_sha256": "3ea59d3e91800b82f7960d69cba96309e897d9deb77a75ccd15ec1019f9424ae",
+      "unit": "12_02_kcenter_b08_k1_seed0"
+    },
+    "12_02_kcenter_b10_k1_seed0": {
+      "config_sha256": "a8ac7467e1e88d19046c71672c01a0dbf376c28ccb06da623650683e29c01536",
+      "development_replay_exact": null,
+      "effective_additions": 600,
+      "fit_seconds": 2.217,
+      "sha256": "641176b66de49cb5450e74f2fbc314025f99d46230acbd8038b8ef9956f68cfe",
+      "training_centers": 1800,
+      "training_sha256": "5be58f662883fd32f726cab1a94da0495741b253220c601a2da3870300c8e2b7",
+      "unit": "12_02_kcenter_b10_k1_seed0"
+    },
+    "12_03_coverage_b05_k1_seed0": {
+      "config_sha256": "a8ac7467e1e88d19046c71672c01a0dbf376c28ccb06da623650683e29c01536",
+      "development_replay_exact": null,
+      "effective_additions": 300,
+      "fit_seconds": 1.83,
+      "sha256": "ea84a156e9c78d3604cf2efef325f89727b59697dc49ed9497a22fa0b19f75cf",
+      "training_centers": 1500,
+      "training_sha256": "ff690ca23de3812d5f59098175a6373b0c00f3301bb1149d04dd4f0838e67339",
+      "unit": "12_03_coverage_b05_k1_seed0"
+    },
+    "12_03_coverage_b08_k1_seed0": {
+      "config_sha256": "a8ac7467e1e88d19046c71672c01a0dbf376c28ccb06da623650683e29c01536",
+      "development_replay_exact": null,
+      "effective_additions": 480,
+      "fit_seconds": 2.106,
+      "sha256": "539b352b5e0762fc9b93c80799d620436165428a6578c60074f3ed3c64dcc23b",
+      "training_centers": 1680,
+      "training_sha256": "f8483ecd85acfe40129d5fa35aaab62bd3aacf5bb66f6cc1e5125da77896ee6b",
+      "unit": "12_03_coverage_b08_k1_seed0"
+    },
+    "12_03_kcenter_b08_k1_seed0": {
+      "config_sha256": "a8ac7467e1e88d19046c71672c01a0dbf376c28ccb06da623650683e29c01536",
+      "development_replay_exact": null,
+      "effective_additions": 480,
+      "fit_seconds": 2.177,
+      "sha256": "634b4245597f8edf369a9abe8c4424c2a9d3211d7902a6915e818db1cd8dd26a",
+      "training_centers": 1680,
+      "training_sha256": "f864b9b45b6ce3225d39de6f1fbd235d0d00383932a8307ac14e6fd33dce7c61",
+      "unit": "12_03_kcenter_b08_k1_seed0"
+    },
+    "12_03_kcenter_b10_k1_seed0": {
+      "config_sha256": "a8ac7467e1e88d19046c71672c01a0dbf376c28ccb06da623650683e29c01536",
+      "development_replay_exact": null,
+      "effective_additions": 600,
+      "fit_seconds": 2.357,
+      "sha256": "397aa852dec14e8a47c7ad22d4a3316c808fcf2b67f7f9c80f8cdf030042fa2f",
+      "training_centers": 1800,
+      "training_sha256": "2d7fd0d47063a6120deb23b84214a0b39258689eb63d29cf5dcdf3e14d57042d",
+      "unit": "12_03_kcenter_b10_k1_seed0"
+    },
+    "13_01_coverage_b05_k1_seed0": {
+      "config_sha256": "a8ac7467e1e88d19046c71672c01a0dbf376c28ccb06da623650683e29c01536",
+      "development_replay_exact": null,
+      "effective_additions": 300,
+      "fit_seconds": 1.874,
+      "sha256": "004e2e09ede9f234a9c2527449e0f607343dc25b0d989d2e91e8e76b74cc7d7c",
+      "training_centers": 1500,
+      "training_sha256": "a507fba554d90eaa3fd8a6b9f606d3d4521cd90a9c76fa744f4d7adfced5d16b",
+      "unit": "13_01_coverage_b05_k1_seed0"
+    },
+    "13_01_coverage_b08_k1_seed0": {
+      "config_sha256": "a8ac7467e1e88d19046c71672c01a0dbf376c28ccb06da623650683e29c01536",
+      "development_replay_exact": null,
+      "effective_additions": 480,
+      "fit_seconds": 2.098,
+      "sha256": "1af559d2b1a92b96688556fd0e656238a7e7d86b0f9aaa7aba04966e18fe9495",
+      "training_centers": 1680,
+      "training_sha256": "6de804301ab485146b60b9fd958d03f875662a1606cf1cff7a3de6613726c779",
+      "unit": "13_01_coverage_b08_k1_seed0"
+    },
+    "13_01_kcenter_b08_k1_seed0": {
+      "config_sha256": "a8ac7467e1e88d19046c71672c01a0dbf376c28ccb06da623650683e29c01536",
+      "development_replay_exact": null,
+      "effective_additions": 480,
+      "fit_seconds": 2.144,
+      "sha256": "7d78d00e838064b41cb839f95b16693dc4504af933e97ddbf3e15b5859133fc3",
+      "training_centers": 1680,
+      "training_sha256": "22e0a9655d2349ce5ae7d8912cae2245bc955b878cc9822c016e6d2a2c59580b",
+      "unit": "13_01_kcenter_b08_k1_seed0"
+    },
+    "13_01_kcenter_b10_k1_seed0": {
+      "config_sha256": "a8ac7467e1e88d19046c71672c01a0dbf376c28ccb06da623650683e29c01536",
+      "development_replay_exact": null,
+      "effective_additions": 600,
+      "fit_seconds": 2.326,
+      "sha256": "4ea19252df6df8738d559d218b34d23a0e89947bac00ece8bc8f8820b2d45023",
+      "training_centers": 1800,
+      "training_sha256": "36905b869888f545a86184ef4bcd955c587ae5d9ca5fd4ad5d574e166efa976c",
+      "unit": "13_01_kcenter_b10_k1_seed0"
+    },
+    "13_02_coverage_b05_k1_seed0": {
+      "config_sha256": "a8ac7467e1e88d19046c71672c01a0dbf376c28ccb06da623650683e29c01536",
+      "development_replay_exact": null,
+      "effective_additions": 299,
+      "fit_seconds": 1.875,
+      "sha256": "54e11a69caa416a407f55d43d47f5f0c4a5509b136bbfbb65113da9cefe244be",
+      "training_centers": 1499,
+      "training_sha256": "2149d5109feb4e19f2b187c222d5d68dffcaef794865df8d669f5b2215959e80",
+      "unit": "13_02_coverage_b05_k1_seed0"
+    },
+    "13_02_coverage_b08_k1_seed0": {
+      "config_sha256": "a8ac7467e1e88d19046c71672c01a0dbf376c28ccb06da623650683e29c01536",
+      "development_replay_exact": null,
+      "effective_additions": 480,
+      "fit_seconds": 2.217,
+      "sha256": "53bfcde013def65c26121166e2b6da3c1f46b79a0db826e25aa0e73d840fb8bd",
+      "training_centers": 1680,
+      "training_sha256": "c0691cbf328eb431507d369c10e6c89e2d8000987471b81efcf1290d52bd9855",
+      "unit": "13_02_coverage_b08_k1_seed0"
+    },
+    "13_02_kcenter_b08_k1_seed0": {
+      "config_sha256": "a8ac7467e1e88d19046c71672c01a0dbf376c28ccb06da623650683e29c01536",
+      "development_replay_exact": null,
+      "effective_additions": 479,
+      "fit_seconds": 2.169,
+      "sha256": "820f62c47dfc36006af5bb61b7f862ebacf1dd28abaec3bcf5b2beff66ad0d01",
+      "training_centers": 1679,
+      "training_sha256": "a4277f552167c5617530fc2c6a5b5fdf30906bdb6a169e3f0bc358dd5a816a24",
+      "unit": "13_02_kcenter_b08_k1_seed0"
+    },
+    "13_02_kcenter_b10_k1_seed0": {
+      "config_sha256": "a8ac7467e1e88d19046c71672c01a0dbf376c28ccb06da623650683e29c01536",
+      "development_replay_exact": null,
+      "effective_additions": 599,
+      "fit_seconds": 2.382,
+      "sha256": "79e9cb58e934ff00cbd89903869b315901c54eaae0e64f18bab5c8ba15540975",
+      "training_centers": 1799,
+      "training_sha256": "2eab01e5ea47b63a345f5899638f951fb03fe8a82e8247cfe3d01d765a48cc00",
+      "unit": "13_02_kcenter_b10_k1_seed0"
+    },
+    "13_03_coverage_b05_k1_seed0": {
+      "config_sha256": "a8ac7467e1e88d19046c71672c01a0dbf376c28ccb06da623650683e29c01536",
+      "development_replay_exact": null,
+      "effective_additions": 299,
+      "fit_seconds": 1.918,
+      "sha256": "b54f657bd7e401419b83118e2c237836dee5c791e6439ce9ecdd435992f841ad",
+      "training_centers": 1499,
+      "training_sha256": "160102fed20b51d7ad8ed2f69b60fde395160f519e8bd6aca1e22ed57d8095de",
+      "unit": "13_03_coverage_b05_k1_seed0"
+    },
+    "13_03_coverage_b08_k1_seed0": {
+      "config_sha256": "a8ac7467e1e88d19046c71672c01a0dbf376c28ccb06da623650683e29c01536",
+      "development_replay_exact": null,
+      "effective_additions": 480,
+      "fit_seconds": 2.196,
+      "sha256": "5132620d82cedbf8a1b9e6ba42495982e3806184871ce50606bffdd69710aa05",
+      "training_centers": 1680,
+      "training_sha256": "444b9d2b44e876a874e3a4b9e88b7a2ca67e78bec4192fb5e668287c708eb44f",
+      "unit": "13_03_coverage_b08_k1_seed0"
+    },
+    "13_03_kcenter_b08_k1_seed0": {
+      "config_sha256": "a8ac7467e1e88d19046c71672c01a0dbf376c28ccb06da623650683e29c01536",
+      "development_replay_exact": null,
+      "effective_additions": 479,
+      "fit_seconds": 2.189,
+      "sha256": "a2523710523b5884df6c99a12a97db9f0cf76fe02245c14741ad23572fe23e05",
+      "training_centers": 1679,
+      "training_sha256": "3cb061cc1d96e4c0ce134a76d927a5e67c92d49e864a2160ff9b17b264ea1130",
+      "unit": "13_03_kcenter_b08_k1_seed0"
+    },
+    "13_03_kcenter_b10_k1_seed0": {
+      "config_sha256": "a8ac7467e1e88d19046c71672c01a0dbf376c28ccb06da623650683e29c01536",
+      "development_replay_exact": null,
+      "effective_additions": 600,
+      "fit_seconds": 2.329,
+      "sha256": "001133536ba41dce1a8fc9240d4561f3ba793631bb91b85fb6505b36c79d1791",
+      "training_centers": 1800,
+      "training_sha256": "691e1e5549fc2ba1291e4768bfe9213c4e36d2202c91010606ec103989c8d0c5",
+      "unit": "13_03_kcenter_b10_k1_seed0"
+    },
+    "14_01_coverage_b05_k1_seed0": {
+      "config_sha256": "a8ac7467e1e88d19046c71672c01a0dbf376c28ccb06da623650683e29c01536",
+      "development_replay_exact": null,
+      "effective_additions": 300,
+      "fit_seconds": 1.836,
+      "sha256": "856fc8af3173bfc62390e27b49a0f99104174e286546cc79e9c9cb2467f84c8c",
+      "training_centers": 1500,
+      "training_sha256": "8853b89475573487da35fc364f2552b0eef88bb450e83ab52e9a54567ad782b1",
+      "unit": "14_01_coverage_b05_k1_seed0"
+    },
+    "14_01_coverage_b08_k1_seed0": {
+      "config_sha256": "a8ac7467e1e88d19046c71672c01a0dbf376c28ccb06da623650683e29c01536",
+      "development_replay_exact": null,
+      "effective_additions": 480,
+      "fit_seconds": 2.215,
+      "sha256": "761ca34ccd185a12c17b3aeb43eee0fbc7ff15c1da70d29497e380768ae43964",
+      "training_centers": 1680,
+      "training_sha256": "50e540ccb432657259059f741c5218e99821b681d7e1009bd5d0332e4485fcd6",
+      "unit": "14_01_coverage_b08_k1_seed0"
+    },
+    "14_01_kcenter_b08_k1_seed0": {
+      "config_sha256": "a8ac7467e1e88d19046c71672c01a0dbf376c28ccb06da623650683e29c01536",
+      "development_replay_exact": null,
+      "effective_additions": 480,
+      "fit_seconds": 2.206,
+      "sha256": "f9ce0d7715b5c414ff44bd907eedad1f7bc8f67be6b5aa0dd83f2554483efba5",
+      "training_centers": 1680,
+      "training_sha256": "335980dcc618109074a6810a899a716181422c3a7dff9af1442777ce4f6ffa30",
+      "unit": "14_01_kcenter_b08_k1_seed0"
+    },
+    "14_01_kcenter_b10_k1_seed0": {
+      "config_sha256": "a8ac7467e1e88d19046c71672c01a0dbf376c28ccb06da623650683e29c01536",
+      "development_replay_exact": null,
+      "effective_additions": 600,
+      "fit_seconds": 2.336,
+      "sha256": "6313dafb6b35567284228ce99f4986bbd85b09f6af6c68cafedc1e1709dd49a7",
+      "training_centers": 1800,
+      "training_sha256": "8f133049e3152d72d6f7c9264bc223343109ff6ca44f86abb9d6c80deb4ac3f8",
+      "unit": "14_01_kcenter_b10_k1_seed0"
+    },
+    "14_02_coverage_b05_k1_seed0": {
+      "config_sha256": "a8ac7467e1e88d19046c71672c01a0dbf376c28ccb06da623650683e29c01536",
+      "development_replay_exact": null,
+      "effective_additions": 300,
+      "fit_seconds": 1.89,
+      "sha256": "0a07f8cfbdcd5e787c13cc1f0fb451358ada19b64be1a1bc00120736bcbe18a5",
+      "training_centers": 1500,
+      "training_sha256": "2afd91b4a1f4a2ae3f02b53479f894ff71b84e2a99da5909380599333969651d",
+      "unit": "14_02_coverage_b05_k1_seed0"
+    },
+    "14_02_coverage_b08_k1_seed0": {
+      "config_sha256": "a8ac7467e1e88d19046c71672c01a0dbf376c28ccb06da623650683e29c01536",
+      "development_replay_exact": null,
+      "effective_additions": 480,
+      "fit_seconds": 2.221,
+      "sha256": "2c0c45199a4fc6f3918f55fecad5725d48450715101506d13c31fe1feec6db03",
+      "training_centers": 1680,
+      "training_sha256": "49d6fe08eda20cf5bb2ab207b175ef5a1a68cba4e3795f243fe10c41d6ae1146",
+      "unit": "14_02_coverage_b08_k1_seed0"
+    },
+    "14_02_kcenter_b08_k1_seed0": {
+      "config_sha256": "a8ac7467e1e88d19046c71672c01a0dbf376c28ccb06da623650683e29c01536",
+      "development_replay_exact": null,
+      "effective_additions": 480,
+      "fit_seconds": 2.183,
+      "sha256": "08632a121df428595d7b2abcb86bbd6150b68eca26115d4591f9a7077b41ab97",
+      "training_centers": 1680,
+      "training_sha256": "f1a0a2f0731901c1a3771021326a20555d586194dd9ebe06b258fc82f7b163d3",
+      "unit": "14_02_kcenter_b08_k1_seed0"
+    },
+    "14_02_kcenter_b10_k1_seed0": {
+      "config_sha256": "a8ac7467e1e88d19046c71672c01a0dbf376c28ccb06da623650683e29c01536",
+      "development_replay_exact": null,
+      "effective_additions": 600,
+      "fit_seconds": 2.349,
+      "sha256": "c15c3074928fb2b3d030c656b23f7fedd4b914d7c7f4d22e3b86cfb8aad6939e",
+      "training_centers": 1800,
+      "training_sha256": "d62a2dfb5dbfb83ca18a8f1b4479b3f2ca841b12c5065c80f4416cf00c073313",
+      "unit": "14_02_kcenter_b10_k1_seed0"
+    },
+    "14_03_coverage_b05_k1_seed0": {
+      "config_sha256": "a8ac7467e1e88d19046c71672c01a0dbf376c28ccb06da623650683e29c01536",
+      "development_replay_exact": null,
+      "effective_additions": 300,
+      "fit_seconds": 1.89,
+      "sha256": "4c5dc5e92d5b405dc6ddac673a4c2336e12d1c4fb32f861889c4dfed9af8eb4a",
+      "training_centers": 1500,
+      "training_sha256": "a9f84b4e917eb6b6dd6ef36cc90c132cf245f79ff86b20183098e8b5561f7525",
+      "unit": "14_03_coverage_b05_k1_seed0"
+    },
+    "14_03_coverage_b08_k1_seed0": {
+      "config_sha256": "a8ac7467e1e88d19046c71672c01a0dbf376c28ccb06da623650683e29c01536",
+      "development_replay_exact": null,
+      "effective_additions": 480,
+      "fit_seconds": 2.192,
+      "sha256": "d9621e8e98f80450c16902d83cb5394a7ae63ada3ab4c5394d17872aaa2c7b97",
+      "training_centers": 1680,
+      "training_sha256": "aba8c7ddbbe15f3c13ba5c197017505992cd3bc683f1589be5207374ed01b371",
+      "unit": "14_03_coverage_b08_k1_seed0"
+    },
+    "14_03_kcenter_b08_k1_seed0": {
+      "config_sha256": "a8ac7467e1e88d19046c71672c01a0dbf376c28ccb06da623650683e29c01536",
+      "development_replay_exact": null,
+      "effective_additions": 480,
+      "fit_seconds": 2.185,
+      "sha256": "7f045ac23eca8f3a36c62235d850e049adb71fe6e132f6c4df3e4891538084fa",
+      "training_centers": 1680,
+      "training_sha256": "49d5ca6e22805d717176c0d5b18921600e628287493225d1b29a73d062bbaa58",
+      "unit": "14_03_kcenter_b08_k1_seed0"
+    },
+    "14_03_kcenter_b10_k1_seed0": {
+      "config_sha256": "a8ac7467e1e88d19046c71672c01a0dbf376c28ccb06da623650683e29c01536",
+      "development_replay_exact": null,
+      "effective_additions": 600,
+      "fit_seconds": 2.341,
+      "sha256": "c90956fe3e30e65297d1bcd9d6fa53e72860eda7c960e81a328eb6c314ed2fc0",
+      "training_centers": 1800,
+      "training_sha256": "440e45c9bda9c1cbcbb8217ad06bd6fcf51fd23e6dc84c83d22a104c85c31ef1",
+      "unit": "14_03_kcenter_b10_k1_seed0"
+    },
+    "15_01_coverage_b05_k1_seed0": {
+      "config_sha256": "a8ac7467e1e88d19046c71672c01a0dbf376c28ccb06da623650683e29c01536",
+      "development_replay_exact": null,
+      "effective_additions": 300,
+      "fit_seconds": 1.9,
+      "sha256": "11d464bfb34ddf2de3448288e2df1ded89721e93e4518edb80af8ac00c973966",
+      "training_centers": 1500,
+      "training_sha256": "4ecacbdc8aeabca7b6fca02dc5be80eaa089bade789867302270c965d52ddbb8",
+      "unit": "15_01_coverage_b05_k1_seed0"
+    },
+    "15_01_coverage_b08_k1_seed0": {
+      "config_sha256": "a8ac7467e1e88d19046c71672c01a0dbf376c28ccb06da623650683e29c01536",
+      "development_replay_exact": null,
+      "effective_additions": 476,
+      "fit_seconds": 2.235,
+      "sha256": "bf44dca7f96127fb2b70636293e3a5eaa7b27f73212168e94813d0a46288a61a",
+      "training_centers": 1676,
+      "training_sha256": "8dd0128d091eb3d390c709117847c3727d1ddcde7d3314fe1aa1269ef90ae6ae",
+      "unit": "15_01_coverage_b08_k1_seed0"
+    },
+    "15_01_kcenter_b08_k1_seed0": {
+      "config_sha256": "a8ac7467e1e88d19046c71672c01a0dbf376c28ccb06da623650683e29c01536",
+      "development_replay_exact": null,
+      "effective_additions": 479,
+      "fit_seconds": 2.175,
+      "sha256": "64e3da17fd7322d029d7e6b5a440d7a38e89faba3a40ebbfd14260b21a9c9469",
+      "training_centers": 1679,
+      "training_sha256": "389278a86c390e962d0f41677f231850a02e419972f051de153f7705334ff8e8",
+      "unit": "15_01_kcenter_b08_k1_seed0"
+    },
+    "15_01_kcenter_b10_k1_seed0": {
+      "config_sha256": "a8ac7467e1e88d19046c71672c01a0dbf376c28ccb06da623650683e29c01536",
+      "development_replay_exact": null,
+      "effective_additions": 599,
+      "fit_seconds": 2.341,
+      "sha256": "00ddbd519e9db0ea3da386327960c7a812ac3549cdaed5a516eab0797a3156f2",
+      "training_centers": 1799,
+      "training_sha256": "0b1fb4132a1ef872b8c9adc998cf290b22fd5ad858a5ff069df9a362e01addbb",
+      "unit": "15_01_kcenter_b10_k1_seed0"
+    },
+    "15_02_coverage_b05_k1_seed0": {
+      "config_sha256": "a8ac7467e1e88d19046c71672c01a0dbf376c28ccb06da623650683e29c01536",
+      "development_replay_exact": null,
+      "effective_additions": 300,
+      "fit_seconds": 1.831,
+      "sha256": "609b54e2e1e8e9c0248fd210b656f47ac339656c6fbd9f666979204ad714fcc9",
+      "training_centers": 1500,
+      "training_sha256": "661e4f37df5bd36b8eb91c3f230a9f0269cf45d0a41a3876d20a2680695d1677",
+      "unit": "15_02_coverage_b05_k1_seed0"
+    },
+    "15_02_coverage_b08_k1_seed0": {
+      "config_sha256": "a8ac7467e1e88d19046c71672c01a0dbf376c28ccb06da623650683e29c01536",
+      "development_replay_exact": null,
+      "effective_additions": 480,
+      "fit_seconds": 2.211,
+      "sha256": "8964e583ed2f8a36d964431a8eaffbc953d682ee8a036d805cf08d200ee4293a",
+      "training_centers": 1680,
+      "training_sha256": "7f65a1eb3b20a53a08f0329c3a5e790710fa82460a6920821bfdca9277d2e70b",
+      "unit": "15_02_coverage_b08_k1_seed0"
+    },
+    "15_02_kcenter_b08_k1_seed0": {
+      "config_sha256": "a8ac7467e1e88d19046c71672c01a0dbf376c28ccb06da623650683e29c01536",
+      "development_replay_exact": null,
+      "effective_additions": 480,
+      "fit_seconds": 2.237,
+      "sha256": "753baa33c95cc3f5b5e8c30c87a238e386f8888f8e6214c67dc630664c9ff68e",
+      "training_centers": 1680,
+      "training_sha256": "4d47374065df087c106c0b6e53b6c7e66561119fd14bce74a507383566dd63e4",
+      "unit": "15_02_kcenter_b08_k1_seed0"
+    },
+    "15_02_kcenter_b10_k1_seed0": {
+      "config_sha256": "a8ac7467e1e88d19046c71672c01a0dbf376c28ccb06da623650683e29c01536",
+      "development_replay_exact": null,
+      "effective_additions": 600,
+      "fit_seconds": 2.329,
+      "sha256": "b76bcf3c98684b275df7500428a2feacaadc3fc870fd50aca26392bd246189bd",
+      "training_centers": 1800,
+      "training_sha256": "78c4fe585f3cddef1e5f4d7047d8b0190d93f95601c495bff1a9cf760d0fd3c5",
+      "unit": "15_02_kcenter_b10_k1_seed0"
+    },
+    "15_03_coverage_b05_k1_seed0": {
+      "config_sha256": "a8ac7467e1e88d19046c71672c01a0dbf376c28ccb06da623650683e29c01536",
+      "development_replay_exact": null,
+      "effective_additions": 300,
+      "fit_seconds": 1.9,
+      "sha256": "e0a4ff05cc51545f0ec15b33cbc77829cc58daade885b0ac5c1059e52cb937ae",
+      "training_centers": 1500,
+      "training_sha256": "09b25a59119c8b49ebcb464aad0dd1e129ec29de2deaa21693da8169a533e030",
+      "unit": "15_03_coverage_b05_k1_seed0"
+    },
+    "15_03_coverage_b08_k1_seed0": {
+      "config_sha256": "a8ac7467e1e88d19046c71672c01a0dbf376c28ccb06da623650683e29c01536",
+      "development_replay_exact": null,
+      "effective_additions": 479,
+      "fit_seconds": 2.232,
+      "sha256": "61a0980fba777ebf920776ea56774d5d6def5d06d956f18f7e3eb80a18a88b31",
+      "training_centers": 1679,
+      "training_sha256": "63852c967c0884a4f4b0d2b68ed0f0990d8a53e8e3bcfac610432eee86f637da",
+      "unit": "15_03_coverage_b08_k1_seed0"
+    },
+    "15_03_kcenter_b08_k1_seed0": {
+      "config_sha256": "a8ac7467e1e88d19046c71672c01a0dbf376c28ccb06da623650683e29c01536",
+      "development_replay_exact": null,
+      "effective_additions": 479,
+      "fit_seconds": 2.189,
+      "sha256": "2c8b57c69c29c71aa6460b7885d74412141a718f788d7085d493f332d6822974",
+      "training_centers": 1679,
+      "training_sha256": "4e89a56cdf471f087216f38fbdb3420525c8f4b7e575dda254a476e968e33a65",
+      "unit": "15_03_kcenter_b08_k1_seed0"
+    },
+    "15_03_kcenter_b10_k1_seed0": {
+      "config_sha256": "a8ac7467e1e88d19046c71672c01a0dbf376c28ccb06da623650683e29c01536",
+      "development_replay_exact": null,
+      "effective_additions": 599,
+      "fit_seconds": 2.341,
+      "sha256": "7961f6dc45fdd49aedaf018d589952b7df150871432e95283505990e1dca4c2f",
+      "training_centers": 1799,
+      "training_sha256": "801e726f4e639a3dabe92b653b7640c8f073e04587cc4d0d0f2a8ccad18fe649",
+      "unit": "15_03_kcenter_b10_k1_seed0"
+    },
+    "16_01_coverage_b05_k1_seed0": {
+      "config_sha256": "a8ac7467e1e88d19046c71672c01a0dbf376c28ccb06da623650683e29c01536",
+      "development_replay_exact": null,
+      "effective_additions": 300,
+      "fit_seconds": 1.823,
+      "sha256": "ba01f6e5e2bc0a3a50015d2daea21585a3751644adedcb1a887a495ea7ac3082",
+      "training_centers": 1500,
+      "training_sha256": "0e57d51f8edfbb4ef02f61103b796c3b29c207190851ab65d2e34cb7583c657b",
+      "unit": "16_01_coverage_b05_k1_seed0"
+    },
+    "16_01_coverage_b08_k1_seed0": {
+      "config_sha256": "a8ac7467e1e88d19046c71672c01a0dbf376c28ccb06da623650683e29c01536",
+      "development_replay_exact": null,
+      "effective_additions": 480,
+      "fit_seconds": 2.154,
+      "sha256": "c1b11ab1aae418b31483f0715411ad8191ef91f92effc6644de531f0f78edc5a",
+      "training_centers": 1680,
+      "training_sha256": "da40a757de0cc19fea16d0eb7b498d12fdb37e40e9bb0a1fa7f8208f8481aeef",
+      "unit": "16_01_coverage_b08_k1_seed0"
+    },
+    "16_01_kcenter_b08_k1_seed0": {
+      "config_sha256": "a8ac7467e1e88d19046c71672c01a0dbf376c28ccb06da623650683e29c01536",
+      "development_replay_exact": null,
+      "effective_additions": 479,
+      "fit_seconds": 2.294,
+      "sha256": "9986e7d57153ed0cc0481a9610d062c4f04f6ae9791a23e021fd3d50d7ec3f41",
+      "training_centers": 1679,
+      "training_sha256": "a8512cfe8119f26f1e3d282dc8dfdba8e4fda599cbc108fda9f083c33cd7d484",
+      "unit": "16_01_kcenter_b08_k1_seed0"
+    },
+    "16_01_kcenter_b10_k1_seed0": {
+      "config_sha256": "a8ac7467e1e88d19046c71672c01a0dbf376c28ccb06da623650683e29c01536",
+      "development_replay_exact": null,
+      "effective_additions": 600,
+      "fit_seconds": 2.249,
+      "sha256": "a25201f370277001a8b2632ecba559e76aa8cbc7d4cd735ae085ac2efcc06540",
+      "training_centers": 1800,
+      "training_sha256": "df28aec2d85e6590304515108d3c1792e0b7902bde51df07c55b8d44643063f8",
+      "unit": "16_01_kcenter_b10_k1_seed0"
+    },
+    "16_02_coverage_b05_k1_seed0": {
+      "config_sha256": "a8ac7467e1e88d19046c71672c01a0dbf376c28ccb06da623650683e29c01536",
+      "development_replay_exact": null,
+      "effective_additions": 300,
+      "fit_seconds": 1.962,
+      "sha256": "37992ea10c2986b1a1a05d9827aff45274a24a95836add7a22bb922db23b0f1e",
+      "training_centers": 1500,
+      "training_sha256": "21967e702e045df046a1bb96840e1c07090cf195e1a8349bd00df791fc5dd5ee",
+      "unit": "16_02_coverage_b05_k1_seed0"
+    },
+    "16_02_coverage_b08_k1_seed0": {
+      "config_sha256": "a8ac7467e1e88d19046c71672c01a0dbf376c28ccb06da623650683e29c01536",
+      "development_replay_exact": null,
+      "effective_additions": 480,
+      "fit_seconds": 2.139,
+      "sha256": "8b85eaa4f149a7750f3cbe00a3dd19a376e4db394552550c9193c5b2a8a73ca4",
+      "training_centers": 1680,
+      "training_sha256": "a652b7b22262acaf86e8330dbedee98267f0ece829280af842922f19ddc8d925",
+      "unit": "16_02_coverage_b08_k1_seed0"
+    },
+    "16_02_kcenter_b08_k1_seed0": {
+      "config_sha256": "a8ac7467e1e88d19046c71672c01a0dbf376c28ccb06da623650683e29c01536",
+      "development_replay_exact": null,
+      "effective_additions": 478,
+      "fit_seconds": 2.194,
+      "sha256": "c926314d9b6ad615b038f235b9d2a94dd303d4d4005f2660efcc237a9fc8116c",
+      "training_centers": 1678,
+      "training_sha256": "5dc64d8003b6117c63266a3bb1eaabcb671d7c45093888eeb6bb52bb36c5da53",
+      "unit": "16_02_kcenter_b08_k1_seed0"
+    },
+    "16_02_kcenter_b10_k1_seed0": {
+      "config_sha256": "a8ac7467e1e88d19046c71672c01a0dbf376c28ccb06da623650683e29c01536",
+      "development_replay_exact": null,
+      "effective_additions": 599,
+      "fit_seconds": 2.438,
+      "sha256": "d7e70ace0b25d1c0502aba2f037de76fe75994c1d7e9936d9277186560491399",
+      "training_centers": 1799,
+      "training_sha256": "2ddb5106f993ed32ddfcc2f9a7baa82dd6d2bf00617d3dd0c6aa2f8640400486",
+      "unit": "16_02_kcenter_b10_k1_seed0"
+    },
+    "16_03_coverage_b05_k1_seed0": {
+      "config_sha256": "a8ac7467e1e88d19046c71672c01a0dbf376c28ccb06da623650683e29c01536",
+      "development_replay_exact": null,
+      "effective_additions": 300,
+      "fit_seconds": 1.866,
+      "sha256": "83a8feef54f317e9e40448f2c3ca08bfd4bf8cfe24e25944d55a8c581d4c9ba0",
+      "training_centers": 1500,
+      "training_sha256": "32bff2ec1b9adb53d73d21dcf353991c560ba64ef42613b9bf7fcb4077938731",
+      "unit": "16_03_coverage_b05_k1_seed0"
+    },
+    "16_03_coverage_b08_k1_seed0": {
+      "config_sha256": "a8ac7467e1e88d19046c71672c01a0dbf376c28ccb06da623650683e29c01536",
+      "development_replay_exact": null,
+      "effective_additions": 480,
+      "fit_seconds": 2.263,
+      "sha256": "8eba161619e9995a92a8d700760ba70ebaad94d609f1c4b959ba3342ec2cd9fc",
+      "training_centers": 1680,
+      "training_sha256": "29dc3a26d71775f09d14466b95716b4d6f4c2eeb6b06534472a5a255c05457a0",
+      "unit": "16_03_coverage_b08_k1_seed0"
+    },
+    "16_03_kcenter_b08_k1_seed0": {
+      "config_sha256": "a8ac7467e1e88d19046c71672c01a0dbf376c28ccb06da623650683e29c01536",
+      "development_replay_exact": null,
+      "effective_additions": 480,
+      "fit_seconds": 2.165,
+      "sha256": "a0ecff6ba66db9a33ce755a56ec30d639fce68d2982d4ea36609791519542aac",
+      "training_centers": 1680,
+      "training_sha256": "3db1ee60ae79dd616d963c50a0ac70eda5e06be1959a6f1f4430fd4c449148ea",
+      "unit": "16_03_kcenter_b08_k1_seed0"
+    },
+    "16_03_kcenter_b10_k1_seed0": {
+      "config_sha256": "a8ac7467e1e88d19046c71672c01a0dbf376c28ccb06da623650683e29c01536",
+      "development_replay_exact": null,
+      "effective_additions": 600,
+      "fit_seconds": 2.323,
+      "sha256": "b9dc92d586118362eb010c91632062bdb263a724cd717de6da57242bfb2429db",
+      "training_centers": 1800,
+      "training_sha256": "4395ed361ea50448cfc040a262ea677f3a28627962d6b62a1b43ccfac3a45f9e",
+      "unit": "16_03_kcenter_b10_k1_seed0"
+    },
+    "17_01_coverage_b05_k1_seed0": {
+      "config_sha256": "a8ac7467e1e88d19046c71672c01a0dbf376c28ccb06da623650683e29c01536",
+      "development_replay_exact": null,
+      "effective_additions": 300,
+      "fit_seconds": 1.858,
+      "sha256": "6de6ee3532d5c9222478a811fd950eedb4801a3d2922bb337c43e7ed32bbf33d",
+      "training_centers": 1500,
+      "training_sha256": "65f7d945240ee97a68c7837c0e525de5914dddcc558a557b5e9fabf6b01e7284",
+      "unit": "17_01_coverage_b05_k1_seed0"
+    },
+    "17_01_coverage_b08_k1_seed0": {
+      "config_sha256": "a8ac7467e1e88d19046c71672c01a0dbf376c28ccb06da623650683e29c01536",
+      "development_replay_exact": null,
+      "effective_additions": 480,
+      "fit_seconds": 2.222,
+      "sha256": "6853dedb06566fe394f5887612bb23917f654499b6f2a6ae504597ef60f72961",
+      "training_centers": 1680,
+      "training_sha256": "df59cb3b391a0bd17af9bd276929c9ef3c703742a72c8ebba3a57584ddda3d14",
+      "unit": "17_01_coverage_b08_k1_seed0"
+    },
+    "17_01_kcenter_b08_k1_seed0": {
+      "config_sha256": "a8ac7467e1e88d19046c71672c01a0dbf376c28ccb06da623650683e29c01536",
+      "development_replay_exact": null,
+      "effective_additions": 480,
+      "fit_seconds": 2.189,
+      "sha256": "b2a784ebe15a1b093b4b89b092ab0bd972901899036d9e8f2b29739676e63135",
+      "training_centers": 1680,
+      "training_sha256": "ca11aeda4171df4dd29ab9a71fd35bc010438868805d44256c6e3294f575d416",
+      "unit": "17_01_kcenter_b08_k1_seed0"
+    },
+    "17_01_kcenter_b10_k1_seed0": {
+      "config_sha256": "a8ac7467e1e88d19046c71672c01a0dbf376c28ccb06da623650683e29c01536",
+      "development_replay_exact": null,
+      "effective_additions": 600,
+      "fit_seconds": 2.35,
+      "sha256": "451a7bfc3e4050f8787d5245f323882addaa65aaa64e0a2b21fcdd2bdf2d0bf6",
+      "training_centers": 1800,
+      "training_sha256": "4a5fb0f66bb5cb5a5b13cf47f263770cdc9eeeb6073c6b09f9bad54273164f55",
+      "unit": "17_01_kcenter_b10_k1_seed0"
+    },
+    "17_02_coverage_b05_k1_seed0": {
+      "config_sha256": "a8ac7467e1e88d19046c71672c01a0dbf376c28ccb06da623650683e29c01536",
+      "development_replay_exact": null,
+      "effective_additions": 300,
+      "fit_seconds": 1.854,
+      "sha256": "2d6fe3ceb71223e35b828311f710144391c518a404cc6cdf6eea610e8fff179a",
+      "training_centers": 1500,
+      "training_sha256": "b6e960050a0c8cedbeabbabce5f18a30ebaea327389205476eff8430b2bf1ef6",
+      "unit": "17_02_coverage_b05_k1_seed0"
+    },
+    "17_02_coverage_b08_k1_seed0": {
+      "config_sha256": "a8ac7467e1e88d19046c71672c01a0dbf376c28ccb06da623650683e29c01536",
+      "development_replay_exact": null,
+      "effective_additions": 480,
+      "fit_seconds": 2.171,
+      "sha256": "673330bdf90218f20aa8900daaa6d7fcb12c7e7f704b988de324deea28953313",
+      "training_centers": 1680,
+      "training_sha256": "a061ee434d71010c9120fee7d58e41dd42d7ebb17ea90a304948f9846dcfae91",
+      "unit": "17_02_coverage_b08_k1_seed0"
+    },
+    "17_02_kcenter_b08_k1_seed0": {
+      "config_sha256": "a8ac7467e1e88d19046c71672c01a0dbf376c28ccb06da623650683e29c01536",
+      "development_replay_exact": null,
+      "effective_additions": 480,
+      "fit_seconds": 2.209,
+      "sha256": "9dac4404268c1fecfb62cde2eecc24b1fd1ad28ccebe54778472bc22d2be5414",
+      "training_centers": 1680,
+      "training_sha256": "66cb360def05d8403e88d18756b090d36f4091059f47e2867a57508602242656",
+      "unit": "17_02_kcenter_b08_k1_seed0"
+    },
+    "17_02_kcenter_b10_k1_seed0": {
+      "config_sha256": "a8ac7467e1e88d19046c71672c01a0dbf376c28ccb06da623650683e29c01536",
+      "development_replay_exact": null,
+      "effective_additions": 600,
+      "fit_seconds": 2.379,
+      "sha256": "5a5745d6dd63b7c77dd2c464714b050f69bcd5a1d004da953cd505a929928408",
+      "training_centers": 1800,
+      "training_sha256": "8d5cfa84598e3d18d4132d8f2a56273e25124e406eb519cf7bb8b31d66592718",
+      "unit": "17_02_kcenter_b10_k1_seed0"
+    },
+    "17_03_coverage_b05_k1_seed0": {
+      "config_sha256": "a8ac7467e1e88d19046c71672c01a0dbf376c28ccb06da623650683e29c01536",
+      "development_replay_exact": null,
+      "effective_additions": 299,
+      "fit_seconds": 1.866,
+      "sha256": "8735566e7916b003188db03538bcd771de73f637acb9fbd5f0ea4480d1e1f686",
+      "training_centers": 1499,
+      "training_sha256": "0927f49944ee96c5898233264cfd45a8ed2ae6c6937f3877f25f8ce120652237",
+      "unit": "17_03_coverage_b05_k1_seed0"
+    },
+    "17_03_coverage_b08_k1_seed0": {
+      "config_sha256": "a8ac7467e1e88d19046c71672c01a0dbf376c28ccb06da623650683e29c01536",
+      "development_replay_exact": null,
+      "effective_additions": 480,
+      "fit_seconds": 2.19,
+      "sha256": "32ada55853ac6e8f35a206b6020cb4109596597f2bc0f0696145c8c678cccd1d",
+      "training_centers": 1680,
+      "training_sha256": "d1f454dfa1e894f869e49acf21415852b37f48d3a907224438210cf32749e41c",
+      "unit": "17_03_coverage_b08_k1_seed0"
+    },
+    "17_03_kcenter_b08_k1_seed0": {
+      "config_sha256": "a8ac7467e1e88d19046c71672c01a0dbf376c28ccb06da623650683e29c01536",
+      "development_replay_exact": null,
+      "effective_additions": 480,
+      "fit_seconds": 2.201,
+      "sha256": "9ab3b033db605d20046cfcc4ceeb6c5bc616e10317d3f587a1196155eb9e0853",
+      "training_centers": 1680,
+      "training_sha256": "e3aabe2f2a846de49b4d60b4a3104f373251f47aea84f56683de1780eac28f7b",
+      "unit": "17_03_kcenter_b08_k1_seed0"
+    },
+    "17_03_kcenter_b10_k1_seed0": {
+      "config_sha256": "a8ac7467e1e88d19046c71672c01a0dbf376c28ccb06da623650683e29c01536",
+      "development_replay_exact": null,
+      "effective_additions": 600,
+      "fit_seconds": 2.351,
+      "sha256": "7be2d2cb4a3c6340e2b05228f8e7dc8c72ef08950a9b25e8cde750e77bf0e169",
+      "training_centers": 1800,
+      "training_sha256": "bb7a8ccfaf210d0283b2e0abb4702c513559254d65e6ef0a3bfc3c511a74021c",
+      "unit": "17_03_kcenter_b10_k1_seed0"
+    },
+    "18_01_coverage_b05_k1_seed0": {
+      "config_sha256": "a8ac7467e1e88d19046c71672c01a0dbf376c28ccb06da623650683e29c01536",
+      "development_replay_exact": null,
+      "effective_additions": 300,
+      "fit_seconds": 1.865,
+      "sha256": "7ca0d0999d892a746855698d3a9356b185f8c0fe42a2aa4fae8039f069b25f1f",
+      "training_centers": 1500,
+      "training_sha256": "9d9c848c9881610cd473e94e5d05a5bfde97836b8a4fe995d6a4caedbc0a93a7",
+      "unit": "18_01_coverage_b05_k1_seed0"
+    },
+    "18_01_coverage_b08_k1_seed0": {
+      "config_sha256": "a8ac7467e1e88d19046c71672c01a0dbf376c28ccb06da623650683e29c01536",
+      "development_replay_exact": null,
+      "effective_additions": 480,
+      "fit_seconds": 2.167,
+      "sha256": "d704c4df27510ee507c43a3858d0299ec30fe22c707bddc070715a359d5d29f7",
+      "training_centers": 1680,
+      "training_sha256": "2f92b92378f2a1b213febd0bf1902a627858dba74b56e8cf348c3607a30a0804",
+      "unit": "18_01_coverage_b08_k1_seed0"
+    },
+    "18_01_kcenter_b08_k1_seed0": {
+      "config_sha256": "a8ac7467e1e88d19046c71672c01a0dbf376c28ccb06da623650683e29c01536",
+      "development_replay_exact": null,
+      "effective_additions": 479,
+      "fit_seconds": 2.208,
+      "sha256": "fc076b56c41fc5a0428926d3a667265e6cfdbb8eea9e2d802003721a8103c095",
+      "training_centers": 1679,
+      "training_sha256": "20b06588c76d841bd9cac79b8e1c82560e6f0730c7373aa9fa4a99368297bc6e",
+      "unit": "18_01_kcenter_b08_k1_seed0"
+    },
+    "18_01_kcenter_b10_k1_seed0": {
+      "config_sha256": "a8ac7467e1e88d19046c71672c01a0dbf376c28ccb06da623650683e29c01536",
+      "development_replay_exact": null,
+      "effective_additions": 599,
+      "fit_seconds": 2.317,
+      "sha256": "dcf7f05577e2bb48c3032a62be5200ca77a9cbbba59247f52613407bdab26981",
+      "training_centers": 1799,
+      "training_sha256": "0c61a14f498c0317e38a14f884a3c43f72f21a18dd55ea7481c32aad38cef2e1",
+      "unit": "18_01_kcenter_b10_k1_seed0"
+    },
+    "18_02_coverage_b05_k1_seed0": {
+      "config_sha256": "a8ac7467e1e88d19046c71672c01a0dbf376c28ccb06da623650683e29c01536",
+      "development_replay_exact": null,
+      "effective_additions": 300,
+      "fit_seconds": 1.889,
+      "sha256": "700ad395dcfb1b1bbe59b74da872646f5cc761737e0906ea11aad4196c82dc51",
+      "training_centers": 1500,
+      "training_sha256": "21d31a0c5156568946fda390b24b05293a984734a88a46197d58f7c1628ef71c",
+      "unit": "18_02_coverage_b05_k1_seed0"
+    },
+    "18_02_coverage_b08_k1_seed0": {
+      "config_sha256": "a8ac7467e1e88d19046c71672c01a0dbf376c28ccb06da623650683e29c01536",
+      "development_replay_exact": null,
+      "effective_additions": 480,
+      "fit_seconds": 2.173,
+      "sha256": "b3f689552a962127a807046c09f932e34c7bf577e3d796c708844f78e6bf30ce",
+      "training_centers": 1680,
+      "training_sha256": "5871f6086122debe10b4d4a769f6726f7653fad53df00610303e612358f31131",
+      "unit": "18_02_coverage_b08_k1_seed0"
+    },
+    "18_02_kcenter_b08_k1_seed0": {
+      "config_sha256": "a8ac7467e1e88d19046c71672c01a0dbf376c28ccb06da623650683e29c01536",
+      "development_replay_exact": null,
+      "effective_additions": 479,
+      "fit_seconds": 2.175,
+      "sha256": "33cebfd430f2b8521c04fb39d3ecbb87db857878bf3f5af8a77725ffdb4f2456",
+      "training_centers": 1679,
+      "training_sha256": "930541d118fe3e1a9f49ef83399bd89c073d3ade21a3c0315a61eef3daed13ac",
+      "unit": "18_02_kcenter_b08_k1_seed0"
+    },
+    "18_02_kcenter_b10_k1_seed0": {
+      "config_sha256": "a8ac7467e1e88d19046c71672c01a0dbf376c28ccb06da623650683e29c01536",
+      "development_replay_exact": null,
+      "effective_additions": 598,
+      "fit_seconds": 2.353,
+      "sha256": "0e2f7152da3ae5ba43d5fb7117b102550d788cbfaec73ca75e55fc5c735054af",
+      "training_centers": 1798,
+      "training_sha256": "c90fa9d2344aeae47fcf48c1a44d159cd48fb7d0f7758aaabdf1c9651989638c",
+      "unit": "18_02_kcenter_b10_k1_seed0"
+    },
+    "18_03_coverage_b05_k1_seed0": {
+      "config_sha256": "a8ac7467e1e88d19046c71672c01a0dbf376c28ccb06da623650683e29c01536",
+      "development_replay_exact": null,
+      "effective_additions": 300,
+      "fit_seconds": 1.948,
+      "sha256": "3784a6cf4b090666f5bd706cc746cf140666b0e0b26ef264b1e81fea29016ba8",
+      "training_centers": 1500,
+      "training_sha256": "b97fc2998aebdee910b7770bc88e95bcb8b8330d0a7fd35c7476371f0f097688",
+      "unit": "18_03_coverage_b05_k1_seed0"
+    },
+    "18_03_coverage_b08_k1_seed0": {
+      "config_sha256": "a8ac7467e1e88d19046c71672c01a0dbf376c28ccb06da623650683e29c01536",
+      "development_replay_exact": null,
+      "effective_additions": 480,
+      "fit_seconds": 2.202,
+      "sha256": "0e54cba201d14ea7d8390314df0308337b9120c9b9871b8b578ee5b1a9adbd31",
+      "training_centers": 1680,
+      "training_sha256": "abf122292604e5eee8e4d365f51932788bed1498ba4e47ab4812345001c7feaf",
+      "unit": "18_03_coverage_b08_k1_seed0"
+    },
+    "18_03_kcenter_b08_k1_seed0": {
+      "config_sha256": "a8ac7467e1e88d19046c71672c01a0dbf376c28ccb06da623650683e29c01536",
+      "development_replay_exact": null,
+      "effective_additions": 478,
+      "fit_seconds": 2.284,
+      "sha256": "92d77225d4bdeec6873c793c289de7d2d857507230d1755f9e04e1973816ad8f",
+      "training_centers": 1678,
+      "training_sha256": "a0707aaafbc7d2e61f8080b3fa66dd5694604896e4d60476157629b17747a7f7",
+      "unit": "18_03_kcenter_b08_k1_seed0"
+    },
+    "18_03_kcenter_b10_k1_seed0": {
+      "config_sha256": "a8ac7467e1e88d19046c71672c01a0dbf376c28ccb06da623650683e29c01536",
+      "development_replay_exact": null,
+      "effective_additions": 598,
+      "fit_seconds": 2.397,
+      "sha256": "2d8d5086f14201a16e0a174c8bdc7b602fc9c72a53c7806aab3c0224226d2882",
+      "training_centers": 1798,
+      "training_sha256": "33eb0ee710a47c68141606b90cdafa3ada95989f17d046a03198371cdf1d4293",
+      "unit": "18_03_kcenter_b10_k1_seed0"
+    },
+    "19_01_coverage_b05_k1_seed0": {
+      "config_sha256": "a8ac7467e1e88d19046c71672c01a0dbf376c28ccb06da623650683e29c01536",
+      "development_replay_exact": null,
+      "effective_additions": 300,
+      "fit_seconds": 1.873,
+      "sha256": "f8e0fad1baf5cf11508463453310b9ee53e1cba85aab60f2913c6e2dd3ec300b",
+      "training_centers": 1500,
+      "training_sha256": "088b1c56e961dd96d956dce7d72949b84da529a759dc9def30e4eb2d4ac582a1",
+      "unit": "19_01_coverage_b05_k1_seed0"
+    },
+    "19_01_coverage_b08_k1_seed0": {
+      "config_sha256": "a8ac7467e1e88d19046c71672c01a0dbf376c28ccb06da623650683e29c01536",
+      "development_replay_exact": null,
+      "effective_additions": 466,
+      "fit_seconds": 2.29,
+      "sha256": "3b6e369aee98e8431a993c5f880f380d99578bc04e3c71edd399fbdca633c0b0",
+      "training_centers": 1666,
+      "training_sha256": "2b8ea03b63b1527a18dc204c8f56f6ee26a6af1c97919429f9ff929bdac54631",
+      "unit": "19_01_coverage_b08_k1_seed0"
+    },
+    "19_01_kcenter_b08_k1_seed0": {
+      "config_sha256": "a8ac7467e1e88d19046c71672c01a0dbf376c28ccb06da623650683e29c01536",
+      "development_replay_exact": null,
+      "effective_additions": 423,
+      "fit_seconds": 2.072,
+      "sha256": "cacfc5013ec8e4c7d3365bd52157e758af8ecc61071551d6a07a16187aa404d2",
+      "training_centers": 1623,
+      "training_sha256": "e1f26b70601a0701b036d916c2f648114b0edc6dd0ab68db0f25e96345b8560e",
+      "unit": "19_01_kcenter_b08_k1_seed0"
+    },
+    "19_01_kcenter_b10_k1_seed0": {
+      "config_sha256": "a8ac7467e1e88d19046c71672c01a0dbf376c28ccb06da623650683e29c01536",
+      "development_replay_exact": null,
+      "effective_additions": 543,
+      "fit_seconds": 2.175,
+      "sha256": "f31d1db7a397c58c95f5ac191cfb765e384227be5db3135bb51ed633275b6f68",
+      "training_centers": 1743,
+      "training_sha256": "93141092c008d7a1f4713f5f3d17a23a756f1189c526c11e5869186cb9f42fb6",
+      "unit": "19_01_kcenter_b10_k1_seed0"
+    },
+    "19_02_coverage_b05_k1_seed0": {
+      "config_sha256": "a8ac7467e1e88d19046c71672c01a0dbf376c28ccb06da623650683e29c01536",
+      "development_replay_exact": null,
+      "effective_additions": 300,
+      "fit_seconds": 1.858,
+      "sha256": "4394322ec80270e0b0318fad28dca96212366226db8be3bd32292f70ba1e6e6d",
+      "training_centers": 1500,
+      "training_sha256": "0f0a5442918af3ae1de3b4de52cd508c64db00b3a7d71d5e16ddc8ece0c2e28e",
+      "unit": "19_02_coverage_b05_k1_seed0"
+    },
+    "19_02_coverage_b08_k1_seed0": {
+      "config_sha256": "a8ac7467e1e88d19046c71672c01a0dbf376c28ccb06da623650683e29c01536",
+      "development_replay_exact": null,
+      "effective_additions": 480,
+      "fit_seconds": 2.151,
+      "sha256": "447a6e9305fb9e2d8084302e6f81fcbbc19941790c409ac20df094dc9243ce4c",
+      "training_centers": 1680,
+      "training_sha256": "4a5e084962cb23ff6f3551dfd33bd28be2c4ed715aa0c463fde89000e2805204",
+      "unit": "19_02_coverage_b08_k1_seed0"
+    },
+    "19_02_kcenter_b08_k1_seed0": {
+      "config_sha256": "a8ac7467e1e88d19046c71672c01a0dbf376c28ccb06da623650683e29c01536",
+      "development_replay_exact": null,
+      "effective_additions": 437,
+      "fit_seconds": 2.048,
+      "sha256": "89a30b1aae5169cbe8d31a5cf92740ab4660d2392400f9216c19043e6f106c7f",
+      "training_centers": 1637,
+      "training_sha256": "94062747e46dc7f48a9c9ff79fd3f1acdeb82b7ab582a44cc1c6a36d057f5979",
+      "unit": "19_02_kcenter_b08_k1_seed0"
+    },
+    "19_02_kcenter_b10_k1_seed0": {
+      "config_sha256": "a8ac7467e1e88d19046c71672c01a0dbf376c28ccb06da623650683e29c01536",
+      "development_replay_exact": null,
+      "effective_additions": 543,
+      "fit_seconds": 2.169,
+      "sha256": "2a3ee4e2416efb95a2071c25cae3c3f493d16b72462360e97c2531976fce26d4",
+      "training_centers": 1743,
+      "training_sha256": "152045ac3571ba92d021de8f4768053c5a17dfb555a1f42d2a9e928a37927f2c",
+      "unit": "19_02_kcenter_b10_k1_seed0"
+    },
+    "19_03_coverage_b05_k1_seed0": {
+      "config_sha256": "a8ac7467e1e88d19046c71672c01a0dbf376c28ccb06da623650683e29c01536",
+      "development_replay_exact": null,
+      "effective_additions": 258,
+      "fit_seconds": 1.841,
+      "sha256": "ec636f793a3b6d469f0a364c9d0712b40349b0db7c6b306681c2e6900b0fab75",
+      "training_centers": 1458,
+      "training_sha256": "6b075bbcad111a82ea2049b807cf8644bf8e458e05f808bd33973c921256c99a",
+      "unit": "19_03_coverage_b05_k1_seed0"
+    },
+    "19_03_coverage_b08_k1_seed0": {
+      "config_sha256": "a8ac7467e1e88d19046c71672c01a0dbf376c28ccb06da623650683e29c01536",
+      "development_replay_exact": null,
+      "effective_additions": 438,
+      "fit_seconds": 1.991,
+      "sha256": "9ef4ccc9d0bab226655c3d6674ceae8cd22e7d47dc9154090ad237f5a303ae05",
+      "training_centers": 1638,
+      "training_sha256": "38bec3f6cbae81f723204032a2f2d16e5668b6216cb6eaa89554e93c69d12f45",
+      "unit": "19_03_coverage_b08_k1_seed0"
+    },
+    "19_03_kcenter_b08_k1_seed0": {
+      "config_sha256": "a8ac7467e1e88d19046c71672c01a0dbf376c28ccb06da623650683e29c01536",
+      "development_replay_exact": null,
+      "effective_additions": 410,
+      "fit_seconds": 1.992,
+      "sha256": "4a96c8b70e91b3b263f548d5d1b189f4d93e3d9a869f6de10e88ec5c144bd7e5",
+      "training_centers": 1610,
+      "training_sha256": "a3ccf8cd075105095533316119cd60a80117e8bcbb7a6123f2979dd974a8576c",
+      "unit": "19_03_kcenter_b08_k1_seed0"
+    },
+    "19_03_kcenter_b10_k1_seed0": {
+      "config_sha256": "a8ac7467e1e88d19046c71672c01a0dbf376c28ccb06da623650683e29c01536",
+      "development_replay_exact": null,
+      "effective_additions": 529,
+      "fit_seconds": 2.136,
+      "sha256": "d0cbbf6942e8974f971f0f9635ddc7325d81d6b2cd6147e5a507381fee28a1b9",
+      "training_centers": 1729,
+      "training_sha256": "d0784e1593febbf0aaf656059860c402003eb49bd3514e4a62ed4c88a86247ed",
+      "unit": "19_03_kcenter_b10_k1_seed0"
+    },
+    "20_01_coverage_b05_k1_seed0": {
+      "config_sha256": "a8ac7467e1e88d19046c71672c01a0dbf376c28ccb06da623650683e29c01536",
+      "development_replay_exact": null,
+      "effective_additions": 299,
+      "fit_seconds": 1.857,
+      "sha256": "bce15c406c44465e4fa08a265344362134d06c24166f94af0374924a573def66",
+      "training_centers": 1499,
+      "training_sha256": "ad487d5bb6e3a9e0f1fc28760ba2b62e30621084ab6480c1d98702b7d5528423",
+      "unit": "20_01_coverage_b05_k1_seed0"
+    },
+    "20_01_coverage_b08_k1_seed0": {
+      "config_sha256": "a8ac7467e1e88d19046c71672c01a0dbf376c28ccb06da623650683e29c01536",
+      "development_replay_exact": null,
+      "effective_additions": 469,
+      "fit_seconds": 2.225,
+      "sha256": "35067699f02d64a43d6eeb5dedcf3d93ff49fc14f33bc33f38a03203fb46aa3b",
+      "training_centers": 1669,
+      "training_sha256": "50621b82ffa64742175de12b2d8b4fae76d877de6b6cf4f63951f5567c858e90",
+      "unit": "20_01_coverage_b08_k1_seed0"
+    },
+    "20_01_kcenter_b08_k1_seed0": {
+      "config_sha256": "a8ac7467e1e88d19046c71672c01a0dbf376c28ccb06da623650683e29c01536",
+      "development_replay_exact": null,
+      "effective_additions": 478,
+      "fit_seconds": 2.197,
+      "sha256": "ff70da98b7231eaeab1af32ac6f4e6597e91aa879194566516ed5b9ec0c3bc27",
+      "training_centers": 1678,
+      "training_sha256": "eb4e17958064888dd5495822850699b4879d7ba4cbb889290f4982a46d40d0fe",
+      "unit": "20_01_kcenter_b08_k1_seed0"
+    },
+    "20_01_kcenter_b10_k1_seed0": {
+      "config_sha256": "a8ac7467e1e88d19046c71672c01a0dbf376c28ccb06da623650683e29c01536",
+      "development_replay_exact": null,
+      "effective_additions": 586,
+      "fit_seconds": 2.181,
+      "sha256": "a611476c2a79641ab0e68e5be78551e57facd1a599282bd3efc63bc7a23dc05e",
+      "training_centers": 1786,
+      "training_sha256": "d95b72b810dc3bd75d31b539199bab14a9dadd8830436e9999e87260ad51b4d2",
+      "unit": "20_01_kcenter_b10_k1_seed0"
+    },
+    "20_02_coverage_b05_k1_seed0": {
+      "config_sha256": "a8ac7467e1e88d19046c71672c01a0dbf376c28ccb06da623650683e29c01536",
+      "development_replay_exact": null,
+      "effective_additions": 300,
+      "fit_seconds": 1.854,
+      "sha256": "82f55ddc7af34150f07fb8b8ef0f837d01278ca705bc9a229bedc7ba0b291ab1",
+      "training_centers": 1500,
+      "training_sha256": "5f1e7fea7235539c3f51b1ff00dbe1e698aebfb181ed73432ed732ba7d9a96cd",
+      "unit": "20_02_coverage_b05_k1_seed0"
+    },
+    "20_02_coverage_b08_k1_seed0": {
+      "config_sha256": "a8ac7467e1e88d19046c71672c01a0dbf376c28ccb06da623650683e29c01536",
+      "development_replay_exact": null,
+      "effective_additions": 480,
+      "fit_seconds": 2.159,
+      "sha256": "97aaf2cc05dbdfb77bb399012070bdd19f8363762dce739c4a7d4bbac61210c4",
+      "training_centers": 1680,
+      "training_sha256": "76f131bf10bedda733aa0ab9cbfa0c26ad4e4fc3deedf324df02c04878587f6b",
+      "unit": "20_02_coverage_b08_k1_seed0"
+    },
+    "20_02_kcenter_b08_k1_seed0": {
+      "config_sha256": "a8ac7467e1e88d19046c71672c01a0dbf376c28ccb06da623650683e29c01536",
+      "development_replay_exact": null,
+      "effective_additions": 470,
+      "fit_seconds": 2.132,
+      "sha256": "2cea571a0c6632a83271984b297470faed3052af269ed4fa9158691b513b2483",
+      "training_centers": 1670,
+      "training_sha256": "c96c501aa7d784aca3f109cd664ad88abe6829274e90e3a8b424e6f6de401c32",
+      "unit": "20_02_kcenter_b08_k1_seed0"
+    },
+    "20_02_kcenter_b10_k1_seed0": {
+      "config_sha256": "a8ac7467e1e88d19046c71672c01a0dbf376c28ccb06da623650683e29c01536",
+      "development_replay_exact": null,
+      "effective_additions": 590,
+      "fit_seconds": 2.139,
+      "sha256": "555562b50a97c4d8f90b045838b98b9998d97de36db649f8fc16ce1140b830fc",
+      "training_centers": 1790,
+      "training_sha256": "8e61a301d8f1aa004fb2685e215ab0e217e4b698d28fda1e9a66d3d5a04ff494",
+      "unit": "20_02_kcenter_b10_k1_seed0"
+    },
+    "20_03_coverage_b05_k1_seed0": {
+      "config_sha256": "a8ac7467e1e88d19046c71672c01a0dbf376c28ccb06da623650683e29c01536",
+      "development_replay_exact": null,
+      "effective_additions": 285,
+      "fit_seconds": 1.874,
+      "sha256": "5736eaafd576668a1c9eac7c86f7289cf674ca5bf731e24ddb7fd2894384c811",
+      "training_centers": 1485,
+      "training_sha256": "3b5d0e45066dc8932c5d2b53549d8d65c3ee2b6e6cb0fb10d30b2427adda9c57",
+      "unit": "20_03_coverage_b05_k1_seed0"
+    },
+    "20_03_coverage_b08_k1_seed0": {
+      "config_sha256": "a8ac7467e1e88d19046c71672c01a0dbf376c28ccb06da623650683e29c01536",
+      "development_replay_exact": null,
+      "effective_additions": 466,
+      "fit_seconds": 2.181,
+      "sha256": "43456c2622dcf7e046a1e0dd232f38c41b1bd2f74f2c4bf38ee7021a63f63872",
+      "training_centers": 1666,
+      "training_sha256": "55e71b0ac06baff750e45b6ed4f75213241c776f58a4c277d0479a1b04f3c7b6",
+      "unit": "20_03_coverage_b08_k1_seed0"
+    },
+    "20_03_kcenter_b08_k1_seed0": {
+      "config_sha256": "a8ac7467e1e88d19046c71672c01a0dbf376c28ccb06da623650683e29c01536",
+      "development_replay_exact": null,
+      "effective_additions": 478,
+      "fit_seconds": 2.226,
+      "sha256": "e12ce5dc40829c413e8926e1c7e9c2f20e8abfafd992c40033c0bfb80e05c75d",
+      "training_centers": 1678,
+      "training_sha256": "296ef827e52ad618202cee06193fb9428010bb423c45b6e0cd0e77b9a0db443a",
+      "unit": "20_03_kcenter_b08_k1_seed0"
+    },
+    "20_03_kcenter_b10_k1_seed0": {
+      "config_sha256": "a8ac7467e1e88d19046c71672c01a0dbf376c28ccb06da623650683e29c01536",
+      "development_replay_exact": null,
+      "effective_additions": 598,
+      "fit_seconds": 2.323,
+      "sha256": "6572b7b387481ab1a36a33137137ef044ce7694942fe709343d67e2eda18c18c",
+      "training_centers": 1798,
+      "training_sha256": "c0a2db5f98c37746278f20c2a4439816ce486d04e58d5a2eee14b55f8ca7b947",
+      "unit": "20_03_kcenter_b10_k1_seed0"
+    },
+    "21_01_coverage_b05_k1_seed0": {
+      "config_sha256": "a8ac7467e1e88d19046c71672c01a0dbf376c28ccb06da623650683e29c01536",
+      "development_replay_exact": null,
+      "effective_additions": 300,
+      "fit_seconds": 1.925,
+      "sha256": "a7f20e9e8c4e94f0d05ef91c8ff678ef36053e18c524087d316cca1cf81788b3",
+      "training_centers": 1500,
+      "training_sha256": "a27b89e036b0ff725e73abe8d5fbfd0eeb70f20624e7a10f5d4a232204182812",
+      "unit": "21_01_coverage_b05_k1_seed0"
+    },
+    "21_01_coverage_b08_k1_seed0": {
+      "config_sha256": "a8ac7467e1e88d19046c71672c01a0dbf376c28ccb06da623650683e29c01536",
+      "development_replay_exact": null,
+      "effective_additions": 478,
+      "fit_seconds": 2.229,
+      "sha256": "1f283d05d5c9a2c882aec8e7ac7e185846068034278ae0a6f399cf19e90a41e8",
+      "training_centers": 1678,
+      "training_sha256": "d991ac53f08585e113730f0c947eca0d330058eba623cf02b7e7e8a418e3ae0c",
+      "unit": "21_01_coverage_b08_k1_seed0"
+    },
+    "21_01_kcenter_b08_k1_seed0": {
+      "config_sha256": "a8ac7467e1e88d19046c71672c01a0dbf376c28ccb06da623650683e29c01536",
+      "development_replay_exact": null,
+      "effective_additions": 480,
+      "fit_seconds": 2.234,
+      "sha256": "922c8924caf4d45cac21d5411a23900beec48bbe4241b5d177b7822a2c2800ba",
+      "training_centers": 1680,
+      "training_sha256": "98fd760c3207be6ac980e2713b63042ade990e9762bb448b2c2f79d52aad3cea",
+      "unit": "21_01_kcenter_b08_k1_seed0"
+    },
+    "21_01_kcenter_b10_k1_seed0": {
+      "config_sha256": "a8ac7467e1e88d19046c71672c01a0dbf376c28ccb06da623650683e29c01536",
+      "development_replay_exact": null,
+      "effective_additions": 600,
+      "fit_seconds": 2.352,
+      "sha256": "9a8d54da157d1ef71ba2037d7f53f6bb13fa1c93661a2a11e2e0ce09fd5ebc7c",
+      "training_centers": 1800,
+      "training_sha256": "eb436d40935056ffc29fdd7d859264c2418d11c072ca73dc243e296c775804dd",
+      "unit": "21_01_kcenter_b10_k1_seed0"
+    },
+    "21_02_coverage_b05_k1_seed0": {
+      "config_sha256": "a8ac7467e1e88d19046c71672c01a0dbf376c28ccb06da623650683e29c01536",
+      "development_replay_exact": null,
+      "effective_additions": 300,
+      "fit_seconds": 1.868,
+      "sha256": "3b7dcd2ecad80f14d524b35a807a9ebd52a79cc9b534232fcc5f0b288192762d",
+      "training_centers": 1500,
+      "training_sha256": "18914b41423a407dd04a0cdb8ed1f6079bed6a7d8f17d55f0a430aa837e6a079",
+      "unit": "21_02_coverage_b05_k1_seed0"
+    },
+    "21_02_coverage_b08_k1_seed0": {
+      "config_sha256": "a8ac7467e1e88d19046c71672c01a0dbf376c28ccb06da623650683e29c01536",
+      "development_replay_exact": null,
+      "effective_additions": 480,
+      "fit_seconds": 2.241,
+      "sha256": "c6517ff3f8614f86214e0507fa21aa782462afdaa152e8ce4fe319d7c3b33f6a",
+      "training_centers": 1680,
+      "training_sha256": "e63acf586deaa6c8076a4a289dba2faec4179dfa439f0f2fe19bd23369d2c918",
+      "unit": "21_02_coverage_b08_k1_seed0"
+    },
+    "21_02_kcenter_b08_k1_seed0": {
+      "config_sha256": "a8ac7467e1e88d19046c71672c01a0dbf376c28ccb06da623650683e29c01536",
+      "development_replay_exact": null,
+      "effective_additions": 480,
+      "fit_seconds": 2.24,
+      "sha256": "56e0de3349ff8a71d23c0f1158f637c182ef5c7e45c254e97754d9b34b129e30",
+      "training_centers": 1680,
+      "training_sha256": "e3acf1a6a14d6a9ce968c9393a56082d5f71ed653853d546048e8e05ef39013d",
+      "unit": "21_02_kcenter_b08_k1_seed0"
+    },
+    "21_02_kcenter_b10_k1_seed0": {
+      "config_sha256": "a8ac7467e1e88d19046c71672c01a0dbf376c28ccb06da623650683e29c01536",
+      "development_replay_exact": null,
+      "effective_additions": 600,
+      "fit_seconds": 2.347,
+      "sha256": "f692833e5fa456259d4ff87b9f3ed545bb40a6068f957e4553ba5f8fd6fbacae",
+      "training_centers": 1800,
+      "training_sha256": "39f364ef0707d50a5f3dfaf8c2e760fa97ee6dcb2ec2467083e02a1a27cb6c14",
+      "unit": "21_02_kcenter_b10_k1_seed0"
+    },
+    "21_03_coverage_b05_k1_seed0": {
+      "config_sha256": "a8ac7467e1e88d19046c71672c01a0dbf376c28ccb06da623650683e29c01536",
+      "development_replay_exact": null,
+      "effective_additions": 300,
+      "fit_seconds": 1.845,
+      "sha256": "8dfdff1f861ed0644bd9d083cf88de8ea95d10de1006c9fd4440a719c88a4aea",
+      "training_centers": 1500,
+      "training_sha256": "a486eb50405703438d18799cc8271990967a8c1ec42150bb455f4cd79aaf9b04",
+      "unit": "21_03_coverage_b05_k1_seed0"
+    },
+    "21_03_coverage_b08_k1_seed0": {
+      "config_sha256": "a8ac7467e1e88d19046c71672c01a0dbf376c28ccb06da623650683e29c01536",
+      "development_replay_exact": null,
+      "effective_additions": 480,
+      "fit_seconds": 2.204,
+      "sha256": "38e230c92bb4ad8fb48c218eace803593dda93a8fbb0a3feb1dd976adfc22b43",
+      "training_centers": 1680,
+      "training_sha256": "5981cc74cbfdcaa43ef9cafb170ee312972b5127bf94283a4cc919e131c0817b",
+      "unit": "21_03_coverage_b08_k1_seed0"
+    },
+    "21_03_kcenter_b08_k1_seed0": {
+      "config_sha256": "a8ac7467e1e88d19046c71672c01a0dbf376c28ccb06da623650683e29c01536",
+      "development_replay_exact": null,
+      "effective_additions": 480,
+      "fit_seconds": 2.188,
+      "sha256": "af965a4b5caacf77ba2a2604553674f733ce83be73f825ac0533c8b79524367e",
+      "training_centers": 1680,
+      "training_sha256": "ac0fdb1e72b8ab20ee00c7afd9e4aee43e51cb3fc57a88c522653754dea27deb",
+      "unit": "21_03_kcenter_b08_k1_seed0"
+    },
+    "21_03_kcenter_b10_k1_seed0": {
+      "config_sha256": "a8ac7467e1e88d19046c71672c01a0dbf376c28ccb06da623650683e29c01536",
+      "development_replay_exact": null,
+      "effective_additions": 600,
+      "fit_seconds": 2.316,
+      "sha256": "ee37bf0e58f75a26727c44fa7cc60db18694c4753b825e176ab7f125f4c740e0",
+      "training_centers": 1800,
+      "training_sha256": "29c731c1b3433484a1f58652d86a48b052da9b451b8f2db8553a9a22acd992ad",
+      "unit": "21_03_kcenter_b10_k1_seed0"
+    },
+    "22_01_coverage_b05_k1_seed0": {
+      "config_sha256": "a8ac7467e1e88d19046c71672c01a0dbf376c28ccb06da623650683e29c01536",
+      "development_replay_exact": null,
+      "effective_additions": 300,
+      "fit_seconds": 1.915,
+      "sha256": "a992127949077d7d80210444ae6d65e21e703e1b7ac4242ba41a9c2471d651eb",
+      "training_centers": 1500,
+      "training_sha256": "fe65f57f341116801cc3234fdbd63fea1c755ef0eab989fc73796c378b487b80",
+      "unit": "22_01_coverage_b05_k1_seed0"
+    },
+    "22_01_coverage_b08_k1_seed0": {
+      "config_sha256": "a8ac7467e1e88d19046c71672c01a0dbf376c28ccb06da623650683e29c01536",
+      "development_replay_exact": null,
+      "effective_additions": 480,
+      "fit_seconds": 2.163,
+      "sha256": "7b95c7ed9b89e35a6708de8e91521a401181de6d04be5513ada384c9e5a36278",
+      "training_centers": 1680,
+      "training_sha256": "7d708a9d9e2955e673a287e28bb1b1bb6d158d32dfdcbf4f0d4ffc98db815f90",
+      "unit": "22_01_coverage_b08_k1_seed0"
+    },
+    "22_01_kcenter_b08_k1_seed0": {
+      "config_sha256": "a8ac7467e1e88d19046c71672c01a0dbf376c28ccb06da623650683e29c01536",
+      "development_replay_exact": null,
+      "effective_additions": 479,
+      "fit_seconds": 2.161,
+      "sha256": "cb27599631ff52f929462571633d0d942e3f3c1f59dcab4afcf56498194ac582",
+      "training_centers": 1679,
+      "training_sha256": "a6f7a5f957b85a626bfdf8864fee3ec7f749bb216014c8ecdcc4427e28d0792e",
+      "unit": "22_01_kcenter_b08_k1_seed0"
+    },
+    "22_01_kcenter_b10_k1_seed0": {
+      "config_sha256": "a8ac7467e1e88d19046c71672c01a0dbf376c28ccb06da623650683e29c01536",
+      "development_replay_exact": null,
+      "effective_additions": 597,
+      "fit_seconds": 2.346,
+      "sha256": "62216ad9d01e62e6a309559ecbb36a42b222bfc21debf7fc37b655217ccad91a",
+      "training_centers": 1797,
+      "training_sha256": "f5ed801ca76ac9be8daeba1123e5cdea4b9f87ff1a8aefc0126ab9291b68055b",
+      "unit": "22_01_kcenter_b10_k1_seed0"
+    },
+    "22_02_coverage_b05_k1_seed0": {
+      "config_sha256": "a8ac7467e1e88d19046c71672c01a0dbf376c28ccb06da623650683e29c01536",
+      "development_replay_exact": null,
+      "effective_additions": 300,
+      "fit_seconds": 1.907,
+      "sha256": "b96ff7272d7fdac5007b0abedbf54f4ff3624d20852c188e5bac799e9e1ba349",
+      "training_centers": 1500,
+      "training_sha256": "3914040b0b3e95392a85fd22ff9b6df172dc0ff99e8773defe71001ca937326e",
+      "unit": "22_02_coverage_b05_k1_seed0"
+    },
+    "22_02_coverage_b08_k1_seed0": {
+      "config_sha256": "a8ac7467e1e88d19046c71672c01a0dbf376c28ccb06da623650683e29c01536",
+      "development_replay_exact": null,
+      "effective_additions": 480,
+      "fit_seconds": 2.233,
+      "sha256": "3079c4e353b721a4457ca28d32890d758a636256d11994ea13f9472e09201b71",
+      "training_centers": 1680,
+      "training_sha256": "67adedd50a6834980a01bf360222ae82f5c1431bc9aa89d1aee0b6a2307a3165",
+      "unit": "22_02_coverage_b08_k1_seed0"
+    },
+    "22_02_kcenter_b08_k1_seed0": {
+      "config_sha256": "a8ac7467e1e88d19046c71672c01a0dbf376c28ccb06da623650683e29c01536",
+      "development_replay_exact": null,
+      "effective_additions": 479,
+      "fit_seconds": 2.253,
+      "sha256": "3ebc8dd4c5a0209e390c3fb60465fccee71de200f55e2f9a70e6491806784847",
+      "training_centers": 1679,
+      "training_sha256": "86ad745a1bb8266241b66eeb16d8e5c9628d0d1f5664373c0e2a714d872aee69",
+      "unit": "22_02_kcenter_b08_k1_seed0"
+    },
+    "22_02_kcenter_b10_k1_seed0": {
+      "config_sha256": "a8ac7467e1e88d19046c71672c01a0dbf376c28ccb06da623650683e29c01536",
+      "development_replay_exact": null,
+      "effective_additions": 599,
+      "fit_seconds": 2.391,
+      "sha256": "89bb6dcf218524cdeee22766b480cd00541bc4fee15d3baafeefc2f59745fda9",
+      "training_centers": 1799,
+      "training_sha256": "885fd6913c318fd5b56f55fa28109c7a5b7bffaffc80bbd5e72a972453179e2e",
+      "unit": "22_02_kcenter_b10_k1_seed0"
+    },
+    "22_03_coverage_b05_k1_seed0": {
+      "config_sha256": "a8ac7467e1e88d19046c71672c01a0dbf376c28ccb06da623650683e29c01536",
+      "development_replay_exact": null,
+      "effective_additions": 300,
+      "fit_seconds": 1.918,
+      "sha256": "919f5b97e6d11fd2abf75be3ac53518fb175e5dea644f5bba4f4cebed964405b",
+      "training_centers": 1500,
+      "training_sha256": "76ca54236ddadb3d9cfa2504faad273b84811892351904569266ab65520902d7",
+      "unit": "22_03_coverage_b05_k1_seed0"
+    },
+    "22_03_coverage_b08_k1_seed0": {
+      "config_sha256": "a8ac7467e1e88d19046c71672c01a0dbf376c28ccb06da623650683e29c01536",
+      "development_replay_exact": null,
+      "effective_additions": 480,
+      "fit_seconds": 2.233,
+      "sha256": "4a986e058d60c508876f19e7ef8708ffda1fd43d38348713335eecf5dc921780",
+      "training_centers": 1680,
+      "training_sha256": "943565472ed37be8b07b4e44e8f618d982853d6018cef1052dc795a74b096139",
+      "unit": "22_03_coverage_b08_k1_seed0"
+    },
+    "22_03_kcenter_b08_k1_seed0": {
+      "config_sha256": "a8ac7467e1e88d19046c71672c01a0dbf376c28ccb06da623650683e29c01536",
+      "development_replay_exact": null,
+      "effective_additions": 477,
+      "fit_seconds": 2.294,
+      "sha256": "813226eb0995fa44a072a06d3c4b42cab75d50c3def3b294489671a76ad15c0b",
+      "training_centers": 1677,
+      "training_sha256": "bbaaa892e89b8a588eec21c8d90ba4cfaeee5c7e0c10ef61054883421be11274",
+      "unit": "22_03_kcenter_b08_k1_seed0"
+    },
+    "22_03_kcenter_b10_k1_seed0": {
+      "config_sha256": "a8ac7467e1e88d19046c71672c01a0dbf376c28ccb06da623650683e29c01536",
+      "development_replay_exact": null,
+      "effective_additions": 599,
+      "fit_seconds": 2.38,
+      "sha256": "75856db2d601e4ea040937fa4fb852ff444efd602ac5cd4dee54eec42301f235",
+      "training_centers": 1799,
+      "training_sha256": "46fc322b567267687433f331db190abb47d9204e0bd7c403574dd4f292e4c485",
+      "unit": "22_03_kcenter_b10_k1_seed0"
+    },
+    "24_01_coverage_b05_k1_seed0": {
+      "config_sha256": "a8ac7467e1e88d19046c71672c01a0dbf376c28ccb06da623650683e29c01536",
+      "development_replay_exact": null,
+      "effective_additions": 297,
+      "fit_seconds": 1.865,
+      "sha256": "cacae3bb7b04f2678ed99d131884577e3384dfe6ee1e008f6d737ec5eefa7da3",
+      "training_centers": 1497,
+      "training_sha256": "6d69df2b8a19a7f5e9e06ad5aa8a7ab3660d0a4f3eb23e70eeb2b398f6d9e931",
+      "unit": "24_01_coverage_b05_k1_seed0"
+    },
+    "24_01_coverage_b08_k1_seed0": {
+      "config_sha256": "a8ac7467e1e88d19046c71672c01a0dbf376c28ccb06da623650683e29c01536",
+      "development_replay_exact": null,
+      "effective_additions": 477,
+      "fit_seconds": 2.268,
+      "sha256": "fbea01d408baa6aaea74da452cb0fa8b2f29b2d1266bcd6ed78ac1b3dc568323",
+      "training_centers": 1677,
+      "training_sha256": "18ab136fc7d087381dda90462f1a2a507de3a16f6f406256573007bfd8de0be3",
+      "unit": "24_01_coverage_b08_k1_seed0"
+    },
+    "24_01_kcenter_b08_k1_seed0": {
+      "config_sha256": "a8ac7467e1e88d19046c71672c01a0dbf376c28ccb06da623650683e29c01536",
+      "development_replay_exact": null,
+      "effective_additions": 479,
+      "fit_seconds": 2.352,
+      "sha256": "03aa6d5871911fadd2fb20d917ba1b66386ee3fc9f74eb5ea5d9559e9c5138f3",
+      "training_centers": 1679,
+      "training_sha256": "d05bf62cf1a8f3c2600c2dd699276fbea60f5eb2e5b429b97e3130fbd8f9fdfd",
+      "unit": "24_01_kcenter_b08_k1_seed0"
+    },
+    "24_01_kcenter_b10_k1_seed0": {
+      "config_sha256": "a8ac7467e1e88d19046c71672c01a0dbf376c28ccb06da623650683e29c01536",
+      "development_replay_exact": null,
+      "effective_additions": 600,
+      "fit_seconds": 2.421,
+      "sha256": "cac5954ef714b58e3daf2bba50b0f49cc2f4a25f0dc3d4a9b849f4dbe2481e8f",
+      "training_centers": 1800,
+      "training_sha256": "994189f2fdb09a4d2fa685c880cf2481bbbb601e42d2cfc4ff05134cb1b5eda2",
+      "unit": "24_01_kcenter_b10_k1_seed0"
+    },
+    "24_02_coverage_b05_k1_seed0": {
+      "config_sha256": "a8ac7467e1e88d19046c71672c01a0dbf376c28ccb06da623650683e29c01536",
+      "development_replay_exact": null,
+      "effective_additions": 300,
+      "fit_seconds": 1.885,
+      "sha256": "556140520247c4e8b7084ba9b21d09244e3bb240f52bbe07030499a07c993f0e",
+      "training_centers": 1500,
+      "training_sha256": "1f8ffe787d4bf98b85b9b0db482e3208b8e05a7b15fd444a5750d7ba9d693c70",
+      "unit": "24_02_coverage_b05_k1_seed0"
+    },
+    "24_02_coverage_b08_k1_seed0": {
+      "config_sha256": "a8ac7467e1e88d19046c71672c01a0dbf376c28ccb06da623650683e29c01536",
+      "development_replay_exact": null,
+      "effective_additions": 476,
+      "fit_seconds": 2.224,
+      "sha256": "5b00b4a47d386845925f03182783f7a00ef8d60dff7b9ecb40fac5f8c84ca3f4",
+      "training_centers": 1676,
+      "training_sha256": "4c80006113c1e6e2b5664ea701fb2cfd29c4eb6300eda209595309cbafe0f328",
+      "unit": "24_02_coverage_b08_k1_seed0"
+    },
+    "24_02_kcenter_b08_k1_seed0": {
+      "config_sha256": "a8ac7467e1e88d19046c71672c01a0dbf376c28ccb06da623650683e29c01536",
+      "development_replay_exact": null,
+      "effective_additions": 479,
+      "fit_seconds": 2.22,
+      "sha256": "a1abb068161717c98b2826beaf5e9bbcd89be34eee51d4b0ca5120c4a41c72e6",
+      "training_centers": 1679,
+      "training_sha256": "8fe2b6b9307254679df8748da04014a04eff2338cd75ffc17af53871c79b21af",
+      "unit": "24_02_kcenter_b08_k1_seed0"
+    },
+    "24_02_kcenter_b10_k1_seed0": {
+      "config_sha256": "a8ac7467e1e88d19046c71672c01a0dbf376c28ccb06da623650683e29c01536",
+      "development_replay_exact": null,
+      "effective_additions": 600,
+      "fit_seconds": 2.403,
+      "sha256": "cb241f0b71de0de5e9a0e2df64029f2d96e537112456dc8d94a63f4cd5fceb1e",
+      "training_centers": 1800,
+      "training_sha256": "4047fcbef54465b4d604d7b2c517113a2c4764f5537b3e27382b3532a711f87a",
+      "unit": "24_02_kcenter_b10_k1_seed0"
+    },
+    "24_03_coverage_b05_k1_seed0": {
+      "config_sha256": "a8ac7467e1e88d19046c71672c01a0dbf376c28ccb06da623650683e29c01536",
+      "development_replay_exact": null,
+      "effective_additions": 299,
+      "fit_seconds": 1.865,
+      "sha256": "8f173dae76903d91dcb40d0bf56fe4c924a454ebc32afd1221c934b976663b9e",
+      "training_centers": 1499,
+      "training_sha256": "9cc8e85d7892e59b52d7ffaed5d8ae85655d34c6dcd0e4722d02117bdad4be7e",
+      "unit": "24_03_coverage_b05_k1_seed0"
+    },
+    "24_03_coverage_b08_k1_seed0": {
+      "config_sha256": "a8ac7467e1e88d19046c71672c01a0dbf376c28ccb06da623650683e29c01536",
+      "development_replay_exact": null,
+      "effective_additions": 480,
+      "fit_seconds": 2.277,
+      "sha256": "892d0b7de6a8d3a69aa47bd8beed6bc4106a07ef985d227adb28d36f1800d4c2",
+      "training_centers": 1680,
+      "training_sha256": "79fbeb4b292fbf9eca6e86318e5075d2ab5f40fb284235ecad52ceb1fc085221",
+      "unit": "24_03_coverage_b08_k1_seed0"
+    },
+    "24_03_kcenter_b08_k1_seed0": {
+      "config_sha256": "a8ac7467e1e88d19046c71672c01a0dbf376c28ccb06da623650683e29c01536",
+      "development_replay_exact": null,
+      "effective_additions": 479,
+      "fit_seconds": 2.205,
+      "sha256": "728473b36b541a68b0caf6f124955501dafa877722e9ecbbb5a4f93ec65157dc",
+      "training_centers": 1679,
+      "training_sha256": "bdabda33b901489de53dc85de438ed671616c040830d7a7cad0f5a6e10a3ed2d",
+      "unit": "24_03_kcenter_b08_k1_seed0"
+    },
+    "24_03_kcenter_b10_k1_seed0": {
+      "config_sha256": "a8ac7467e1e88d19046c71672c01a0dbf376c28ccb06da623650683e29c01536",
+      "development_replay_exact": null,
+      "effective_additions": 599,
+      "fit_seconds": 2.312,
+      "sha256": "a2bbc074d4d53629dbbe61139020b1570b2bc57e21d2712b90e13973e2fcea81",
+      "training_centers": 1799,
+      "training_sha256": "d725408903f89020def49b32456ff70b735a8f749b5d75462081bf50583cb1ca",
+      "unit": "24_03_kcenter_b10_k1_seed0"
+    },
+    "26_01_coverage_b05_k1_seed0": {
+      "config_sha256": "a8ac7467e1e88d19046c71672c01a0dbf376c28ccb06da623650683e29c01536",
+      "development_replay_exact": null,
+      "effective_additions": 300,
+      "fit_seconds": 1.871,
+      "sha256": "d902ad6ab030bc791e32a9784e9307f20076ac24512b229c0ffe09d6efc17ed7",
+      "training_centers": 1500,
+      "training_sha256": "66f24d5d746d6c236f4731f51db50825d866c460191085399a25baaecc485cef",
+      "unit": "26_01_coverage_b05_k1_seed0"
+    },
+    "26_01_coverage_b08_k1_seed0": {
+      "config_sha256": "a8ac7467e1e88d19046c71672c01a0dbf376c28ccb06da623650683e29c01536",
+      "development_replay_exact": null,
+      "effective_additions": 478,
+      "fit_seconds": 2.206,
+      "sha256": "690ee82df18b48297f90566156d74c511996421232a10df0a4fad75be426c63a",
+      "training_centers": 1678,
+      "training_sha256": "74e749e910a47d7f3b0c9a01094c63fb5dfa8cc63faea5eed48209954256f096",
+      "unit": "26_01_coverage_b08_k1_seed0"
+    },
+    "26_01_kcenter_b08_k1_seed0": {
+      "config_sha256": "a8ac7467e1e88d19046c71672c01a0dbf376c28ccb06da623650683e29c01536",
+      "development_replay_exact": null,
+      "effective_additions": 480,
+      "fit_seconds": 2.185,
+      "sha256": "1832da4c51c015727269089b3b1ce9089715f135f45216e2e214263bfe8838bf",
+      "training_centers": 1680,
+      "training_sha256": "7d6a326fd847f017ef17b7d1551532961058d1f5635fb0f004a7b1b6829f7fae",
+      "unit": "26_01_kcenter_b08_k1_seed0"
+    },
+    "26_01_kcenter_b10_k1_seed0": {
+      "config_sha256": "a8ac7467e1e88d19046c71672c01a0dbf376c28ccb06da623650683e29c01536",
+      "development_replay_exact": null,
+      "effective_additions": 599,
+      "fit_seconds": 2.357,
+      "sha256": "1f245119cad8c54730af85061e02258ee122418beb79b7e1311fe0c00c4b42bb",
+      "training_centers": 1799,
+      "training_sha256": "be0556b97b7d916ac1536d4f880d41f001ca3bc7d3f291809610d60f13f9d8d6",
+      "unit": "26_01_kcenter_b10_k1_seed0"
+    },
+    "26_02_coverage_b05_k1_seed0": {
+      "config_sha256": "a8ac7467e1e88d19046c71672c01a0dbf376c28ccb06da623650683e29c01536",
+      "development_replay_exact": null,
+      "effective_additions": 300,
+      "fit_seconds": 1.887,
+      "sha256": "d8ea17613598681d5dd7cc8bc5d3900891397fafb973f41d23a615d9ce630276",
+      "training_centers": 1500,
+      "training_sha256": "fabd04b42b116e719b9501311a0916fc52565a91f196140cb1e0b90cddf9b9a3",
+      "unit": "26_02_coverage_b05_k1_seed0"
+    },
+    "26_02_coverage_b08_k1_seed0": {
+      "config_sha256": "a8ac7467e1e88d19046c71672c01a0dbf376c28ccb06da623650683e29c01536",
+      "development_replay_exact": null,
+      "effective_additions": 478,
+      "fit_seconds": 2.207,
+      "sha256": "233f3ddc7415e9959027af4e718ff4f3d4740943fe88d604c33f1c8a90d674d7",
+      "training_centers": 1678,
+      "training_sha256": "6ab6c7e29da7be5dfe70cdb2dff1a324605e649a5bec7042f6e71f5a55db12ee",
+      "unit": "26_02_coverage_b08_k1_seed0"
+    },
+    "26_02_kcenter_b08_k1_seed0": {
+      "config_sha256": "a8ac7467e1e88d19046c71672c01a0dbf376c28ccb06da623650683e29c01536",
+      "development_replay_exact": null,
+      "effective_additions": 479,
+      "fit_seconds": 2.177,
+      "sha256": "47bf3e57c78476c0359028a076d5979be2492c51d8a5d239a2bffd285668fba6",
+      "training_centers": 1679,
+      "training_sha256": "53d9b3fecf64def6e1b8149d509354c74c12175a75f56525313935be2d1f5356",
+      "unit": "26_02_kcenter_b08_k1_seed0"
+    },
+    "26_02_kcenter_b10_k1_seed0": {
+      "config_sha256": "a8ac7467e1e88d19046c71672c01a0dbf376c28ccb06da623650683e29c01536",
+      "development_replay_exact": null,
+      "effective_additions": 599,
+      "fit_seconds": 2.344,
+      "sha256": "6b1a8dd540b2e48a7949ef21f4580a3160243511007d8ce6babdb6440099232e",
+      "training_centers": 1799,
+      "training_sha256": "d91aaa6dec106f19fb280c215993e3617d8a91efdc9d5ae31033d5495279eabf",
+      "unit": "26_02_kcenter_b10_k1_seed0"
+    },
+    "26_03_coverage_b05_k1_seed0": {
+      "config_sha256": "a8ac7467e1e88d19046c71672c01a0dbf376c28ccb06da623650683e29c01536",
+      "development_replay_exact": null,
+      "effective_additions": 300,
+      "fit_seconds": 1.899,
+      "sha256": "1f010ec83965f9e27fffe25025153a9f9eade3ff225d43ea66547e809fa68143",
+      "training_centers": 1500,
+      "training_sha256": "d08121b8a483a4acc8c8852539c8814dbe7b1e9c40d2aec3de1be34dd27a9f4e",
+      "unit": "26_03_coverage_b05_k1_seed0"
+    },
+    "26_03_coverage_b08_k1_seed0": {
+      "config_sha256": "a8ac7467e1e88d19046c71672c01a0dbf376c28ccb06da623650683e29c01536",
+      "development_replay_exact": null,
+      "effective_additions": 479,
+      "fit_seconds": 2.21,
+      "sha256": "b2918c3c4211717492ccce1d244205cfba6232fb1a62536314558139022670ed",
+      "training_centers": 1679,
+      "training_sha256": "689189c4c3ff4c79dc5fb2ac5244516790a874a2792fb40989ddca0f903bf19d",
+      "unit": "26_03_coverage_b08_k1_seed0"
+    },
+    "26_03_kcenter_b08_k1_seed0": {
+      "config_sha256": "a8ac7467e1e88d19046c71672c01a0dbf376c28ccb06da623650683e29c01536",
+      "development_replay_exact": null,
+      "effective_additions": 478,
+      "fit_seconds": 2.257,
+      "sha256": "e8b8f6c1258858f211d218cd7454bf2ad1d6ee0020d0bca2d0df6ee372186e81",
+      "training_centers": 1678,
+      "training_sha256": "39fa013d1aa12e959f87bc03c3d3ce48f34b58c02a6bde0cec0841e44a1f956a",
+      "unit": "26_03_kcenter_b08_k1_seed0"
+    },
+    "26_03_kcenter_b10_k1_seed0": {
+      "config_sha256": "a8ac7467e1e88d19046c71672c01a0dbf376c28ccb06da623650683e29c01536",
+      "development_replay_exact": null,
+      "effective_additions": 598,
+      "fit_seconds": 2.376,
+      "sha256": "d7f319efc8a5c7fe741df577a48d7d2fe206390b385e57b5a949bb0890322263",
+      "training_centers": 1798,
+      "training_sha256": "ede8545364c073c0e277f1fbc054fe2cddbc32d5e2e6278ad239b0f018056136",
+      "unit": "26_03_kcenter_b10_k1_seed0"
+    },
+    "27_01_coverage_b05_k1_seed0": {
+      "config_sha256": "a8ac7467e1e88d19046c71672c01a0dbf376c28ccb06da623650683e29c01536",
+      "development_replay_exact": null,
+      "effective_additions": 300,
+      "fit_seconds": 1.967,
+      "sha256": "8af3bceddcaa8b2f6c24bcaa95d111c4d776e471da85938779a614211e3c008b",
+      "training_centers": 1500,
+      "training_sha256": "371c9ac494678e0b391b6bb4ffc3df7aa47d688e45c713c05c31ce61edf99d05",
+      "unit": "27_01_coverage_b05_k1_seed0"
+    },
+    "27_01_coverage_b08_k1_seed0": {
+      "config_sha256": "a8ac7467e1e88d19046c71672c01a0dbf376c28ccb06da623650683e29c01536",
+      "development_replay_exact": null,
+      "effective_additions": 480,
+      "fit_seconds": 2.295,
+      "sha256": "1c892d12e20907f8055673647f6b0f5dac5bafbe9b255a03e3472b9afc81d2bc",
+      "training_centers": 1680,
+      "training_sha256": "205dd885b5bc94af8ee45d938891fb4cfb434b36152f596dc8f8822ccd270126",
+      "unit": "27_01_coverage_b08_k1_seed0"
+    },
+    "27_01_kcenter_b08_k1_seed0": {
+      "config_sha256": "a8ac7467e1e88d19046c71672c01a0dbf376c28ccb06da623650683e29c01536",
+      "development_replay_exact": null,
+      "effective_additions": 480,
+      "fit_seconds": 2.2,
+      "sha256": "6766d67be0b98dde64002ed7c9ceae50980532d166e8c86608d87348171ddc8c",
+      "training_centers": 1680,
+      "training_sha256": "dcb64b74f1153a96daeb9aae2232d7a9bc143c64e8d6033658d249661eb64903",
+      "unit": "27_01_kcenter_b08_k1_seed0"
+    },
+    "27_01_kcenter_b10_k1_seed0": {
+      "config_sha256": "a8ac7467e1e88d19046c71672c01a0dbf376c28ccb06da623650683e29c01536",
+      "development_replay_exact": null,
+      "effective_additions": 600,
+      "fit_seconds": 2.365,
+      "sha256": "161f0949ff137f3e9de37133b005e867462a72096935eddadcf87a7a74096e34",
+      "training_centers": 1800,
+      "training_sha256": "21c0334a6b38a29417c53ad10e1d8595a505d9a6391788b419e78c405087597f",
+      "unit": "27_01_kcenter_b10_k1_seed0"
+    },
+    "27_02_coverage_b05_k1_seed0": {
+      "config_sha256": "a8ac7467e1e88d19046c71672c01a0dbf376c28ccb06da623650683e29c01536",
+      "development_replay_exact": null,
+      "effective_additions": 300,
+      "fit_seconds": 1.922,
+      "sha256": "e96fbdba4cb04d46e32e16de887fba0494e5bba41611adcd6b52b29e8197561f",
+      "training_centers": 1500,
+      "training_sha256": "19c9252aeeb21f67b6f8772e1a35983ba0458f11fda974fa0ba84b56d9bdef0b",
+      "unit": "27_02_coverage_b05_k1_seed0"
+    },
+    "27_02_coverage_b08_k1_seed0": {
+      "config_sha256": "a8ac7467e1e88d19046c71672c01a0dbf376c28ccb06da623650683e29c01536",
+      "development_replay_exact": null,
+      "effective_additions": 479,
+      "fit_seconds": 2.216,
+      "sha256": "8c83da0e21445335cc2ab604f861e5af3a1db174c476539e9c4886b4e9c338c3",
+      "training_centers": 1679,
+      "training_sha256": "d618ec3a1c6c82d03adbadad235ed3ae9319906ce24c19adf25bd7546c4a5c2d",
+      "unit": "27_02_coverage_b08_k1_seed0"
+    },
+    "27_02_kcenter_b08_k1_seed0": {
+      "config_sha256": "a8ac7467e1e88d19046c71672c01a0dbf376c28ccb06da623650683e29c01536",
+      "development_replay_exact": null,
+      "effective_additions": 480,
+      "fit_seconds": 2.199,
+      "sha256": "9cfad1557670412c708150ddaf40b61f7cb33fa98a7ac1035a3b1e80256a4e5a",
+      "training_centers": 1680,
+      "training_sha256": "fa829f9c1442f7bd83d9e6fff737a043f65daca50c631e0250ca40c4e2c59ec5",
+      "unit": "27_02_kcenter_b08_k1_seed0"
+    },
+    "27_02_kcenter_b10_k1_seed0": {
+      "config_sha256": "a8ac7467e1e88d19046c71672c01a0dbf376c28ccb06da623650683e29c01536",
+      "development_replay_exact": null,
+      "effective_additions": 600,
+      "fit_seconds": 2.371,
+      "sha256": "235f6a3dfb46db275014f8c06a0c9622ed752f2c431bfbf13f49e0eecd0f3d91",
+      "training_centers": 1800,
+      "training_sha256": "3fcc71ccfff822b6b8cdf9cb43ceb302f9bddce759a5664ed15dc3a598ed982c",
+      "unit": "27_02_kcenter_b10_k1_seed0"
+    },
+    "27_03_coverage_b05_k1_seed0": {
+      "config_sha256": "a8ac7467e1e88d19046c71672c01a0dbf376c28ccb06da623650683e29c01536",
+      "development_replay_exact": null,
+      "effective_additions": 300,
+      "fit_seconds": 1.909,
+      "sha256": "3399e2527df0245eb15f950e1178fc2d1a863eb55fd55af4c6ebe0797a6d543c",
+      "training_centers": 1500,
+      "training_sha256": "7997c7c187703ac56d1e528b844429b9174f00052ed343108e72471e3ce41099",
+      "unit": "27_03_coverage_b05_k1_seed0"
+    },
+    "27_03_coverage_b08_k1_seed0": {
+      "config_sha256": "a8ac7467e1e88d19046c71672c01a0dbf376c28ccb06da623650683e29c01536",
+      "development_replay_exact": null,
+      "effective_additions": 480,
+      "fit_seconds": 2.224,
+      "sha256": "c8d22d366308ef941e1c03c02145db55fe9d1f220ccfbae2793416b3db029c99",
+      "training_centers": 1680,
+      "training_sha256": "d7ff3fd4fc09aa29b04c757b5643b776bc7815c8a260fefce72f99dd401d26a7",
+      "unit": "27_03_coverage_b08_k1_seed0"
+    },
+    "27_03_kcenter_b08_k1_seed0": {
+      "config_sha256": "a8ac7467e1e88d19046c71672c01a0dbf376c28ccb06da623650683e29c01536",
+      "development_replay_exact": null,
+      "effective_additions": 480,
+      "fit_seconds": 2.255,
+      "sha256": "23a6fbec4141ce3c1c372399fc2be5d47caecbebfaa5791950cf159db959f798",
+      "training_centers": 1680,
+      "training_sha256": "4ac6831d3b73931fc8b9c195f7d2a8ad7f1302751d4d7a7cd215dc3ef63e52b4",
+      "unit": "27_03_kcenter_b08_k1_seed0"
+    },
+    "27_03_kcenter_b10_k1_seed0": {
+      "config_sha256": "a8ac7467e1e88d19046c71672c01a0dbf376c28ccb06da623650683e29c01536",
+      "development_replay_exact": null,
+      "effective_additions": 600,
+      "fit_seconds": 2.393,
+      "sha256": "af03d5f8c9b09ead0942f6db2f7797385a92aa74cb9b6bfc563adf390532f099",
+      "training_centers": 1800,
+      "training_sha256": "f0e88be1625edf42018da5bab4ecd949f8c45e50a364484dbbb0dc7a2fa8e6b2",
+      "unit": "27_03_kcenter_b10_k1_seed0"
+    },
+    "28_01_coverage_b05_k1_seed0": {
+      "config_sha256": "a8ac7467e1e88d19046c71672c01a0dbf376c28ccb06da623650683e29c01536",
+      "development_replay_exact": null,
+      "effective_additions": 300,
+      "fit_seconds": 1.973,
+      "sha256": "ef8928323a2035061361a6545cf08c0388fe7a332a5c9b5ea852a6dcacd7fa1e",
+      "training_centers": 1500,
+      "training_sha256": "06c887b3326b37b3bb1cc72b79037549e784a4176d2085b1ebbfd04a8e739ec9",
+      "unit": "28_01_coverage_b05_k1_seed0"
+    },
+    "28_01_coverage_b08_k1_seed0": {
+      "config_sha256": "a8ac7467e1e88d19046c71672c01a0dbf376c28ccb06da623650683e29c01536",
+      "development_replay_exact": null,
+      "effective_additions": 480,
+      "fit_seconds": 2.194,
+      "sha256": "b3eb63a5d72c5062ca68f59d630f6f0bee20d66def06f19a349763fcd5b01276",
+      "training_centers": 1680,
+      "training_sha256": "7451a8498ff5ea801da96b370448694ba3fc265d08ba3d9f34579804201c8a0f",
+      "unit": "28_01_coverage_b08_k1_seed0"
+    },
+    "28_01_kcenter_b08_k1_seed0": {
+      "config_sha256": "a8ac7467e1e88d19046c71672c01a0dbf376c28ccb06da623650683e29c01536",
+      "development_replay_exact": null,
+      "effective_additions": 480,
+      "fit_seconds": 2.254,
+      "sha256": "e673989300edce398bb9cc30fee0faba0f73ee0bf110a4fefaf5cd8b04ba35a2",
+      "training_centers": 1680,
+      "training_sha256": "360b508f7fb31c22d23353c479ff76cc24474d0f1c9f5fb61bbe3bf47496f23b",
+      "unit": "28_01_kcenter_b08_k1_seed0"
+    },
+    "28_01_kcenter_b10_k1_seed0": {
+      "config_sha256": "a8ac7467e1e88d19046c71672c01a0dbf376c28ccb06da623650683e29c01536",
+      "development_replay_exact": null,
+      "effective_additions": 600,
+      "fit_seconds": 2.531,
+      "sha256": "78bbb71da67868d6ac8bf301c8cb6e628eae9cf7fcb62e03ee3047d0cc65c558",
+      "training_centers": 1800,
+      "training_sha256": "336f4c4ffae62d126e57bc45718a6f1323de0788effd9e1c214fd3a714a99c71",
+      "unit": "28_01_kcenter_b10_k1_seed0"
+    },
+    "28_02_coverage_b05_k1_seed0": {
+      "config_sha256": "a8ac7467e1e88d19046c71672c01a0dbf376c28ccb06da623650683e29c01536",
+      "development_replay_exact": null,
+      "effective_additions": 300,
+      "fit_seconds": 1.887,
+      "sha256": "7f2b1e5696777a7bb899ebed86ed0cef122c3e8b7211e2823d656e2a4bdb5968",
+      "training_centers": 1500,
+      "training_sha256": "319a058ebd22807fd228c1efa9e8906c1ef4226aab17e0d41263be9dcaafd469",
+      "unit": "28_02_coverage_b05_k1_seed0"
+    },
+    "28_02_coverage_b08_k1_seed0": {
+      "config_sha256": "a8ac7467e1e88d19046c71672c01a0dbf376c28ccb06da623650683e29c01536",
+      "development_replay_exact": null,
+      "effective_additions": 480,
+      "fit_seconds": 2.226,
+      "sha256": "f9b845a8e9ec8865f7c1460b3073eaad8d85a7d5cf3d4641972980336b098cc3",
+      "training_centers": 1680,
+      "training_sha256": "f4160ac097d20a680f19b5a17728b687506f44b0e3498fd1bb9dbef7fce5376b",
+      "unit": "28_02_coverage_b08_k1_seed0"
+    },
+    "28_02_kcenter_b08_k1_seed0": {
+      "config_sha256": "a8ac7467e1e88d19046c71672c01a0dbf376c28ccb06da623650683e29c01536",
+      "development_replay_exact": null,
+      "effective_additions": 480,
+      "fit_seconds": 2.288,
+      "sha256": "268b62848505c9c2cd5232725f7a5412778c8d99f8e14a71f753fb4dcdea7b17",
+      "training_centers": 1680,
+      "training_sha256": "6b4627609b5a862dce98c498d17617aa116e50ba41f59e5b7a0390bbba81da4c",
+      "unit": "28_02_kcenter_b08_k1_seed0"
+    },
+    "28_02_kcenter_b10_k1_seed0": {
+      "config_sha256": "a8ac7467e1e88d19046c71672c01a0dbf376c28ccb06da623650683e29c01536",
+      "development_replay_exact": null,
+      "effective_additions": 600,
+      "fit_seconds": 2.402,
+      "sha256": "926c99b31122646baabef5da92cbdb9c0f66f12aefde33efa35907c1b74afafb",
+      "training_centers": 1800,
+      "training_sha256": "5386b9362f9418eea606deaeaa85c61d7a3fd95ec5c5b04552ddc23630f36445",
+      "unit": "28_02_kcenter_b10_k1_seed0"
+    },
+    "28_03_coverage_b05_k1_seed0": {
+      "config_sha256": "a8ac7467e1e88d19046c71672c01a0dbf376c28ccb06da623650683e29c01536",
+      "development_replay_exact": null,
+      "effective_additions": 300,
+      "fit_seconds": 1.91,
+      "sha256": "9a5be04d6aed08316b902acf78ef14ad9778d4ad9c054a91cfee705a614cb06f",
+      "training_centers": 1500,
+      "training_sha256": "0b92770599c18c61e22e73548ced58b71c9243ac3cff8b9e7bb53d3412fcc752",
+      "unit": "28_03_coverage_b05_k1_seed0"
+    },
+    "28_03_coverage_b08_k1_seed0": {
+      "config_sha256": "a8ac7467e1e88d19046c71672c01a0dbf376c28ccb06da623650683e29c01536",
+      "development_replay_exact": null,
+      "effective_additions": 480,
+      "fit_seconds": 2.263,
+      "sha256": "edea9500a41129e1e70b38406ec37e33169aa9c4155782bfbba79042108d14ff",
+      "training_centers": 1680,
+      "training_sha256": "9d220280a43fd89145378bf53dd5c08001249fbe2ed8803837e0533b6fbd822d",
+      "unit": "28_03_coverage_b08_k1_seed0"
+    },
+    "28_03_kcenter_b08_k1_seed0": {
+      "config_sha256": "a8ac7467e1e88d19046c71672c01a0dbf376c28ccb06da623650683e29c01536",
+      "development_replay_exact": null,
+      "effective_additions": 479,
+      "fit_seconds": 2.214,
+      "sha256": "172e605b54cc696dca7670b93d38e99af7028d011a036322f3b8e6b3f08a3459",
+      "training_centers": 1679,
+      "training_sha256": "e94d0712e4cea3191f701f8eb673223f16a6e7824f2d010bef1266fc7ef0d4a1",
+      "unit": "28_03_kcenter_b08_k1_seed0"
+    },
+    "28_03_kcenter_b10_k1_seed0": {
+      "config_sha256": "a8ac7467e1e88d19046c71672c01a0dbf376c28ccb06da623650683e29c01536",
+      "development_replay_exact": null,
+      "effective_additions": 599,
+      "fit_seconds": 2.389,
+      "sha256": "74c99fdec72cb930f8195778f1266a004da79e71f9198eddc9588d18e728562c",
+      "training_centers": 1799,
+      "training_sha256": "35b08bf617c87b5d4605dc06a1bdc60c0c8b1a73d6b6b03e79cd67345c8c66dc",
+      "unit": "28_03_kcenter_b10_k1_seed0"
+    },
+    "29_01_coverage_b05_k1_seed0": {
+      "config_sha256": "a8ac7467e1e88d19046c71672c01a0dbf376c28ccb06da623650683e29c01536",
+      "development_replay_exact": null,
+      "effective_additions": 300,
+      "fit_seconds": 1.881,
+      "sha256": "2b281c6eb5b8827b061af99828d5bdf719b51f84ea132f417fa9bfd55756ab4d",
+      "training_centers": 1500,
+      "training_sha256": "61a02b5dfd592d4b95b446b86393b51dbd52b9a5b869ca69e3391e1e9c32896b",
+      "unit": "29_01_coverage_b05_k1_seed0"
+    },
+    "29_01_coverage_b08_k1_seed0": {
+      "config_sha256": "a8ac7467e1e88d19046c71672c01a0dbf376c28ccb06da623650683e29c01536",
+      "development_replay_exact": null,
+      "effective_additions": 480,
+      "fit_seconds": 2.212,
+      "sha256": "6bbc992190e2d671a59512a8d8f2f647e1540211245568379094ef160c8e611f",
+      "training_centers": 1680,
+      "training_sha256": "5919667e7ff6c608a9b37d62bc8237fef468700f19b966ad5ed0864bb6a25e0d",
+      "unit": "29_01_coverage_b08_k1_seed0"
+    },
+    "29_01_kcenter_b08_k1_seed0": {
+      "config_sha256": "a8ac7467e1e88d19046c71672c01a0dbf376c28ccb06da623650683e29c01536",
+      "development_replay_exact": null,
+      "effective_additions": 480,
+      "fit_seconds": 2.189,
+      "sha256": "e4025bd8426b9a1432e9fa00d2002a194117cec18555ca24987b11d37833b8e8",
+      "training_centers": 1680,
+      "training_sha256": "b32fea9164e29c836019d9b6d3b3fe1bc4a053c5658a1613365535fff8bdc4ba",
+      "unit": "29_01_kcenter_b08_k1_seed0"
+    },
+    "29_01_kcenter_b10_k1_seed0": {
+      "config_sha256": "a8ac7467e1e88d19046c71672c01a0dbf376c28ccb06da623650683e29c01536",
+      "development_replay_exact": null,
+      "effective_additions": 600,
+      "fit_seconds": 2.359,
+      "sha256": "a69ac2959d1b5faa7e63a2798a18dbf69024a198c45948017ec979c61f5f4f6d",
+      "training_centers": 1800,
+      "training_sha256": "aa2a2f91fd4ca8a4d3884430602e354bb1c807f3d772d839351cb9e7a8927195",
+      "unit": "29_01_kcenter_b10_k1_seed0"
+    },
+    "29_02_coverage_b05_k1_seed0": {
+      "config_sha256": "a8ac7467e1e88d19046c71672c01a0dbf376c28ccb06da623650683e29c01536",
+      "development_replay_exact": null,
+      "effective_additions": 300,
+      "fit_seconds": 1.892,
+      "sha256": "35b94f5e6401b97a54d1781886f7d83a9350630f224a21e6365fbf7d59f1282e",
+      "training_centers": 1500,
+      "training_sha256": "138f930c73be8318d596249b18c1556f43f148feb954989d71e9cd8a61bc2682",
+      "unit": "29_02_coverage_b05_k1_seed0"
+    },
+    "29_02_coverage_b08_k1_seed0": {
+      "config_sha256": "a8ac7467e1e88d19046c71672c01a0dbf376c28ccb06da623650683e29c01536",
+      "development_replay_exact": null,
+      "effective_additions": 480,
+      "fit_seconds": 2.159,
+      "sha256": "8c2a528524d5a0fdccd04f0f8b1e1c77d61511bba5eeba476c845cf824cdc4be",
+      "training_centers": 1680,
+      "training_sha256": "b3c9f2b2d5ab840ad576402ef5cfc11acbb0c589e23592eab55f6d58ca373497",
+      "unit": "29_02_coverage_b08_k1_seed0"
+    },
+    "29_02_kcenter_b08_k1_seed0": {
+      "config_sha256": "a8ac7467e1e88d19046c71672c01a0dbf376c28ccb06da623650683e29c01536",
+      "development_replay_exact": null,
+      "effective_additions": 479,
+      "fit_seconds": 2.175,
+      "sha256": "8698c874b11f144e6c08a97cebd019e3eccf00f55115bd8be105cb549838604b",
+      "training_centers": 1679,
+      "training_sha256": "8111420ce4d6b00d8893f442d9fd3c3a0c1cd43d076ae657b4adc14c86d8327d",
+      "unit": "29_02_kcenter_b08_k1_seed0"
+    },
+    "29_02_kcenter_b10_k1_seed0": {
+      "config_sha256": "a8ac7467e1e88d19046c71672c01a0dbf376c28ccb06da623650683e29c01536",
+      "development_replay_exact": null,
+      "effective_additions": 599,
+      "fit_seconds": 2.324,
+      "sha256": "faf15d337a8cd0ea982e94705698e59cc6c7b221e9a41a6553a39dc84037f64d",
+      "training_centers": 1799,
+      "training_sha256": "15972da3e61e748fc65190fbd774849f025ecd766b404349691cb3d9f5b7ec53",
+      "unit": "29_02_kcenter_b10_k1_seed0"
+    },
+    "29_03_coverage_b05_k1_seed0": {
+      "config_sha256": "a8ac7467e1e88d19046c71672c01a0dbf376c28ccb06da623650683e29c01536",
+      "development_replay_exact": null,
+      "effective_additions": 300,
+      "fit_seconds": 1.915,
+      "sha256": "e4ba801b297acec9ddfd3fe132ae0e94b6f550563a15c879114ee6b6b7ec02ec",
+      "training_centers": 1500,
+      "training_sha256": "147a8a50cda87d6c26612a5221867e4185eaa6dade86d3d4cebdd8430d4f8615",
+      "unit": "29_03_coverage_b05_k1_seed0"
+    },
+    "29_03_coverage_b08_k1_seed0": {
+      "config_sha256": "a8ac7467e1e88d19046c71672c01a0dbf376c28ccb06da623650683e29c01536",
+      "development_replay_exact": null,
+      "effective_additions": 480,
+      "fit_seconds": 2.184,
+      "sha256": "cac7b484f24c30b2bd38aea21af4a2b0c2ca1ff284416d294e32f6a4dd4e0a9a",
+      "training_centers": 1680,
+      "training_sha256": "55fe8bc674d507f25857b0d507044db1cf6a8881727094ed527497a7cf0a605d",
+      "unit": "29_03_coverage_b08_k1_seed0"
+    },
+    "29_03_kcenter_b08_k1_seed0": {
+      "config_sha256": "a8ac7467e1e88d19046c71672c01a0dbf376c28ccb06da623650683e29c01536",
+      "development_replay_exact": null,
+      "effective_additions": 477,
+      "fit_seconds": 2.151,
+      "sha256": "551fd6554cd3593a808341c085f54be72c49ab4c63a3bf029120ec0553a7e8cd",
+      "training_centers": 1677,
+      "training_sha256": "1142048b36ad545d67dbd8c08deed7cb6d1848e76940af7586159e422b1be101",
+      "unit": "29_03_kcenter_b08_k1_seed0"
+    },
+    "29_03_kcenter_b10_k1_seed0": {
+      "config_sha256": "a8ac7467e1e88d19046c71672c01a0dbf376c28ccb06da623650683e29c01536",
+      "development_replay_exact": null,
+      "effective_additions": 597,
+      "fit_seconds": 2.4,
+      "sha256": "77c1442e6634485daed55479f27a00f3b51eacd3a32f72d43ff0eae668921f1e",
+      "training_centers": 1797,
+      "training_sha256": "61c6be24aecbceeb2247d754c5b37e9ffcc33ef4e87ae7f63da999348781efe3",
+      "unit": "29_03_kcenter_b10_k1_seed0"
+    },
+    "30_01_coverage_b05_k1_seed0": {
+      "config_sha256": "a8ac7467e1e88d19046c71672c01a0dbf376c28ccb06da623650683e29c01536",
+      "development_replay_exact": null,
+      "effective_additions": 300,
+      "fit_seconds": 1.875,
+      "sha256": "cb595511ad5c5a764b1e0cf1992c96a8f236a87ca251c5a86a81240c12177a25",
+      "training_centers": 1500,
+      "training_sha256": "7797ce7f5228ec67fa4105f43ea248ee8ba0aa77ad6a69b9d45c50cb97d8fb5f",
+      "unit": "30_01_coverage_b05_k1_seed0"
+    },
+    "30_01_coverage_b08_k1_seed0": {
+      "config_sha256": "a8ac7467e1e88d19046c71672c01a0dbf376c28ccb06da623650683e29c01536",
+      "development_replay_exact": null,
+      "effective_additions": 480,
+      "fit_seconds": 2.245,
+      "sha256": "870e9b4abcc4d6123c8353c3114f1d0924a853dabf0863ec8e43f0597bf8a821",
+      "training_centers": 1680,
+      "training_sha256": "fa44138b33e89e4fccf2e09e16e6ff093d608a2c96830d599efc1f003c8aa4c3",
+      "unit": "30_01_coverage_b08_k1_seed0"
+    },
+    "30_01_kcenter_b08_k1_seed0": {
+      "config_sha256": "a8ac7467e1e88d19046c71672c01a0dbf376c28ccb06da623650683e29c01536",
+      "development_replay_exact": null,
+      "effective_additions": 479,
+      "fit_seconds": 2.199,
+      "sha256": "3e3a86ebb53956ecc500d24771ccd07c9c0fbe74102de1fd204b70cc400b524e",
+      "training_centers": 1679,
+      "training_sha256": "98f148be02e278b77dfd20b21fb988f7fcc78c7b37d063d01d064ebfad6c69a6",
+      "unit": "30_01_kcenter_b08_k1_seed0"
+    },
+    "30_01_kcenter_b10_k1_seed0": {
+      "config_sha256": "a8ac7467e1e88d19046c71672c01a0dbf376c28ccb06da623650683e29c01536",
+      "development_replay_exact": null,
+      "effective_additions": 600,
+      "fit_seconds": 2.362,
+      "sha256": "67dd4a0f2f02c99c5bf77a49a3ce8a3e19122e497803a127d1daa1646f0671a7",
+      "training_centers": 1800,
+      "training_sha256": "fd3b929c5823c5a81aa455cedcd22f92e12609b5d402837d0fd45739da61b5dd",
+      "unit": "30_01_kcenter_b10_k1_seed0"
+    },
+    "30_02_coverage_b05_k1_seed0": {
+      "config_sha256": "a8ac7467e1e88d19046c71672c01a0dbf376c28ccb06da623650683e29c01536",
+      "development_replay_exact": null,
+      "effective_additions": 300,
+      "fit_seconds": 1.903,
+      "sha256": "465cec0a723289ff4e33e37b86d852369469423cdec594d26c4257e0d2b942bc",
+      "training_centers": 1500,
+      "training_sha256": "cc12ddd79614c0d7ceebb17f5c8ead2db625fabb7f848141880e3e7aef737ff7",
+      "unit": "30_02_coverage_b05_k1_seed0"
+    },
+    "30_02_coverage_b08_k1_seed0": {
+      "config_sha256": "a8ac7467e1e88d19046c71672c01a0dbf376c28ccb06da623650683e29c01536",
+      "development_replay_exact": null,
+      "effective_additions": 480,
+      "fit_seconds": 2.204,
+      "sha256": "bc15e493dc3d55e441fefe2b5c94ac4fc290b1e13e283b58767a18e6a8321208",
+      "training_centers": 1680,
+      "training_sha256": "4ff6199f1d5ac88b3525b796db5637bc013386bcd811d59ed14c240029399ff6",
+      "unit": "30_02_coverage_b08_k1_seed0"
+    },
+    "30_02_kcenter_b08_k1_seed0": {
+      "config_sha256": "a8ac7467e1e88d19046c71672c01a0dbf376c28ccb06da623650683e29c01536",
+      "development_replay_exact": null,
+      "effective_additions": 479,
+      "fit_seconds": 2.263,
+      "sha256": "f028b79926059ac1b4576722ac9c67e04916e711e061b4970a9543b3951d177f",
+      "training_centers": 1679,
+      "training_sha256": "4042c2a5da90a58fdb4998636640ca4738a4551b4bf2d9c2f6bc07fa2d01bc19",
+      "unit": "30_02_kcenter_b08_k1_seed0"
+    },
+    "30_02_kcenter_b10_k1_seed0": {
+      "config_sha256": "a8ac7467e1e88d19046c71672c01a0dbf376c28ccb06da623650683e29c01536",
+      "development_replay_exact": null,
+      "effective_additions": 600,
+      "fit_seconds": 2.415,
+      "sha256": "4fe5d2da416fd085014bbfbb513dcab7b4ee812b3041982d2c0e3c7aced56d69",
+      "training_centers": 1800,
+      "training_sha256": "c5c67ba377e08cafda3d68b49ef4949377ff41090af1ae003e480e40fbe09326",
+      "unit": "30_02_kcenter_b10_k1_seed0"
+    },
+    "30_03_coverage_b05_k1_seed0": {
+      "config_sha256": "a8ac7467e1e88d19046c71672c01a0dbf376c28ccb06da623650683e29c01536",
+      "development_replay_exact": null,
+      "effective_additions": 300,
+      "fit_seconds": 1.884,
+      "sha256": "40e1a7446dff504c341043209423dd28cec850a6a466712b011f3127cfe56b90",
+      "training_centers": 1500,
+      "training_sha256": "2e04f283b602ed44f987b0cb241a302953bc28c861962de29687ce15b04a0d9e",
+      "unit": "30_03_coverage_b05_k1_seed0"
+    },
+    "30_03_coverage_b08_k1_seed0": {
+      "config_sha256": "a8ac7467e1e88d19046c71672c01a0dbf376c28ccb06da623650683e29c01536",
+      "development_replay_exact": null,
+      "effective_additions": 479,
+      "fit_seconds": 2.229,
+      "sha256": "0e0c410f205c8e4f3122fef9eaf356d5eba78003f51fe2d0e1bc78c4eab7ed79",
+      "training_centers": 1679,
+      "training_sha256": "85127caac2e439d8533c6b4428a34179f477d3d7eeed7de4afd114b6577f8eb7",
+      "unit": "30_03_coverage_b08_k1_seed0"
+    },
+    "30_03_kcenter_b08_k1_seed0": {
+      "config_sha256": "a8ac7467e1e88d19046c71672c01a0dbf376c28ccb06da623650683e29c01536",
+      "development_replay_exact": null,
+      "effective_additions": 480,
+      "fit_seconds": 2.23,
+      "sha256": "87f41199b74aebecc813207da7b4fe22cd255453a69f49195b2c1f82ba48332b",
+      "training_centers": 1680,
+      "training_sha256": "a1c60728fa1b95811239603c95593ec5f0d870f7ded390a3ea4c38a692214fb1",
+      "unit": "30_03_kcenter_b08_k1_seed0"
+    },
+    "30_03_kcenter_b10_k1_seed0": {
+      "config_sha256": "a8ac7467e1e88d19046c71672c01a0dbf376c28ccb06da623650683e29c01536",
+      "development_replay_exact": null,
+      "effective_additions": 600,
+      "fit_seconds": 2.426,
+      "sha256": "cf4c9e63c14b0f68b0fa30aaa18e2a26039f260b9937961ee9e68af64b7b1616",
+      "training_centers": 1800,
+      "training_sha256": "a75174ce6c856a95ed6ac7e5c52f1380e39cce503778f77fa95dad33c9f6328a",
+      "unit": "30_03_kcenter_b10_k1_seed0"
+    }
+  }
+}

@@ -1,0 +1,5 @@
+main: 41 participants, 36197 centers per unit, point estimates and CIs reproduced
+small_range: 17 participants, 15381 centers per unit, point estimates and CIs reproduced
+combined: 58 participants, 51578 centers per unit, point estimates and CIs reproduced
+312 scored models, four exact development replays, all unit hashes and confusion axes verified
+All 312 confusion matrices reproduce from predictions and prior signed ISRUC truth axis

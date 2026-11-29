@@ -1,0 +1,23 @@
+{
+  "config_sha256": "a8ac7467e1e88d19046c71672c01a0dbf376c28ccb06da623650683e29c01536",
+  "frozen_weights_sha256": "584eb5d863af4dbb9ec421af02777c8bdb7e29519fcf7e70ecbd3b3b6036c687",
+  "phase_order": [
+    "freeze weights",
+    "read ISRUC scoring labels",
+    "infer",
+    "bootstrap"
+  ],
+  "protocol": {
+    "bit_generator": "PCG64",
+    "contrasts": [
+      "8V-10k",
+      "8V-8k",
+      "5V-10k"
+    ],
+    "margin_pp": -1,
+    "replicates": 10000,
+    "seed": 20261129
+  },
+  "scorer_sha256": "a1e222b056c960fdc0f53c0bf7bf5490b430940c04f7796192eb6d59e39fae5f",
+  "weights_verified": 312
+}

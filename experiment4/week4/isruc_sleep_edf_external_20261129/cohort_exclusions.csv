@@ -1,0 +1,60 @@
+subject_id,excluded_from,reason
+1,main,small header range
+2,main,small header range
+3,main,small header range
+4,main,small header range
+5,main,small header range
+6,main,small header range
+7,main,small header range
+8,all,pre-specified: subject 8 known to lack required channels
+9,main,small header range
+10,main,small header range
+12,main,small header range
+13,all,reserved ISRUC candidate pool in archived participant split
+15,main,small header range
+16,main,small header range
+18,main,small header range
+19,all,reserved ISRUC candidate pool in archived participant split
+20,all,reserved ISRUC candidate pool in archived participant split
+21,all,reserved ISRUC candidate pool in archived participant split
+22,main,small header range
+23,all,reserved ISRUC candidate pool in archived participant split
+24,main,small header range
+26,main,small header range
+27,all,reserved ISRUC candidate pool in archived participant split
+28,all,reserved ISRUC candidate pool in archived participant split
+29,all,reserved ISRUC candidate pool in archived participant split
+31,all,reserved ISRUC candidate pool in archived participant split
+34,all,reserved ISRUC candidate pool in archived participant split
+35,all,reserved ISRUC candidate pool in archived participant split
+36,all,reserved ISRUC candidate pool in archived participant split
+37,all,reserved ISRUC candidate pool in archived participant split
+40,main,small header range
+43,all,reserved ISRUC candidate pool in archived participant split
+44,all,reserved ISRUC candidate pool in archived participant split
+45,all,reserved ISRUC candidate pool in archived participant split
+46,all,reserved ISRUC candidate pool in archived participant split
+51,all,reserved ISRUC candidate pool in archived participant split
+57,all,reserved ISRUC candidate pool in archived participant split
+61,all,reserved ISRUC candidate pool in archived participant split
+62,all,reserved ISRUC candidate pool in archived participant split
+63,all,reserved ISRUC candidate pool in archived participant split
+64,all,reserved ISRUC candidate pool in archived participant split
+65,all,reserved ISRUC candidate pool in archived participant split
+67,all,reserved ISRUC candidate pool in archived participant split
+68,all,reserved ISRUC candidate pool in archived participant split
+70,all,reserved ISRUC candidate pool in archived participant split
+73,all,reserved ISRUC candidate pool in archived participant split
+75,all,reserved ISRUC candidate pool in archived participant split
+78,all,reserved ISRUC candidate pool in archived participant split
+81,all,reserved ISRUC candidate pool in archived participant split
+82,all,reserved ISRUC candidate pool in archived participant split
+85,all,reserved ISRUC candidate pool in archived participant split
+88,all,reserved ISRUC candidate pool in archived participant split
+89,all,reserved ISRUC candidate pool in archived participant split
+90,all,reserved ISRUC candidate pool in archived participant split
+92,all,reserved ISRUC candidate pool in archived participant split
+94,all,reserved ISRUC candidate pool in archived participant split
+95,all,reserved ISRUC candidate pool in archived participant split
+97,all,reserved ISRUC candidate pool in archived participant split
+98,all,reserved ISRUC candidate pool in archived participant split

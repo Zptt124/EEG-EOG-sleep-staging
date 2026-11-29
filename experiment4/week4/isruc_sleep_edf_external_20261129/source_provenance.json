@@ -1,0 +1,37 @@
+{
+  "protocol_pdf_sha256": "428974a1a6f1fc3fea117e92ed5801db1c2d893bc423d1f0bcdf7f849eb3f3de",
+  "Sleep_EDF_supervised_head": {
+    "source": "Sleep-EDF Expanded Sleep Cassette (PhysioNet 1.0.0)",
+    "subjects": 38
+  },
+  "W4_EMA_30000_backbone": {
+    "source": "Sleep-EDF Expanded Sleep Cassette",
+    "signal_only_train_subjects": 46,
+    "monitoring_only_heldout_subjects": 8,
+    "checkpoint_sha256": "21c8514ea7761ef383d70b3e26ac19ea33ad0e7ccacfe690812ad359b0118e5b"
+  },
+  "ISRUC_I_evaluation": {
+    "source": "ISRUC-Sleep subgroup I, archived B preprocessing release",
+    "subjects": 58,
+    "main_subjects": 41,
+    "small_range_subjects": 17,
+    "used_for_fitting": false
+  },
+  "overlap_audit": {
+    "datasets": "Distinct source manifests and recording namespaces",
+    "identical_packaged_digests": 0,
+    "coverage": "Sleep-EDF PSG EDF and ISRUC preprocessed NPZ digests use different file formats. No cross-dataset identity crosswalk was present, so person-level linkage was not independently established."
+  },
+  "source_checksums": {
+    "experiment3\\deliveries\\d-w6-shared-cache-v01-20261126\\full\\features_info.json": "392122c602030d8dcfa903a8d5a5f55fd582f0e09dc6d086248c86bac4267bdf",
+    "output\\context_readout_20261129\\physical_context.json": "68e0f70067710ab19f1efb01be93c90b1f933809813020fe0502f5ba1c6b7b5d",
+    "tmp\\c_w4_xmodal_review_20261119\\manifests\\pretrain_split_w4_v01.csv": "470c23f7d49b4de6a3a896243e379ffc3b7a637d64b3e70c813b1c03522dffa0",
+    "tmp\\c_w4_xmodal_review_20261119\\experiment4\\week4\\runs\\W4_D_main_m64x12_seed0_v01\\config.json": "e40f8cfdbda5ff66321bd8f199a34e4158f009404edc41cd32c3495aace5fae2",
+    "tmp\\c_w4_xmodal_review_20261119\\experiment4\\week4\\runs\\W4_D_main_m64x12_seed0_v01\\checkpoints.csv": "a8f34797c6cca6308f19619d0745e5711eb8bf8d15b082e6a297e35a5101b374",
+    "tmp\\c_w4_xmodal_review_20261119\\manifests\\dataset_manifest.csv": "6415a1ec878d6a7dacc0905fa282d61d7f1588faf9daaec56cb6c2160b67b150",
+    "output\\budget_unlabeled_window_c_20261128\\source\\SHA256SUMS.txt": "1bc88e19e2e921f7851d7cf61e31ceb8f6d670211ca546a323e9db5a77525edf",
+    "output\\isruc_c_20261129\\b_release\\isruc_I_metadata.csv": "8693dc6a488ef67e498d528cf2b0eeeb739205f6824d32f6204b52016f0827b0",
+    "output\\isruc_c_20261129\\b_release\\release_assets_SHA256SUMS.txt": "014886075a74a238a2d7e7bdc2840df599c6af2f78d13b00449e70be36c7ebe5",
+    "output\\isruc_c_20261129\\features\\feature_manifest.csv": "cd379afe99b3c26ff4a2365b48a6bad04761d31ec6e00b6b6f483ee5030b2b44"
+  }
+}
