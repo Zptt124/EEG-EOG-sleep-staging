@@ -90,3 +90,10 @@ D 未读 C 的 `run.py`，在第一轮原 V 代码（`02_lock_selections.py`）�
 | 同一代码完整重跑 | 6 个输出文件散列全部相同（日志 122、123 号） |
 
 `arm_blocks.csv` SHA-256 `aec53b24…`（全值见 `lock.json`）。三臂首个单元（名单 1、第 1 次）见 `first_units.csv`，供 C 复算。本步不读取任何标签，未拟合模型。按方案，双签后 C 跑原 V 与 k-center，D 跑 R。
+
+## 9. 正式拟合双签（`formal/`）
+
+- C 复算三臂首个单元 30/30 块一致，签出选块表（`278f222`），并冻结 K1 输入、评估索引与统计脚本（`e2b6fac`）。
+- D 独立核对：（1）用 B 的 NPZ 和签出 ID 重建评估索引，51,578 行与 C 完全相同，其中没有候选池人员；（2）在本机运行 C 的适配脚本生成拟合输入，`fit_input_sha256 = 7c7d854e…`，评估索引、适配脚本、训练代码散列均与 C 签出一致（`D_local_fit_input_receipt.json`）；（3）读过 `analysis_isruc.py`，重抽方式与固定顺序门槛符合方案。
+- D 签出：`D_formal_fitting_signoff.json`；双签记录：`joint_formal_fitting_lock.json`。签出时未拟合、未出分。
+- 分工：C 跑原 V 与 k-center（520 次），D 跑混合随机 R（260 次）。

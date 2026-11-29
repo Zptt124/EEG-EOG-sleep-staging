@@ -1,0 +1,30 @@
+{
+ "stage": "formal ISRUC K1 fitting and analysis (joint lock)",
+ "approved_by": {
+  "C": {
+   "approved": true,
+   "signed_at": "2026-11-29T18:27:18+08:00",
+   "signoff_commit": "e2b6fac",
+   "signoff_sha256": "107ea491866178f0e6644b6b497ea838d0fd4d5a6a0e7d774c08ecaa0b079799"
+  },
+  "D": {
+   "approved": true,
+   "signed_at": "2026-11-29T18:32:12+08:00",
+   "signoff_sha256": "fc997dc4e5bf6749032da3b8a32cde35127722ff93473ea0b830b40453c0fa4b"
+  }
+ },
+ "arm_blocks_sha256": "aec53b240636875245ef3795d961a5c619bbf95db5f2718ff38194880a8c6eb0",
+ "evaluation_index_sha256": "8994b1c77fc49d100a5206ad37249f2f61808014350cff8df86367cdb2a093f5",
+ "fit_input_sha256": "7c7d854ecb3754333231aca4ffc0507c083ba5a67b6a5b96ac543daf6cf246d0",
+ "adapter_sha256": "1bad97885354c7dcecd90cadf398cf1eeba4709465d3f564d5d16bfbf44bf8a9",
+ "assignments": {
+  "C": [
+   "coverage",
+   "kcenter"
+  ],
+  "D": [
+   "random"
+  ]
+ },
+ "scores_seen": false
+}
