@@ -85,7 +85,14 @@
   "accessed_new_scores": false,
   "pending": [
     "C: checks of similarity, boundary rule, targets, quotas; independent recompute of both selections on roster 1 draw 1; approval",
-    "D: new-V input cache sha256 (added on next push)",
     "C: ctxkcenter input, 260 fits, counts and per-center predictions"
-  ]
+  ],
+  "d_inputs": {
+    "ctxcoverage_blocks": "round3_lock_ctxcoverage_blocks.csv (ctxcoverage rows of context_blocks.csv)",
+    "ctxcoverage_input_sha256": "92a4c954a77954dc4b664bf287e5bc1ce8f0e4ea16cbae9b4dab3e2a09f32d4f",
+    "units": 260,
+    "center_labels_sha256": "32add253a499b7d75b165dd807f0309898e805b98f49479237c83fc47e2b0a2f",
+    "builder": "C make_d_input.py",
+    "fit_runner": "13_fit_units.py (C train_bigru validate/fit/infer); per-center predictions saved in each unit npz, order = 41,498 evaluation centers"
+  }
 }
