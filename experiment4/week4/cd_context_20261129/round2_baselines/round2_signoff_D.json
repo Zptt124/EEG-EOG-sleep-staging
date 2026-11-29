@@ -1,0 +1,38 @@
+{
+  "round": "Sleep-EDF selection-strengthening (C/D revised plan, 2026-11-29 12:14 PDF)",
+  "member": "D",
+  "approved": true,
+  "time": "2026-11-29T12:30+08:00",
+  "plan_pdf_sha256": "see local copy; plan text v. 12:14 (seed 1-2 for V/R included)",
+  "accepted": [
+    "primary = coverage(V) - kcenter, BiGRU K1 seed 0, 10 draws per roster",
+    "secondary = V - kmeans, V - mean entropy",
+    "explanatory = kcenter - R, kmeans - R, entropy - R",
+    "tau_pp = 1, v2 experiment-2 bootstrap (analysis.py)",
+    "V/R head seeds 1 and 2 included (sensitivity only)",
+    "stop after scores are viewed"
+  ],
+  "d_selections": {
+    "file": "baseline_blocks.csv",
+    "sha256": "3739a2f7ed96f44faaf865c072331e412be1ec89e3fd7d6bc2e6e610cf1ac799",
+    "arms": [
+      "kcenter",
+      "kmeans"
+    ],
+    "seeds": {
+      "v_targets": 2026112921,
+      "kcenter": 2026112931,
+      "kmeans": 2026112932
+    },
+    "code_sha256": {
+      "12_lock_baselines.py": "1583cbbbf741abf1fd8c2f3c811afba276f28f2e0ecd81ef0c08900279c92b07",
+      "02_lock_selections.py": "bd4427c96eada72f869fcfd08eb7d3ca7b521b3702ce997f7709917d41b2f131"
+    }
+  },
+  "pending": [
+    "C: entropy-arm selections and their sha256",
+    "D: K1 input cache sha256 for the new arms (after label release)",
+    "C approval"
+  ],
+  "accessed_new_scores": false
+}

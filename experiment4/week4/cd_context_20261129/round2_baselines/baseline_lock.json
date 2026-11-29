@@ -1,0 +1,83 @@
+{
+  "purpose": "C/D selection-strengthening plan (2026-11-29 12:14), D arms: kcenter (primary contrast) and kmeans",
+  "seeds": {
+    "v_targets": 2026112921,
+    "kcenter": 2026112931,
+    "kmeans": 2026112932
+  },
+  "top_k": 3,
+  "n_target_max": 10000,
+  "rosters": [
+    1,
+    2,
+    3,
+    5,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20,
+    21,
+    22,
+    24,
+    26,
+    27,
+    28,
+    29,
+    30
+  ],
+  "draws": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10
+  ],
+  "n_rows": 5200,
+  "inputs": {
+    "candidate_blocks.csv": "4ba164f47a45c0797a362227de034e82936076f46c6a17627aaeb40378ea3647",
+    "anchor_blocks.csv": "98741003f1284789adde10f336e52aa0aa23df20c865706359ee66d849308f9f",
+    "mixed_quotas.csv": "882cb9291043329b0836d5dde107d6226a92c69bcb243e2f1ceb2af600c03dcb"
+  },
+  "feature_info_sha256": "392122c602030d8dcfa903a8d5a5f55fd582f0e09dc6d086248c86bac4267bdf",
+  "code_sha256": {
+    "12_lock_baselines.py": "1583cbbbf741abf1fd8c2f3c811afba276f28f2e0ecd81ef0c08900279c92b07",
+    "02_lock_selections.py": "bd4427c96eada72f869fcfd08eb7d3ca7b521b3702ce997f7709917d41b2f131"
+  },
+  "sklearn": "1.7.0",
+  "numpy": "1.26.4",
+  "outputs": {
+    "baseline_blocks.csv": "3739a2f7ed96f44faaf865c072331e412be1ec89e3fd7d6bc2e6e610cf1ac799",
+    "kcenter_trace.csv": "67c74895d12d6c1e8c1029d074611c9cf69f076cc7377518e9fb3cd8fb764995",
+    "kmeans_audit.csv": "f6336afd1dce477a904f5961092eb0f194c33f039e3387ab135400c8a4284043",
+    "composition_baselines.csv": "ae0542bad68e9f965c61a57282987aa43ed8d06a259dcea4a1fa22131fe83e4e"
+  },
+  "summary": {
+    "kcenter_fallback_steps": 0,
+    "kcenter_target_tie_steps": 0,
+    "kcenter_candidate_tie_steps": 0,
+    "kcenter_mean_skipped_targets": 0.2453846153846154,
+    "kmeans_empty_clusters": 0
+  },
+  "checks": [
+    "10 blocks per unit",
+    "night-third quotas",
+    "condition A only",
+    "no anchor overlap",
+    "candidate labels never read"
+  ]
+}
