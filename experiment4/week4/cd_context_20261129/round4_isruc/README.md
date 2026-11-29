@@ -97,3 +97,10 @@ D 未读 C 的 `run.py`，在第一轮原 V 代码（`02_lock_selections.py`）�
 - D 独立核对：（1）用 B 的 NPZ 和签出 ID 重建评估索引，51,578 行与 C 完全相同，其中没有候选池人员；（2）在本机运行 C 的适配脚本生成拟合输入，`fit_input_sha256 = 7c7d854e…`，评估索引、适配脚本、训练代码散列均与 C 签出一致（`D_local_fit_input_receipt.json`）；（3）读过 `analysis_isruc.py`，重抽方式与固定顺序门槛符合方案。
 - D 签出：`D_formal_fitting_signoff.json`；双签记录：`joint_formal_fitting_lock.json`。签出时未拟合、未出分。
 - 分工：C 跑原 V 与 k-center（520 次），D 跑混合随机 R（260 次）。
+
+## 10. D 的 R 臂正式拟合（完成）
+
+- 2026-11-29 18:33 起，用双签记录 `formal/joint_formal_fitting_lock.json` 和 C 的统一入口（`fit_isruc_k1.py run --role D`）在本机跑完 260 个 R 单元（日志 125 号，约 8 分钟）。
+- 每个单元的输出绑定 `fit_input_sha256 = 7c7d854e…` 和 `evaluation_index_sha256 = 8994b1c7…`：51,578 个评估中心的预测，以及 58 位评估者各自的 5×5 混淆计数。
+- 逐单元散列：`formal/D_R_fits_manifest.csv`。打包：Release `d-isruc-R-fits-v01-20261129`，`isruc_R_fits_D_v01.zip`（SHA-256 `d1f0bf0e…`）。
+- D 没有汇总、也没有查看任何 Macro-F1 或比较结果。C 跑完 V 与 k-center 后，C 汇总主表，D 独立重算 V − R 和 V − k-center 两项差值与区间。
