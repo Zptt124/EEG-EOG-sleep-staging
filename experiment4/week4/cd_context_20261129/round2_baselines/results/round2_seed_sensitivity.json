@@ -1,0 +1,56 @@
+{
+  "seed1: coverage - random": {
+    "mean_pp": 1.6170690947549282,
+    "ci95_pp": [
+      0.717248178176652,
+      2.573967421891216
+    ],
+    "decision": "follow_up",
+    "sensitivity_multi_membership_ci95_pp": [
+      0.975873894552304,
+      2.280952157003238
+    ],
+    "leave_one_range_pp": [
+      1.306670502641029,
+      1.9005899185523103
+    ],
+    "subcohort_effects_pp": [
+      1.8602323023748484,
+      1.5209104300502359
+    ],
+    "head_means_pp": [
+      [
+        64.69504716889513,
+        66.31211626365008
+      ]
+    ],
+    "rosters_positive": 21
+  },
+  "seed2: coverage - random": {
+    "mean_pp": 1.7537873851455485,
+    "ci95_pp": [
+      0.9450097335407551,
+      2.6476585834313617
+    ],
+    "decision": "follow_up",
+    "sensitivity_multi_membership_ci95_pp": [
+      1.168728934816237,
+      2.3668409510845656
+    ],
+    "leave_one_range_pp": [
+      1.4372166860616804,
+      2.0602375054361226
+    ],
+    "subcohort_effects_pp": [
+      1.9300258637319556,
+      1.7019037151352623
+    ],
+    "head_means_pp": [
+      [
+        64.59927159815584,
+        66.3530589833014
+      ]
+    ],
+    "rosters_positive": 21
+  }
+}

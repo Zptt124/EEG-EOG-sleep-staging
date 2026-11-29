@@ -34,3 +34,5 @@
 **独立复算**（`15_independent_round2.py`，不调用 `analysis.py`，自写重抽）：覆盖法 − k-center +0.804 [+0.003, +1.688]；− K-means +0.937 [+0.122, +1.782]；− 熵 +1.446 [+0.285, +2.690]；k-center − R +0.729 [−0.065, +1.546]；K-means − R +0.597 [−0.222, +1.423]；熵 − R +0.087 [−0.930, +1.101]。点估计与 `analysis.py` 完全相同，区间端点差 ≤ 0.06（重抽随机数不同），判读不变。
 
 **D 的拟合 Release**：[`d-cd-round2-baselines-v01-20261129`](https://github.com/Zptt124/EEG-EOG-sleep-staging/releases/tag/d-cd-round2-baselines-v01-20261129)：k-center、K-means 逐评估者混淆计数 `D_round2_counts_seed0.npz`（轴：名单、重复、评估者、真值、预测）、全部拟合、可复跑输入、D 出分 JSON。V/R head seed 1、2 随后补传。
+
+**V/R head seed 1、2 敏感性**（同一锁定选块，只换读出初始化；正式判读仍用 seed 0）：覆盖法 − 混合随机 seed 1 = **+1.62 [+0.72, +2.57]**，seed 2 = **+1.75 [+0.95, +2.65]**，均达到跟进门槛；多重归属区间 [+0.98, +2.28] / [+1.17, +2.37]；26 份名单中各有 21 份为正（seed 0 为 +1.53 [+0.59, +2.53]）。拟合与计数已补传到同一 Release（`D_round2_counts_VR_seed12.npz`、`D_round2_VR_fits_seed12.zip`）。
