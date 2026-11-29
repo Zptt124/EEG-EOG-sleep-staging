@@ -1,0 +1,29 @@
+{
+  "status": "C_approved_first_round_table",
+  "source_d_commit": "b52d39a",
+  "sha256": {
+    "joint_lock": "9936df179ec383aef359ce37d6724d06ce68428e1c30c800926c1aee6ee99e45",
+    "C_primary_confusions": "c46d1262e5e300e82f15a2914af51b5bdb65caf9d3dfd100792a24151e923009",
+    "D_primary_confusions": "9595be7d25017f00c14cfbcf9f3863fbd57e7e6006e46df70610720594f5daae",
+    "C_crossmachine_audit": "7a9f2ab2206c730b9cfccef320d868158ac5dc89b5e2b877aa5a868052aa1457"
+  },
+  "recomputed": {
+    "K5_minus_K1": {
+      "mean_pp": 0.6944097177200141,
+      "ci95_pp": [
+        -0.03388632757154362,
+        1.3913507551621995
+      ],
+      "decision": "magnitude_unresolved"
+    },
+    "V_minus_R": {
+      "mean_pp": 1.5332785371330677,
+      "ci95_pp": [
+        0.5902807501102326,
+        2.527158598231514
+      ],
+      "decision": "follow_up"
+    },
+    "exact_shared_K1_count_matrices": 260
+  }
+}
