@@ -13,6 +13,21 @@ Windows PowerShell 入口为 `run.ps1`。默认工作区为 `D:\Develop\SK EEG-E
 .\run.ps1 -Gradient -ExpandIfPasses -Publish
 ```
 
+如果 Windows PowerShell 5.1 报“在此系统上禁止运行脚本”，可在同一窗口直接启动 WSL。下面的命令启用达标扩跑和完成后推送 GitHub。
+
+```powershell
+$root = '/mnt/d/Develop/SK EEG-EOG'
+$pilot = 'tmp/github-c-sleep-edf-budget-pilot-20261129/experiment4/week4/sleep_edf_budget_pilot_20261129'
+$commit = git -C "D:/Develop/SK EEG-EOG/$pilot" log -1 --format=%H -- run.py inputs.py selection.py
+if ($LASTEXITCODE -ne 0 -or -not $commit) { throw 'Could not resolve the runner commit.' }
+wsl.exe --exec env OPENBLAS_NUM_THREADS=4 OMP_NUM_THREADS=4 `
+    /opt/eegdm/venv/bin/python -u "$root/$pilot/run.py" --root "$root" `
+    --output "$root/output/sleep_edf_budget_pilot_20261129" --code-commit "$commit" --expand-if-passes --publish
+```
+
+用这个入口做预检时，将末尾两个开关替换为 `--preflight`，并将输出目录名称改为 `sleep_edf_budget_pilot_preflight_20261129`。可选的梯度消融使用 `--gradient`。
+
+
 同一输出目录请保留首次开跑时的 `-Gradient` 设置。重跑同一命令可复用已经通过键、输入散列和计数验证的结果。默认输出到工作区下的 `output/sleep_edf_budget_pilot_20261129`，可用 `-Output` 另设绝对路径。运行日志逐行追加到 `run.jsonl`。预检使用单独的默认目录。
 
 - `budget.csv` 记录 0、8、10 块的 Macro-F1、有效标注数、覆盖人数及五类 F1。
