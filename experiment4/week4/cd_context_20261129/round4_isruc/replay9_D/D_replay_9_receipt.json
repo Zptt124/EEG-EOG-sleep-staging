@@ -1,0 +1,172 @@
+{
+ "passed": true,
+ "scope": "ISRUC 9-segment cross-machine re-extraction by the script provider (D)",
+ "implementation": "D own 09/04/w4d_common at commit 76779ea; C extract_09.py not used",
+ "source_sha256": {
+  "09_extract_shared_cache.py": "05302313663a685b4e0234a6144b4ac298857a16b6856b4fe1e3455f35eb841d",
+  "04_extract_features.py": "94d2b18ebf09179cf1055b26021f337657996d40512564921c6d195269040e3a",
+  "w4d_common.py": "b059b56047919b0dee7b270583cb54b469462bc5064c9def979717bd161bd041",
+  "w4d_model.py": "2fe7384c0391865c6a84d46da34bfd603c00b73fe06089feda4546d851661d9b"
+ },
+ "checkpoint_sha256": "21c8514ea7761ef383d70b3e26ac19ea33ad0e7ccacfe690812ad359b0118e5b",
+ "batch_epochs": 32,
+ "tolerance": "|diff| <= 1e-05 + 0.0001 * |ref|",
+ "probe_ids": [
+  11,
+  59,
+  100
+ ],
+ "nine_segments": {
+  "bitwise_equal": true,
+  "max_abs_diff": 0.0,
+  "dims_over_tolerance": 0,
+  "n_values": 3456
+ },
+ "per_segment": [
+  {
+   "record_id": "ISRUC_I_011",
+   "epoch_index": 0,
+   "bitwise_equal": true,
+   "max_abs_diff": 0.0,
+   "dims_over_tolerance": 0,
+   "n_values": 384
+  },
+  {
+   "record_id": "ISRUC_I_011",
+   "epoch_index": 498,
+   "bitwise_equal": true,
+   "max_abs_diff": 0.0,
+   "dims_over_tolerance": 0,
+   "n_values": 384
+  },
+  {
+   "record_id": "ISRUC_I_011",
+   "epoch_index": 996,
+   "bitwise_equal": true,
+   "max_abs_diff": 0.0,
+   "dims_over_tolerance": 0,
+   "n_values": 384
+  },
+  {
+   "record_id": "ISRUC_I_059",
+   "epoch_index": 0,
+   "bitwise_equal": true,
+   "max_abs_diff": 0.0,
+   "dims_over_tolerance": 0,
+   "n_values": 384
+  },
+  {
+   "record_id": "ISRUC_I_059",
+   "epoch_index": 470,
+   "bitwise_equal": true,
+   "max_abs_diff": 0.0,
+   "dims_over_tolerance": 0,
+   "n_values": 384
+  },
+  {
+   "record_id": "ISRUC_I_059",
+   "epoch_index": 941,
+   "bitwise_equal": true,
+   "max_abs_diff": 0.0,
+   "dims_over_tolerance": 0,
+   "n_values": 384
+  },
+  {
+   "record_id": "ISRUC_I_100",
+   "epoch_index": 0,
+   "bitwise_equal": true,
+   "max_abs_diff": 0.0,
+   "dims_over_tolerance": 0,
+   "n_values": 384
+  },
+  {
+   "record_id": "ISRUC_I_100",
+   "epoch_index": 430,
+   "bitwise_equal": true,
+   "max_abs_diff": 0.0,
+   "dims_over_tolerance": 0,
+   "n_values": 384
+  },
+  {
+   "record_id": "ISRUC_I_100",
+   "epoch_index": 860,
+   "bitwise_equal": true,
+   "max_abs_diff": 0.0,
+   "dims_over_tolerance": 0,
+   "n_values": 384
+  }
+ ],
+ "full_nights_vs_C": {
+  "ISRUC_I_011": {
+   "n_epochs": 997,
+   "c_shape": [
+    997,
+    384
+   ],
+   "c_dtype": "float32",
+   "bitwise_equal": true,
+   "max_abs_diff": 0.0,
+   "dims_over_tolerance": 0,
+   "n_values": 382848
+  },
+  "ISRUC_I_059": {
+   "n_epochs": 942,
+   "c_shape": [
+    942,
+    384
+   ],
+   "c_dtype": "float32",
+   "bitwise_equal": true,
+   "max_abs_diff": 0.0,
+   "dims_over_tolerance": 0,
+   "n_values": 361728
+  },
+  "ISRUC_I_100": {
+   "n_epochs": 861,
+   "c_shape": [
+    861,
+    384
+   ],
+   "c_dtype": "float32",
+   "bitwise_equal": true,
+   "max_abs_diff": 0.0,
+   "dims_over_tolerance": 0,
+   "n_values": 330624
+  }
+ },
+ "c_package": {
+  "n_manifest_rows": 99,
+  "index_columns": [
+   "subject_id",
+   "record_id",
+   "role",
+   "epoch_index"
+  ],
+  "label_column_present": false,
+  "roles_match_signoff": true,
+  "file_sha_ok": 99,
+  "rows_eq_b_epochs": 99,
+  "manifest_columns": [
+   "subject_id",
+   "record_id",
+   "role",
+   "epochs",
+   "lights_off_epoch",
+   "lights_on_epoch",
+   "source_archive",
+   "source_npz_sha256",
+   "features_sha256"
+  ]
+ },
+ "inputs": {
+  "c_reference_sha256": "4128fe2b0a906010d7360d775a6ea7162ea6ca5b95510a260afe49ef9be1d735",
+  "c_manifest_sha256": "15148605461c21d66ef7d8660891446c9e4327b6cda75c5ce087dc58d531cce0",
+  "d_signoff_sha256": "be4a62550684a91213f1dd6c1c0becf3bf46ab114f724fabf21999da7f9005f0"
+ },
+ "output_D_replay_9_sha256": "4128fe2b0a906010d7360d775a6ea7162ea6ca5b95510a260afe49ef9be1d735",
+ "torch": "2.7.1+cu126",
+ "numpy": "1.26.4",
+ "gpu": "NVIDIA GeForce RTX 4060 Laptop GPU",
+ "formal_fits": 0,
+ "scores_computed": 0
+}
