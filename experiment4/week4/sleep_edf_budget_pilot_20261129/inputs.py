@@ -165,6 +165,18 @@ class Inputs:
         assert np.isfinite(out).all()
         return out
 
+    def enable_expansion_features(self, rosters):
+        missing = {key for roster in rosters for block in self.candidates[roster].values()
+                   if int(block["in_A"]) for key in epochs(block)
+                   if key not in self.spos and key not in self.selection_extra}
+        archived = load(self.entropy)
+        for record, epoch, x in zip(archived["feature_record"], archived["feature_epoch"], archived["x"], strict=True):
+            key = str(record), int(epoch)
+            if key in missing:
+                self.selection_extra[key] = x
+        assert missing <= self.selection_extra.keys(), f"Missing expansion features: {sorted(missing - self.selection_extra.keys())}"
+        return sorted(missing)
+
     def labels(self, keys):
         import mne
 

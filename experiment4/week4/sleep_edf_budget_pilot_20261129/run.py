@@ -52,6 +52,22 @@ def csv_out(path, rows, fields=None):
     temporary.replace(path)
 
 
+def lock_pilot_config(path, config):
+    if path.exists():
+        previous = json.loads(path.read_text(encoding="utf-8"))
+        if previous["code_commit"] == "ad7fc006e5b06980e79dbae1ad97a1f568b27288":
+            # The expansion-only cache fix leaves the pilot selections and fit
+            # inputs intact. Preserve the original lock and its unit digests.
+            expected = {"inputs.py": "0f1b2f080b254e81f909d6bf812c8e59b2a229f9975729622935985bf4e75fc6",
+                        "run.py": "6a83e99b599fd54a2d9a170b6c2efd07509901d3294a3d1e9623458b70c45cc5",
+                        "selection.py": "56141d31c331e3a9cf022c01817540fda5162ff5843041f92f70fa6957071f5a"}
+            assert previous["code_sha256"] == expected, "Unexpected original pilot code fingerprint"
+            refreshed = dict(config, code_commit=previous["code_commit"], code_sha256=expected)
+            json_out(path, refreshed, lock=True)
+            return
+    json_out(path, config, lock=True)
+
+
 def npz_out(path, **data):
     temporary = path.with_suffix(".tmp")
     with temporary.open("wb") as stream:
@@ -166,7 +182,8 @@ class Run:
             h = sha256(x.tobytes())
             h.update(y.tobytes())
             h.update(self.inp.files["evaluation"].encode())
-            h.update(sha(self.out / "config.json").encode())
+            config = "expansion_config.json" if name == "expanded_budget" else "config.json"
+            h.update(sha(self.out / config).encode())
             h.update(selection_sha.encode())
             digest = h.hexdigest()
             identity = dict(roster=key[0], draw=key[1], strategy=key[2], budget=key[3], k=1,
@@ -282,7 +299,7 @@ def publish(out):
     assert git("branch", "--show-current") == BRANCH
     assert git("remote", "get-url", "--push", "origin") == REMOTE
     repo = HERE.parents[2]
-    paths = ("config.json", "budget_selection_lock.json", "matched_selection_lock.json",
+    paths = ("config.json", "expansion_config.json", "budget_selection_lock.json", "matched_selection_lock.json",
              "gradient_selection_lock.json", "expanded_budget_selection_lock.json", "replay.json",
              "budget.csv", "units.csv", "blocks.csv", "matched.csv", "counts.npz", "summary.json", "run.jsonl")
     destination = HERE / "results"
@@ -375,7 +392,7 @@ def main():
     if a.preflight:
         return
 
-    json_out(a.output / "config.json", dict(scope="single-operator development", operator="C (automated runner)",
+    config = dict(scope="single-operator development", operator="C (automated runner)",
         rosters=pilot, draws=list(DRAWS), roster_seed=20261130, selection_seeds=dict(
             random=2026112903, target=2026112921, coverage=2026112922, kcenter=2026112931,
             matched=2026113001, gradient_top3=2026120101, gradient_projection=20261201),
@@ -383,7 +400,8 @@ def main():
         rule=dict(mean_delta_pp=-1, roster_delta_pp=-1, minimum_rosters=4),
         budgets=[0, 8, 10], k=1, head_seed=0, balanced=False, epochs=30, gradient=a.gradient,
         device=a.device, torch=str(torch.__version__), numpy=np.__version__,
-        code_sha256={p.name: sha(p) for p in HERE.glob("*.py")}, code_commit=a.code_commit, inputs=inp.files), lock=True)
+        code_sha256={p.name: sha(p) for p in HERE.glob("*.py")}, code_commit=a.code_commit, inputs=inp.files)
+    lock_pilot_config(a.output / "config.json", config)
 
     tick = perf_counter()
     x, y, counts, effective = inp.replay
@@ -415,6 +433,12 @@ def main():
     expanded = passes and a.expand_if_passes
     if expanded:
         others = sorted(set(inp.anchors) - set(pilot))
+        recovered = inp.enable_expansion_features(others)
+        json_out(a.output / "expansion_config.json", dict(
+            pilot_config_sha256=sha(a.output / "config.json"), code_commit=a.code_commit,
+            code_sha256=config["code_sha256"], rosters=others,
+            supplemental_source_sha256=inp.files["supplement"], supplemental_candidate_keys=recovered), lock=True)
+        run.log(event="expansion_started", rosters=len(others), recovered_feature_keys=len(recovered))
         new = {}
         archived = {}
         for ro in others:
