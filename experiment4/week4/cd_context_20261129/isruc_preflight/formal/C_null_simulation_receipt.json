@@ -1,0 +1,23 @@
+{
+  "shared_roster_effects": {
+    "simulations": 128,
+    "bootstrap_draws_per_simulation": 1000,
+    "generator_seed": 20261129,
+    "arm_roster_sd": 0.0,
+    "null_mean_pp": 0.018826562891623322,
+    "null_coverage": 1.0,
+    "one_sided_false_pass_rate": 0.0
+  },
+  "additional_arm_by_roster_effects": {
+    "simulations": 128,
+    "bootstrap_draws_per_simulation": 1000,
+    "generator_seed": 20261129,
+    "arm_roster_sd": 0.035,
+    "null_mean_pp": -0.09603927424939362,
+    "null_coverage": 0.9609375,
+    "one_sided_false_pass_rate": 0.0078125
+  },
+  "gate_boundary_checks_passed": true,
+  "real_counts_read": false,
+  "analysis_sha256": "251d21d7b9a405acec04671cb7e820b7301aeb385d854127beed102ccb7cf7da"
+}

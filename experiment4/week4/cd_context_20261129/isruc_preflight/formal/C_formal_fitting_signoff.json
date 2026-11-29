@@ -1,0 +1,49 @@
+{
+  "signoff": "C",
+  "stage": "formal ISRUC K1 fitting and analysis",
+  "approved": true,
+  "c_signed_at": "2026-11-29T18:27:18+08:00",
+  "d_selection_commit": "197e83910dad3b21b6f4566a69fcb2ca8ae22797",
+  "d_lock_sha256": "177ef9cf15f60409468ec09ec253cb17aefb1ad517c4e2b3ffcae49da7b01b47",
+  "arm_blocks_sha256": "aec53b240636875245ef3795d961a5c619bbf95db5f2718ff38194880a8c6eb0",
+  "c_arm_signoff_sha256": "a96d16d5cc32c36abec293b134df7ffc7e9ea472d1212c81e17dfcd873c81bf2",
+  "evaluation_index_sha256": "8994b1c77fc49d100a5206ad37249f2f61808014350cff8df86367cdb2a093f5",
+  "fit_input_sha256": "7c7d854ecb3754333231aca4ffc0507c083ba5a67b6a5b96ac543daf6cf246d0",
+  "adapter_sha256": "1bad97885354c7dcecd90cadf398cf1eeba4709465d3f564d5d16bfbf44bf8a9",
+  "trainer": {
+    "train_bigru.py": "1109e3af3d7db4bd110a1e8b5f12ba58e9627fdc326715b98893aadfdd2f0cb7",
+    "13_context_head.py": "afd946879386d64686c51832b57ee985aa8f062bafd7c8eeb1eebe23698d78cf"
+  },
+  "readout": {
+    "radius": 1,
+    "seed": 0,
+    "epochs": 30,
+    "balanced": false
+  },
+  "fit_input_receipt_sha256": "580bcb290db70756989fc21f04fdfdf4b8920924f9cd08d938499ac509d7fca7",
+  "analysis_sha256": "251d21d7b9a405acec04671cb7e820b7301aeb385d854127beed102ccb7cf7da",
+  "simulation_receipt_sha256": "6e8308cc7a6842930437acd7dec7404a48814e1b85639bf83b904dd634f050dd",
+  "bootstrap": {
+    "repeats": 10000,
+    "seed": 0,
+    "main_evaluators": 41,
+    "interval": "two-sided 95% paired percentile",
+    "gate": "V-R lower bound strictly > 0, then V-kcenter lower bound strictly > 0",
+    "practical_band_pp": [
+      -1,
+      1
+    ]
+  },
+  "assignments": {
+    "C": [
+      "coverage",
+      "kcenter"
+    ],
+    "D": [
+      "random"
+    ]
+  },
+  "scores_seen": false,
+  "formal_fits": 0,
+  "scores_computed": 0
+}
