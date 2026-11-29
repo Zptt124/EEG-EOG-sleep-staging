@@ -311,7 +311,7 @@ def publish(out):
             target = destination / name
             shutil.copyfile(source, target)
             changed.append(target.relative_to(repo).as_posix())
-    git("add", "--sparse", "--", *changed)
+    git("add", "--sparse", "--", *(f":(top){p}" for p in changed))
     staged = git("diff", "--cached", "--name-only").splitlines()
     assert set(staged) <= set(changed), "Unrelated changes staged in publication worktree"
     if staged:
@@ -336,7 +336,7 @@ def main():
     assert not (a.preflight and a.publish), "Publication requires a scored run"
     if not a.preflight:
         repo = HERE.parents[2]
-        files = sorted(p.relative_to(repo).as_posix() for p in HERE.glob("*.py"))
+        files = sorted(f":(top){p.relative_to(repo).as_posix()}" for p in HERE.glob("*.py"))
         assert git("diff", a.code_commit, "--", *files) == "", "Scripts differ from the pre-score commit"
     source = a.root / "experiment3/context_readout_20261129"
     sys.path.insert(0, str(source))
