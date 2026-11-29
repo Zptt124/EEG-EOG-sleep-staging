@@ -1,0 +1,44 @@
+{"time": "2026-11-29T22:24:23.485013+08:00", "event": "baselines_verified", "units": 36}
+{"time": "2026-11-29T22:24:30.148381+08:00", "event": "selections_prepared", "roster": 10}
+{"time": "2026-11-29T22:24:32.929058+08:00", "event": "selections_prepared", "roster": 13}
+{"time": "2026-11-29T22:24:35.942418+08:00", "event": "selections_prepared", "roster": 15}
+{"time": "2026-11-29T22:24:38.762880+08:00", "event": "selections_prepared", "roster": 17}
+{"time": "2026-11-29T22:24:41.507812+08:00", "event": "selections_prepared", "roster": 19}
+{"time": "2026-11-29T22:24:44.446270+08:00", "event": "selections_prepared", "roster": 27}
+{"time": "2026-11-29T22:24:48.551513+08:00", "event": "fitted", "unit": "10_01_gradient_b10_k1_seed0", "seconds": 4.042}
+{"time": "2026-11-29T22:24:51.082772+08:00", "event": "fitted", "unit": "10_01_coverage_gradient_b10_k1_seed0", "seconds": 2.524}
+{"time": "2026-11-29T22:24:53.598838+08:00", "event": "fitted", "unit": "10_02_gradient_b10_k1_seed0", "seconds": 2.511}
+{"time": "2026-11-29T22:24:56.083710+08:00", "event": "fitted", "unit": "10_02_coverage_gradient_b10_k1_seed0", "seconds": 2.48}
+{"time": "2026-11-29T22:24:58.761914+08:00", "event": "fitted", "unit": "10_03_gradient_b10_k1_seed0", "seconds": 2.673}
+{"time": "2026-11-29T22:25:01.329908+08:00", "event": "fitted", "unit": "10_03_coverage_gradient_b10_k1_seed0", "seconds": 2.563}
+{"time": "2026-11-29T22:25:03.888058+08:00", "event": "fitted", "unit": "13_01_gradient_b10_k1_seed0", "seconds": 2.553}
+{"time": "2026-11-29T22:25:06.451192+08:00", "event": "fitted", "unit": "13_01_coverage_gradient_b10_k1_seed0", "seconds": 2.558}
+{"time": "2026-11-29T22:25:09.037116+08:00", "event": "fitted", "unit": "13_02_gradient_b10_k1_seed0", "seconds": 2.581}
+{"time": "2026-11-29T22:25:11.790760+08:00", "event": "fitted", "unit": "13_02_coverage_gradient_b10_k1_seed0", "seconds": 2.748}
+{"time": "2026-11-29T22:25:14.490987+08:00", "event": "fitted", "unit": "13_03_gradient_b10_k1_seed0", "seconds": 2.695}
+{"time": "2026-11-29T22:25:17.113810+08:00", "event": "fitted", "unit": "13_03_coverage_gradient_b10_k1_seed0", "seconds": 2.617}
+{"time": "2026-11-29T22:25:19.668365+08:00", "event": "fitted", "unit": "15_01_gradient_b10_k1_seed0", "seconds": 2.549}
+{"time": "2026-11-29T22:25:22.396647+08:00", "event": "fitted", "unit": "15_01_coverage_gradient_b10_k1_seed0", "seconds": 2.722}
+{"time": "2026-11-29T22:25:25.087708+08:00", "event": "fitted", "unit": "15_02_gradient_b10_k1_seed0", "seconds": 2.686}
+{"time": "2026-11-29T22:25:27.739746+08:00", "event": "fitted", "unit": "15_02_coverage_gradient_b10_k1_seed0", "seconds": 2.647}
+{"time": "2026-11-29T22:25:30.387761+08:00", "event": "fitted", "unit": "15_03_gradient_b10_k1_seed0", "seconds": 2.643}
+{"time": "2026-11-29T22:25:32.869836+08:00", "event": "fitted", "unit": "15_03_coverage_gradient_b10_k1_seed0", "seconds": 2.477}
+{"time": "2026-11-29T22:25:35.463716+08:00", "event": "fitted", "unit": "17_01_gradient_b10_k1_seed0", "seconds": 2.589}
+{"time": "2026-11-29T22:25:38.013535+08:00", "event": "fitted", "unit": "17_01_coverage_gradient_b10_k1_seed0", "seconds": 2.542}
+{"time": "2026-11-29T22:25:40.645925+08:00", "event": "fitted", "unit": "17_02_gradient_b10_k1_seed0", "seconds": 2.627}
+{"time": "2026-11-29T22:25:43.293650+08:00", "event": "fitted", "unit": "17_02_coverage_gradient_b10_k1_seed0", "seconds": 2.643}
+{"time": "2026-11-29T22:25:45.837501+08:00", "event": "fitted", "unit": "17_03_gradient_b10_k1_seed0", "seconds": 2.538}
+{"time": "2026-11-29T22:25:48.300771+08:00", "event": "fitted", "unit": "17_03_coverage_gradient_b10_k1_seed0", "seconds": 2.458}
+{"time": "2026-11-29T22:25:50.734569+08:00", "event": "fitted", "unit": "19_01_gradient_b10_k1_seed0", "seconds": 2.429}
+{"time": "2026-11-29T22:25:53.217519+08:00", "event": "fitted", "unit": "19_01_coverage_gradient_b10_k1_seed0", "seconds": 2.478}
+{"time": "2026-11-29T22:25:55.467780+08:00", "event": "fitted", "unit": "19_02_gradient_b10_k1_seed0", "seconds": 2.245}
+{"time": "2026-11-29T22:25:57.947139+08:00", "event": "fitted", "unit": "19_02_coverage_gradient_b10_k1_seed0", "seconds": 2.474}
+{"time": "2026-11-29T22:26:00.325420+08:00", "event": "fitted", "unit": "19_03_gradient_b10_k1_seed0", "seconds": 2.372}
+{"time": "2026-11-29T22:26:02.828093+08:00", "event": "fitted", "unit": "19_03_coverage_gradient_b10_k1_seed0", "seconds": 2.498}
+{"time": "2026-11-29T22:26:05.584365+08:00", "event": "fitted", "unit": "27_01_gradient_b10_k1_seed0", "seconds": 2.751}
+{"time": "2026-11-29T22:26:08.157336+08:00", "event": "fitted", "unit": "27_01_coverage_gradient_b10_k1_seed0", "seconds": 2.568}
+{"time": "2026-11-29T22:26:10.627485+08:00", "event": "fitted", "unit": "27_02_gradient_b10_k1_seed0", "seconds": 2.465}
+{"time": "2026-11-29T22:26:13.176315+08:00", "event": "fitted", "unit": "27_02_coverage_gradient_b10_k1_seed0", "seconds": 2.544}
+{"time": "2026-11-29T22:26:15.669084+08:00", "event": "fitted", "unit": "27_03_gradient_b10_k1_seed0", "seconds": 2.488}
+{"time": "2026-11-29T22:26:18.190918+08:00", "event": "fitted", "unit": "27_03_coverage_gradient_b10_k1_seed0", "seconds": 2.516}
+{"time": "2026-11-29T22:26:18.427964+08:00", "event": "completed", "new": 36, "archived": 36, "advance": false}

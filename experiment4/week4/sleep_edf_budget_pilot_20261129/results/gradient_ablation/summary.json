@@ -1,0 +1,99 @@
+{
+  "advance": false,
+  "completed_new": 36,
+  "contrasts": {
+    "coverage": {
+      "mean_delta_pp": -0.030744687536804555,
+      "paired_units": 18,
+      "rosters": {
+        "10": {
+          "mean_delta_pp": 0.9052890809629991,
+          "pairs": 3
+        },
+        "13": {
+          "mean_delta_pp": 0.4597834875108357,
+          "pairs": 3
+        },
+        "15": {
+          "mean_delta_pp": -0.30089182060658953,
+          "pairs": 3
+        },
+        "17": {
+          "mean_delta_pp": 0.3868004021634566,
+          "pairs": 3
+        },
+        "19": {
+          "mean_delta_pp": 0.5914020737520644,
+          "pairs": 3
+        },
+        "27": {
+          "mean_delta_pp": -2.2268513490035935,
+          "pairs": 3
+        }
+      }
+    },
+    "gradient": {
+      "mean_delta_pp": 0.2624290746711324,
+      "paired_units": 18,
+      "rosters": {
+        "10": {
+          "mean_delta_pp": -0.46022256810374057,
+          "pairs": 3
+        },
+        "13": {
+          "mean_delta_pp": -2.0326288780107995,
+          "pairs": 3
+        },
+        "15": {
+          "mean_delta_pp": -0.33635913527245975,
+          "pairs": 3
+        },
+        "17": {
+          "mean_delta_pp": 1.273486324605462,
+          "pairs": 3
+        },
+        "19": {
+          "mean_delta_pp": 2.428360628714993,
+          "pairs": 3
+        },
+        "27": {
+          "mean_delta_pp": 0.7019380760933392,
+          "pairs": 3
+        }
+      }
+    },
+    "kcenter": {
+      "mean_delta_pp": 1.0359421654275416,
+      "paired_units": 18,
+      "rosters": {
+        "10": {
+          "mean_delta_pp": -0.5462419510130019,
+          "pairs": 3
+        },
+        "13": {
+          "mean_delta_pp": 1.2321481462863015,
+          "pairs": 3
+        },
+        "15": {
+          "mean_delta_pp": 1.0449745389394944,
+          "pairs": 3
+        },
+        "17": {
+          "mean_delta_pp": -0.26759991489437357,
+          "pairs": 3
+        },
+        "19": {
+          "mean_delta_pp": 0.8632388429689067,
+          "pairs": 3
+        },
+        "27": {
+          "mean_delta_pp": 3.8891333302779216,
+          "pairs": 3
+        }
+      }
+    }
+  },
+  "historical_comparators": 36,
+  "planned_new": 36,
+  "positive_rosters_vs_v": 4
+}
