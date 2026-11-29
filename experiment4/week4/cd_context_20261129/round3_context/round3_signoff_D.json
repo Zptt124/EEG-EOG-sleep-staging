@@ -1,0 +1,91 @@
+{
+  "round": "round 3: three-epoch context coverage (revised plan PDF 2026-11-29 14:11)",
+  "member": "D",
+  "approved": true,
+  "accepted": [
+    "primary = ctxcoverage (new V) - ctxkcenter, BiGRU K1 seed 0, 10 draws",
+    "secondary = new V - original V",
+    "reference = each arm - mixed random R (reused)",
+    "interval-based decisions (tau 1 pp; [-1,+1] only when the whole CI is inside; reverse reading if k-center ahead)",
+    "transition definition as in the plan",
+    "independent-validation selection rule as in the plan",
+    "stop changing configurations on the 16 dev evaluators after this round"
+  ],
+  "selections": {
+    "file": "context_blocks.csv",
+    "rows": 5200,
+    "units": 520,
+    "sha256": "9d694700b1941e00fb0219f45c34dff1e5965dd863de66f1e8ccbf766b420bd6",
+    "seeds": {
+      "v_targets": 2026112921,
+      "ctxcoverage": 2026112941,
+      "ctxkcenter": 2026112942
+    },
+    "rng_streams": {
+      "v_targets": "default_rng([2026112921, roster]).choice(n, 10000, replace=False) if n > 10000",
+      "ctxcoverage": "default_rng([2026112941, roster, draw]); integers(min(3, legal)) per step",
+      "ctxkcenter": "default_rng([2026112942, roster, draw]); integers(min(3, candidates)) per step; integers(len(legal)) on fallback"
+    },
+    "versions": {
+      "python": "3.11.17",
+      "numpy": "1.26.4",
+      "torch": "2.7.1+cu126",
+      "platform": "Linux-6.18.33.2-microsoft-standard-WSL2-x86_64-with-glibc2.39"
+    },
+    "code_sha256": {
+      "16_lock_context.py": "cda1c22648f07030c7669e5ec06e5a7eb2b30cd52fb2b9c1374f3199ab214f33"
+    },
+    "inputs": {
+      "candidate_blocks.csv": "4ba164f47a45c0797a362227de034e82936076f46c6a17627aaeb40378ea3647",
+      "anchor_blocks.csv": "98741003f1284789adde10f336e52aa0aa23df20c865706359ee66d849308f9f",
+      "mixed_quotas.csv": "882cb9291043329b0836d5dde107d6226a92c69bcb243e2f1ceb2af600c03dcb",
+      "recording_metadata.csv": "796e5df52e047fe4d61aef1272e705ec5702af4477f099ff23b4b2f6bceb1f6e",
+      "cd_context_D_supplement_round3_v01.npz": "616b6de16950eb1f9ba2cab73bf1d9c9da029437b735c262642b28266f29dd63"
+    }
+  },
+  "supplement_round3": {
+    "file": "cd_context_D_supplement_round3_v01.npz",
+    "rows": 6687
+  },
+  "spot_check_units": {
+    "ctxcoverage": [
+      "01_01",
+      "30_10"
+    ],
+    "ctxkcenter": [
+      "01_01",
+      "30_10"
+    ]
+  },
+  "reuse_evidence": {
+    "original_V_and_R_selections": {
+      "file": "selection_lock/D_blocks.csv (strategies coverage, random; draws 1-10)",
+      "sha256": "e8597867156cb01e401a2b65e1ec87ee84597f9ce6a31cb8f9579f1c422bbe17"
+    },
+    "effective_supervision_centers": {
+      "file": "cd_context_D_k1_input.npz (unit_mask, effective_additions)",
+      "sha256": "524b7cf2e54db01b403eabfcdb43c4616d6fdaaeb0faeac6607856347ac81386"
+    },
+    "evaluation_index": {
+      "sha256": "2ba2bcb8c4883f0af9dad658ed95ab49e53efe706c9924987b928e802f1a93a5",
+      "centers": 41498
+    },
+    "k1_config": {
+      "train_bigru_py": "1109e3af3d7db4bd110a1e8b5f12ba58e9627fdc326715b98893aadfdd2f0cb7",
+      "context_head_py": "afd946879386d64686c51832b57ee985aa8f062bafd7c8eeb1eebe23698d78cf",
+      "protocol_json": "c6fe33d09be7a985b4e83de4a9983255869ef794ee10d26d2f0913220216350d",
+      "epochs": 30,
+      "head_seed": 0
+    },
+    "fits": {
+      "release": "d-cd-context-exp2-v01-20261129",
+      "counts": "D_exp2_counts.npz"
+    }
+  },
+  "accessed_new_scores": false,
+  "pending": [
+    "C: checks of similarity, boundary rule, targets, quotas; independent recompute of both selections on roster 1 draw 1; approval",
+    "D: new-V input cache sha256 (added on next push)",
+    "C: ctxkcenter input, 260 fits, counts and per-center predictions"
+  ]
+}

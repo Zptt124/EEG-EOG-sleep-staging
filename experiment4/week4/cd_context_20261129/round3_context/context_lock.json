@@ -1,0 +1,96 @@
+{
+  "purpose": "C/D round 3 (three-epoch context coverage, revised plan 2026-11-29): ctxcoverage (new V) and ctxkcenter",
+  "similarity": "s(i,j) = 0.25 cos(z[i-1],z[j-1]) + 0.5 cos(z[i],z[j]) + 0.25 cos(z[i+1],z[j+1]); physical neighbors, record-end clamp",
+  "seeds": {
+    "v_targets": 2026112921,
+    "ctxcoverage": 2026112941,
+    "ctxkcenter": 2026112942
+  },
+  "top_k": 3,
+  "n_target_max": 10000,
+  "rng_streams": {
+    "v_targets": "default_rng([2026112921, roster]).choice(n, 10000, replace=False) if n > 10000",
+    "ctxcoverage": "default_rng([2026112941, roster, draw]); integers(min(3, legal)) per step",
+    "ctxkcenter": "default_rng([2026112942, roster, draw]); integers(min(3, candidates)) per step; integers(len(legal)) on fallback"
+  },
+  "versions": {
+    "python": "3.11.17",
+    "numpy": "1.26.4",
+    "torch": "2.7.1+cu126",
+    "platform": "Linux-6.18.33.2-microsoft-standard-WSL2-x86_64-with-glibc2.39"
+  },
+  "rosters": [
+    1,
+    2,
+    3,
+    5,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20,
+    21,
+    22,
+    24,
+    26,
+    27,
+    28,
+    29,
+    30
+  ],
+  "draws": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10
+  ],
+  "n_rows": 5200,
+  "units": 520,
+  "inputs": {
+    "candidate_blocks.csv": "4ba164f47a45c0797a362227de034e82936076f46c6a17627aaeb40378ea3647",
+    "anchor_blocks.csv": "98741003f1284789adde10f336e52aa0aa23df20c865706359ee66d849308f9f",
+    "mixed_quotas.csv": "882cb9291043329b0836d5dde107d6226a92c69bcb243e2f1ceb2af600c03dcb",
+    "recording_metadata.csv": "796e5df52e047fe4d61aef1272e705ec5702af4477f099ff23b4b2f6bceb1f6e",
+    "cd_context_D_supplement_round3_v01.npz": "616b6de16950eb1f9ba2cab73bf1d9c9da029437b735c262642b28266f29dd63"
+  },
+  "feature_info_sha256": "392122c602030d8dcfa903a8d5a5f55fd582f0e09dc6d086248c86bac4267bdf",
+  "c_cache_sha256": "4993959e040b95a4bbd38f95bbf6f1b27ecd90bbfd88fa4e4ae75b2e6a170f37",
+  "code_sha256": {
+    "16_lock_context.py": "cda1c22648f07030c7669e5ec06e5a7eb2b30cd52fb2b9c1374f3199ab214f33"
+  },
+  "outputs": {
+    "context_blocks.csv": "9d694700b1941e00fb0219f45c34dff1e5965dd863de66f1e8ccbf766b420bd6",
+    "ctx_v_trace.csv": "cc06fd01a1825aedf7dcb4d94405ba561943c88bf882d4d1f7dc79ce988b02f9",
+    "ctx_kcenter_trace.csv": "59527a7b699a9bb8ce8782ec813b941db88913d305b518051c628355239d38c9",
+    "composition_context.csv": "74128e6e2564a360fe71502025eb25ffcb64c3149414a052846e97846cea3d1c",
+    "unit_keys.csv": "5635458f555e13d39991c5bb8ecee66b8feb354f20b187fe095755018e12582c"
+  },
+  "summary": {
+    "ctxkcenter_fallback_steps": 0,
+    "ctxkcenter_target_tie_steps": 0,
+    "ctxkcenter_candidate_tie_steps": 0,
+    "ctxkcenter_mean_skipped_targets": 0.28615384615384615
+  },
+  "checks": [
+    "10 blocks per unit",
+    "night-third quotas",
+    "condition A only",
+    "no anchor overlap",
+    "candidate labels never read"
+  ]
+}
