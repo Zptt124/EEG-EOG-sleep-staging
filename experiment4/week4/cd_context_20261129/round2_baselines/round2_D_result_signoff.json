@@ -1,0 +1,17 @@
+{
+  "member": "D",
+  "approved": true,
+  "time": "2026-11-29T13:40+08:00",
+  "scope": "full_round2_main_table",
+  "reviewed_C_commit": "d1ca3eb",
+  "C_main_table": "joint_main_table_C_round2.md (on C branch feat/cd-selection-round2-c-entropy-20261129)",
+  "C_main_table_sha256": "90a9068e74562ce552230b6f25b254d4ac7fb49691f3fa268d10c24ae999bdea",
+  "checks": [
+    "all 7 seed-0 contrasts in C's table equal D's analysis.py results (mean, 95% CI, decision)",
+    "D independent bootstrap (15_independent_round2.py): same point estimates, CI endpoints within 0.06 pp",
+    "V/R head-seed 1-2 sensitivity in C's table equals D's (+1.62, +1.75)",
+    "C entropy blocks equal D lock; D replay of 2 entropy units identical"
+  ],
+  "conclusion": "primary coverage - kcenter +0.80 pp [+0.01, +1.74], magnitude unresolved; coverage - entropy +1.45 follow_up; kcenter/kmeans lean positive vs random; entropy ~ random",
+  "status": "round 2 closed (C and D signed)"
+}

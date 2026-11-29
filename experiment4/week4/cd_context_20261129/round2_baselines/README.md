@@ -36,3 +36,7 @@
 **D 的拟合 Release**：[`d-cd-round2-baselines-v01-20261129`](https://github.com/Zptt124/EEG-EOG-sleep-staging/releases/tag/d-cd-round2-baselines-v01-20261129)：k-center、K-means 逐评估者混淆计数 `D_round2_counts_seed0.npz`（轴：名单、重复、评估者、真值、预测）、全部拟合、可复跑输入、D 出分 JSON。V/R head seed 1、2 随后补传。
 
 **V/R head seed 1、2 敏感性**（同一锁定选块，只换读出初始化；正式判读仍用 seed 0）：覆盖法 − 混合随机 seed 1 = **+1.62 [+0.72, +2.57]**，seed 2 = **+1.75 [+0.95, +2.65]**，均达到跟进门槛；多重归属区间 [+0.98, +2.28] / [+1.17, +2.37]；26 份名单中各有 21 份为正（seed 0 为 +1.53 [+0.59, +2.53]）。拟合与计数已补传到同一 Release（`D_round2_counts_VR_seed12.npz`、`D_round2_VR_fits_seed12.zip`）。
+
+## 结果签出
+
+C 的第二轮主表（`joint_main_table_C_round2.md`，C 分支 `feat/cd-selection-round2-c-entropy-20261129` 提交 `d1ca3eb`，SHA-256 `90a9068e…`）与 D 的结果逐项一致：7 项 seed 0 比较的点估计、区间与判读全部相同，V/R 种子敏感性相同。**D 已签出**（`round2_D_result_signoff.json`）。C 已签出（`round2_C_result_signoff.json`）。第二轮正式结束。
