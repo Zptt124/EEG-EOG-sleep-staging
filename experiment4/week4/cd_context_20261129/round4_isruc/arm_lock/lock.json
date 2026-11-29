@@ -1,0 +1,89 @@
+{
+ "purpose": "ISRUC-I round 4: three-arm block tables (original V, single-epoch k-center, mixed random R); label-blind",
+ "protocol": {
+  "d_signoff_sha256": "be4a62550684a91213f1dd6c1c0becf3bf46ab114f724fabf21999da7f9005f0",
+  "c_signoff_commit": "7f9abcc",
+  "d_signoff_commit": "4be53e6"
+ },
+ "seeds": {
+  "anchors": 2026112903,
+  "v_targets": 2026112921,
+  "v_top3": 2026112922,
+  "kcenter_top3": 2026112931,
+  "kcenter_fallback": 2026112905,
+  "random": 2026112904
+ },
+ "rng_streams": {
+  "v_targets": "np.random.default_rng([2026112921, roster]).choice(n_pool_epochs, 10000, replace=False), sorted; pool epochs ordered by (record_id, epoch_index); shared by V and k-center",
+  "v_top3": "np.random.default_rng([2026112922, roster, draw]).integers(len(top3)) once per step",
+  "kcenter_top3": "np.random.default_rng([2026112931, roster, draw]).integers(len(top3)) on non-fallback steps only",
+  "kcenter_fallback": "np.random.default_rng([2026112905, roster, draw]).integers(len(legal)) only when no legal block strictly improves any target",
+  "random": "np.random.default_rng([2026112904, roster, draw]); thirds 1,2,3 in order; choice(len(third_pool), quota, replace=False) over the third pool sorted by block_id"
+ },
+ "candidate_ordering": "block_id = <record_id>_<first_epoch:04d>; candidate blocks sorted by block_id; V ties broken by block_id; k-center targets far-to-near with ties by (record_id, epoch_index), candidate blocks near-to-far with ties by block_id",
+ "candidate_set": "all complete grid blocks of the 41 candidate-pool persons (lights-off aligned 60-epoch blocks, window end = min(lights_on, n_epochs, lights_off + 1080), exclusive), deduplicated, minus the 20 anchors; physical grid only, no scorability filter",
+ "standardization": "per roster: mean / std (floor 1e-6) over all candidate-block epochs, then per-epoch L2 norm; anchors use the same transform",
+ "draws": [
+  1,
+  2,
+  3,
+  4,
+  5,
+  6,
+  7,
+  8,
+  9,
+  10
+ ],
+ "top_k": 3,
+ "n_target_max": 10000,
+ "n_rows": 7800,
+ "kcenter_fallback_steps": 0,
+ "kcenter_candidate_tie_steps": 0,
+ "mean_composition": {
+  "coverage": {
+   "subjects": 9.692307692307692,
+   "nights": 9.692307692307692,
+   "new_person_blocks": 9.996153846153845
+  },
+  "kcenter": {
+   "subjects": 9.103846153846154,
+   "nights": 9.103846153846154,
+   "new_person_blocks": 9.78076923076923
+  },
+  "random": {
+   "subjects": 8.988461538461538,
+   "nights": 8.988461538461538,
+   "new_person_blocks": 9.084615384615384
+  }
+ },
+ "inputs": {
+  "rosters.csv": "bc846fcc19181e6ba126b069018bde22d8cc0d3072b54d31d4cff1808f516986",
+  "anchor_blocks.csv": "6ed170ca1294c0bf194900cd66eab1336e429eec2d0b50f384726b63e62cccf9",
+  "isruc_I_metadata.csv": "8693dc6a488ef67e498d528cf2b0eeeb739205f6824d32f6204b52016f0827b0",
+  "feature_manifest.csv": "cd379afe99b3c26ff4a2365b48a6bad04761d31ec6e00b6b6f483ee5030b2b44",
+  "feature_index.csv": "a8b65a289b0fc882b54012e69ba3d96a4e4a9ca7ac4b5e4a6bc523394d3bcf5d"
+ },
+ "code_sha256": {
+  "22_isruc_lock_arms.py": "dbb50713b539bb0af5ca52a271aca7cd3e881621a1c434d5e282278d8d50258c"
+ },
+ "outputs": {
+  "arm_blocks.csv": "aec53b240636875245ef3795d961a5c619bbf95db5f2718ff38194880a8c6eb0",
+  "candidate_blocks.csv": "a41fe1fa57262f56dfdff21c5887e73219371ced60d1c3c748771c05c0937ac7",
+  "v_trace.csv": "9b0b4f828ec1fbb83219322f68194989d33e04149c17141f7fd65392d2ca717a",
+  "kcenter_trace.csv": "fe5aaba3c548b1f6ec9745bc47dec1f8dff0d65bf238a112ea4d1332a0f4c48a",
+  "composition.csv": "eedbe1fa8ac72e5ce6772dfea181bc62b2edc3c90b082bbbba997fda8b66be44",
+  "first_units.csv": "27a20d4655501b7eea90ed211e15fb87dccd05b191e5cb6fae68b287ecb68aca"
+ },
+ "checks": [
+  "26 rosters x 10 draws x 3 arms x 10 blocks",
+  "quotas per third equal the signed roster table",
+  "no overlap with anchors",
+  "capacities equal the signed roster table",
+  "feature files match C manifest",
+  "labels never read"
+ ],
+ "labels_read": false,
+ "formal_fits": 0,
+ "scores_computed": 0
+}
