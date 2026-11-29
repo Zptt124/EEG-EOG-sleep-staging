@@ -1,0 +1,27 @@
+{
+  "member": "C",
+  "approved": true,
+  "time": "2026-11-29T13:33:06+08:00",
+  "scope": "full_round2_main_table",
+  "D_final_confirmation": "pending",
+  "D_independent_recompute_commit": "9e1e8fe9fa037051ff134132de7123f76958a457",
+  "sources": {
+    "D_release": "https://github.com/Zptt124/EEG-EOG-sleep-staging/releases/tag/d-cd-round2-baselines-v01-20261129",
+    "C_release": "https://github.com/Zptt124/EEG-EOG-sleep-staging/releases/tag/cd-selection-round2-c-entropy-20261129",
+    "D_reference": "5adf8d671623a42251cc459f3402713cbeb83f39fbd2796c0773f1f870bb53ab",
+    "V_R_seed0_counts": "9595be7d25017f00c14cfbcf9f3863fbd57e7e6006e46df70610720594f5daae",
+    "entropy_counts": "48104fbbb80066e811619bc2f4c1b61d6338f93a1466267f0428902aaf502c11",
+    "D_round2_kcenter_kmeans_fits_seed0.zip": "4f93a519c601a18414deb0f12994bc73f4741692b9920f2905959b22d700eef7",
+    "D_round2_counts_seed0.npz": "affc63142d4f62c434ecdeb55d4cfe6b896a5246e48f491ce558ec2f5647a286",
+    "D_round2_counts_VR_seed12.npz": "a96eacb70a3a9e5688be789f88ffffcc4d2e9a49fc8e1e7c951eea19dcd64b99",
+    "D_independent": "e7a6e87f5831d14a663bf4186526a06102253be7f9a3d914c685a4cf9a381590",
+    "D_seed_reference": "27d7bcfc0a4e59c2eeb0818410a546bdc87292ecd0a9eddc3258fda8137cee95"
+  },
+  "sha256": {
+    "main_table": "90a9068e74562ce552230b6f25b254d4ac7fb49691f3fa268d10c24ae999bdea",
+    "C_recompute": "e6035c16ba182ef86e5b4e81e78ec4f7fe3a374100e25fa62bf69ca343c06f47",
+    "label_and_composition_audit": "dd98aa658391209e0a3c995a38e3f708f86a6bb4706a7a761f181144178a6d0d",
+    "joint_selection_configuration": "aae338170f0047aa037514e7e0624fc4498a9f609450580f7a02a905827405b7"
+  },
+  "pending": []
+}
