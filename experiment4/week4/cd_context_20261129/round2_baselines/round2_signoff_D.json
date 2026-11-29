@@ -31,8 +31,14 @@
   },
   "pending": [
     "C: entropy-arm selections and their sha256",
-    "D: K1 input cache sha256 for the new arms (after label release)",
     "C approval"
   ],
-  "accessed_new_scores": false
+  "accessed_new_scores": false,
+  "d_inputs": {
+    "baselines_input_sha256": "f345521210edf742e4022bf3ba204d3b3c8525c86bec59d16d243edbeb7f743b",
+    "baselines_input_units": 520,
+    "baselines_center_labels_sha256": "9b68689353d6fbe7cb2d44cafd4a635ed0e9bcb068d92943898fe6c07a043388",
+    "vr_seed12_input": "existing cache_D 524b7cf2e54db01b403eabfcdb43c4616d6fdaaeb0faeac6607856347ac81386 (coverage, random units)",
+    "fit_runner": "13_fit_units.py (C's train_bigru validate/fit/infer)"
+  }
 }
