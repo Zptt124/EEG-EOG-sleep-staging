@@ -1,0 +1,10 @@
+{
+  "budget": 10,
+  "confusion_counts_exact": true,
+  "draw": 1,
+  "effective_labels": 600,
+  "max_count_difference": 0,
+  "roster": 1,
+  "seconds": 7.635622772999994,
+  "strategy": "coverage"
+}
