@@ -1,0 +1,17 @@
+{
+  "dataset": "Sleep-EDF Expanded 1.0.0, original fixed test split, 16 subjects and 31 nights",
+  "split_sha256": "1420db02a89907c0bf4ca66316718b711b0fcb682d61d96965ffb9a96423c10f",
+  "manifest_sha256": "6415a1ec878d6a7dacc0905fa282d61d7f1588faf9daaec56cb6c2160b67b150",
+  "raw_checksums_sha256": "1bc88e19e2e921f7851d7cf61e31ceb8f6d670211ca546a323e9db5a77525edf",
+  "training_blocks_sha256": "af011921d7413a4404a412a5579ed3b8a0417ac6675df4d3af308293a13c80ec",
+  "development_commit": "e39848df10aa83b8da5c2ba51ffa2de173c7ffd7",
+  "contrast": "8-block V minus 10-block single-epoch k-center, both use their archived pre-sealed selections",
+  "training": "Original 26 rosters x 3 draws x 2 arms; frozen W4 EMA 30k features; original physical K1 BiGRU, balanced=false, epochs=30, seed=0; held-out participants evaluation only",
+  "crop": "Original team scoring window: 30 minutes before first sleep through 30 minutes after final sleep, bounded by EDF; scored W/N1/N2/N3/REM centers; flank features use physical adjacent epochs",
+  "macro": "Pool per-subject confusion matrices before five-class Macro-F1; equal weights for draws within roster and for rosters",
+  "bootstrap": "10,000 percentile replicates; shared whole-test-subject sample and roster sample for both arms; independently resample three draw indices for each arm within each sampled roster occurrence; PCG64 seed 20261129",
+  "decision": "Near-performance at the pre-specified tolerance if the lower two-sided 95% interval bound is greater than -1.0 percentage point",
+  "other_dataset": "HMC is outside this holdout run",
+  "extractor_adapter_sha256": "2f9e0d86a5ce7ba97c4070d02f4ec64cddd54516c9eaeb3d0624787d195d64ce",
+  "preprocess_sha256": "ffd5f9d8fb1e1a14e3b6fff95faa7923da8ad241a31938e2a7191f00e0201d2d"
+}
