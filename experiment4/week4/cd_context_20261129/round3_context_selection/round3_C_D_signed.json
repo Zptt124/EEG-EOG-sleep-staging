@@ -1,0 +1,71 @@
+{
+  "status": "joint_selection_config_approved",
+  "scope": "Sleep-EDF third round, exploratory, revised 2026-11-29 plan",
+  "approved_by": {
+    "C": {
+      "approved": true,
+      "member": "C",
+      "recorded_by": "Codex operating the C run at the request of C",
+      "time": "2026-11-29T15:24:49+08:00",
+      "accessed_new_scores": false,
+      "verified_selection_rows": 5200,
+      "verification": "both roster 1 draw 1 traces match step by step; all locked units and shared evaluation validated"
+    },
+    "D": {
+      "approved": true,
+      "member": "D",
+      "source_commit": "5ddad3ab90269a6a980c065c1187ff9d0c71123a",
+      "accessed_new_scores": false,
+      "D_signoff_sha256": "42898347944cb839f0ee35edd382456d068a39c50305427a57ce37da7a6b22f3"
+    }
+  },
+  "tau_pp": 1,
+  "primary": "ctxcoverage - ctxkcenter, five-stage Macro-F1",
+  "secondary": "ctxcoverage - coverage",
+  "reference": [
+    "ctxcoverage - random",
+    "ctxkcenter - random",
+    "coverage - random"
+  ],
+  "statistical_protocol": "Rosters equally weighted, 10,000 paired bootstrap resamples (seed 0), independent draw resampling within arms, shared roster/evaluator resampling, two strata of eight evaluators; apply the revised-plan interval rules and reverse them when eligible",
+  "head": {
+    "k": 1,
+    "seed": 0,
+    "epochs": 30,
+    "balanced": false
+  },
+  "spot_check_units": {
+    "ctxcoverage": [
+      "01_01",
+      "30_10"
+    ],
+    "ctxkcenter": [
+      "01_01",
+      "30_10"
+    ]
+  },
+  "sha256": {
+    "analysis.py": "39f7723a98392036ce9147abfc88c34315778520cfbfa9a811b47174e1d3cda4",
+    "train_bigru.py": "1109e3af3d7db4bd110a1e8b5f12ba58e9627fdc326715b98893aadfdd2f0cb7",
+    "13_context_head.py": "afd946879386d64686c51832b57ee985aa8f062bafd7c8eeb1eebe23698d78cf",
+    "evaluation_index": "2ba2bcb8c4883f0af9dad658ed95ab49e53efe706c9924987b928e802f1a93a5",
+    "physical_neighbor_rule": "9623c5950817b8b98ac65dc321a9682e4fa22349480138d097a33fb0f2da9008",
+    "cache_D": "92a4c954a77954dc4b664bf287e5bc1ce8f0e4ea16cbae9b4dab3e2a09f32d4f",
+    "cache_C": "ea4db2e91445234c550d3869fbf38001cf0db46be0a37cf339c107b3d57162c6",
+    "selections_C": "352ad914634d871b44e0eff61870a462f61903673f4103ed25165f00965e249c",
+    "selections_D": "9d694700b1941e00fb0219f45c34dff1e5965dd863de66f1e8ccbf766b420bd6",
+    "rosters": "e39791a74b5d5ac2bec32df57aa4230e739e4405d49f213331b7f4e9e43ca01e",
+    "seeds": "dd5bd2136b6d2ab50960b1dda657c3de3305e887d347a858f75a27bb2fac2317",
+    "protocol": "da535a50630ca01830ae870972af44e7898e5749796ace3dbd1294e4a3f2f95a",
+    "D_signoff": "42898347944cb839f0ee35edd382456d068a39c50305427a57ce37da7a6b22f3",
+    "C_independent_replay": "a818de7cb77a59f2addd75284f002bc8978c05e6c2a8ce4716dc35927c434d38",
+    "C_builder": "e1651be3961f1590e1f442e11f51f7d56246d22517ab23a5d603c195a9397ba6",
+    "C_labels": "38c9ab2a7a897a75c198ec598c20f2f18b9c9d0080043a8008bc9a777a30e66e",
+    "C_supplement": "e0ceb1147972b18c8bcf69c265e73bf739249c35f57ad684efbc8119d91b0c41",
+    "C_quotas": "718220a946376594e975a1ee762b747060c20a15879b7b31783a2c2953ec66a5",
+    "C_recording_metadata": "a93a214902c0ea1f17494f2184046d022d13eb79ee12b9c150d8f73d76fc9a2b",
+    "historical_V_R_selections": "e8597867156cb01e401a2b65e1ec87ee84597f9ce6a31cb8f9579f1c422bbe17",
+    "historical_V_R_input": "524b7cf2e54db01b403eabfcdb43c4616d6fdaaeb0faeac6607856347ac81386",
+    "historical_protocol": "c6fe33d09be7a985b4e83de4a9983255869ef794ee10d26d2f0913220216350d"
+  }
+}

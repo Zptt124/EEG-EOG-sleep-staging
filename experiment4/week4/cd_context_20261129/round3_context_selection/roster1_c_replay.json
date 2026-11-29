@@ -1,0 +1,312 @@
+{
+  "roster": 1,
+  "draw": 1,
+  "candidate_blocks": 160,
+  "candidate_centers": 9600,
+  "anchor_centers": 1200,
+  "target_centers": 9600,
+  "required_feature_keys": 10880,
+  "missing_feature_keys": 0,
+  "quotas": {
+    "1": 5,
+    "2": 2,
+    "3": 3
+  },
+  "numpy": "2.4.4",
+  "python": "3.12.10",
+  "score_accessed": false,
+  "labels_used": false,
+  "sha256": {
+    "frozen_candidates.csv": "b2d23c0993070885a7252734db3a184ba92296ae53c60121d679a831a30ce72d",
+    "anchor_blocks.csv": "e39791a74b5d5ac2bec32df57aa4230e739e4405d49f213331b7f4e9e43ca01e",
+    "mixed_quotas.csv": "718220a946376594e975a1ee762b747060c20a15879b7b31783a2c2953ec66a5",
+    "recording_metadata.csv": "a93a214902c0ea1f17494f2184046d022d13eb79ee12b9c150d8f73d76fc9a2b",
+    "verify_c_replay.py": "92e09966bf5007d3c953e6c22e1f0d4d2f33ff911ae753af3f5dc80f025a7b9a"
+  },
+  "feature_sha256": {
+    "index.csv": "1ac6de0ae3dd13ab8ce2344f45aceac7049a9571ebfd27db3776b52ce7fac19b",
+    "eeg_std.npy": "b7953b8f44c434e69111dfda043a1ca24d4a32acb61fa540dfd38dc8c799c928",
+    "eog_std.npy": "6869cb5c0beecc44c26246d85902dd338b8bba39afbe6c8a5f705130a03a13dc",
+    "output/sleep_edf_selection_supplement_20261129/cd_context_D_supplement_v01.npz": "11d93f55caf66a1327e4b53c23ee90859616c6647e61fc016e01b05148edc3db",
+    "output/context_readout_20261129/github_watch/cd_context_D_k1_input.npz": "524b7cf2e54db01b403eabfcdb43c4616d6fdaaeb0faeac6607856347ac81386"
+  },
+  "status": "independently_replayed_awaiting_D_lock",
+  "seeds": {
+    "targets": 2026112921,
+    "coverage": 2026112941,
+    "kcenter": 2026112942
+  },
+  "coverage_trace": [
+    {
+      "block_id": "SC4002:1094",
+      "night_third": 1,
+      "top_blocks": [
+        "SC4002:1874",
+        "SC4002:1094",
+        "SC4352:1050"
+      ],
+      "target": null,
+      "skipped_targets": 0,
+      "mean_after": 0.8362998366355896
+    },
+    {
+      "block_id": "SC4352:1050",
+      "night_third": 1,
+      "top_blocks": [
+        "SC4551:1826",
+        "SC4352:1050",
+        "SC4001:1910"
+      ],
+      "target": null,
+      "skipped_targets": 0,
+      "mean_after": 0.8441769480705261
+    },
+    {
+      "block_id": "SC4152:1950",
+      "night_third": 3,
+      "top_blocks": [
+        "SC4152:1950",
+        "SC4151:1892",
+        "SC4151:1832"
+      ],
+      "target": null,
+      "skipped_targets": 0,
+      "mean_after": 0.8505997657775879
+    },
+    {
+      "block_id": "SC4591:1430",
+      "night_third": 2,
+      "top_blocks": [
+        "SC4551:866",
+        "SC4591:1430",
+        "SC4591:1190"
+      ],
+      "target": null,
+      "skipped_targets": 0,
+      "mean_after": 0.8552663326263428
+    },
+    {
+      "block_id": "SC4551:866",
+      "night_third": 1,
+      "top_blocks": [
+        "SC4551:866",
+        "SC4522:1892",
+        "SC4551:1586"
+      ],
+      "target": null,
+      "skipped_targets": 0,
+      "mean_after": 0.8600878715515137
+    },
+    {
+      "block_id": "SC4101:1098",
+      "night_third": 2,
+      "top_blocks": [
+        "SC4522:1892",
+        "SC4101:1098",
+        "SC4101:858"
+      ],
+      "target": null,
+      "skipped_targets": 0,
+      "mean_after": 0.8641794919967651
+    },
+    {
+      "block_id": "SC4522:1892",
+      "night_third": 3,
+      "top_blocks": [
+        "SC4522:1892",
+        "SC4522:1772",
+        "SC4531:1090"
+      ],
+      "target": null,
+      "skipped_targets": 0,
+      "mean_after": 0.8684409856796265
+    },
+    {
+      "block_id": "SC4531:850",
+      "night_third": 1,
+      "top_blocks": [
+        "SC4531:1150",
+        "SC4531:1090",
+        "SC4531:850"
+      ],
+      "target": null,
+      "skipped_targets": 0,
+      "mean_after": 0.8715991377830505
+    },
+    {
+      "block_id": "SC4551:1586",
+      "night_third": 3,
+      "top_blocks": [
+        "SC4591:1010",
+        "SC4551:1586",
+        "SC4002:1754"
+      ],
+      "target": null,
+      "skipped_targets": 0,
+      "mean_after": 0.8743748068809509
+    },
+    {
+      "block_id": "SC4591:1130",
+      "night_third": 1,
+      "top_blocks": [
+        "SC4591:1010",
+        "SC4002:1154",
+        "SC4591:1130"
+      ],
+      "target": null,
+      "skipped_targets": 0,
+      "mean_after": 0.8766856789588928
+    }
+  ],
+  "kcenter_trace": [
+    {
+      "block_id": "SC4352:1890",
+      "night_third": 3,
+      "top_blocks": [
+        "SC4352:1830",
+        "SC4352:1890",
+        "SC4352:1950"
+      ],
+      "target": [
+        "SC4352",
+        1850
+      ],
+      "skipped_targets": 0,
+      "mean_after": 0.17017865180969238
+    },
+    {
+      "block_id": "SC4701:750",
+      "night_third": 1,
+      "top_blocks": [
+        "SC4551:1826",
+        "SC4701:750",
+        "SC4352:990"
+      ],
+      "target": [
+        "SC4551",
+        1850
+      ],
+      "skipped_targets": 0,
+      "mean_after": 0.1673598289489746
+    },
+    {
+      "block_id": "SC4531:1810",
+      "night_third": 3,
+      "top_blocks": [
+        "SC4531:1810",
+        "SC4531:1150",
+        "SC4531:1870"
+      ],
+      "target": [
+        "SC4531",
+        1861
+      ],
+      "skipped_targets": 0,
+      "mean_after": 0.16175661981105804
+    },
+    {
+      "block_id": "SC4591:1430",
+      "night_third": 2,
+      "top_blocks": [
+        "SC4591:950",
+        "SC4591:1010",
+        "SC4591:1430"
+      ],
+      "target": [
+        "SC4591",
+        1007
+      ],
+      "skipped_targets": 0,
+      "mean_after": 0.15673962235450745
+    },
+    {
+      "block_id": "SC4002:1154",
+      "night_third": 1,
+      "top_blocks": [
+        "SC4002:1694",
+        "SC4002:1154",
+        "SC4002:1754"
+      ],
+      "target": [
+        "SC4002",
+        1743
+      ],
+      "skipped_targets": 0,
+      "mean_after": 0.15076541900634766
+    },
+    {
+      "block_id": "SC4551:986",
+      "night_third": 1,
+      "top_blocks": [
+        "SC4152:1350",
+        "SC4551:986",
+        "SC4152:1230"
+      ],
+      "target": [
+        "SC4152",
+        1394
+      ],
+      "skipped_targets": 0,
+      "mean_after": 0.14830344915390015
+    },
+    {
+      "block_id": "SC4551:1766",
+      "night_third": 3,
+      "top_blocks": [
+        "SC4551:1766",
+        "SC4551:866",
+        "SC4551:1646"
+      ],
+      "target": [
+        "SC4551",
+        1824
+      ],
+      "skipped_targets": 0,
+      "mean_after": 0.14495931565761566
+    },
+    {
+      "block_id": "SC4152:1230",
+      "night_third": 1,
+      "top_blocks": [
+        "SC4352:1230",
+        "SC4591:1250",
+        "SC4152:1230"
+      ],
+      "target": [
+        "SC4352",
+        1818
+      ],
+      "skipped_targets": 0,
+      "mean_after": 0.141679048538208
+    },
+    {
+      "block_id": "SC4152:1350",
+      "night_third": 1,
+      "top_blocks": [
+        "SC4152:1350",
+        "SC4152:1170"
+      ],
+      "target": [
+        "SC4152",
+        1395
+      ],
+      "skipped_targets": 0,
+      "mean_after": 0.13828115165233612
+    },
+    {
+      "block_id": "SC4101:1158",
+      "night_third": 2,
+      "top_blocks": [
+        "SC4101:1218",
+        "SC4101:1158",
+        "SC4702:1382"
+      ],
+      "target": [
+        "SC4522",
+        1825
+      ],
+      "skipped_targets": 0,
+      "mean_after": 0.1349363774061203
+    }
+  ]
+}
