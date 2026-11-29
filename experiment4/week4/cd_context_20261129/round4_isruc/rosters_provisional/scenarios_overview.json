@@ -1,0 +1,38 @@
+{
+ "A_all99": {
+  "n_included": 99,
+  "n_candidate": 49,
+  "n_evaluation": 50,
+  "n_rosters": 26,
+  "n_proposals": 26,
+  "proposal_status": {
+   "accepted": 26
+  },
+  "n_distinct_persons": 44,
+  "any_new_shortfall": false
+ },
+ "B_excl_small17": {
+  "n_included": 82,
+  "n_candidate": 41,
+  "n_evaluation": 41,
+  "n_rosters": 26,
+  "n_proposals": 26,
+  "proposal_status": {
+   "accepted": 26
+  },
+  "n_distinct_persons": 40,
+  "any_new_shortfall": false
+ },
+ "A2_all_excl40": {
+  "n_included": 98,
+  "n_candidate": 49,
+  "n_evaluation": 49,
+  "n_rosters": 26,
+  "n_proposals": 26,
+  "proposal_status": {
+   "accepted": 26
+  },
+  "n_distinct_persons": 44,
+  "any_new_shortfall": false
+ }
+}

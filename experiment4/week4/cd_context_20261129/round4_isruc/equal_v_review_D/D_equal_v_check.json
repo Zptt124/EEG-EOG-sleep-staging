@@ -1,0 +1,75 @@
+{
+ "rosters": 26,
+ "paired_draws": 260,
+ "historical_paths_reproduced": 260,
+ "median_replaced_blocks": 5.85,
+ "mean_replaced_blocks": 5.834615384615384,
+ "roster_mean_replaced_blocks": {
+  "1": 6.8,
+  "2": 6.0,
+  "3": 5.4,
+  "5": 6.8,
+  "7": 5.3,
+  "8": 6.7,
+  "9": 5.8,
+  "10": 5.0,
+  "11": 6.1,
+  "12": 4.8,
+  "13": 5.7,
+  "14": 5.1,
+  "15": 6.1,
+  "16": 5.9,
+  "17": 5.2,
+  "18": 6.3,
+  "19": 5.3,
+  "20": 6.3,
+  "21": 5.4,
+  "22": 4.1,
+  "24": 5.2,
+  "26": 5.7,
+  "27": 6.4,
+  "28": 7.0,
+  "29": 6.3,
+  "30": 7.0
+ },
+ "decision": "prepare_hmc",
+ "threshold": 2,
+ "top3_overlap_histogram": {
+  "0": 501,
+  "1": 505,
+  "2": 679,
+  "3": 915
+ },
+ "mean_people": {
+  "original": 7.492307692307692,
+  "equal": 6.665384615384616
+ },
+ "mean_nights": {
+  "original": 7.788461538461538,
+  "equal": 6.719230769230769
+ },
+ "original_weight_range": [
+  0.062111801242236024,
+  0.14634146341463414
+ ],
+ "code_sha256": "51e9c10a4cb6decbd47f1c7fcd72caffd5315e6043a49afe6a4d901e866f3e5e",
+ "inputs": {
+  "candidate_blocks.csv": "4ba164f47a45c0797a362227de034e82936076f46c6a17627aaeb40378ea3647",
+  "anchor_blocks.csv": "98741003f1284789adde10f336e52aa0aa23df20c865706359ee66d849308f9f",
+  "mixed_quotas.csv": "882cb9291043329b0836d5dde107d6226a92c69bcb243e2f1ceb2af600c03dcb",
+  "D_blocks.csv": "e8597867156cb01e401a2b65e1ec87ee84597f9ce6a31cb8f9579f1c422bbe17"
+ },
+ "vs_C": {
+  "C_median": 5.85,
+  "C_mean": 5.834615384615384,
+  "C_top3": {
+   "0": 501,
+   "1": 505,
+   "2": 679,
+   "3": 915
+  },
+  "median_equal": true,
+  "top3_equal": true,
+  "roster_means_equal": true
+ }
+}

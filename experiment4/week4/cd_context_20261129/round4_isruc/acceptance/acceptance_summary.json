@@ -1,0 +1,79 @@
+{
+ "n_included": 99,
+ "npz_problems": [],
+ "lights_match": "86/86",
+ "subject12": {
+  "channels": [
+   "F4-A1",
+   "LOC-A2",
+   "ROC-A1"
+  ],
+  "n_epochs": 850,
+  "max_abs_diff_uv": 0.0,
+  "within_1em3_uv": true,
+  "labels_match": true,
+  "n_txt_rows": 850,
+  "edf_physical_range": {
+   "F4-A1": [
+    "uV",
+    "-25",
+    "25"
+   ],
+   "LOC-A2": [
+    "uV",
+    "-25",
+    "25"
+   ],
+   "ROC-A1": [
+    "uV",
+    "-25",
+    "25"
+   ]
+  }
+ },
+ "b_small_range": [
+  1,
+  2,
+  3,
+  4,
+  5,
+  6,
+  7,
+  9,
+  10,
+  12,
+  15,
+  16,
+  18,
+  22,
+  24,
+  26,
+  40
+ ],
+ "d_low_amplitude": [
+  1,
+  2,
+  3,
+  4,
+  5,
+  6,
+  7,
+  9,
+  10,
+  12,
+  15,
+  16,
+  18,
+  22,
+  24,
+  26,
+  40
+ ],
+ "same_grouping": true,
+ "off_to_on_minutes": {
+  "min": 372.5,
+  "median": 441.0,
+  "max": 530.0
+ },
+ "release_index_sha256": "b141a96dd2e6e3137dba28a2efc7af0e6fc900db9da461c320d4a1e836b722ec"
+}
