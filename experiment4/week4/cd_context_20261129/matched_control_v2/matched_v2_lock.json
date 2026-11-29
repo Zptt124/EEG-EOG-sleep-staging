@@ -1,0 +1,17 @@
+{
+  "seed": 2026112926,
+  "max_sets": 1000,
+  "spec": "C revised plan v2 (2026-11-29 00:13), page 3",
+  "disclosure": "script and seed written after the primary V-R result (D had executed the v1 text); single run",
+  "d_blocks_sha256": "e8597867156cb01e401a2b65e1ec87ee84597f9ce6a31cb8f9579f1c422bbe17",
+  "matched_v2_blocks_sha256": "5e7ac1eca24483b52b93c04af1eda376f0cd0f41e38215559c09c5d8722c0262",
+  "code_sha256": "e6e963fd6c75b09c51e2e2ade67ed6ab01e359ec8e359908eaea4a9559b5b4d4",
+  "units": 260,
+  "exact_match_rate": 1.0,
+  "mean_abs_diff_sum": 0.0,
+  "mean_overlap_with_V": 1.0,
+  "mean_subjects_V": 7.492307692307692,
+  "mean_subjects_matched": 7.492307692307692,
+  "mean_nights_V": 7.788461538461538,
+  "mean_nights_matched": 7.788461538461538
+}
