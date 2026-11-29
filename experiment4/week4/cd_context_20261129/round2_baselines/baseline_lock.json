@@ -1,12 +1,27 @@
 {
-  "purpose": "C/D selection-strengthening plan (2026-11-29 12:14), D arms: kcenter (primary contrast) and kmeans",
+  "purpose": "C/D selection-strengthening plan (2026-11-29 12:14): kcenter (primary contrast), kmeans, entropy",
   "seeds": {
     "v_targets": 2026112921,
     "kcenter": 2026112931,
-    "kmeans": 2026112932
+    "kmeans": 2026112932,
+    "entropy": 2026112933
   },
   "top_k": 3,
   "n_target_max": 10000,
+  "rng_streams": {
+    "v_targets": "default_rng([2026112921, roster]).choice(n, 10000, replace=False) if n > 10000",
+    "kcenter": "default_rng([2026112931, roster, draw]); integers(len(top3)) per step, integers(len(legal)) on fallback",
+    "kmeans": "random_state = default_rng([2026112932, roster, draw, third, 0]).integers(2**32); within-cluster pick default_rng([2026112932, roster, draw, third, 1]).integers(len(top3))",
+    "entropy": "default_rng([2026112933, roster, draw]); thirds ascending, integers(min(3, remaining)) per pick",
+    "entropy_head": "historical_head/train.py fit(x, y, seed=0, epochs=30), torch threads 4"
+  },
+  "versions": {
+    "python": "3.11.17",
+    "numpy": "1.26.4",
+    "torch": "2.7.1+cu126",
+    "sklearn": "1.7.0",
+    "platform": "Linux-6.18.33.2-microsoft-standard-WSL2-x86_64-with-glibc2.39"
+  },
   "rosters": [
     1,
     2,
@@ -47,7 +62,7 @@
     9,
     10
   ],
-  "n_rows": 5200,
+  "n_rows": 7800,
   "inputs": {
     "candidate_blocks.csv": "4ba164f47a45c0797a362227de034e82936076f46c6a17627aaeb40378ea3647",
     "anchor_blocks.csv": "98741003f1284789adde10f336e52aa0aa23df20c865706359ee66d849308f9f",
@@ -55,16 +70,17 @@
   },
   "feature_info_sha256": "392122c602030d8dcfa903a8d5a5f55fd582f0e09dc6d086248c86bac4267bdf",
   "code_sha256": {
-    "12_lock_baselines.py": "1583cbbbf741abf1fd8c2f3c811afba276f28f2e0ecd81ef0c08900279c92b07",
-    "02_lock_selections.py": "bd4427c96eada72f869fcfd08eb7d3ca7b521b3702ce997f7709917d41b2f131"
+    "12_lock_baselines.py": "7373416b2053db8f15168a8e667688f75d02eae2ed212b196fa90c4b20d6ee72",
+    "02_lock_selections.py": "bd4427c96eada72f869fcfd08eb7d3ca7b521b3702ce997f7709917d41b2f131",
+    "train.py (linear head)": "d7582d7219e267b48adb7f4550e5fbde807c65c04d027708d221f28b85060c37"
   },
-  "sklearn": "1.7.0",
-  "numpy": "1.26.4",
   "outputs": {
-    "baseline_blocks.csv": "3739a2f7ed96f44faaf865c072331e412be1ec89e3fd7d6bc2e6e610cf1ac799",
+    "baseline_blocks.csv": "021911bedc7dbb28cde9b1788d2074f5f6eb82367943707f0fcd5ac9d84c9444",
     "kcenter_trace.csv": "67c74895d12d6c1e8c1029d074611c9cf69f076cc7377518e9fb3cd8fb764995",
-    "kmeans_audit.csv": "f6336afd1dce477a904f5961092eb0f194c33f039e3387ab135400c8a4284043",
-    "composition_baselines.csv": "ae0542bad68e9f965c61a57282987aa43ed8d06a259dcea4a1fa22131fe83e4e"
+    "kmeans_audit.csv": "5fcd1a80a4f0e0de4dafc5d7310b08b906d6e268a3cc68354f44e09c983275ac",
+    "composition_baselines.csv": "9a04702772afa16c7e89c96353d572356d1ce5cc327d0d41c98d6078c07a0afe",
+    "frozen_candidates.csv": "b2d23c0993070885a7252734db3a184ba92296ae53c60121d679a831a30ce72d",
+    "entropy_scores.csv": "b4b3497895d7c371b2eddb20b8f7f13355b32400318802e4db537e89a1686fdc"
   },
   "summary": {
     "kcenter_fallback_steps": 0,
@@ -74,10 +90,11 @@
     "kmeans_empty_clusters": 0
   },
   "checks": [
+    "7,800 rows = 3 arms x 26 rosters x 10 draws x 10 blocks",
     "10 blocks per unit",
     "night-third quotas",
     "condition A only",
     "no anchor overlap",
-    "candidate labels never read"
+    "candidate labels never read (entropy head uses anchor labels only)"
   ]
 }

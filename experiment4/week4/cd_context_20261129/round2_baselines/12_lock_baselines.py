@@ -1,4 +1,5 @@
-"""D：选块补强方案（C/D 修订版，2026-11-29 12:14）中 D 负责的两种选块对照：k-center（主对照）与 K-means。
+"""D：选块补强方案（C/D 修订版，2026-11-29 12:14）的三种新选块对照：k-center（主对照）、K-means、平均预测熵。
+（方案“开跑前”一栏：三种选块规则由 D 实现并锁定；熵臂的拟合由 C 负责。）
 
 与 V 完全相同的输入：条件 A 候选池、起点 20 块、早中晚配额、冻结 384 维特征（本名单候选池均值/标准差标准化，
 逐段 L2 归一化）、V 的目标段子样本（>10,000 时 default_rng([2026112921, 名单]) 抽 10,000）。不读取任何候选块标签。
@@ -11,7 +12,11 @@ K-means（种子 2026112932）：块特征 = 60 个（标准化 + L2 归一化�
 簇数 = 该时段配额，k-means++、n_init=10、max_iter=300，random_state = default_rng([种子, 名单, 重复, 时段, 0])
 在 [0, 2^32) 抽的整数；先按簇编号处理非空簇，在本簇距质心最近的前 3 个未选块中用 default_rng([种子, 名单, 重复, 时段, 1])
 等概率取 1；再处理空簇，用该时段距质心最近的未选块补位并记录。距离并列按块 ID。
-输出（--out）：baseline_blocks.csv（strategy = kcenter / kmeans）、kcenter_trace.csv、kmeans_audit.csv、
+平均预测熵（种子 2026112933，default_rng([种子, 名单, 重复])）：每份名单用起点 20 块的全部可评分标签训练一个线性头
+（C 的 historical_head/train.py 的 fit，30 轮，head seed 0，CPU 4 线程），对每个候选段算五类预测概率的 Shannon 熵，块分数
+= 60 段均值；按时段编号升序，各时段按分数降序（并列按块 ID），每步从前 3 个未选块中等概率取 1，直到配额满。
+每份名单的分数供 10 次选块复用。
+输出（--out）：baseline_blocks.csv（strategy = kcenter / kmeans / entropy）、frozen_candidates.csv、entropy_scores.csv、kcenter_trace.csv、kmeans_audit.csv、
 composition_baselines.csv、baseline_lock.json。
 """
 import argparse
@@ -26,6 +31,7 @@ import numpy as np
 SEED_T = 2026112921
 SEED_KC = 2026112931
 SEED_KM = 2026112932
+SEED_EN = 2026112933
 N_TARGET = 10000
 TOP = 3
 BLOCK = 60
@@ -45,11 +51,16 @@ def main():
     for n in ("candidates", "anchor", "quotas", "cache", "out"):
         ap.add_argument(f"--{n}", type=Path, required=True)
     ap.add_argument("--supplement", type=Path, action="append", default=[])
+    ap.add_argument("--linear-src", type=Path, required=True)
     ap.add_argument("--rosters", type=int, nargs="*", help="trial run only")
     ap.add_argument("--draws", type=int, nargs="*", help="trial run only")
     a = ap.parse_args()
     a.out.mkdir(parents=True, exist_ok=True)
     from sklearn.cluster import KMeans
+    import torch
+    torch.set_num_threads(4)
+    sys.path.insert(0, str(a.linear_src))
+    from train import fit as linear_fit
     anchors = defaultdict(list)
     for r in L.rd(a.anchor):
         anchors[int(r["roster"])].append((r["record_id"], int(r["first_epoch"])))
@@ -68,7 +79,7 @@ def main():
     feats = L.Features(a.cache, a.supplement)
     rosters = a.rosters or sorted(anchors)
     draws = a.draws or list(DRAWS)
-    rows, trace, kmaudit, comp = [], [], [], []
+    rows, trace, kmaudit, comp, frozen, escore = [], [], [], [], [], []
 
     def emit(ro, d, strat, chosen):
         thirds = defaultdict(int)
@@ -185,31 +196,67 @@ def main():
                                     random_state=rs, inertia=repr(float(km.inertia_))))
                 ch += sorted(taken)
             emit(ro, d, "kmeans", ch)
+        # ---- 冻结候选清单 ----
+        for b in A:
+            I = info[(ro, b)]
+            frozen.append(dict(roster=ro, block_id=b, record_id=I["record_id"], subject_id=I["subject_id"],
+                               first_epoch=I["first"], last_epoch=I["first"] + BLOCK - 1, night_third=I["third"],
+                               sources="+".join(sorted(I["sources"]))))
+        # ---- 平均预测熵 ----
+        ay = np.array([feats.y[k] for k in anc_keys])
+        if not np.isin(ay, range(5)).all():
+            L.fail(f"roster {ro}: anchor contains unscorable epochs")
+        model, m_, s_, _ = linear_fit(feats.get(anc_keys), ay, 0, 30)
+        with torch.inference_mode():
+            P = torch.softmax(model(torch.from_numpy((Xp - m_) / s_)), 1).numpy()
+        H = -(P * np.log(np.clip(P, 1e-12, 1))).sum(1)
+        score = {b: float(H[[pidx[k] for k in ep(b)]].mean()) for b in A}
+        for b in A:
+            escore.append(dict(roster=ro, block_id=b, night_third=info[(ro, b)]["third"], score=repr(score[b])))
+        for d in draws:
+            rng = np.random.default_rng([SEED_EN, ro, d])
+            ch = []
+            for th, q in sorted(quota[ro].items()):
+                rem = sorted((b for b in A if info[(ro, b)]["third"] == th), key=lambda b: (-score[b], b))
+                for _ in range(q):
+                    ch.append(rem.pop(int(rng.integers(min(TOP, len(rem))))))
+            emit(ro, d, "entropy", ch)
         print(f"roster {ro:02d}: pool {len(A)} blocks, targets {len(tsel)} | kcenter fallbacks "
               f"{sum(t['fallback'] for t in trace if t['roster'] == ro)}, kmeans empty clusters "
               f"{sum(k['empty_clusters'] for k in kmaudit if k['roster'] == ro)}", flush=True)
 
     rows.sort(key=lambda r: (r["roster"], r["strategy"], r["draw"], r["first_epoch"], r["record_id"]))
     for name, data in (("baseline_blocks.csv", rows), ("kcenter_trace.csv", trace), ("kmeans_audit.csv", kmaudit),
-                       ("composition_baselines.csv", comp)):
+                       ("composition_baselines.csv", comp), ("frozen_candidates.csv", frozen),
+                       ("entropy_scores.csv", escore)):
         L.wr(a.out / name, data)
-    lock = dict(purpose="C/D selection-strengthening plan (2026-11-29 12:14), D arms: kcenter (primary contrast) and kmeans",
-                seeds=dict(v_targets=SEED_T, kcenter=SEED_KC, kmeans=SEED_KM), top_k=TOP, n_target_max=N_TARGET,
+    import platform
+    lock = dict(purpose="C/D selection-strengthening plan (2026-11-29 12:14): kcenter (primary contrast), kmeans, entropy",
+                seeds=dict(v_targets=SEED_T, kcenter=SEED_KC, kmeans=SEED_KM, entropy=SEED_EN), top_k=TOP, n_target_max=N_TARGET,
+                rng_streams={"v_targets": "default_rng([2026112921, roster]).choice(n, 10000, replace=False) if n > 10000",
+                             "kcenter": "default_rng([2026112931, roster, draw]); integers(len(top3)) per step, integers(len(legal)) on fallback",
+                             "kmeans": "random_state = default_rng([2026112932, roster, draw, third, 0]).integers(2**32); "
+                                       "within-cluster pick default_rng([2026112932, roster, draw, third, 1]).integers(len(top3))",
+                             "entropy": "default_rng([2026112933, roster, draw]); thirds ascending, integers(min(3, remaining)) per pick",
+                             "entropy_head": "historical_head/train.py fit(x, y, seed=0, epochs=30), torch threads 4"},
+                versions=dict(python=platform.python_version(), numpy=np.__version__, torch=torch.__version__,
+                              sklearn=__import__("sklearn").__version__, platform=platform.platform()),
                 rosters=rosters, draws=draws, n_rows=len(rows),
                 inputs={p.name: L.sha(p) for p in (a.candidates, a.anchor, a.quotas)},
                 feature_info_sha256=L.sha(a.cache / "features_info.json"),
                 code_sha256={"12_lock_baselines.py": L.sha(Path(__file__)),
-                             "02_lock_selections.py": L.sha(Path(__file__).with_name("02_lock_selections.py"))},
-                sklearn=__import__("sklearn").__version__, numpy=np.__version__,
+                             "02_lock_selections.py": L.sha(Path(__file__).with_name("02_lock_selections.py")),
+                             "train.py (linear head)": L.sha(a.linear_src / "train.py")},
                 outputs={n: L.sha(a.out / n) for n in ("baseline_blocks.csv", "kcenter_trace.csv", "kmeans_audit.csv",
-                                                     "composition_baselines.csv")},
+                                                     "composition_baselines.csv", "frozen_candidates.csv",
+                                                     "entropy_scores.csv")},
                 summary=dict(kcenter_fallback_steps=sum(t["fallback"] for t in trace),
                              kcenter_target_tie_steps=sum(t["target_distance_tie"] for t in trace),
                              kcenter_candidate_tie_steps=sum(t["candidate_tie"] for t in trace),
                              kcenter_mean_skipped_targets=float(np.mean([t["skipped_targets"] for t in trace])),
                              kmeans_empty_clusters=sum(k["empty_clusters"] for k in kmaudit)),
-                checks=["10 blocks per unit", "night-third quotas", "condition A only", "no anchor overlap",
-                        "candidate labels never read"])
+                checks=["7,800 rows = 3 arms x 26 rosters x 10 draws x 10 blocks", "10 blocks per unit", "night-third quotas", "condition A only", "no anchor overlap",
+                        "candidate labels never read (entropy head uses anchor labels only)"])
     (a.out / "baseline_lock.json").write_text(json.dumps(lock, indent=2) + "\n")
     print(f"LOCKED | baseline_blocks.csv sha256 {lock['outputs']['baseline_blocks.csv']} | {json.dumps(lock['summary'])}",
           flush=True)

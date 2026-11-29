@@ -14,24 +14,45 @@
   ],
   "d_selections": {
     "file": "baseline_blocks.csv",
-    "sha256": "3739a2f7ed96f44faaf865c072331e412be1ec89e3fd7d6bc2e6e610cf1ac799",
+    "rows": 7800,
+    "sha256": "021911bedc7dbb28cde9b1788d2074f5f6eb82367943707f0fcd5ac9d84c9444",
     "arms": [
       "kcenter",
-      "kmeans"
+      "kmeans",
+      "entropy"
     ],
     "seeds": {
       "v_targets": 2026112921,
       "kcenter": 2026112931,
-      "kmeans": 2026112932
+      "kmeans": 2026112932,
+      "entropy": 2026112933
+    },
+    "rng_streams": {
+      "v_targets": "default_rng([2026112921, roster]).choice(n, 10000, replace=False) if n > 10000",
+      "kcenter": "default_rng([2026112931, roster, draw]); integers(len(top3)) per step, integers(len(legal)) on fallback",
+      "kmeans": "random_state = default_rng([2026112932, roster, draw, third, 0]).integers(2**32); within-cluster pick default_rng([2026112932, roster, draw, third, 1]).integers(len(top3))",
+      "entropy": "default_rng([2026112933, roster, draw]); thirds ascending, integers(min(3, remaining)) per pick",
+      "entropy_head": "historical_head/train.py fit(x, y, seed=0, epochs=30), torch threads 4"
+    },
+    "versions": {
+      "python": "3.11.17",
+      "numpy": "1.26.4",
+      "torch": "2.7.1+cu126",
+      "sklearn": "1.7.0",
+      "platform": "Linux-6.18.33.2-microsoft-standard-WSL2-x86_64-with-glibc2.39"
     },
     "code_sha256": {
-      "12_lock_baselines.py": "1583cbbbf741abf1fd8c2f3c811afba276f28f2e0ecd81ef0c08900279c92b07",
-      "02_lock_selections.py": "bd4427c96eada72f869fcfd08eb7d3ca7b521b3702ce997f7709917d41b2f131"
-    }
+      "12_lock_baselines.py": "7373416b2053db8f15168a8e667688f75d02eae2ed212b196fa90c4b20d6ee72",
+      "02_lock_selections.py": "bd4427c96eada72f869fcfd08eb7d3ca7b521b3702ce997f7709917d41b2f131",
+      "train.py (linear head)": "d7582d7219e267b48adb7f4550e5fbde807c65c04d027708d221f28b85060c37"
+    },
+    "frozen_candidates_sha256": "b2d23c0993070885a7252734db3a184ba92296ae53c60121d679a831a30ce72d",
+    "unit_keys": "unit_keys.csv (780 keys)",
+    "note": "kcenter/kmeans rows identical to the earlier 5,200-row lock 3739a2f7…"
   },
   "pending": [
-    "C: entropy-arm selections and their sha256",
-    "C approval"
+    "C: checks and approval",
+    "C: entropy-arm K1 input and 260 fits (selections delivered by D)"
   ],
   "accessed_new_scores": false,
   "d_inputs": {
@@ -39,6 +60,7 @@
     "baselines_input_units": 520,
     "baselines_center_labels_sha256": "9b68689353d6fbe7cb2d44cafd4a635ed0e9bcb068d92943898fe6c07a043388",
     "vr_seed12_input": "existing cache_D 524b7cf2e54db01b403eabfcdb43c4616d6fdaaeb0faeac6607856347ac81386 (coverage, random units)",
-    "fit_runner": "13_fit_units.py (C's train_bigru validate/fit/infer)"
+    "fit_runner": "13_fit_units.py (C's train_bigru validate/fit/infer)",
+    "baselines_input_note": "input f3455212… was built from the 5,200-row kcenter/kmeans table, whose rows are identical to the kcenter/kmeans rows here"
   }
 }
