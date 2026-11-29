@@ -1,0 +1,202 @@
+{
+  "status": "all_2080_C_fits_verified_and_published",
+  "date": "2026-11-29",
+  "scope": "Sleep-EDF development evaluation, 26 rosters, 41498 centers, 16 participants",
+  "joint_lock_sha256": "9936df179ec383aef359ce37d6724d06ce68428e1c30c800926c1aee6ee99e45",
+  "C": {
+    "verified_fits_by_stage": {
+      "k1": 260,
+      "primary": 260,
+      "extensions": 520,
+      "seeds": 1040
+    },
+    "K5_minus_K1": {
+      "mean_pp": 0.6944097177200141,
+      "ci95_pp": [
+        -0.03388632757154362,
+        1.3913507551621995
+      ],
+      "decision": "magnitude_unresolved",
+      "sensitivity_multi_membership_ci95_pp": [
+        0.11167359532882405,
+        1.248838577583951
+      ],
+      "subcohort_effects_pp": [
+        0.4382899627293098,
+        0.9827532700057199
+      ]
+    },
+    "strict_600": {
+      "by_strategy": {
+        "add_people": {
+          "eligible_units": 96,
+          "rosters": 25,
+          "mean_pp": 0.6001444875535963
+        },
+        "random": {
+          "eligible_units": 88,
+          "rosters": 25,
+          "mean_pp": 0.6367074635273502
+        }
+      },
+      "equal_strategy_mean_pp": 0.6184259755404733
+    },
+    "K10_minus_K5": {
+      "mean_pp": 0.0579171930960077,
+      "ci95_pp": [
+        -0.32294965069595594,
+        0.47351903101778564
+      ],
+      "decision": "inside_practical_band",
+      "sensitivity_multi_membership_ci95_pp": [
+        -0.2664188407770815,
+        0.40390136321055736
+      ],
+      "subcohort_effects_pp": [
+        0.04534708072537034,
+        0.0624945559141464
+      ]
+    },
+    "K5B_minus_K5": {
+      "mean_pp": 0.4118493528356931,
+      "ci95_pp": [
+        -0.37435556351194865,
+        1.2004240965652164
+      ],
+      "decision": "magnitude_unresolved",
+      "sensitivity_multi_membership_ci95_pp": [
+        -0.2382015523996314,
+        1.062579704773028
+      ],
+      "subcohort_effects_pp": [
+        0.3470815623792893,
+        0.5012879449425157
+      ]
+    },
+    "seed1_K5_minus_K1": {
+      "mean_pp": 0.9577227835141269,
+      "ci95_pp": [
+        0.285697469655689,
+        1.615983680248716
+      ],
+      "decision": "magnitude_unresolved",
+      "sensitivity_multi_membership_ci95_pp": [
+        0.4295485010506175,
+        1.4914335452490588
+      ],
+      "subcohort_effects_pp": [
+        0.6287671666611526,
+        1.315674089473021
+      ]
+    },
+    "seed2_K5_minus_K1": {
+      "mean_pp": 0.9418573603000462,
+      "ci95_pp": [
+        0.1508913856619754,
+        1.7242094891972883
+      ],
+      "decision": "magnitude_unresolved",
+      "sensitivity_multi_membership_ci95_pp": [
+        0.32666066936027294,
+        1.5532241404819849
+      ],
+      "subcohort_effects_pp": [
+        0.7796662308531399,
+        1.1501459209929012
+      ]
+    },
+    "raw_N1_diagnostics": {
+      "class_prevalence": 0.11880090606776231,
+      "means": {
+        "10_seed0": {
+          "n1_f1_pp": 35.00047174873053,
+          "n1_average_precision": 0.34570696301295095
+        },
+        "1_seed0": {
+          "n1_f1_pp": 31.09188571518224,
+          "n1_average_precision": 0.30254136729562525
+        },
+        "5_seed0": {
+          "n1_f1_pp": 34.402031380144834,
+          "n1_average_precision": 0.33605777975262136
+        },
+        "5_seed0_balanced": {
+          "n1_f1_pp": 37.41344393418427,
+          "n1_average_precision": 0.33707859252921185
+        }
+      }
+    },
+    "runtime": {
+      "k1": {
+        "seconds": 688.106249917,
+        "torch": "2.7.1+cu126",
+        "environment": "Linux-6.18.58.1-microsoft-standard-WSL2-x86_64-with-glibc2.39",
+        "device": "cuda"
+      },
+      "primary": {
+        "seconds": 811.2183453660001,
+        "torch": "2.7.1+cu126",
+        "environment": "Linux-6.18.58.1-microsoft-standard-WSL2-x86_64-with-glibc2.39",
+        "device": "cuda"
+      },
+      "extensions": {
+        "seconds": 1642.9555120539999,
+        "torch": "2.7.1+cu126",
+        "environment": "Linux-6.18.58.1-microsoft-standard-WSL2-x86_64-with-glibc2.39",
+        "device": "cuda"
+      },
+      "seeds": {
+        "seconds": 2918.2696966189997,
+        "torch": "2.7.1+cu126",
+        "environment": "Linux-6.18.58.1-microsoft-standard-WSL2-x86_64-with-glibc2.39",
+        "device": "cuda"
+      }
+    }
+  },
+  "D": {
+    "independent_C_recompute_V_minus_R": {
+      "mean_pp": 1.5332785371330677,
+      "ci95_pp": [
+        0.5902807501102326,
+        2.527158598231514
+      ],
+      "decision": "follow_up",
+      "sensitivity_multi_membership_ci95_pp": [
+        0.8554637160062473,
+        2.225099216882021
+      ],
+      "subcohort_effects_pp": [
+        1.5823009616701142,
+        1.5935867510693025
+      ]
+    },
+    "source_matched_ancillary": {
+      "mean_pp": 1.0925125715986561,
+      "ci95_pp": [
+        0.33913288626932786,
+        1.917362911100443
+      ],
+      "preregistered": false,
+      "deviation": "script and seed written after the primary V-R result; single run",
+      "mean_shared_blocks_out_of_10": 0.9461538461538461
+    }
+  },
+  "cross_machine_checks": {
+    "experiment_C": 6,
+    "experiment_D": 6,
+    "each_predictions_identical": true,
+    "shared_K1_prediction_identical_units": 260
+  },
+  "GitHub_releases": {
+    "k1": "https://github.com/Zptt124/EEG-EOG-sleep-staging/releases/tag/cd-context-c-k1-20261129",
+    "primary": "https://github.com/Zptt124/EEG-EOG-sleep-staging/releases/tag/cd-context-c-primary-20261129",
+    "extensions": "https://github.com/Zptt124/EEG-EOG-sleep-staging/releases/tag/cd-context-c-extensions-20261129",
+    "seeds": "https://github.com/Zptt124/EEG-EOG-sleep-staging/releases/tag/cd-context-c-seeds-20261129",
+    "predictions11": "https://github.com/Zptt124/EEG-EOG-sleep-staging/releases/tag/cd-context-c-predictions11-20261129"
+  },
+  "paused_for_alignment": [
+    "Protocol for the auxiliary N1 alpha calibration requires its own locked grouped-training folds and grid.",
+    "Both members must approve the updated joint final table. The earlier D-signed draft predated C seed sensitivities.",
+    "Further source-matched or external follow-up requires agreement before a new run."
+  ]
+}
