@@ -1,0 +1,58 @@
+{
+  "signoff_sha256": "8c446d1f3f43b7466a4cb9d6ec7d0ace7e424df919736f16027401be48f17846",
+  "source_tag": "b-isruc-I-prep-v01-20261129",
+  "source_index_sha256": "b141a96dd2e6e3137dba28a2efc7af0e6fc900db9da461c320d4a1e836b722ec",
+  "archive_commit": "76779eac317b7d219da9c62841e184ecb08bc869",
+  "source_sha256": {
+    "09_extract_shared_cache.py": "05302313663a685b4e0234a6144b4ac298857a16b6856b4fe1e3455f35eb841d",
+    "04_extract_features.py": "94d2b18ebf09179cf1055b26021f337657996d40512564921c6d195269040e3a",
+    "w4d_common.py": "b059b56047919b0dee7b270583cb54b469462bc5064c9def979717bd161bd041",
+    "w4d_model.py": "2fe7384c0391865c6a84d46da34bfd603c00b73fe06089feda4546d851661d9b",
+    "w4d_train.py": "5be55e2a9e9147570459e7b8a0ec280fcfe4cc5cb58371819fd2f37ecc1852d1"
+  },
+  "vendor_sha256": {
+    "model/diffusion_model.py": "9648da538b08bd370eab52d90e3e297646d57c43295cfab7caec569965301abd",
+    "model/s4standalone.py": "55f72457e54f58bc009f9ea32d3a231e79f0643632329ba18e245f8d21f9cab9",
+    "model/util.py": "594b06a8130274ed58c046963c153d86930679bf24d63291e7e37a0dcba567f8",
+    "src/util.py": "42e4c748daa8cbef4e74cb66a71fd00a7018c0ae7cad28d0dad2374b6a3fc7b6"
+  },
+  "checkpoint_sha256": "21c8514ea7761ef383d70b3e26ac19ea33ad0e7ccacfe690812ad359b0118e5b",
+  "script_sha256": "2f9e0d86a5ce7ba97c4070d02f4ec64cddd54516c9eaeb3d0624787d195d64ce",
+  "torch": "2.7.1+cu126",
+  "scipy": "1.15.3",
+  "numpy": "1.26.4",
+  "gpu": "NVIDIA GeForce RTX 4060 Laptop GPU",
+  "batch_epochs": 32,
+  "feature_dtype": "float32",
+  "feature_order": [
+    "EEG:192",
+    "EOG:192"
+  ],
+  "readout": "30k EMA; t=1; no noise; gate; pooled 1s std; layers 10-12",
+  "roles": {
+    "candidate": 41,
+    "main_evaluation": 41,
+    "small_range_evaluation": 17
+  },
+  "nights": 99,
+  "epochs": 89283,
+  "seconds": 1836.102,
+  "probe_rule": "First, lower middle, last QC-eligible primary IDs; first, lower middle, last complete segments",
+  "probe_ids": [
+    11,
+    59,
+    100
+  ],
+  "probe_count": 9,
+  "deliverable_sha256": {
+    "feature_index.csv": "a8b65a289b0fc882b54012e69ba3d96a4e4a9ca7ac4b5e4a6bc523394d3bcf5d",
+    "feature_manifest.csv": "cd379afe99b3c26ff4a2365b48a6bad04761d31ec6e00b6b6f483ee5030b2b44",
+    "replay_9_manifest.csv": "15148605461c21d66ef7d8660891446c9e4327b6cda75c5ce087dc58d531cce0",
+    "replay_9_batches.npz": "9e32f128c75fff0de4ae9bd344aaa97e7ae121d4636f1a395cffbd7d61cd0a71",
+    "replay_9_reference.npy": "4128fe2b0a906010d7360d775a6ea7162ea6ca5b95510a260afe49ef9be1d735",
+    "isruc_09_features.zip": "0d22aadaa933cd18d14057db404ec980247bb0fcaaa0198ade3c44d68c487c47",
+    "run_parameters.json": "061d331a791c1311552bc73181fe8c2d6940948e8949dbcc9d36f990b1ac4356"
+  },
+  "formal_fits": 0,
+  "scores_computed": 0
+}

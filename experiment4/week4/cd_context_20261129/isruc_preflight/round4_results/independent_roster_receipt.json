@@ -1,0 +1,9 @@
+{
+  "match": true,
+  "rosters": 26,
+  "anchor_blocks": 520,
+  "proposals": 26,
+  "signoff_sha256": "8c446d1f3f43b7466a4cb9d6ec7d0ace7e424df919736f16027401be48f17846",
+  "rosters_sha256": "bc846fcc19181e6ba126b069018bde22d8cc0d3072b54d31d4cff1808f516986",
+  "anchor_blocks_sha256": "6ed170ca1294c0bf194900cd66eab1336e429eec2d0b50f384726b63e62cccf9"
+}

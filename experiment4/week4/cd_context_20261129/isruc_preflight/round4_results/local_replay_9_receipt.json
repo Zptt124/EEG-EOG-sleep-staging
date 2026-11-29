@@ -1,0 +1,80 @@
+{
+  "passed": true,
+  "expected_shape": [
+    9,
+    384
+  ],
+  "dtype": "float32",
+  "atol": 1e-05,
+  "rtol": 0.0001,
+  "source_receipt_sha256": "6fa2977b7fde09a77fd16547b64ee874bcd3c8d3e9f08cc26060aacca1593afe",
+  "checkpoint_sha256": "21c8514ea7761ef383d70b3e26ac19ea33ad0e7ccacfe690812ad359b0118e5b",
+  "torch": "2.7.1+cu126",
+  "scipy": "1.15.3",
+  "gpu": "NVIDIA GeForce RTX 4060 Laptop GPU",
+  "samples": [
+    {
+      "record_id": "ISRUC_I_011",
+      "epoch_index": 0,
+      "bitwise_equal": true,
+      "max_abs_error": 0.0,
+      "dimensions_over_tolerance": 0
+    },
+    {
+      "record_id": "ISRUC_I_011",
+      "epoch_index": 498,
+      "bitwise_equal": true,
+      "max_abs_error": 0.0,
+      "dimensions_over_tolerance": 0
+    },
+    {
+      "record_id": "ISRUC_I_011",
+      "epoch_index": 996,
+      "bitwise_equal": true,
+      "max_abs_error": 0.0,
+      "dimensions_over_tolerance": 0
+    },
+    {
+      "record_id": "ISRUC_I_059",
+      "epoch_index": 0,
+      "bitwise_equal": true,
+      "max_abs_error": 0.0,
+      "dimensions_over_tolerance": 0
+    },
+    {
+      "record_id": "ISRUC_I_059",
+      "epoch_index": 470,
+      "bitwise_equal": true,
+      "max_abs_error": 0.0,
+      "dimensions_over_tolerance": 0
+    },
+    {
+      "record_id": "ISRUC_I_059",
+      "epoch_index": 941,
+      "bitwise_equal": true,
+      "max_abs_error": 0.0,
+      "dimensions_over_tolerance": 0
+    },
+    {
+      "record_id": "ISRUC_I_100",
+      "epoch_index": 0,
+      "bitwise_equal": true,
+      "max_abs_error": 0.0,
+      "dimensions_over_tolerance": 0
+    },
+    {
+      "record_id": "ISRUC_I_100",
+      "epoch_index": 430,
+      "bitwise_equal": true,
+      "max_abs_error": 0.0,
+      "dimensions_over_tolerance": 0
+    },
+    {
+      "record_id": "ISRUC_I_100",
+      "epoch_index": 860,
+      "bitwise_equal": true,
+      "max_abs_error": 0.0,
+      "dimensions_over_tolerance": 0
+    }
+  ]
+}
