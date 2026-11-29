@@ -1,0 +1,143 @@
+{
+  "recomputed": {
+    "coverage - entropy": {
+      "mean_pp": 1.4462397457432818,
+      "ci95_pp": [
+        0.2518018185747572,
+        2.729537744963456
+      ],
+      "decision": "follow_up",
+      "sensitivity_multi_membership_ci95_pp": [
+        0.6808426344032875,
+        2.293069275858505
+      ],
+      "leave_one_range_pp": [
+        0.9234421485878582,
+        1.9341145997483358
+      ],
+      "subcohort_effects_pp": [
+        1.644209885250684,
+        1.4889354234310925
+      ],
+      "head_means_pp": [
+        [
+          64.83245246917275,
+          66.27869221491605
+        ]
+      ],
+      "rosters_positive": 19
+    },
+    "entropy - random": {
+      "mean_pp": 0.0870387913897856,
+      "ci95_pp": [
+        -0.9743770757244559,
+        1.0780243547426958
+      ],
+      "decision": "magnitude_unresolved",
+      "sensitivity_multi_membership_ci95_pp": [
+        -0.6376984726789744,
+        0.757961951518768
+      ],
+      "leave_one_range_pp": [
+        -0.36056063963574,
+        0.5166115162469873
+      ],
+      "subcohort_effects_pp": [
+        -0.061908923580569784,
+        0.10465132763821
+      ],
+      "head_means_pp": [
+        [
+          64.74541367778293,
+          64.83245246917275
+        ]
+      ],
+      "rosters_positive": 14
+    },
+    "coverage - random": {
+      "mean_pp": 1.5332785371330677,
+      "ci95_pp": [
+        0.5902807501102326,
+        2.527158598231514
+      ],
+      "decision": "follow_up",
+      "sensitivity_multi_membership_ci95_pp": [
+        0.8554637160062473,
+        2.225099216882021
+      ],
+      "leave_one_range_pp": [
+        1.205188371960637,
+        1.8690573020339347
+      ],
+      "subcohort_effects_pp": [
+        1.5823009616701142,
+        1.5935867510693025
+      ],
+      "head_means_pp": [
+        [
+          64.74541367778293,
+          66.27869221491605
+        ]
+      ],
+      "rosters_positive": 21
+    }
+  },
+  "V_R_head_seeds": {},
+  "absolute_seed0": {
+    "coverage": {
+      "macro_f1_pp": 66.278692214916,
+      "stage_f1_pp": {
+        "W": 85.75,
+        "N1": 32.73,
+        "N2": 78.03,
+        "N3": 76.4,
+        "REM": 58.49
+      },
+      "n1_precision_pp": 35.29295673018431,
+      "n1_recall_pp": 32.344125448587924
+    },
+    "random": {
+      "macro_f1_pp": 64.74541367778293,
+      "stage_f1_pp": {
+        "W": 85.26,
+        "N1": 31.36,
+        "N2": 77.03,
+        "N3": 74.71,
+        "REM": 55.36
+      },
+      "n1_precision_pp": 34.170030507827235,
+      "n1_recall_pp": 31.354579497581526
+    },
+    "entropy": {
+      "macro_f1_pp": 64.83245246917274,
+      "stage_f1_pp": {
+        "W": 85.04,
+        "N1": 31.66,
+        "N2": 77.87,
+        "N3": 72.67,
+        "REM": 56.93
+      },
+      "n1_precision_pp": 35.49620108381193,
+      "n1_recall_pp": 30.87260102980185
+    }
+  },
+  "sources_sha256": {
+    "D_reference": "5adf8d671623a42251cc459f3402713cbeb83f39fbd2796c0773f1f870bb53ab",
+    "V_R_seed0_counts": "9595be7d25017f00c14cfbcf9f3863fbd57e7e6006e46df70610720594f5daae",
+    "entropy_counts": "48104fbbb80066e811619bc2f4c1b61d6338f93a1466267f0428902aaf502c11"
+  },
+  "unavailable": [
+    "coverage - kcenter",
+    "coverage - kmeans",
+    "kcenter - random",
+    "kmeans - random",
+    "seed1: coverage - random",
+    "seed2: coverage - random"
+  ],
+  "agrees_with_D": [
+    "coverage - entropy",
+    "entropy - random",
+    "coverage - random"
+  ],
+  "status": "partial_recompute"
+}
