@@ -1,0 +1,65 @@
+{
+  "purpose": "small continuous-record package for key checking (same format as the full cache)",
+  "run_name": "W4_D_main_m64x12_seed0_v01",
+  "checkpoint": "ckpt_step30000.pt",
+  "checkpoint_sha256": "21c8514ea7761ef383d70b3e26ac19ea33ad0e7ccacfe690812ad359b0118e5b",
+  "step": 30000,
+  "weights": "ema_model",
+  "timestep_sampling": "uniform",
+  "window_sec": 5,
+  "readout": "diffusion_t=1, no noise, query=gate, null switches; layers 10-12 of 12 (all-layer columns 576:768); per-1s std (correction=1), mean over 30 positions",
+  "layers": [
+    10,
+    11,
+    12
+  ],
+  "pool_sec": 1,
+  "dim_per_modality": 192,
+  "concat_order": [
+    "eeg_std",
+    "eog_std"
+  ],
+  "dtype": "float32",
+  "n_samples": 3131,
+  "n_records": 3,
+  "n_subjects": 3,
+  "n_by_role": {
+    "pretrain_train": 3131,
+    "heldout_val": 0,
+    "dev": 0
+  },
+  "records": [
+    "SC4001",
+    "SC4412",
+    "SC4822"
+  ],
+  "row_order": "train pool in pretrain_epoch_index.csv order, then dev by record_id and epoch_index",
+  "sources": {
+    "pretrain_epoch_index": "e3632bce543a90b64c19dc1f1884c2f56a85eed7ce13062f6ce15f70239baa24",
+    "val_reference_v1": "0f71748d782e400a2c0c398db0d66b60fe81b59dfc7e32d439dc350e4adb66e2",
+    "pretrain_split_w4_v01": "470c23f7d49b4de6a3a896243e379ffc3b7a637d64b3e70c813b1c03522dffa0",
+    "split_subjects": "1420db02a89907c0bf4ca66316718b711b0fcb682d61d96965ffb9a96423c10f"
+  },
+  "sealed_test_read": false,
+  "check_against_w4_all_layers": null,
+  "seconds": 55.68408075299885,
+  "epochs_per_second": 56.22791932021578,
+  "peak_gpu_mib": 2264.2890625,
+  "index_sha256": "38e4621a7509d284636325ce1c3c9a1eb1422544d0f5550dcf5052f97ab4395d",
+  "files": {
+    "eeg_std": {
+      "shape": [
+        3131,
+        192
+      ],
+      "sha256": "dd57d8401d58d3a66f56559ecf1daed97bd1b3a8c72faee769079d4ff12b3ec0"
+    },
+    "eog_std": {
+      "shape": [
+        3131,
+        192
+      ],
+      "sha256": "b96d42d43d804b478e4cf64c4e95397e008fcd5e43f5a1a4be9785f7b189d7f9"
+    }
+  }
+}

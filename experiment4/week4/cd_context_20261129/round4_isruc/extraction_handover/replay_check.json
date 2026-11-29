@@ -1,0 +1,29 @@
+{
+ "eeg_std": {
+  "all_rows_bitwise": true,
+  "max_abs": 0.0,
+  "dtype": "float32",
+  "finite": true
+ },
+ "eog_std": {
+  "all_rows_bitwise": true,
+  "max_abs": 0.0,
+  "dtype": "float32",
+  "finite": true
+ },
+ "SC4001_0961": {
+  "shape": 384,
+  "bitwise": true,
+  "max_abs": 0.0
+ },
+ "SC4412_1560": {
+  "shape": 384,
+  "bitwise": true,
+  "max_abs": 0.0
+ },
+ "SC4822_2109": {
+  "shape": 384,
+  "bitwise": true,
+  "max_abs": 0.0
+ }
+}
