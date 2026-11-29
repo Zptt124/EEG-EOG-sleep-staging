@@ -1,0 +1,24 @@
+{
+  "units": 260,
+  "counts_shape": [
+    260,
+    16,
+    5,
+    5
+  ],
+  "evaluation_centers": 41498,
+  "evaluation_subjects": 16,
+  "k": 1,
+  "epochs": 30,
+  "seed": 0,
+  "run_seconds": 706.79000063,
+  "sha256": {
+    "signoff": "aae338170f0047aa037514e7e0624fc4498a9f609450580f7a02a905827405b7",
+    "input_receipt": "33d48407e892361a4673cea2a6fe5f5b41e6b2e7b6662def2c28557148c081c5",
+    "input": "2d0db7710ac998ffa89060fcfbfa20344ee53caa5310716e79f86790a6cf86cc",
+    "fit_runner": "5f9416d6c6da9cdb54d69c583ab928692bf8ea8ce5a4d8b6026c2bdc5d8be443",
+    "counts": "48104fbbb80066e811619bc2f4c1b61d6338f93a1466267f0428902aaf502c11",
+    "fit_manifest": "f3e482431807e8a615680d7541c6cd3c88ba70e6ccff72d721e985b7fb22957e",
+    "train_bigru": "1109e3af3d7db4bd110a1e8b5f12ba58e9627fdc326715b98893aadfdd2f0cb7"
+  }
+}

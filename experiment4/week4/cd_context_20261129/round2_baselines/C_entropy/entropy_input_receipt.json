@@ -1,0 +1,34 @@
+{
+  "units": 260,
+  "effective_additions": {
+    "min": 593,
+    "max": 600,
+    "mean": 599.3038461538462
+  },
+  "verified_hypnogram_sha256": {
+    "SC4082EP-Hypnogram.edf": "6e51f4ff704d9d0d82fdfd0faf32fa746c596a7f9647708ca5e7a3c0736ac841",
+    "SC4152EC-Hypnogram.edf": "299112b745b5caf02a95ea00c7cc0b007c0f6fe5ce317d2d52d77011bc16f095",
+    "SC4192EV-Hypnogram.edf": "59bd5ea5c5a74356a284fab834e4e8130e7b95b37566419cc8de057594dc0474",
+    "SC4211EC-Hypnogram.edf": "034e06a4c45a0ba095cf3a624f5ef8360cdcfd03ac23717d60881ea47895b056",
+    "SC4232EV-Hypnogram.edf": "5b6a46b7f1cc1774524677c71c4335b0ec917767c71c04afd7a026d5a1f4a9e6",
+    "SC4332FC-Hypnogram.edf": "b20269e2996d524e26ca3a433af837c8e44a8c948d44c1b38010682aae59813c",
+    "SC4611EG-Hypnogram.edf": "8cc2aeb5f093e5a8eaac95ab6c071044aae8e0cd5820b0a1bde0a62f681b847b",
+    "SC4612EA-Hypnogram.edf": "e89cd5b46a7948bd02c2fe9656e4862d1d674caba820f503f78d0d17c7a12a32",
+    "SC4732EJ-Hypnogram.edf": "b0180b2a43ad1d8be372ba18dffdfe13f1c1767bbda734f83f9dff53d78a637a",
+    "SC4741EA-Hypnogram.edf": "23178ebef9a0e48bb7109cdb3775b151f998e99ade86ae6f80d14698aa94eeb5",
+    "SC4742EC-Hypnogram.edf": "93648f89f3a85afc7b7cdcf2ac538ebd277a9f96be8efab40bc23a6af0b7297a",
+    "SC4762EG-Hypnogram.edf": "34b43d5bd6db89a9b8cc4501dea7af5521bd5448da7beb7df9a4689530977a6a",
+    "SC4812GV-Hypnogram.edf": "61790f8b92be81685cb6d695e509eeebb7f37538057093dfd2e5c8dcfc872038"
+  },
+  "v2_d_cache_sha256": "524b7cf2e54db01b403eabfcdb43c4616d6fdaaeb0faeac6607856347ac81386",
+  "v2_c_cache_sha256": "4993959e040b95a4bbd38f95bbf6f1b27ecd90bbfd88fa4e4ae75b2e6a170f37",
+  "sha256": {
+    "signoff": "aae338170f0047aa037514e7e0624fc4498a9f609450580f7a02a905827405b7",
+    "input": "2d0db7710ac998ffa89060fcfbfa20344ee53caa5310716e79f86790a6cf86cc",
+    "labels": "1f839cdb1248ea2f7a803cffb87fc96cccd6609242f17837d58d36b1eeebd6b1",
+    "supplement": "743743d369425c45fbdbe50aaefc5508a72725652c75cb6c36fa419692ce4660",
+    "build": "9623c5950817b8b98ac65dc321a9682e4fa22349480138d097a33fb0f2da9008",
+    "preprocessing": "ffd5f9d8fb1e1a14e3b6fff95faa7923da8ad241a31938e2a7191f00e0201d2d",
+    "input_builder": "0bf9dbb375f458cb2f87514f2ff67c5788d71edda9cc75900a03dda9f6b7b7dd"
+  }
+}

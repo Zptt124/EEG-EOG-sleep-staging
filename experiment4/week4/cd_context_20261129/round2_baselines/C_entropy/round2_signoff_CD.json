@@ -1,0 +1,103 @@
+{
+  "status": "joint_selection_config_approved",
+  "source_commit": "fee2174ced94d6a800c35acd4407401d61daf979",
+  "approved_by": {
+    "D": {
+      "round": "Sleep-EDF selection-strengthening (C/D revised plan, 2026-11-29 12:14 PDF)",
+      "member": "D",
+      "approved": true,
+      "time": "2026-11-29T12:30+08:00",
+      "plan_pdf_sha256": "see local copy; plan text v. 12:14 (seed 1-2 for V/R included)",
+      "accepted": [
+        "primary = coverage(V) - kcenter, BiGRU K1 seed 0, 10 draws per roster",
+        "secondary = V - kmeans, V - mean entropy",
+        "explanatory = kcenter - R, kmeans - R, entropy - R",
+        "tau_pp = 1, v2 experiment-2 bootstrap (analysis.py)",
+        "V/R head seeds 1 and 2 included (sensitivity only)",
+        "stop after scores are viewed"
+      ],
+      "d_selections": {
+        "file": "baseline_blocks.csv",
+        "rows": 7800,
+        "sha256": "021911bedc7dbb28cde9b1788d2074f5f6eb82367943707f0fcd5ac9d84c9444",
+        "arms": [
+          "kcenter",
+          "kmeans",
+          "entropy"
+        ],
+        "seeds": {
+          "v_targets": 2026112921,
+          "kcenter": 2026112931,
+          "kmeans": 2026112932,
+          "entropy": 2026112933
+        },
+        "rng_streams": {
+          "v_targets": "default_rng([2026112921, roster]).choice(n, 10000, replace=False) if n > 10000",
+          "kcenter": "default_rng([2026112931, roster, draw]); integers(len(top3)) per step, integers(len(legal)) on fallback",
+          "kmeans": "random_state = default_rng([2026112932, roster, draw, third, 0]).integers(2**32); within-cluster pick default_rng([2026112932, roster, draw, third, 1]).integers(len(top3))",
+          "entropy": "default_rng([2026112933, roster, draw]); thirds ascending, integers(min(3, remaining)) per pick",
+          "entropy_head": "historical_head/train.py fit(x, y, seed=0, epochs=30), torch threads 4"
+        },
+        "versions": {
+          "python": "3.11.17",
+          "numpy": "1.26.4",
+          "torch": "2.7.1+cu126",
+          "sklearn": "1.7.0",
+          "platform": "Linux-6.18.33.2-microsoft-standard-WSL2-x86_64-with-glibc2.39"
+        },
+        "code_sha256": {
+          "12_lock_baselines.py": "7373416b2053db8f15168a8e667688f75d02eae2ed212b196fa90c4b20d6ee72",
+          "02_lock_selections.py": "bd4427c96eada72f869fcfd08eb7d3ca7b521b3702ce997f7709917d41b2f131",
+          "train.py (linear head)": "d7582d7219e267b48adb7f4550e5fbde807c65c04d027708d221f28b85060c37"
+        },
+        "frozen_candidates_sha256": "b2d23c0993070885a7252734db3a184ba92296ae53c60121d679a831a30ce72d",
+        "unit_keys": "unit_keys.csv (780 keys)",
+        "note": "kcenter/kmeans rows identical to the earlier 5,200-row lock 3739a2f7\u2026"
+      },
+      "pending": [
+        "C: checks and approval",
+        "C: entropy-arm K1 input and 260 fits (selections delivered by D)"
+      ],
+      "accessed_new_scores": false,
+      "d_inputs": {
+        "baselines_input_sha256": "f345521210edf742e4022bf3ba204d3b3c8525c86bec59d16d243edbeb7f743b",
+        "baselines_input_units": 520,
+        "baselines_center_labels_sha256": "9b68689353d6fbe7cb2d44cafd4a635ed0e9bcb068d92943898fe6c07a043388",
+        "vr_seed12_input": "existing cache_D 524b7cf2e54db01b403eabfcdb43c4616d6fdaaeb0faeac6607856347ac81386 (coverage, random units)",
+        "fit_runner": "13_fit_units.py (C's train_bigru validate/fit/infer)",
+        "baselines_input_note": "input f3455212\u2026 was built from the 5,200-row kcenter/kmeans table, whose rows are identical to the kcenter/kmeans rows here"
+      }
+    },
+    "C": {
+      "approved": true,
+      "member": "C",
+      "time": "2026-11-29T12:35:52+08:00",
+      "accessed_new_scores": false,
+      "scope": "selection lock, common v2 scoring and fit configuration; C entropy input receipt follows",
+      "trial": {
+        "roster": 1,
+        "draw": 1,
+        "arms_matched": [
+          "kcenter",
+          "kmeans",
+          "entropy"
+        ],
+        "entropy_max_score_abs_deviation": 4.029273986816406e-05
+      },
+      "verified_units": 780,
+      "entropy_draws_replayed_from_locked_rankings": 260
+    }
+  },
+  "sha256": {
+    "D_signoff": "44c43903294e8e4de54f31f0c343b3e0753e3b5509f1e985b3352ac5a0c9a068",
+    "selection_lock": "e2a96efc8efac095432b37463a9ee71b14272de3f669e954461346876fdc02be",
+    "baseline_blocks": "021911bedc7dbb28cde9b1788d2074f5f6eb82367943707f0fcd5ac9d84c9444",
+    "entropy_blocks": "37721a74846a688c656efca28089c95d039eebf6d15892efd8cb082927276ea5",
+    "fit_runner": "5f9416d6c6da9cdb54d69c583ab928692bf8ea8ce5a4d8b6026c2bdc5d8be443",
+    "evaluation_index": "2ba2bcb8c4883f0af9dad658ed95ab49e53efe706c9924987b928e802f1a93a5",
+    "train_bigru.py": "1109e3af3d7db4bd110a1e8b5f12ba58e9627fdc326715b98893aadfdd2f0cb7",
+    "analysis.py": "39f7723a98392036ce9147abfc88c34315778520cfbfa9a811b47174e1d3cda4",
+    "candidate_supplement": "11d93f55caf66a1327e4b53c23ee90859616c6647e61fc016e01b05148edc3db",
+    "audit_script": "8798b2b2d83f5d8a69343c398cfbc1f986ad6904d0926543ecfe2347a3b6ce22"
+  }
+}
