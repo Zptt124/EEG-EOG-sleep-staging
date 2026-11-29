@@ -1,0 +1,23 @@
+{
+  "member": "D",
+  "approved": true,
+  "time": "2026-11-29T15:55+08:00",
+  "scope": "round 3 full main table",
+  "reviewed_C_commit": "d6704c0",
+  "C_main_table": "round3_C_main_table.md (C branch feat/cd-round3-c-context-selection-20261129)",
+  "C_main_table_sha256": "6a47a3517b4adf166bcc5781e91c637786578e3494f8153190dadf73bdf68dfe",
+  "checks": [
+    "C ctxkcenter input: all 260 units' supervised centers = anchors + scorable centers of D's locked ctxkcenter blocks (exact)",
+    "cross-machine replay of C's pre-assigned units ctxkcenter 01_01 and 30_10: 0 / 41,498 mismatches each",
+    "C replayed D's ctxcoverage 01_01 and 30_10: 0 mismatches (C_replay_D_spotchecks.json)",
+    "all 5 contrasts: analysis.py results equal C's table; D independent bootstrap same point estimates, CI endpoints within 0.02 pp"
+  ],
+  "results": {
+    "primary ctxcoverage - ctxkcenter": "+0.73 [-0.07, +1.54] magnitude unresolved",
+    "secondary ctxcoverage - coverage": "+0.03 [-0.45, +0.52] inside practical band",
+    "ctxcoverage - random": "+1.56 [+0.65, +2.51] follow-up",
+    "ctxkcenter - random": "+0.84 [+0.15, +1.54] magnitude unresolved",
+    "coverage - random": "+1.53 [+0.59, +2.53] follow-up"
+  },
+  "status": "round 3 closed (C and D signed); stop changing configurations on the 16 dev evaluators"
+}

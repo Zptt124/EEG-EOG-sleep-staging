@@ -1,0 +1,157 @@
+{
+  "ctxcoverage - ctxkcenter": {
+    "layer": "primary",
+    "analysis_py": {
+      "mean_pp": 0.727323864431684,
+      "ci95_pp": [
+        -0.06542280194878976,
+        1.540755312157086
+      ],
+      "decision": "magnitude_unresolved",
+      "sensitivity_multi_membership_ci95_pp": [
+        0.1091525322163969,
+        1.3583808726028588
+      ],
+      "leave_one_range_pp": [
+        0.4350324914226191,
+        0.9695389835236363
+      ],
+      "subcohort_effects_pp": [
+        0.7286405418046474,
+        0.8434265714583274
+      ]
+    },
+    "rosters_positive": 19,
+    "independent": {
+      "mean_pp": 0.7273238644316842,
+      "ci95_pp": [
+        -0.06100751129131585,
+        1.5442257832480693
+      ]
+    }
+  },
+  "ctxcoverage - coverage": {
+    "layer": "secondary",
+    "analysis_py": {
+      "mean_pp": 0.030677884286522874,
+      "ci95_pp": [
+        -0.451234191929918,
+        0.5248410544017951
+      ],
+      "decision": "inside_practical_band",
+      "sensitivity_multi_membership_ci95_pp": [
+        -0.3186146971685741,
+        0.4082655916699119
+      ],
+      "leave_one_range_pp": [
+        -0.10723516079998943,
+        0.17376413380972514
+      ],
+      "subcohort_effects_pp": [
+        -0.03308407558568072,
+        0.06862598642924111
+      ]
+    },
+    "rosters_positive": 17,
+    "independent": {
+      "mean_pp": 0.03067788428652289,
+      "ci95_pp": [
+        -0.45545701416014284,
+        0.5232578250452253
+      ]
+    }
+  },
+  "ctxcoverage - random": {
+    "layer": "reference",
+    "analysis_py": {
+      "mean_pp": 1.5639564214195905,
+      "ci95_pp": [
+        0.6515668073750344,
+        2.509185283914809
+      ],
+      "decision": "follow_up",
+      "sensitivity_multi_membership_ci95_pp": [
+        0.9171066416388196,
+        2.247055816625135
+      ],
+      "leave_one_range_pp": [
+        1.2255144983752357,
+        1.8633415460709475
+      ],
+      "subcohort_effects_pp": [
+        1.5492168860844333,
+        1.6622127374985436
+      ]
+    },
+    "rosters_positive": 20,
+    "independent": {
+      "mean_pp": 1.5639564214195905,
+      "ci95_pp": [
+        0.6659569364442235,
+        2.5303231070526344
+      ]
+    }
+  },
+  "ctxkcenter - random": {
+    "layer": "reference",
+    "analysis_py": {
+      "mean_pp": 0.8366325569879063,
+      "ci95_pp": [
+        0.15288524079616742,
+        1.542739471977945
+      ],
+      "decision": "magnitude_unresolved",
+      "sensitivity_multi_membership_ci95_pp": [
+        0.26484962446048677,
+        1.4135935505372241
+      ],
+      "leave_one_range_pp": [
+        0.6819431609855607,
+        1.0133479936506085
+      ],
+      "subcohort_effects_pp": [
+        0.8205763442797861,
+        0.8187861660402159
+      ]
+    },
+    "rosters_positive": 20,
+    "independent": {
+      "mean_pp": 0.8366325569879064,
+      "ci95_pp": [
+        0.14487806010558404,
+        1.523737476132191
+      ]
+    }
+  },
+  "coverage - random": {
+    "layer": "reference",
+    "analysis_py": {
+      "mean_pp": 1.5332785371330677,
+      "ci95_pp": [
+        0.5902807501102326,
+        2.527158598231514
+      ],
+      "decision": "follow_up",
+      "sensitivity_multi_membership_ci95_pp": [
+        0.8554637160062473,
+        2.225099216882021
+      ],
+      "leave_one_range_pp": [
+        1.205188371960637,
+        1.8690573020339347
+      ],
+      "subcohort_effects_pp": [
+        1.5823009616701142,
+        1.5935867510693025
+      ]
+    },
+    "rosters_positive": 21,
+    "independent": {
+      "mean_pp": 1.5332785371330675,
+      "ci95_pp": [
+        0.6060286738153238,
+        2.5208619669341896
+      ]
+    }
+  }
+}
