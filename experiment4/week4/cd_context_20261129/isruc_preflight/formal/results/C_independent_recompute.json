@@ -1,0 +1,91 @@
+{
+  "status": "independent_implementation_recomputed_by_C_side",
+  "review_scope": "Computational cross-check by the C side. D signoff pending.",
+  "run_at": "2026-11-29T19:32:46+08:00",
+  "counts_sha256": "70220ac1c4a28da39d51dc023fe7ec1e663b05f4e7f926ce4b840c138cf06868",
+  "published_results_sha256": "606a70e99d00322064ef990445b3cddc0b7ceb4c0e71b4ded30ab46573d71e78",
+  "script_sha256": "294bafc5899c09b175f5de2f470209345d2c4ab57da5e89fd4ab614a8bc7b6ff",
+  "numpy": "1.26.4",
+  "bootstrap_seed": 0,
+  "resamples": 10000,
+  "bootstrap": "Shared roster and evaluator draws; independent repeat draws per arm and roster occurrence",
+  "interval_comparison": "Equivalent sampling scheme with a different sequence from the published implementation",
+  "main_contrasts": {
+    "V_minus_R": {
+      "mean_pp": 0.7706774902047755,
+      "ci95_pp": [
+        0.01174492077285585,
+        1.5275127160629483
+      ],
+      "published_ci95_pp": [
+        0.023717751321222218,
+        1.5453610317623185
+      ],
+      "endpoint_difference_pp": [
+        -0.011972830548366368,
+        -0.017848315699370287
+      ]
+    },
+    "V_minus_kcenter": {
+      "mean_pp": 0.5202782957453707,
+      "ci95_pp": [
+        -0.2445157524634272,
+        1.3171280956181592
+      ],
+      "published_ci95_pp": [
+        -0.25545548598776935,
+        1.3121274133927165
+      ],
+      "endpoint_difference_pp": [
+        0.01093973352434216,
+        0.005000682225442699
+      ]
+    }
+  },
+  "gate": {
+    "V_minus_R": "pass",
+    "V_minus_kcenter": "does_not_pass"
+  },
+  "gate_matches_published": true,
+  "sensitivity_groups": {
+    "41": {
+      "evaluated_centers": 36197,
+      "macro_f1_pp": {
+        "coverage": 68.09965665803144,
+        "kcenter": 67.57937836228606,
+        "random": 67.32897916782666
+      },
+      "contrasts_pp": {
+        "V_minus_R": 0.7706774902047755,
+        "V_minus_kcenter": 0.5202782957453707
+      },
+      "matches_published_point_estimates": true
+    },
+    "17": {
+      "evaluated_centers": 15381,
+      "macro_f1_pp": {
+        "coverage": 5.847197544191913,
+        "kcenter": 5.222464440629824,
+        "random": 5.645002881701563
+      },
+      "contrasts_pp": {
+        "V_minus_R": 0.20219466249035012,
+        "V_minus_kcenter": 0.6247331035620896
+      },
+      "matches_published_point_estimates": true
+    },
+    "58": {
+      "evaluated_centers": 51578,
+      "macro_f1_pp": {
+        "coverage": 53.07501447923871,
+        "kcenter": 52.67734912500372,
+        "random": 52.541910164949314
+      },
+      "contrasts_pp": {
+        "V_minus_R": 0.5331043142893961,
+        "V_minus_kcenter": 0.39766535423498794
+      },
+      "matches_published_point_estimates": true
+    }
+  }
+}

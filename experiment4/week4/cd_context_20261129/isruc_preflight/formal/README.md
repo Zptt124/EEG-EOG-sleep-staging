@@ -34,3 +34,10 @@ C 运行 V 和 k-center，D 用同一入口设置 `--role D` 运行 R。每个�
 三臂结果汇总时，`report_isruc.py` 逐单元核对预测、评估中心索引和逐人混淆计数。三臂计数包的轴依次为臂、名单、重复、评估者、真值、预测。评估角色和起点人员也在包内。D 可按 `evaluation_roles` 取主评估的 41 晚进行独立复算。17 晚和 58 晚另报沿用同批拟合的描述性点估计。
 
 [主表](results/main_table.md) · [逐拟合散列](results/fit_manifest.csv) · [双签记录](https://github.com/Zptt124/EEG-EOG-sleep-staging/blob/0a660d7f1f7ff5a69b003207a8281d1a3710c5fb/experiment4/week4/cd_context_20261129/round4_isruc/formal/joint_formal_fitting_lock.json) · [C 拟合、预测与三臂计数下载](https://github.com/Zptt124/EEG-EOG-sleep-staging/releases/tag/c-isruc-V-kcenter-fits-v01-20261129)
+
+C 侧另用独立实现复算了两个主比较及 41、17、58 晚的点估计。两项固定顺序判定一致，D 签字待补。[复算回执](results/C_independent_recompute.json)
+
+```bash
+python recompute_isruc.py --counts /path/to/isruc_three_arm_counts_v01.npz \
+  --published results/main_results.json --out /path/to/recompute_receipt.json
+```
