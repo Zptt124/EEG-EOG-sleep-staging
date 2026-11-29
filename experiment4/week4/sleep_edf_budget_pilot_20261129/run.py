@@ -311,7 +311,7 @@ def publish(out):
             target = destination / name
             shutil.copyfile(source, target)
             changed.append(target.relative_to(repo).as_posix())
-    git("add", "--sparse", "--", *(f":(top){p}" for p in changed))
+    git("add", "--sparse", "--force", "--", *(f":(top){p}" for p in changed))
     staged = git("diff", "--cached", "--name-only").splitlines()
     assert set(staged) <= set(changed), "Unrelated changes staged in publication worktree"
     if staged:
