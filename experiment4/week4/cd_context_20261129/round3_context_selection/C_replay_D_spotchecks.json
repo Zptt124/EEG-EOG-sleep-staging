@@ -1,0 +1,23 @@
+{
+  "arm": "ctxcoverage",
+  "units": {
+    "01_01": {
+      "agreement": 1.0,
+      "mismatches": 0,
+      "centers": 41498,
+      "macro_f1_delta_pp": 0.0,
+      "passes": true
+    },
+    "30_10": {
+      "agreement": 1.0,
+      "mismatches": 0,
+      "centers": 41498,
+      "macro_f1_delta_pp": 0.0,
+      "passes": true
+    }
+  },
+  "input_sha256": "92a4c954a77954dc4b664bf287e5bc1ce8f0e4ea16cbae9b4dab3e2a09f32d4f",
+  "reference_sha256": "65f413dfd93c25fe5d5170a8707aacb0ba7019bd778e77f7f0c0ecfcc75fa6e2",
+  "lock_sha256": "593b5a10cc61513bf61fe0638a3650b39984ab884766d871fffb89ba41c8f881",
+  "all_pass": true
+}
