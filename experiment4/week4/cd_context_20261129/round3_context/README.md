@@ -10,3 +10,7 @@
 - 原 V、R 的复用凭据（选块、有效监督中心、评估索引、K1 配置的散列）写在 `round3_signoff_D.json`。
 - 新 V 输入缓存：260 个单元，SHA-256 `92a4c954a77954dc4b664bf287e5bc1ce8f0e4ea16cbae9b4dab3e2a09f32d4f`（C 的 `make_d_input.py`；无缺失邻段）。新 V 拟合已开始，签出前不出分。
 - **D 签出**：`round3_signoff_D.json`。待 C 核对与批准；签出前不计算任何新比较。
+
+## 新 V 拟合（已完成，签出前未出分）
+
+260 个 K1 BiGRU 拟合（seed 0）已完成，无错误。Release [`d-cd-round3-ctxcoverage-v01-20261129`](https://github.com/Zptt124/EEG-EOG-sleep-staging/releases/tag/d-cd-round3-ctxcoverage-v01-20261129)：逐评估者混淆计数 `D_round3_ctxcoverage_counts_seed0.npz`（轴：名单、重复、评估者、真值、预测）；带评估中心 ID 的逐段预测 `D_round3_ctxcoverage_predictions_seed0.npz`（按锁定的 41,498 个中心对齐）；全部拟合与可复跑输入。
