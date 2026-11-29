@@ -1,0 +1,55 @@
+{
+  "passed": true,
+  "roster": 1,
+  "draw": 1,
+  "blocks_checked": 30,
+  "lock_units_validated": 780,
+  "candidate_blocks": 564,
+  "target_epochs": 10000,
+  "kcenter_fallbacks": 0,
+  "d_lock_commit": "197e83910dad3b21b6f4566a69fcb2ca8ae22797",
+  "d_lock_sha256": "177ef9cf15f60409468ec09ec253cb17aefb1ad517c4e2b3ffcae49da7b01b47",
+  "arm_blocks_sha256": "aec53b240636875245ef3795d961a5c619bbf95db5f2718ff38194880a8c6eb0",
+  "c_inclusion_sha256": "8c446d1f3f43b7466a4cb9d6ec7d0ace7e424df919736f16027401be48f17846",
+  "numpy": "1.26.4",
+  "ordered_blocks": {
+    "random": [
+      "ISRUC_I_021_0311",
+      "ISRUC_I_082_0307",
+      "ISRUC_I_034_0244",
+      "ISRUC_I_051_0066",
+      "ISRUC_I_063_0604",
+      "ISRUC_I_023_0666",
+      "ISRUC_I_061_0551",
+      "ISRUC_I_082_0607",
+      "ISRUC_I_088_0727",
+      "ISRUC_I_068_0845"
+    ],
+    "coverage": [
+      "ISRUC_I_020_0619",
+      "ISRUC_I_021_0971",
+      "ISRUC_I_061_0191",
+      "ISRUC_I_097_0550",
+      "ISRUC_I_062_0672",
+      "ISRUC_I_088_0547",
+      "ISRUC_I_045_0138",
+      "ISRUC_I_057_0136",
+      "ISRUC_I_089_0840",
+      "ISRUC_I_035_0222"
+    ],
+    "kcenter": [
+      "ISRUC_I_019_0678",
+      "ISRUC_I_064_0303",
+      "ISRUC_I_043_0361",
+      "ISRUC_I_098_0546",
+      "ISRUC_I_067_0785",
+      "ISRUC_I_090_0123",
+      "ISRUC_I_090_0483",
+      "ISRUC_I_064_0723",
+      "ISRUC_I_034_0304",
+      "ISRUC_I_089_0420"
+    ]
+  },
+  "labels_loaded": false,
+  "scores_computed": 0
+}

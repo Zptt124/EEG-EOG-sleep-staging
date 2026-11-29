@@ -1,0 +1,19 @@
+{
+  "signoff": "C",
+  "stage": "three-arm selection table",
+  "approved": true,
+  "c_signed_at": "2026-11-29T18:20:15+08:00",
+  "d_lock_commit": "197e83910dad3b21b6f4566a69fcb2ca8ae22797",
+  "d_lock_sha256": "177ef9cf15f60409468ec09ec253cb17aefb1ad517c4e2b3ffcae49da7b01b47",
+  "arm_blocks_sha256": "aec53b240636875245ef3795d961a5c619bbf95db5f2718ff38194880a8c6eb0",
+  "c_inclusion_sha256": "8c446d1f3f43b7466a4cb9d6ec7d0ace7e424df919736f16027401be48f17846",
+  "c_first_units_receipt_sha256": "f7fbf4804d3f139cb90218bf2f78e3156f5d8e59f42ee8e650115673a657daeb",
+  "verified": {
+    "first_unit_blocks": 30,
+    "full_table_units": 780,
+    "ordered_V_and_kcenter_match": true
+  },
+  "formal_fits": 0,
+  "scores_computed": 0,
+  "requires_both_signatures_for_formal_fitting": true
+}
