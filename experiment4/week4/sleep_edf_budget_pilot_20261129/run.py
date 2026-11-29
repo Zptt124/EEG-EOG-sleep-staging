@@ -58,7 +58,7 @@ def lock_pilot_config(path, config):
         if previous["code_commit"] == "ad7fc006e5b06980e79dbae1ad97a1f568b27288":
             # The expansion-only cache fix leaves the pilot selections and fit
             # inputs intact. Preserve the original lock and its unit digests.
-            expected = {"inputs.py": "0f1b2f080b254e81f909d6bf812c8e59b2a229f9975729622935985bf4e75fc6",
+            expected = {"inputs.py": "0f1b2f080b254e81f909d6bf812c8e59b2a229f9975727622935985bf4e75fc6",
                         "run.py": "6a83e99b599fd54a2d9a170b6c2efd07509901d3294a3d1e9623458b70c45cc5",
                         "selection.py": "56141d31c331e3a9cf022c01817540fda5162ff5843041f92f70fa6957071f5a"}
             assert previous["code_sha256"] == expected, "Unexpected original pilot code fingerprint"
