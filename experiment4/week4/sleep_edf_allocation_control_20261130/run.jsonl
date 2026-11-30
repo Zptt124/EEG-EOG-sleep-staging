@@ -1,0 +1,47 @@
+{"time": "2026-11-30T13:52:02.107806+08:00", "event": "preparing"}
+{"time": "2026-11-30T13:52:36.951536+08:00", "event": "locked", "rosters": {"allocation": 16, "selection": 26}, "fits": {"allocation": 144, "selection": 182}, "config_sha256": "104e67c2f78b6eb06d675bcd86d3b4aa8d5faee03ddaf7d2bb84b15a71ddf391"}
+{"time": "2026-11-30T13:53:12.623027+08:00", "event": "roster_complete", "experiment": "allocation", "completed": 1, "total": 16, "fits": 9, "seconds": 34.89}
+{"time": "2026-11-30T13:53:36.446142+08:00", "event": "roster_complete", "experiment": "allocation", "completed": 2, "total": 16, "fits": 18, "seconds": 58.71}
+{"time": "2026-11-30T13:54:00.405956+08:00", "event": "roster_complete", "experiment": "allocation", "completed": 3, "total": 16, "fits": 27, "seconds": 82.67}
+{"time": "2026-11-30T13:54:24.673349+08:00", "event": "roster_complete", "experiment": "allocation", "completed": 4, "total": 16, "fits": 36, "seconds": 106.94}
+{"time": "2026-11-30T13:54:48.562962+08:00", "event": "roster_complete", "experiment": "allocation", "completed": 5, "total": 16, "fits": 45, "seconds": 130.83}
+{"time": "2026-11-30T13:55:13.012397+08:00", "event": "roster_complete", "experiment": "allocation", "completed": 6, "total": 16, "fits": 54, "seconds": 155.28}
+{"time": "2026-11-30T13:55:36.380383+08:00", "event": "roster_complete", "experiment": "allocation", "completed": 7, "total": 16, "fits": 63, "seconds": 178.65}
+{"time": "2026-11-30T13:55:59.085408+08:00", "event": "roster_complete", "experiment": "allocation", "completed": 8, "total": 16, "fits": 72, "seconds": 201.35}
+{"time": "2026-11-30T13:56:22.645327+08:00", "event": "roster_complete", "experiment": "allocation", "completed": 9, "total": 16, "fits": 81, "seconds": 224.91}
+{"time": "2026-11-30T13:56:46.045471+08:00", "event": "roster_complete", "experiment": "allocation", "completed": 10, "total": 16, "fits": 90, "seconds": 248.31}
+{"time": "2026-11-30T13:57:10.380630+08:00", "event": "roster_complete", "experiment": "allocation", "completed": 11, "total": 16, "fits": 99, "seconds": 272.65}
+{"time": "2026-11-30T13:57:33.872531+08:00", "event": "roster_complete", "experiment": "allocation", "completed": 12, "total": 16, "fits": 108, "seconds": 296.14}
+{"time": "2026-11-30T13:57:57.285562+08:00", "event": "roster_complete", "experiment": "allocation", "completed": 13, "total": 16, "fits": 117, "seconds": 319.55}
+{"time": "2026-11-30T13:58:21.195732+08:00", "event": "roster_complete", "experiment": "allocation", "completed": 14, "total": 16, "fits": 126, "seconds": 343.46}
+{"time": "2026-11-30T13:58:41.884043+08:00", "event": "roster_complete", "experiment": "allocation", "completed": 15, "total": 16, "fits": 135, "seconds": 364.15}
+{"time": "2026-11-30T13:59:05.931771+08:00", "event": "roster_complete", "experiment": "allocation", "completed": 16, "total": 16, "fits": 144, "seconds": 388.2}
+{"time": "2026-11-30T13:59:06.832301+08:00", "event": "experiment_complete", "experiment": "allocation", "fits": 144, "seconds": 389.1}
+{"time": "2026-11-30T13:59:43.336575+08:00", "event": "roster_complete", "experiment": "selection", "completed": 1, "total": 26, "fits": 7, "seconds": 36.5}
+{"time": "2026-11-30T14:00:20.324416+08:00", "event": "roster_complete", "experiment": "selection", "completed": 2, "total": 26, "fits": 14, "seconds": 73.48}
+{"time": "2026-11-30T14:00:56.415436+08:00", "event": "roster_complete", "experiment": "selection", "completed": 3, "total": 26, "fits": 21, "seconds": 109.58}
+{"time": "2026-11-30T14:01:32.250212+08:00", "event": "roster_complete", "experiment": "selection", "completed": 4, "total": 26, "fits": 28, "seconds": 145.41}
+{"time": "2026-11-30T14:02:08.268017+08:00", "event": "roster_complete", "experiment": "selection", "completed": 5, "total": 26, "fits": 35, "seconds": 181.43}
+{"time": "2026-11-30T14:02:44.119623+08:00", "event": "roster_complete", "experiment": "selection", "completed": 6, "total": 26, "fits": 42, "seconds": 217.28}
+{"time": "2026-11-30T14:03:19.274948+08:00", "event": "roster_complete", "experiment": "selection", "completed": 7, "total": 26, "fits": 49, "seconds": 252.44}
+{"time": "2026-11-30T14:03:57.047104+08:00", "event": "roster_complete", "experiment": "selection", "completed": 8, "total": 26, "fits": 56, "seconds": 290.21}
+{"time": "2026-11-30T14:04:33.947268+08:00", "event": "roster_complete", "experiment": "selection", "completed": 9, "total": 26, "fits": 63, "seconds": 327.11}
+{"time": "2026-11-30T14:05:11.643785+08:00", "event": "roster_complete", "experiment": "selection", "completed": 10, "total": 26, "fits": 70, "seconds": 364.8}
+{"time": "2026-11-30T14:05:47.571234+08:00", "event": "roster_complete", "experiment": "selection", "completed": 11, "total": 26, "fits": 77, "seconds": 400.73}
+{"time": "2026-11-30T14:06:23.200384+08:00", "event": "roster_complete", "experiment": "selection", "completed": 12, "total": 26, "fits": 84, "seconds": 436.36}
+{"time": "2026-11-30T14:07:00.460015+08:00", "event": "roster_complete", "experiment": "selection", "completed": 13, "total": 26, "fits": 91, "seconds": 473.62}
+{"time": "2026-11-30T14:07:34.372934+08:00", "event": "roster_complete", "experiment": "selection", "completed": 14, "total": 26, "fits": 98, "seconds": 507.53}
+{"time": "2026-11-30T14:08:07.856897+08:00", "event": "roster_complete", "experiment": "selection", "completed": 15, "total": 26, "fits": 105, "seconds": 541.02}
+{"time": "2026-11-30T14:08:43.352582+08:00", "event": "roster_complete", "experiment": "selection", "completed": 16, "total": 26, "fits": 112, "seconds": 576.51}
+{"time": "2026-11-30T14:09:20.250462+08:00", "event": "roster_complete", "experiment": "selection", "completed": 17, "total": 26, "fits": 119, "seconds": 613.41}
+{"time": "2026-11-30T14:09:57.066985+08:00", "event": "roster_complete", "experiment": "selection", "completed": 18, "total": 26, "fits": 126, "seconds": 650.23}
+{"time": "2026-11-30T14:10:32.626346+08:00", "event": "roster_complete", "experiment": "selection", "completed": 19, "total": 26, "fits": 133, "seconds": 685.79}
+{"time": "2026-11-30T14:11:07.746655+08:00", "event": "roster_complete", "experiment": "selection", "completed": 20, "total": 26, "fits": 140, "seconds": 720.91}
+{"time": "2026-11-30T14:11:43.420180+08:00", "event": "roster_complete", "experiment": "selection", "completed": 21, "total": 26, "fits": 147, "seconds": 756.58}
+{"time": "2026-11-30T14:12:20.377934+08:00", "event": "roster_complete", "experiment": "selection", "completed": 22, "total": 26, "fits": 154, "seconds": 793.54}
+{"time": "2026-11-30T14:12:57.409426+08:00", "event": "roster_complete", "experiment": "selection", "completed": 23, "total": 26, "fits": 161, "seconds": 830.57}
+{"time": "2026-11-30T14:13:34.845521+08:00", "event": "roster_complete", "experiment": "selection", "completed": 24, "total": 26, "fits": 168, "seconds": 868.01}
+{"time": "2026-11-30T14:14:10.499877+08:00", "event": "roster_complete", "experiment": "selection", "completed": 25, "total": 26, "fits": 175, "seconds": 903.66}
+{"time": "2026-11-30T14:14:47.417176+08:00", "event": "roster_complete", "experiment": "selection", "completed": 26, "total": 26, "fits": 182, "seconds": 940.58}
+{"time": "2026-11-30T14:14:48.518335+08:00", "event": "experiment_complete", "experiment": "selection", "fits": 182, "seconds": 941.68}
+{"time": "2026-11-30T14:14:48.529027+08:00", "event": "completed", "seconds": 1366.42}

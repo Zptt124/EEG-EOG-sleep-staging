@@ -1,0 +1,499 @@
+{"time": "2026-11-30T12:45:47.238046+08:00", "event": "preparing"}
+{"time": "2026-11-30T12:47:00.455166+08:00", "event": "preparing"}
+{"time": "2026-11-30T12:47:31.143909+08:00", "event": "preparing"}
+{"time": "2026-11-30T12:48:06.138720+08:00", "event": "locked", "evaluation_centers": 20937, "excluded_missing_neighbors": 18, "setup_seconds": 34.99, "rosters": 26, "subjects": ["SC400", "SC422", "SC432", "SC435", "SC441", "SC451", "SC470", "SC473"]}
+{"time": "2026-11-30T12:48:16.210989+08:00", "event": "fit_complete", "roster": 1, "arm": "coverage", "draw": 1}
+{"time": "2026-11-30T12:48:21.048822+08:00", "event": "fit_complete", "roster": 1, "arm": "coverage", "draw": 2}
+{"time": "2026-11-30T12:48:23.378167+08:00", "event": "fit_complete", "roster": 1, "arm": "coverage", "draw": 3}
+{"time": "2026-11-30T12:48:25.219108+08:00", "event": "query", "roster": 1, "step": 1, "block": "SC4552:1208", "score": 0.12234818363413034}
+{"time": "2026-11-30T12:48:26.967823+08:00", "event": "query", "roster": 1, "step": 2, "block": "SC4591:1550", "score": 0.08694157586104828}
+{"time": "2026-11-30T12:48:28.852854+08:00", "event": "query", "roster": 1, "step": 3, "block": "SC4531:1690", "score": 0.1531117486816706}
+{"time": "2026-11-30T12:48:30.650636+08:00", "event": "query", "roster": 1, "step": 4, "block": "SC4522:1352", "score": 0.12297009568964828}
+{"time": "2026-11-30T12:48:32.614802+08:00", "event": "query", "roster": 1, "step": 5, "block": "SC4591:1490", "score": 0.17877026988923292}
+{"time": "2026-11-30T12:48:34.705866+08:00", "event": "query", "roster": 1, "step": 6, "block": "SC4151:1772", "score": 0.18591956645959937}
+{"time": "2026-11-30T12:48:36.894245+08:00", "event": "query", "roster": 1, "step": 7, "block": "SC4552:1028", "score": 0.06709182468106034}
+{"time": "2026-11-30T12:48:39.158896+08:00", "event": "query", "roster": 1, "step": 8, "block": "SC4101:918", "score": 0.11509393771362346}
+{"time": "2026-11-30T12:48:41.597346+08:00", "event": "fit_complete", "roster": 1, "arm": "upass_block", "draw": 1}
+{"time": "2026-11-30T12:48:43.965345+08:00", "event": "fit_complete", "roster": 1, "arm": "kcenter", "draw": 1}
+{"time": "2026-11-30T12:48:46.501458+08:00", "event": "fit_complete", "roster": 1, "arm": "kcenter", "draw": 2}
+{"time": "2026-11-30T12:48:49.025005+08:00", "event": "fit_complete", "roster": 1, "arm": "kcenter", "draw": 3}
+{"time": "2026-11-30T12:48:51.666663+08:00", "event": "fit_complete", "roster": 1, "arm": "random", "draw": 1}
+{"time": "2026-11-30T12:48:54.223251+08:00", "event": "fit_complete", "roster": 1, "arm": "random", "draw": 2}
+{"time": "2026-11-30T12:48:56.726171+08:00", "event": "fit_complete", "roster": 1, "arm": "random", "draw": 3}
+{"time": "2026-11-30T12:48:56.732375+08:00", "event": "roster_complete", "roster": 1, "completed": 1, "total": 26, "seconds": 50.58}
+{"time": "2026-11-30T12:49:01.169548+08:00", "event": "fit_complete", "roster": 2, "arm": "coverage", "draw": 1}
+{"time": "2026-11-30T12:49:03.696950+08:00", "event": "fit_complete", "roster": 2, "arm": "coverage", "draw": 2}
+{"time": "2026-11-30T12:49:06.387590+08:00", "event": "fit_complete", "roster": 2, "arm": "coverage", "draw": 3}
+{"time": "2026-11-30T12:49:08.467383+08:00", "event": "query", "roster": 2, "step": 1, "block": "SC4212:1512", "score": 0.20553131258027657}
+{"time": "2026-11-30T12:49:09.723423+08:00", "event": "query", "roster": 2, "step": 2, "block": "SC4591:1550", "score": 0.11899240514390054}
+{"time": "2026-11-30T12:49:11.495264+08:00", "event": "query", "roster": 2, "step": 3, "block": "SC4341:1466", "score": 0.14212326849388104}
+{"time": "2026-11-30T12:49:13.331763+08:00", "event": "query", "roster": 2, "step": 4, "block": "SC4341:1586", "score": 0.08463546229643233}
+{"time": "2026-11-30T12:49:15.327837+08:00", "event": "query", "roster": 2, "step": 5, "block": "SC4122:1862", "score": 0.14277225336499086}
+{"time": "2026-11-30T12:49:17.347755+08:00", "event": "query", "roster": 2, "step": 6, "block": "SC4822:1150", "score": 0.09915128628533726}
+{"time": "2026-11-30T12:49:19.462218+08:00", "event": "query", "roster": 2, "step": 7, "block": "SC4282:1580", "score": 0.11570976897360881}
+{"time": "2026-11-30T12:49:21.589365+08:00", "event": "query", "roster": 2, "step": 8, "block": "SC4822:1210", "score": 0.054053679034506655}
+{"time": "2026-11-30T12:49:23.938428+08:00", "event": "fit_complete", "roster": 2, "arm": "upass_block", "draw": 1}
+{"time": "2026-11-30T12:49:26.275301+08:00", "event": "fit_complete", "roster": 2, "arm": "kcenter", "draw": 1}
+{"time": "2026-11-30T12:49:28.733304+08:00", "event": "fit_complete", "roster": 2, "arm": "kcenter", "draw": 2}
+{"time": "2026-11-30T12:49:31.048689+08:00", "event": "fit_complete", "roster": 2, "arm": "kcenter", "draw": 3}
+{"time": "2026-11-30T12:49:33.345023+08:00", "event": "fit_complete", "roster": 2, "arm": "random", "draw": 1}
+{"time": "2026-11-30T12:49:35.706282+08:00", "event": "fit_complete", "roster": 2, "arm": "random", "draw": 2}
+{"time": "2026-11-30T12:49:38.130863+08:00", "event": "fit_complete", "roster": 2, "arm": "random", "draw": 3}
+{"time": "2026-11-30T12:49:38.136034+08:00", "event": "roster_complete", "roster": 2, "completed": 2, "total": 26, "seconds": 41.79}
+{"time": "2026-11-30T12:49:41.678938+08:00", "event": "fit_complete", "roster": 3, "arm": "coverage", "draw": 1}
+{"time": "2026-11-30T12:49:44.072414+08:00", "event": "fit_complete", "roster": 3, "arm": "coverage", "draw": 2}
+{"time": "2026-11-30T12:49:46.557134+08:00", "event": "fit_complete", "roster": 3, "arm": "coverage", "draw": 3}
+{"time": "2026-11-30T12:49:48.323338+08:00", "event": "query", "roster": 3, "step": 1, "block": "SC4401:1390", "score": 0.17806063526169433}
+{"time": "2026-11-30T12:49:49.966250+08:00", "event": "query", "roster": 3, "step": 2, "block": "SC4101:1278", "score": 0.14789921352275723}
+{"time": "2026-11-30T12:49:51.804752+08:00", "event": "query", "roster": 3, "step": 3, "block": "SC4101:1578", "score": 0.3049417613446124}
+{"time": "2026-11-30T12:49:53.744166+08:00", "event": "query", "roster": 3, "step": 4, "block": "SC4082:828", "score": 0.13542570693434727}
+{"time": "2026-11-30T12:49:55.711838+08:00", "event": "query", "roster": 3, "step": 5, "block": "SC4401:1030", "score": 0.09562117505420685}
+{"time": "2026-11-30T12:49:57.765527+08:00", "event": "query", "roster": 3, "step": 6, "block": "SC4441:1876", "score": 0.069331169847379}
+{"time": "2026-11-30T12:49:59.938333+08:00", "event": "query", "roster": 3, "step": 7, "block": "SC4082:1548", "score": 0.07641308702083632}
+{"time": "2026-11-30T12:50:02.073644+08:00", "event": "query", "roster": 3, "step": 8, "block": "SC4082:1128", "score": 0.03043404253901618}
+{"time": "2026-11-30T12:50:04.443562+08:00", "event": "fit_complete", "roster": 3, "arm": "upass_block", "draw": 1}
+{"time": "2026-11-30T12:50:06.816897+08:00", "event": "fit_complete", "roster": 3, "arm": "kcenter", "draw": 1}
+{"time": "2026-11-30T12:50:09.196300+08:00", "event": "fit_complete", "roster": 3, "arm": "kcenter", "draw": 2}
+{"time": "2026-11-30T12:50:11.549817+08:00", "event": "fit_complete", "roster": 3, "arm": "kcenter", "draw": 3}
+{"time": "2026-11-30T12:50:13.943197+08:00", "event": "fit_complete", "roster": 3, "arm": "random", "draw": 1}
+{"time": "2026-11-30T12:50:16.381313+08:00", "event": "fit_complete", "roster": 3, "arm": "random", "draw": 2}
+{"time": "2026-11-30T12:50:18.831492+08:00", "event": "fit_complete", "roster": 3, "arm": "random", "draw": 3}
+{"time": "2026-11-30T12:50:18.836702+08:00", "event": "roster_complete", "roster": 3, "completed": 3, "total": 26, "seconds": 40.69}
+{"time": "2026-11-30T12:50:22.496323+08:00", "event": "fit_complete", "roster": 5, "arm": "coverage", "draw": 1}
+{"time": "2026-11-30T12:50:24.822265+08:00", "event": "fit_complete", "roster": 5, "arm": "coverage", "draw": 2}
+{"time": "2026-11-30T12:50:27.248573+08:00", "event": "fit_complete", "roster": 5, "arm": "coverage", "draw": 3}
+{"time": "2026-11-30T12:50:29.014546+08:00", "event": "query", "roster": 5, "step": 1, "block": "SC4722:1730", "score": 0.1341763094489352}
+{"time": "2026-11-30T12:50:30.764209+08:00", "event": "query", "roster": 5, "step": 2, "block": "SC4151:1592", "score": 0.08034261001933295}
+{"time": "2026-11-30T12:50:32.539858+08:00", "event": "query", "roster": 5, "step": 3, "block": "SC4362:1564", "score": 0.1773708245788532}
+{"time": "2026-11-30T12:50:34.264138+08:00", "event": "query", "roster": 5, "step": 4, "block": "SC4362:1804", "score": 0.21658027620669254}
+{"time": "2026-11-30T12:50:35.797219+08:00", "event": "query", "roster": 5, "step": 5, "block": "SC4552:1208", "score": 0.147600491674221}
+{"time": "2026-11-30T12:50:37.770423+08:00", "event": "query", "roster": 5, "step": 6, "block": "SC4362:1384", "score": 0.1166695226878071}
+{"time": "2026-11-30T12:50:40.044472+08:00", "event": "query", "roster": 5, "step": 7, "block": "SC4032:1090", "score": 0.05722413143661677}
+{"time": "2026-11-30T12:50:42.187463+08:00", "event": "query", "roster": 5, "step": 8, "block": "SC4552:908", "score": 0.04356569830044803}
+{"time": "2026-11-30T12:50:44.518586+08:00", "event": "fit_complete", "roster": 5, "arm": "upass_block", "draw": 1}
+{"time": "2026-11-30T12:50:46.935271+08:00", "event": "fit_complete", "roster": 5, "arm": "kcenter", "draw": 1}
+{"time": "2026-11-30T12:50:49.434330+08:00", "event": "fit_complete", "roster": 5, "arm": "kcenter", "draw": 2}
+{"time": "2026-11-30T12:50:51.881505+08:00", "event": "fit_complete", "roster": 5, "arm": "kcenter", "draw": 3}
+{"time": "2026-11-30T12:50:54.278156+08:00", "event": "fit_complete", "roster": 5, "arm": "random", "draw": 1}
+{"time": "2026-11-30T12:50:56.633613+08:00", "event": "fit_complete", "roster": 5, "arm": "random", "draw": 2}
+{"time": "2026-11-30T12:50:59.082214+08:00", "event": "fit_complete", "roster": 5, "arm": "random", "draw": 3}
+{"time": "2026-11-30T12:50:59.087828+08:00", "event": "roster_complete", "roster": 5, "completed": 4, "total": 26, "seconds": 40.65}
+{"time": "2026-11-30T12:51:02.334505+08:00", "event": "fit_complete", "roster": 7, "arm": "coverage", "draw": 1}
+{"time": "2026-11-30T12:51:04.736466+08:00", "event": "fit_complete", "roster": 7, "arm": "coverage", "draw": 2}
+{"time": "2026-11-30T12:51:07.222286+08:00", "event": "fit_complete", "roster": 7, "arm": "coverage", "draw": 3}
+{"time": "2026-11-30T12:51:08.409334+08:00", "event": "query", "roster": 7, "step": 1, "block": "SC4722:1850", "score": 0.13388021017748347}
+{"time": "2026-11-30T12:51:10.041330+08:00", "event": "query", "roster": 7, "step": 2, "block": "SC4722:1310", "score": 0.12680216857598206}
+{"time": "2026-11-30T12:51:11.724574+08:00", "event": "query", "roster": 7, "step": 3, "block": "SC4722:1550", "score": 0.0906043714080309}
+{"time": "2026-11-30T12:51:13.522170+08:00", "event": "query", "roster": 7, "step": 4, "block": "SC4011:710", "score": 0.08788497900904894}
+{"time": "2026-11-30T12:51:15.668786+08:00", "event": "query", "roster": 7, "step": 5, "block": "SC4822:1750", "score": 0.09351909977967979}
+{"time": "2026-11-30T12:51:17.904121+08:00", "event": "query", "roster": 7, "step": 6, "block": "SC4282:1880", "score": 0.1409327588732111}
+{"time": "2026-11-30T12:51:20.278424+08:00", "event": "query", "roster": 7, "step": 7, "block": "SC4822:1930", "score": 0.05427030713710839}
+{"time": "2026-11-30T12:51:22.430010+08:00", "event": "query", "roster": 7, "step": 8, "block": "SC4722:1730", "score": 0.09533274183406545}
+{"time": "2026-11-30T12:51:24.800916+08:00", "event": "fit_complete", "roster": 7, "arm": "upass_block", "draw": 1}
+{"time": "2026-11-30T12:51:27.266929+08:00", "event": "fit_complete", "roster": 7, "arm": "kcenter", "draw": 1}
+{"time": "2026-11-30T12:51:29.647260+08:00", "event": "fit_complete", "roster": 7, "arm": "kcenter", "draw": 2}
+{"time": "2026-11-30T12:51:32.050376+08:00", "event": "fit_complete", "roster": 7, "arm": "kcenter", "draw": 3}
+{"time": "2026-11-30T12:51:34.507212+08:00", "event": "fit_complete", "roster": 7, "arm": "random", "draw": 1}
+{"time": "2026-11-30T12:51:36.997290+08:00", "event": "fit_complete", "roster": 7, "arm": "random", "draw": 2}
+{"time": "2026-11-30T12:51:39.506282+08:00", "event": "fit_complete", "roster": 7, "arm": "random", "draw": 3}
+{"time": "2026-11-30T12:51:39.511476+08:00", "event": "roster_complete", "roster": 7, "completed": 5, "total": 26, "seconds": 40.92}
+{"time": "2026-11-30T12:51:42.317668+08:00", "event": "fit_complete", "roster": 8, "arm": "coverage", "draw": 1}
+{"time": "2026-11-30T12:51:44.681324+08:00", "event": "fit_complete", "roster": 8, "arm": "coverage", "draw": 2}
+{"time": "2026-11-30T12:51:47.094229+08:00", "event": "fit_complete", "roster": 8, "arm": "coverage", "draw": 3}
+{"time": "2026-11-30T12:51:48.878457+08:00", "event": "query", "roster": 8, "step": 1, "block": "SC4522:1832", "score": 0.15599177684115853}
+{"time": "2026-11-30T12:51:50.692637+08:00", "event": "query", "roster": 8, "step": 2, "block": "SC4252:1828", "score": 0.10389618867238272}
+{"time": "2026-11-30T12:51:52.657319+08:00", "event": "query", "roster": 8, "step": 3, "block": "SC4811:806", "score": 0.08386649560901877}
+{"time": "2026-11-30T12:51:54.533557+08:00", "event": "query", "roster": 8, "step": 4, "block": "SC4121:1596", "score": 0.1145988114685458}
+{"time": "2026-11-30T12:51:56.507252+08:00", "event": "query", "roster": 8, "step": 5, "block": "SC4522:1352", "score": 0.07728452747530556}
+{"time": "2026-11-30T12:51:58.488317+08:00", "event": "query", "roster": 8, "step": 6, "block": "SC4522:1172", "score": 0.12655645567213367}
+{"time": "2026-11-30T12:52:00.744194+08:00", "event": "query", "roster": 8, "step": 7, "block": "SC4121:1536", "score": 0.03677718771209319}
+{"time": "2026-11-30T12:52:02.935930+08:00", "event": "query", "roster": 8, "step": 8, "block": "SC4822:1690", "score": 0.1087528511319116}
+{"time": "2026-11-30T12:52:05.347633+08:00", "event": "fit_complete", "roster": 8, "arm": "upass_block", "draw": 1}
+{"time": "2026-11-30T12:52:07.665617+08:00", "event": "fit_complete", "roster": 8, "arm": "kcenter", "draw": 1}
+{"time": "2026-11-30T12:52:09.976640+08:00", "event": "fit_complete", "roster": 8, "arm": "kcenter", "draw": 2}
+{"time": "2026-11-30T12:52:11.817201+08:00", "event": "fit_complete", "roster": 8, "arm": "kcenter", "draw": 3}
+{"time": "2026-11-30T12:52:14.157031+08:00", "event": "fit_complete", "roster": 8, "arm": "random", "draw": 1}
+{"time": "2026-11-30T12:52:16.655623+08:00", "event": "fit_complete", "roster": 8, "arm": "random", "draw": 2}
+{"time": "2026-11-30T12:52:19.048081+08:00", "event": "fit_complete", "roster": 8, "arm": "random", "draw": 3}
+{"time": "2026-11-30T12:52:19.053035+08:00", "event": "roster_complete", "roster": 8, "completed": 6, "total": 26, "seconds": 40.51}
+{"time": "2026-11-30T12:52:22.932816+08:00", "event": "fit_complete", "roster": 9, "arm": "coverage", "draw": 1}
+{"time": "2026-11-30T12:52:25.338139+08:00", "event": "fit_complete", "roster": 9, "arm": "coverage", "draw": 2}
+{"time": "2026-11-30T12:52:27.609726+08:00", "event": "fit_complete", "roster": 9, "arm": "coverage", "draw": 3}
+{"time": "2026-11-30T12:52:29.377909+08:00", "event": "query", "roster": 9, "step": 1, "block": "SC4741:1668", "score": 0.1277389764259165}
+{"time": "2026-11-30T12:52:31.104653+08:00", "event": "query", "roster": 9, "step": 2, "block": "SC4612:1260", "score": 0.22143617453085782}
+{"time": "2026-11-30T12:52:32.972121+08:00", "event": "query", "roster": 9, "step": 3, "block": "SC4741:1608", "score": 0.10073256748401431}
+{"time": "2026-11-30T12:52:34.818681+08:00", "event": "query", "roster": 9, "step": 4, "block": "SC4742:1612", "score": 0.16706624470766468}
+{"time": "2026-11-30T12:52:36.865618+08:00", "event": "query", "roster": 9, "step": 5, "block": "SC4741:1428", "score": 0.22234588480664888}
+{"time": "2026-11-30T12:52:38.856299+08:00", "event": "query", "roster": 9, "step": 6, "block": "SC4011:1550", "score": 0.12744135049593674}
+{"time": "2026-11-30T12:52:41.028049+08:00", "event": "query", "roster": 9, "step": 7, "block": "SC4762:1588", "score": 0.07588789437289085}
+{"time": "2026-11-30T12:52:43.199243+08:00", "event": "query", "roster": 9, "step": 8, "block": "SC4762:1528", "score": 0.16508589855023606}
+{"time": "2026-11-30T12:52:45.177916+08:00", "event": "fit_complete", "roster": 9, "arm": "upass_block", "draw": 1}
+{"time": "2026-11-30T12:52:47.446687+08:00", "event": "fit_complete", "roster": 9, "arm": "kcenter", "draw": 1}
+{"time": "2026-11-30T12:52:49.662702+08:00", "event": "fit_complete", "roster": 9, "arm": "kcenter", "draw": 2}
+{"time": "2026-11-30T12:52:51.924867+08:00", "event": "fit_complete", "roster": 9, "arm": "kcenter", "draw": 3}
+{"time": "2026-11-30T12:52:54.467048+08:00", "event": "fit_complete", "roster": 9, "arm": "random", "draw": 1}
+{"time": "2026-11-30T12:52:56.950001+08:00", "event": "fit_complete", "roster": 9, "arm": "random", "draw": 2}
+{"time": "2026-11-30T12:52:59.374582+08:00", "event": "fit_complete", "roster": 9, "arm": "random", "draw": 3}
+{"time": "2026-11-30T12:52:59.379762+08:00", "event": "roster_complete", "roster": 9, "completed": 7, "total": 26, "seconds": 40.78}
+{"time": "2026-11-30T12:53:04.296176+08:00", "event": "fit_complete", "roster": 10, "arm": "coverage", "draw": 1}
+{"time": "2026-11-30T12:53:06.584359+08:00", "event": "fit_complete", "roster": 10, "arm": "coverage", "draw": 2}
+{"time": "2026-11-30T12:53:08.980715+08:00", "event": "fit_complete", "roster": 10, "arm": "coverage", "draw": 3}
+{"time": "2026-11-30T12:53:10.835685+08:00", "event": "query", "roster": 10, "step": 1, "block": "SC4191:1806", "score": 0.19738986663903355}
+{"time": "2026-11-30T12:53:12.517315+08:00", "event": "query", "roster": 10, "step": 2, "block": "SC4212:1512", "score": 0.25468734125076786}
+{"time": "2026-11-30T12:53:14.349808+08:00", "event": "query", "roster": 10, "step": 3, "block": "SC4611:940", "score": 0.16249452612016632}
+{"time": "2026-11-30T12:53:15.696597+08:00", "event": "query", "roster": 10, "step": 4, "block": "SC4102:1402", "score": 0.1561440770176289}
+{"time": "2026-11-30T12:53:17.779982+08:00", "event": "query", "roster": 10, "step": 5, "block": "SC4212:1092", "score": 0.1603723841417701}
+{"time": "2026-11-30T12:53:19.942564+08:00", "event": "query", "roster": 10, "step": 6, "block": "SC4082:828", "score": 0.09339853308926181}
+{"time": "2026-11-30T12:53:22.102374+08:00", "event": "query", "roster": 10, "step": 7, "block": "SC4821:1340", "score": 0.24191468394546042}
+{"time": "2026-11-30T12:53:24.261817+08:00", "event": "query", "roster": 10, "step": 8, "block": "SC4611:1720", "score": 0.09383091523762058}
+{"time": "2026-11-30T12:53:26.722362+08:00", "event": "fit_complete", "roster": 10, "arm": "upass_block", "draw": 1}
+{"time": "2026-11-30T12:53:29.205502+08:00", "event": "fit_complete", "roster": 10, "arm": "kcenter", "draw": 1}
+{"time": "2026-11-30T12:53:31.614716+08:00", "event": "fit_complete", "roster": 10, "arm": "kcenter", "draw": 2}
+{"time": "2026-11-30T12:53:33.980406+08:00", "event": "fit_complete", "roster": 10, "arm": "kcenter", "draw": 3}
+{"time": "2026-11-30T12:53:36.250519+08:00", "event": "fit_complete", "roster": 10, "arm": "random", "draw": 1}
+{"time": "2026-11-30T12:53:38.560206+08:00", "event": "fit_complete", "roster": 10, "arm": "random", "draw": 2}
+{"time": "2026-11-30T12:53:41.002705+08:00", "event": "fit_complete", "roster": 10, "arm": "random", "draw": 3}
+{"time": "2026-11-30T12:53:41.007957+08:00", "event": "roster_complete", "roster": 10, "completed": 8, "total": 26, "seconds": 42.14}
+{"time": "2026-11-30T12:53:45.669277+08:00", "event": "fit_complete", "roster": 11, "arm": "coverage", "draw": 1}
+{"time": "2026-11-30T12:53:47.700070+08:00", "event": "fit_complete", "roster": 11, "arm": "coverage", "draw": 2}
+{"time": "2026-11-30T12:53:50.346009+08:00", "event": "fit_complete", "roster": 11, "arm": "coverage", "draw": 3}
+{"time": "2026-11-30T12:53:52.242024+08:00", "event": "query", "roster": 11, "step": 1, "block": "SC4721:1022", "score": 0.138358353846008}
+{"time": "2026-11-30T12:53:54.032784+08:00", "event": "query", "roster": 11, "step": 2, "block": "SC4152:1110", "score": 0.1321965978165449}
+{"time": "2026-11-30T12:53:55.921401+08:00", "event": "query", "roster": 11, "step": 3, "block": "SC4531:1750", "score": 0.1017550686866412}
+{"time": "2026-11-30T12:53:57.761161+08:00", "event": "query", "roster": 11, "step": 4, "block": "SC4282:1880", "score": 0.09553263136952267}
+{"time": "2026-11-30T12:53:59.909849+08:00", "event": "query", "roster": 11, "step": 5, "block": "SC4531:1630", "score": 0.07254973900007321}
+{"time": "2026-11-30T12:54:02.120457+08:00", "event": "query", "roster": 11, "step": 6, "block": "SC4101:1638", "score": 0.057741232131726675}
+{"time": "2026-11-30T12:54:04.397150+08:00", "event": "query", "roster": 11, "step": 7, "block": "SC4101:1278", "score": 0.13116557256072256}
+{"time": "2026-11-30T12:54:06.694966+08:00", "event": "query", "roster": 11, "step": 8, "block": "SC4721:1142", "score": 0.08469009804517673}
+{"time": "2026-11-30T12:54:09.150526+08:00", "event": "fit_complete", "roster": 11, "arm": "upass_block", "draw": 1}
+{"time": "2026-11-30T12:54:11.769785+08:00", "event": "fit_complete", "roster": 11, "arm": "kcenter", "draw": 1}
+{"time": "2026-11-30T12:54:14.456454+08:00", "event": "fit_complete", "roster": 11, "arm": "kcenter", "draw": 2}
+{"time": "2026-11-30T12:54:17.082710+08:00", "event": "fit_complete", "roster": 11, "arm": "kcenter", "draw": 3}
+{"time": "2026-11-30T12:54:19.302883+08:00", "event": "fit_complete", "roster": 11, "arm": "random", "draw": 1}
+{"time": "2026-11-30T12:54:22.348731+08:00", "event": "fit_complete", "roster": 11, "arm": "random", "draw": 2}
+{"time": "2026-11-30T12:54:24.999635+08:00", "event": "fit_complete", "roster": 11, "arm": "random", "draw": 3}
+{"time": "2026-11-30T12:54:25.004994+08:00", "event": "roster_complete", "roster": 11, "completed": 9, "total": 26, "seconds": 44.87}
+{"time": "2026-11-30T12:54:29.459209+08:00", "event": "fit_complete", "roster": 12, "arm": "coverage", "draw": 1}
+{"time": "2026-11-30T12:54:31.879403+08:00", "event": "fit_complete", "roster": 12, "arm": "coverage", "draw": 2}
+{"time": "2026-11-30T12:54:34.400830+08:00", "event": "fit_complete", "roster": 12, "arm": "coverage", "draw": 3}
+{"time": "2026-11-30T12:54:36.171553+08:00", "event": "query", "roster": 12, "step": 1, "block": "SC4341:1586", "score": 0.20357436921945782}
+{"time": "2026-11-30T12:54:37.909031+08:00", "event": "query", "roster": 12, "step": 2, "block": "SC4252:1828", "score": 0.11236158444262666}
+{"time": "2026-11-30T12:54:39.766624+08:00", "event": "query", "roster": 12, "step": 3, "block": "SC4341:1106", "score": 0.19156690306777532}
+{"time": "2026-11-30T12:54:41.691376+08:00", "event": "query", "roster": 12, "step": 4, "block": "SC4661:1470", "score": 0.1063611755728028}
+{"time": "2026-11-30T12:54:43.751883+08:00", "event": "query", "roster": 12, "step": 5, "block": "SC4661:1050", "score": 0.09290723125893725}
+{"time": "2026-11-30T12:54:45.744731+08:00", "event": "query", "roster": 12, "step": 6, "block": "SC4341:1046", "score": 0.0726686540849927}
+{"time": "2026-11-30T12:54:47.982175+08:00", "event": "query", "roster": 12, "step": 7, "block": "SC4611:1540", "score": 0.09625510051315919}
+{"time": "2026-11-30T12:54:50.196590+08:00", "event": "query", "roster": 12, "step": 8, "block": "SC4491:1162", "score": 0.0687611042399173}
+{"time": "2026-11-30T12:54:52.143269+08:00", "event": "fit_complete", "roster": 12, "arm": "upass_block", "draw": 1}
+{"time": "2026-11-30T12:54:54.624219+08:00", "event": "fit_complete", "roster": 12, "arm": "kcenter", "draw": 1}
+{"time": "2026-11-30T12:54:57.208818+08:00", "event": "fit_complete", "roster": 12, "arm": "kcenter", "draw": 2}
+{"time": "2026-11-30T12:54:59.707508+08:00", "event": "fit_complete", "roster": 12, "arm": "kcenter", "draw": 3}
+{"time": "2026-11-30T12:55:02.193665+08:00", "event": "fit_complete", "roster": 12, "arm": "random", "draw": 1}
+{"time": "2026-11-30T12:55:04.739988+08:00", "event": "fit_complete", "roster": 12, "arm": "random", "draw": 2}
+{"time": "2026-11-30T12:55:07.143760+08:00", "event": "fit_complete", "roster": 12, "arm": "random", "draw": 3}
+{"time": "2026-11-30T12:55:07.149356+08:00", "event": "roster_complete", "roster": 12, "completed": 10, "total": 26, "seconds": 42.6}
+{"time": "2026-11-30T12:55:11.681378+08:00", "event": "fit_complete", "roster": 13, "arm": "coverage", "draw": 1}
+{"time": "2026-11-30T12:55:14.160139+08:00", "event": "fit_complete", "roster": 13, "arm": "coverage", "draw": 2}
+{"time": "2026-11-30T12:55:16.835393+08:00", "event": "fit_complete", "roster": 13, "arm": "coverage", "draw": 3}
+{"time": "2026-11-30T12:55:18.812133+08:00", "event": "query", "roster": 13, "step": 1, "block": "SC4102:1402", "score": 0.11972858515821559}
+{"time": "2026-11-30T12:55:20.600938+08:00", "event": "query", "roster": 13, "step": 2, "block": "SC4232:1374", "score": 0.13459690500773033}
+{"time": "2026-11-30T12:55:21.939934+08:00", "event": "query", "roster": 13, "step": 3, "block": "SC4101:1578", "score": 0.14512746137530147}
+{"time": "2026-11-30T12:55:23.721050+08:00", "event": "query", "roster": 13, "step": 4, "block": "SC4101:1638", "score": 0.10545745238404271}
+{"time": "2026-11-30T12:55:25.654989+08:00", "event": "query", "roster": 13, "step": 5, "block": "SC4522:1832", "score": 0.11825881140218979}
+{"time": "2026-11-30T12:55:27.720215+08:00", "event": "query", "roster": 13, "step": 6, "block": "SC4522:1172", "score": 0.09590680328629711}
+{"time": "2026-11-30T12:55:29.951341+08:00", "event": "query", "roster": 13, "step": 7, "block": "SC4232:1734", "score": 0.07614463085789706}
+{"time": "2026-11-30T12:55:32.181943+08:00", "event": "query", "roster": 13, "step": 8, "block": "SC4821:1040", "score": 0.04653803888560091}
+{"time": "2026-11-30T12:55:34.453347+08:00", "event": "fit_complete", "roster": 13, "arm": "upass_block", "draw": 1}
+{"time": "2026-11-30T12:55:36.849146+08:00", "event": "fit_complete", "roster": 13, "arm": "kcenter", "draw": 1}
+{"time": "2026-11-30T12:55:39.377157+08:00", "event": "fit_complete", "roster": 13, "arm": "kcenter", "draw": 2}
+{"time": "2026-11-30T12:55:41.611980+08:00", "event": "fit_complete", "roster": 13, "arm": "kcenter", "draw": 3}
+{"time": "2026-11-30T12:55:44.027047+08:00", "event": "fit_complete", "roster": 13, "arm": "random", "draw": 1}
+{"time": "2026-11-30T12:55:46.373248+08:00", "event": "fit_complete", "roster": 13, "arm": "random", "draw": 2}
+{"time": "2026-11-30T12:55:48.747639+08:00", "event": "fit_complete", "roster": 13, "arm": "random", "draw": 3}
+{"time": "2026-11-30T12:55:48.753522+08:00", "event": "roster_complete", "roster": 13, "completed": 11, "total": 26, "seconds": 42.06}
+{"time": "2026-11-30T12:55:52.498314+08:00", "event": "fit_complete", "roster": 14, "arm": "coverage", "draw": 1}
+{"time": "2026-11-30T12:55:54.581673+08:00", "event": "fit_complete", "roster": 14, "arm": "coverage", "draw": 2}
+{"time": "2026-11-30T12:55:57.221455+08:00", "event": "fit_complete", "roster": 14, "arm": "coverage", "draw": 3}
+{"time": "2026-11-30T12:55:58.930626+08:00", "event": "query", "roster": 14, "step": 1, "block": "SC4212:1512", "score": 0.19460079893864812}
+{"time": "2026-11-30T12:56:00.654192+08:00", "event": "query", "roster": 14, "step": 2, "block": "SC4342:1730", "score": 0.12432390565328098}
+{"time": "2026-11-30T12:56:02.604931+08:00", "event": "query", "roster": 14, "step": 3, "block": "SC4362:1624", "score": 0.15264184134589967}
+{"time": "2026-11-30T12:56:04.764037+08:00", "event": "query", "roster": 14, "step": 4, "block": "SC4362:1564", "score": 0.13748550842669113}
+{"time": "2026-11-30T12:56:07.078166+08:00", "event": "query", "roster": 14, "step": 5, "block": "SC4342:1610", "score": 0.08190954603469051}
+{"time": "2026-11-30T12:56:09.211858+08:00", "event": "query", "roster": 14, "step": 6, "block": "SC4721:1022", "score": 0.0638118758930384}
+{"time": "2026-11-30T12:56:11.432488+08:00", "event": "query", "roster": 14, "step": 7, "block": "SC4362:1084", "score": 0.04409801236384246}
+{"time": "2026-11-30T12:56:13.645616+08:00", "event": "query", "roster": 14, "step": 8, "block": "SC4342:1010", "score": 0.07649950314389936}
+{"time": "2026-11-30T12:56:16.110872+08:00", "event": "fit_complete", "roster": 14, "arm": "upass_block", "draw": 1}
+{"time": "2026-11-30T12:56:18.618468+08:00", "event": "fit_complete", "roster": 14, "arm": "kcenter", "draw": 1}
+{"time": "2026-11-30T12:56:21.024724+08:00", "event": "fit_complete", "roster": 14, "arm": "kcenter", "draw": 2}
+{"time": "2026-11-30T12:56:23.643520+08:00", "event": "fit_complete", "roster": 14, "arm": "kcenter", "draw": 3}
+{"time": "2026-11-30T12:56:25.792899+08:00", "event": "fit_complete", "roster": 14, "arm": "random", "draw": 1}
+{"time": "2026-11-30T12:56:28.243459+08:00", "event": "fit_complete", "roster": 14, "arm": "random", "draw": 2}
+{"time": "2026-11-30T12:56:30.665252+08:00", "event": "fit_complete", "roster": 14, "arm": "random", "draw": 3}
+{"time": "2026-11-30T12:56:30.670843+08:00", "event": "roster_complete", "roster": 14, "completed": 12, "total": 26, "seconds": 42.82}
+{"time": "2026-11-30T12:56:35.110201+08:00", "event": "fit_complete", "roster": 15, "arm": "coverage", "draw": 1}
+{"time": "2026-11-30T12:56:37.634422+08:00", "event": "fit_complete", "roster": 15, "arm": "coverage", "draw": 2}
+{"time": "2026-11-30T12:56:40.091460+08:00", "event": "fit_complete", "roster": 15, "arm": "coverage", "draw": 3}
+{"time": "2026-11-30T12:56:41.879199+08:00", "event": "query", "roster": 15, "step": 1, "block": "SC4111:1682", "score": 0.2050012880935034}
+{"time": "2026-11-30T12:56:43.561624+08:00", "event": "query", "roster": 15, "step": 2, "block": "SC4341:1406", "score": 0.12347750629896671}
+{"time": "2026-11-30T12:56:45.469459+08:00", "event": "query", "roster": 15, "step": 3, "block": "SC4342:1370", "score": 0.1117820433354681}
+{"time": "2026-11-30T12:56:47.341011+08:00", "event": "query", "roster": 15, "step": 4, "block": "SC4232:1314", "score": 0.07310478952824809}
+{"time": "2026-11-30T12:56:48.914049+08:00", "event": "query", "roster": 15, "step": 5, "block": "SC4111:1802", "score": 0.1279606086784767}
+{"time": "2026-11-30T12:56:50.909066+08:00", "event": "query", "roster": 15, "step": 6, "block": "SC4341:986", "score": 0.11099270796048284}
+{"time": "2026-11-30T12:56:53.245422+08:00", "event": "query", "roster": 15, "step": 7, "block": "SC4031:1644", "score": 0.09995621295193115}
+{"time": "2026-11-30T12:56:55.507430+08:00", "event": "query", "roster": 15, "step": 8, "block": "SC4341:1046", "score": 0.1507118000796971}
+{"time": "2026-11-30T12:56:57.884170+08:00", "event": "fit_complete", "roster": 15, "arm": "upass_block", "draw": 1}
+{"time": "2026-11-30T12:57:00.059697+08:00", "event": "fit_complete", "roster": 15, "arm": "kcenter", "draw": 1}
+{"time": "2026-11-30T12:57:02.760445+08:00", "event": "fit_complete", "roster": 15, "arm": "kcenter", "draw": 2}
+{"time": "2026-11-30T12:57:05.322670+08:00", "event": "fit_complete", "roster": 15, "arm": "kcenter", "draw": 3}
+{"time": "2026-11-30T12:57:07.707179+08:00", "event": "fit_complete", "roster": 15, "arm": "random", "draw": 1}
+{"time": "2026-11-30T12:57:09.936892+08:00", "event": "fit_complete", "roster": 15, "arm": "random", "draw": 2}
+{"time": "2026-11-30T12:57:12.301111+08:00", "event": "fit_complete", "roster": 15, "arm": "random", "draw": 3}
+{"time": "2026-11-30T12:57:12.306889+08:00", "event": "roster_complete", "roster": 15, "completed": 13, "total": 26, "seconds": 42.12}
+{"time": "2026-11-30T12:57:16.331288+08:00", "event": "fit_complete", "roster": 16, "arm": "coverage", "draw": 1}
+{"time": "2026-11-30T12:57:18.920856+08:00", "event": "fit_complete", "roster": 16, "arm": "coverage", "draw": 2}
+{"time": "2026-11-30T12:57:21.398274+08:00", "event": "fit_complete", "roster": 16, "arm": "coverage", "draw": 3}
+{"time": "2026-11-30T12:57:23.345098+08:00", "event": "query", "roster": 16, "step": 1, "block": "SC4721:1742", "score": 0.07732825038784141}
+{"time": "2026-11-30T12:57:24.985617+08:00", "event": "query", "roster": 16, "step": 2, "block": "SC4721:1502", "score": 0.1218211970770829}
+{"time": "2026-11-30T12:57:26.795131+08:00", "event": "query", "roster": 16, "step": 3, "block": "SC4591:1550", "score": 0.11659663797471027}
+{"time": "2026-11-30T12:57:28.659213+08:00", "event": "query", "roster": 16, "step": 4, "block": "SC4721:1322", "score": 0.08543283244548693}
+{"time": "2026-11-30T12:57:30.237698+08:00", "event": "query", "roster": 16, "step": 5, "block": "SC4591:1070", "score": 0.1139273082441328}
+{"time": "2026-11-30T12:57:32.283460+08:00", "event": "query", "roster": 16, "step": 6, "block": "SC4111:1082", "score": 0.06263220175826824}
+{"time": "2026-11-30T12:57:34.464206+08:00", "event": "query", "roster": 16, "step": 7, "block": "SC4081:1796", "score": 0.0891389123734682}
+{"time": "2026-11-30T12:57:36.598159+08:00", "event": "query", "roster": 16, "step": 8, "block": "SC4591:1130", "score": 0.0679009974218232}
+{"time": "2026-11-30T12:57:38.962251+08:00", "event": "fit_complete", "roster": 16, "arm": "upass_block", "draw": 1}
+{"time": "2026-11-30T12:57:41.333876+08:00", "event": "fit_complete", "roster": 16, "arm": "kcenter", "draw": 1}
+{"time": "2026-11-30T12:57:43.715469+08:00", "event": "fit_complete", "roster": 16, "arm": "kcenter", "draw": 2}
+{"time": "2026-11-30T12:57:46.106881+08:00", "event": "fit_complete", "roster": 16, "arm": "kcenter", "draw": 3}
+{"time": "2026-11-30T12:57:48.521334+08:00", "event": "fit_complete", "roster": 16, "arm": "random", "draw": 1}
+{"time": "2026-11-30T12:57:50.892584+08:00", "event": "fit_complete", "roster": 16, "arm": "random", "draw": 2}
+{"time": "2026-11-30T12:57:53.368585+08:00", "event": "fit_complete", "roster": 16, "arm": "random", "draw": 3}
+{"time": "2026-11-30T12:57:53.374770+08:00", "event": "roster_complete", "roster": 16, "completed": 14, "total": 26, "seconds": 41.52}
+{"time": "2026-11-30T12:57:57.657097+08:00", "event": "fit_complete", "roster": 17, "arm": "coverage", "draw": 1}
+{"time": "2026-11-30T12:58:00.152362+08:00", "event": "fit_complete", "roster": 17, "arm": "coverage", "draw": 2}
+{"time": "2026-11-30T12:58:02.091475+08:00", "event": "fit_complete", "roster": 17, "arm": "coverage", "draw": 3}
+{"time": "2026-11-30T12:58:03.909416+08:00", "event": "query", "roster": 17, "step": 1, "block": "SC4741:1128", "score": 0.22702940895034082}
+{"time": "2026-11-30T12:58:05.588418+08:00", "event": "query", "roster": 17, "step": 2, "block": "SC4741:1428", "score": 0.17061380377847804}
+{"time": "2026-11-30T12:58:07.437206+08:00", "event": "query", "roster": 17, "step": 3, "block": "SC4331:1646", "score": 0.07763416933492305}
+{"time": "2026-11-30T12:58:09.295836+08:00", "event": "query", "roster": 17, "step": 4, "block": "SC4122:1262", "score": 0.16204963897264874}
+{"time": "2026-11-30T12:58:11.342138+08:00", "event": "query", "roster": 17, "step": 5, "block": "SC4741:888", "score": 0.09866412739139394}
+{"time": "2026-11-30T12:58:13.341406+08:00", "event": "query", "roster": 17, "step": 6, "block": "SC4741:1368", "score": 0.11625385069412754}
+{"time": "2026-11-30T12:58:15.542333+08:00", "event": "query", "roster": 17, "step": 7, "block": "SC4592:1878", "score": 0.12766947208483173}
+{"time": "2026-11-30T12:58:17.779851+08:00", "event": "query", "roster": 17, "step": 8, "block": "SC4741:1548", "score": 0.19360601761423996}
+{"time": "2026-11-30T12:58:20.294313+08:00", "event": "fit_complete", "roster": 17, "arm": "upass_block", "draw": 1}
+{"time": "2026-11-30T12:58:22.923675+08:00", "event": "fit_complete", "roster": 17, "arm": "kcenter", "draw": 1}
+{"time": "2026-11-30T12:58:25.443869+08:00", "event": "fit_complete", "roster": 17, "arm": "kcenter", "draw": 2}
+{"time": "2026-11-30T12:58:28.047726+08:00", "event": "fit_complete", "roster": 17, "arm": "kcenter", "draw": 3}
+{"time": "2026-11-30T12:58:30.432115+08:00", "event": "fit_complete", "roster": 17, "arm": "random", "draw": 1}
+{"time": "2026-11-30T12:58:32.841018+08:00", "event": "fit_complete", "roster": 17, "arm": "random", "draw": 2}
+{"time": "2026-11-30T12:58:34.764055+08:00", "event": "fit_complete", "roster": 17, "arm": "random", "draw": 3}
+{"time": "2026-11-30T12:58:34.770285+08:00", "event": "roster_complete", "roster": 17, "completed": 15, "total": 26, "seconds": 42.33}
+{"time": "2026-11-30T12:58:39.112946+08:00", "event": "fit_complete", "roster": 18, "arm": "coverage", "draw": 1}
+{"time": "2026-11-30T12:58:41.547396+08:00", "event": "fit_complete", "roster": 18, "arm": "coverage", "draw": 2}
+{"time": "2026-11-30T12:58:44.013848+08:00", "event": "fit_complete", "roster": 18, "arm": "coverage", "draw": 3}
+{"time": "2026-11-30T12:58:45.836825+08:00", "event": "query", "roster": 18, "step": 1, "block": "SC4722:1850", "score": 0.2190487986962641}
+{"time": "2026-11-30T12:58:47.579705+08:00", "event": "query", "roster": 18, "step": 2, "block": "SC4722:1610", "score": 0.17766493570266365}
+{"time": "2026-11-30T12:58:49.438785+08:00", "event": "query", "roster": 18, "step": 3, "block": "SC4211:1146", "score": 0.14929460076745601}
+{"time": "2026-11-30T12:58:51.307499+08:00", "event": "query", "roster": 18, "step": 4, "block": "SC4031:1284", "score": 0.10096366866330839}
+{"time": "2026-11-30T12:58:53.327677+08:00", "event": "query", "roster": 18, "step": 5, "block": "SC4661:870", "score": 0.09167781791553457}
+{"time": "2026-11-30T12:58:55.339499+08:00", "event": "query", "roster": 18, "step": 6, "block": "SC4722:1130", "score": 0.10116728724458084}
+{"time": "2026-11-30T12:58:57.515474+08:00", "event": "query", "roster": 18, "step": 7, "block": "SC4212:1332", "score": 0.05008616890086688}
+{"time": "2026-11-30T12:58:59.856310+08:00", "event": "query", "roster": 18, "step": 8, "block": "SC4212:1272", "score": 0.056109115452367374}
+{"time": "2026-11-30T12:59:02.417546+08:00", "event": "fit_complete", "roster": 18, "arm": "upass_block", "draw": 1}
+{"time": "2026-11-30T12:59:04.606062+08:00", "event": "fit_complete", "roster": 18, "arm": "kcenter", "draw": 1}
+{"time": "2026-11-30T12:59:07.278840+08:00", "event": "fit_complete", "roster": 18, "arm": "kcenter", "draw": 2}
+{"time": "2026-11-30T12:59:09.866870+08:00", "event": "fit_complete", "roster": 18, "arm": "kcenter", "draw": 3}
+{"time": "2026-11-30T12:59:12.466816+08:00", "event": "fit_complete", "roster": 18, "arm": "random", "draw": 1}
+{"time": "2026-11-30T12:59:15.101219+08:00", "event": "fit_complete", "roster": 18, "arm": "random", "draw": 2}
+{"time": "2026-11-30T12:59:17.651040+08:00", "event": "fit_complete", "roster": 18, "arm": "random", "draw": 3}
+{"time": "2026-11-30T12:59:17.657298+08:00", "event": "roster_complete", "roster": 18, "completed": 16, "total": 26, "seconds": 43.33}
+{"time": "2026-11-30T12:59:22.039678+08:00", "event": "fit_complete", "roster": 19, "arm": "coverage", "draw": 1}
+{"time": "2026-11-30T12:59:24.137510+08:00", "event": "fit_complete", "roster": 19, "arm": "coverage", "draw": 2}
+{"time": "2026-11-30T12:59:26.280493+08:00", "event": "fit_complete", "roster": 19, "arm": "coverage", "draw": 3}
+{"time": "2026-11-30T12:59:28.051796+08:00", "event": "query", "roster": 19, "step": 1, "block": "SC4612:1560", "score": 0.1759052340872599}
+{"time": "2026-11-30T12:59:29.820057+08:00", "event": "query", "roster": 19, "step": 2, "block": "SC4031:1644", "score": 0.12643031796786172}
+{"time": "2026-11-30T12:59:31.750680+08:00", "event": "query", "roster": 19, "step": 3, "block": "SC4591:1550", "score": 0.20774727919455527}
+{"time": "2026-11-30T12:59:33.689507+08:00", "event": "query", "roster": 19, "step": 4, "block": "SC4592:1578", "score": 0.1068837660457023}
+{"time": "2026-11-30T12:59:35.753748+08:00", "event": "query", "roster": 19, "step": 5, "block": "SC4762:2068", "score": 0.10110891842908433}
+{"time": "2026-11-30T12:59:37.291450+08:00", "event": "query", "roster": 19, "step": 6, "block": "SC4151:1172", "score": 0.10233746391823507}
+{"time": "2026-11-30T12:59:39.596203+08:00", "event": "query", "roster": 19, "step": 7, "block": "SC4612:1200", "score": 0.14142274614615727}
+{"time": "2026-11-30T12:59:41.833693+08:00", "event": "query", "roster": 19, "step": 8, "block": "SC4612:1500", "score": 0.09257434350252308}
+{"time": "2026-11-30T12:59:44.256356+08:00", "event": "fit_complete", "roster": 19, "arm": "upass_block", "draw": 1}
+{"time": "2026-11-30T12:59:46.688564+08:00", "event": "fit_complete", "roster": 19, "arm": "kcenter", "draw": 1}
+{"time": "2026-11-30T12:59:48.925746+08:00", "event": "fit_complete", "roster": 19, "arm": "kcenter", "draw": 2}
+{"time": "2026-11-30T12:59:51.219262+08:00", "event": "fit_complete", "roster": 19, "arm": "kcenter", "draw": 3}
+{"time": "2026-11-30T12:59:53.641472+08:00", "event": "fit_complete", "roster": 19, "arm": "random", "draw": 1}
+{"time": "2026-11-30T12:59:56.230366+08:00", "event": "fit_complete", "roster": 19, "arm": "random", "draw": 2}
+{"time": "2026-11-30T12:59:58.842583+08:00", "event": "fit_complete", "roster": 19, "arm": "random", "draw": 3}
+{"time": "2026-11-30T12:59:58.848661+08:00", "event": "roster_complete", "roster": 19, "completed": 17, "total": 26, "seconds": 41.69}
+{"time": "2026-11-30T13:00:03.214670+08:00", "event": "fit_complete", "roster": 20, "arm": "coverage", "draw": 1}
+{"time": "2026-11-30T13:00:05.553080+08:00", "event": "fit_complete", "roster": 20, "arm": "coverage", "draw": 2}
+{"time": "2026-11-30T13:00:08.187059+08:00", "event": "fit_complete", "roster": 20, "arm": "coverage", "draw": 3}
+{"time": "2026-11-30T13:00:09.588744+08:00", "event": "query", "roster": 20, "step": 1, "block": "SC4341:1286", "score": 0.35910744460433475}
+{"time": "2026-11-30T13:00:11.229280+08:00", "event": "query", "roster": 20, "step": 2, "block": "SC4341:866", "score": 0.2671589929635918}
+{"time": "2026-11-30T13:00:13.014359+08:00", "event": "query", "roster": 20, "step": 3, "block": "SC4762:2008", "score": 0.19341720100657517}
+{"time": "2026-11-30T13:00:14.819059+08:00", "event": "query", "roster": 20, "step": 4, "block": "SC4742:1312", "score": 0.2183963816062367}
+{"time": "2026-11-30T13:00:16.787611+08:00", "event": "query", "roster": 20, "step": 5, "block": "SC4742:1072", "score": 0.2060496939616502}
+{"time": "2026-11-30T13:00:18.772712+08:00", "event": "query", "roster": 20, "step": 6, "block": "SC4741:1668", "score": 0.14398321721383903}
+{"time": "2026-11-30T13:00:20.970865+08:00", "event": "query", "roster": 20, "step": 7, "block": "SC4341:1406", "score": 0.18131571787493342}
+{"time": "2026-11-30T13:00:23.156828+08:00", "event": "query", "roster": 20, "step": 8, "block": "SC4341:1226", "score": 0.0929615345446047}
+{"time": "2026-11-30T13:00:25.637683+08:00", "event": "fit_complete", "roster": 20, "arm": "upass_block", "draw": 1}
+{"time": "2026-11-30T13:00:27.861328+08:00", "event": "fit_complete", "roster": 20, "arm": "kcenter", "draw": 1}
+{"time": "2026-11-30T13:00:30.177375+08:00", "event": "fit_complete", "roster": 20, "arm": "kcenter", "draw": 2}
+{"time": "2026-11-30T13:00:32.526394+08:00", "event": "fit_complete", "roster": 20, "arm": "kcenter", "draw": 3}
+{"time": "2026-11-30T13:00:34.954135+08:00", "event": "fit_complete", "roster": 20, "arm": "random", "draw": 1}
+{"time": "2026-11-30T13:00:37.372631+08:00", "event": "fit_complete", "roster": 20, "arm": "random", "draw": 2}
+{"time": "2026-11-30T13:00:39.867593+08:00", "event": "fit_complete", "roster": 20, "arm": "random", "draw": 3}
+{"time": "2026-11-30T13:00:39.872578+08:00", "event": "roster_complete", "roster": 20, "completed": 18, "total": 26, "seconds": 41.5}
+{"time": "2026-11-30T13:00:43.228931+08:00", "event": "fit_complete", "roster": 21, "arm": "coverage", "draw": 1}
+{"time": "2026-11-30T13:00:45.857401+08:00", "event": "fit_complete", "roster": 21, "arm": "coverage", "draw": 2}
+{"time": "2026-11-30T13:00:48.360031+08:00", "event": "fit_complete", "roster": 21, "arm": "coverage", "draw": 3}
+{"time": "2026-11-30T13:00:50.128501+08:00", "event": "query", "roster": 21, "step": 1, "block": "SC4102:1702", "score": 0.06664953972648338}
+{"time": "2026-11-30T13:00:51.829219+08:00", "event": "query", "roster": 21, "step": 2, "block": "SC4331:1106", "score": 0.08519392004279755}
+{"time": "2026-11-30T13:00:53.717713+08:00", "event": "query", "roster": 21, "step": 3, "block": "SC4331:1646", "score": 0.08543068492146902}
+{"time": "2026-11-30T13:00:55.556367+08:00", "event": "query", "roster": 21, "step": 4, "block": "SC4401:1390", "score": 0.08746169669781811}
+{"time": "2026-11-30T13:00:57.582621+08:00", "event": "query", "roster": 21, "step": 5, "block": "SC4821:1880", "score": 0.0611937254748649}
+{"time": "2026-11-30T13:00:59.556053+08:00", "event": "query", "roster": 21, "step": 6, "block": "SC4331:1766", "score": 0.08310835433183694}
+{"time": "2026-11-30T13:01:01.770802+08:00", "event": "query", "roster": 21, "step": 7, "block": "SC4331:1046", "score": 0.1040918292661468}
+{"time": "2026-11-30T13:01:04.072695+08:00", "event": "query", "roster": 21, "step": 8, "block": "SC4822:1450", "score": 0.039346956035368745}
+{"time": "2026-11-30T13:01:06.563782+08:00", "event": "fit_complete", "roster": 21, "arm": "upass_block", "draw": 1}
+{"time": "2026-11-30T13:01:09.070005+08:00", "event": "fit_complete", "roster": 21, "arm": "kcenter", "draw": 1}
+{"time": "2026-11-30T13:01:11.518494+08:00", "event": "fit_complete", "roster": 21, "arm": "kcenter", "draw": 2}
+{"time": "2026-11-30T13:01:13.471169+08:00", "event": "fit_complete", "roster": 21, "arm": "kcenter", "draw": 3}
+{"time": "2026-11-30T13:01:15.956041+08:00", "event": "fit_complete", "roster": 21, "arm": "random", "draw": 1}
+{"time": "2026-11-30T13:01:18.436880+08:00", "event": "fit_complete", "roster": 21, "arm": "random", "draw": 2}
+{"time": "2026-11-30T13:01:20.835652+08:00", "event": "fit_complete", "roster": 21, "arm": "random", "draw": 3}
+{"time": "2026-11-30T13:01:20.841281+08:00", "event": "roster_complete", "roster": 21, "completed": 19, "total": 26, "seconds": 41.89}
+{"time": "2026-11-30T13:01:23.925835+08:00", "event": "fit_complete", "roster": 22, "arm": "coverage", "draw": 1}
+{"time": "2026-11-30T13:01:26.377659+08:00", "event": "fit_complete", "roster": 22, "arm": "coverage", "draw": 2}
+{"time": "2026-11-30T13:01:28.854745+08:00", "event": "fit_complete", "roster": 22, "arm": "coverage", "draw": 3}
+{"time": "2026-11-30T13:01:30.601288+08:00", "event": "query", "roster": 22, "step": 1, "block": "SC4232:1314", "score": 0.07794817623782666}
+{"time": "2026-11-30T13:01:32.275828+08:00", "event": "query", "roster": 22, "step": 2, "block": "SC4592:1878", "score": 0.22294132494850477}
+{"time": "2026-11-30T13:01:34.156196+08:00", "event": "query", "roster": 22, "step": 3, "block": "SC4231:1528", "score": 0.08430118736163068}
+{"time": "2026-11-30T13:01:36.015630+08:00", "event": "query", "roster": 22, "step": 4, "block": "SC4332:1090", "score": 0.11651551602054529}
+{"time": "2026-11-30T13:01:37.997685+08:00", "event": "query", "roster": 22, "step": 5, "block": "SC4192:1324", "score": 0.12734836391563145}
+{"time": "2026-11-30T13:01:39.966244+08:00", "event": "query", "roster": 22, "step": 6, "block": "SC4592:1818", "score": 0.08655132957867645}
+{"time": "2026-11-30T13:01:42.137081+08:00", "event": "query", "roster": 22, "step": 7, "block": "SC4592:1278", "score": 0.07343150598133974}
+{"time": "2026-11-30T13:01:43.909629+08:00", "event": "query", "roster": 22, "step": 8, "block": "SC4231:1288", "score": 0.046146481789854074}
+{"time": "2026-11-30T13:01:46.395045+08:00", "event": "fit_complete", "roster": 22, "arm": "upass_block", "draw": 1}
+{"time": "2026-11-30T13:01:48.950830+08:00", "event": "fit_complete", "roster": 22, "arm": "kcenter", "draw": 1}
+{"time": "2026-11-30T13:01:51.398826+08:00", "event": "fit_complete", "roster": 22, "arm": "kcenter", "draw": 2}
+{"time": "2026-11-30T13:01:53.853282+08:00", "event": "fit_complete", "roster": 22, "arm": "kcenter", "draw": 3}
+{"time": "2026-11-30T13:01:56.364620+08:00", "event": "fit_complete", "roster": 22, "arm": "random", "draw": 1}
+{"time": "2026-11-30T13:01:58.841203+08:00", "event": "fit_complete", "roster": 22, "arm": "random", "draw": 2}
+{"time": "2026-11-30T13:02:01.257998+08:00", "event": "fit_complete", "roster": 22, "arm": "random", "draw": 3}
+{"time": "2026-11-30T13:02:01.263579+08:00", "event": "roster_complete", "roster": 22, "completed": 20, "total": 26, "seconds": 40.88}
+{"time": "2026-11-30T13:02:05.201803+08:00", "event": "fit_complete", "roster": 24, "arm": "coverage", "draw": 1}
+{"time": "2026-11-30T13:02:07.733203+08:00", "event": "fit_complete", "roster": 24, "arm": "coverage", "draw": 2}
+{"time": "2026-11-30T13:02:10.177368+08:00", "event": "fit_complete", "roster": 24, "arm": "coverage", "draw": 3}
+{"time": "2026-11-30T13:02:11.896953+08:00", "event": "query", "roster": 24, "step": 1, "block": "SC4742:1312", "score": 0.1656860253630488}
+{"time": "2026-11-30T13:02:13.609368+08:00", "event": "query", "roster": 24, "step": 2, "block": "SC4082:1668", "score": 0.1265463392510032}
+{"time": "2026-11-30T13:02:15.454646+08:00", "event": "query", "roster": 24, "step": 3, "block": "SC4661:1530", "score": 0.0806379491937157}
+{"time": "2026-11-30T13:02:16.857986+08:00", "event": "query", "roster": 24, "step": 4, "block": "SC4661:990", "score": 0.1465050414845438}
+{"time": "2026-11-30T13:02:18.911250+08:00", "event": "query", "roster": 24, "step": 5, "block": "SC4661:1470", "score": 0.158660710821748}
+{"time": "2026-11-30T13:02:20.979420+08:00", "event": "query", "roster": 24, "step": 6, "block": "SC4741:948", "score": 0.12330554115615862}
+{"time": "2026-11-30T13:02:23.190281+08:00", "event": "query", "roster": 24, "step": 7, "block": "SC4741:1368", "score": 0.15236319649458027}
+{"time": "2026-11-30T13:02:25.356741+08:00", "event": "query", "roster": 24, "step": 8, "block": "SC4441:1516", "score": 0.10542066500154364}
+{"time": "2026-11-30T13:02:27.754605+08:00", "event": "fit_complete", "roster": 24, "arm": "upass_block", "draw": 1}
+{"time": "2026-11-30T13:02:30.218530+08:00", "event": "fit_complete", "roster": 24, "arm": "kcenter", "draw": 1}
+{"time": "2026-11-30T13:02:32.845259+08:00", "event": "fit_complete", "roster": 24, "arm": "kcenter", "draw": 2}
+{"time": "2026-11-30T13:02:35.429498+08:00", "event": "fit_complete", "roster": 24, "arm": "kcenter", "draw": 3}
+{"time": "2026-11-30T13:02:37.940093+08:00", "event": "fit_complete", "roster": 24, "arm": "random", "draw": 1}
+{"time": "2026-11-30T13:02:39.903349+08:00", "event": "fit_complete", "roster": 24, "arm": "random", "draw": 2}
+{"time": "2026-11-30T13:02:41.076199+08:00", "event": "fit_complete", "roster": 24, "arm": "random", "draw": 3}
+{"time": "2026-11-30T13:02:41.079395+08:00", "event": "roster_complete", "roster": 24, "completed": 21, "total": 26, "seconds": 40.28}
+{"time": "2026-11-30T13:02:44.734883+08:00", "event": "fit_complete", "roster": 26, "arm": "coverage", "draw": 1}
+{"time": "2026-11-30T13:02:47.211951+08:00", "event": "fit_complete", "roster": 26, "arm": "coverage", "draw": 2}
+{"time": "2026-11-30T13:02:49.105900+08:00", "event": "fit_complete", "roster": 26, "arm": "coverage", "draw": 3}
+{"time": "2026-11-30T13:02:50.947346+08:00", "event": "query", "roster": 26, "step": 1, "block": "SC4612:2100", "score": 0.18566912364318744}
+{"time": "2026-11-30T13:02:52.646006+08:00", "event": "query", "roster": 26, "step": 2, "block": "SC4612:1500", "score": 0.09154382259330517}
+{"time": "2026-11-30T13:02:54.414522+08:00", "event": "query", "roster": 26, "step": 3, "block": "SC4612:1380", "score": 0.08574579436717691}
+{"time": "2026-11-30T13:02:56.323986+08:00", "event": "query", "roster": 26, "step": 4, "block": "SC4611:1240", "score": 0.07899715114992435}
+{"time": "2026-11-30T13:02:58.382937+08:00", "event": "query", "roster": 26, "step": 5, "block": "SC4211:1446", "score": 0.11900645448322258}
+{"time": "2026-11-30T13:03:00.296945+08:00", "event": "query", "roster": 26, "step": 6, "block": "SC4611:1780", "score": 0.12873416262290277}
+{"time": "2026-11-30T13:03:02.423913+08:00", "event": "query", "roster": 26, "step": 7, "block": "SC4112:1668", "score": 0.13570174299092308}
+{"time": "2026-11-30T13:03:04.554053+08:00", "event": "query", "roster": 26, "step": 8, "block": "SC4081:1256", "score": 0.08076858182386731}
+{"time": "2026-11-30T13:03:06.925283+08:00", "event": "fit_complete", "roster": 26, "arm": "upass_block", "draw": 1}
+{"time": "2026-11-30T13:03:09.278929+08:00", "event": "fit_complete", "roster": 26, "arm": "kcenter", "draw": 1}
+{"time": "2026-11-30T13:03:11.675173+08:00", "event": "fit_complete", "roster": 26, "arm": "kcenter", "draw": 2}
+{"time": "2026-11-30T13:03:14.145865+08:00", "event": "fit_complete", "roster": 26, "arm": "kcenter", "draw": 3}
+{"time": "2026-11-30T13:03:16.626280+08:00", "event": "fit_complete", "roster": 26, "arm": "random", "draw": 1}
+{"time": "2026-11-30T13:03:19.017411+08:00", "event": "fit_complete", "roster": 26, "arm": "random", "draw": 2}
+{"time": "2026-11-30T13:03:21.151517+08:00", "event": "fit_complete", "roster": 26, "arm": "random", "draw": 3}
+{"time": "2026-11-30T13:03:21.156715+08:00", "event": "roster_complete", "roster": 26, "completed": 22, "total": 26, "seconds": 41.03}
+{"time": "2026-11-30T13:03:25.096598+08:00", "event": "fit_complete", "roster": 27, "arm": "coverage", "draw": 1}
+{"time": "2026-11-30T13:03:27.546266+08:00", "event": "fit_complete", "roster": 27, "arm": "coverage", "draw": 2}
+{"time": "2026-11-30T13:03:29.961042+08:00", "event": "fit_complete", "roster": 27, "arm": "coverage", "draw": 3}
+{"time": "2026-11-30T13:03:31.649319+08:00", "event": "query", "roster": 27, "step": 1, "block": "SC4592:1698", "score": 0.16670395402771018}
+{"time": "2026-11-30T13:03:33.308834+08:00", "event": "query", "roster": 27, "step": 2, "block": "SC4111:1502", "score": 0.10106001291730722}
+{"time": "2026-11-30T13:03:35.127416+08:00", "event": "query", "roster": 27, "step": 3, "block": "SC4331:1766", "score": 0.11220916599151493}
+{"time": "2026-11-30T13:03:36.930524+08:00", "event": "query", "roster": 27, "step": 4, "block": "SC4331:1646", "score": 0.15792172977192714}
+{"time": "2026-11-30T13:03:38.866758+08:00", "event": "query", "roster": 27, "step": 5, "block": "SC4591:1730", "score": 0.10970969242401671}
+{"time": "2026-11-30T13:03:40.816333+08:00", "event": "query", "roster": 27, "step": 6, "block": "SC4281:1878", "score": 0.06557509072386665}
+{"time": "2026-11-30T13:03:42.954216+08:00", "event": "query", "roster": 27, "step": 7, "block": "SC4331:1046", "score": 0.08947817721096066}
+{"time": "2026-11-30T13:03:45.227943+08:00", "event": "query", "roster": 27, "step": 8, "block": "SC4661:870", "score": 0.07927766511106558}
+{"time": "2026-11-30T13:03:47.638067+08:00", "event": "fit_complete", "roster": 27, "arm": "upass_block", "draw": 1}
+{"time": "2026-11-30T13:03:50.064861+08:00", "event": "fit_complete", "roster": 27, "arm": "kcenter", "draw": 1}
+{"time": "2026-11-30T13:03:52.027523+08:00", "event": "fit_complete", "roster": 27, "arm": "kcenter", "draw": 2}
+{"time": "2026-11-30T13:03:54.544733+08:00", "event": "fit_complete", "roster": 27, "arm": "kcenter", "draw": 3}
+{"time": "2026-11-30T13:03:57.021677+08:00", "event": "fit_complete", "roster": 27, "arm": "random", "draw": 1}
+{"time": "2026-11-30T13:03:59.438155+08:00", "event": "fit_complete", "roster": 27, "arm": "random", "draw": 2}
+{"time": "2026-11-30T13:04:02.075927+08:00", "event": "fit_complete", "roster": 27, "arm": "random", "draw": 3}
+{"time": "2026-11-30T13:04:02.081732+08:00", "event": "roster_complete", "roster": 27, "completed": 23, "total": 26, "seconds": 41.36}
+{"time": "2026-11-30T13:04:06.904293+08:00", "event": "fit_complete", "roster": 28, "arm": "coverage", "draw": 1}
+{"time": "2026-11-30T13:04:09.335023+08:00", "event": "fit_complete", "roster": 28, "arm": "coverage", "draw": 2}
+{"time": "2026-11-30T13:04:11.958296+08:00", "event": "fit_complete", "roster": 28, "arm": "coverage", "draw": 3}
+{"time": "2026-11-30T13:04:13.827302+08:00", "event": "query", "roster": 28, "step": 1, "block": "SC4332:1330", "score": 0.1493793789226425}
+{"time": "2026-11-30T13:04:15.518957+08:00", "event": "query", "roster": 28, "step": 2, "block": "SC4362:1564", "score": 0.1922200705126414}
+{"time": "2026-11-30T13:04:17.604965+08:00", "event": "query", "roster": 28, "step": 3, "block": "SC4331:1346", "score": 0.16293501619832526}
+{"time": "2026-11-30T13:04:19.502844+08:00", "event": "query", "roster": 28, "step": 4, "block": "SC4332:1090", "score": 0.10881673478455435}
+{"time": "2026-11-30T13:04:21.613974+08:00", "event": "query", "roster": 28, "step": 5, "block": "SC4331:1106", "score": 0.12905453024764196}
+{"time": "2026-11-30T13:04:23.279999+08:00", "event": "query", "roster": 28, "step": 6, "block": "SC4331:1046", "score": 0.13115243691103584}
+{"time": "2026-11-30T13:04:25.631895+08:00", "event": "query", "roster": 28, "step": 7, "block": "SC4551:1586", "score": 0.11345165419768687}
+{"time": "2026-11-30T13:04:27.999647+08:00", "event": "query", "roster": 28, "step": 8, "block": "SC4232:1674", "score": 0.08092175714174928}
+{"time": "2026-11-30T13:04:30.610072+08:00", "event": "fit_complete", "roster": 28, "arm": "upass_block", "draw": 1}
+{"time": "2026-11-30T13:04:33.151952+08:00", "event": "fit_complete", "roster": 28, "arm": "kcenter", "draw": 1}
+{"time": "2026-11-30T13:04:35.594599+08:00", "event": "fit_complete", "roster": 28, "arm": "kcenter", "draw": 2}
+{"time": "2026-11-30T13:04:38.002623+08:00", "event": "fit_complete", "roster": 28, "arm": "kcenter", "draw": 3}
+{"time": "2026-11-30T13:04:40.396047+08:00", "event": "fit_complete", "roster": 28, "arm": "random", "draw": 1}
+{"time": "2026-11-30T13:04:42.835640+08:00", "event": "fit_complete", "roster": 28, "arm": "random", "draw": 2}
+{"time": "2026-11-30T13:04:45.319346+08:00", "event": "fit_complete", "roster": 28, "arm": "random", "draw": 3}
+{"time": "2026-11-30T13:04:45.325058+08:00", "event": "roster_complete", "roster": 28, "completed": 24, "total": 26, "seconds": 43.73}
+{"time": "2026-11-30T13:04:48.928480+08:00", "event": "fit_complete", "roster": 29, "arm": "coverage", "draw": 1}
+{"time": "2026-11-30T13:04:51.316572+08:00", "event": "fit_complete", "roster": 29, "arm": "coverage", "draw": 2}
+{"time": "2026-11-30T13:04:53.744696+08:00", "event": "fit_complete", "roster": 29, "arm": "coverage", "draw": 3}
+{"time": "2026-11-30T13:04:54.988491+08:00", "event": "query", "roster": 29, "step": 1, "block": "SC4151:1772", "score": 0.1849470408594795}
+{"time": "2026-11-30T13:04:56.641014+08:00", "event": "query", "roster": 29, "step": 2, "block": "SC4551:986", "score": 0.0691762008122904}
+{"time": "2026-11-30T13:04:58.436695+08:00", "event": "query", "roster": 29, "step": 3, "block": "SC4151:1112", "score": 0.08777665742488996}
+{"time": "2026-11-30T13:05:00.283948+08:00", "event": "query", "roster": 29, "step": 4, "block": "SC4822:1510", "score": 0.11154323176217985}
+{"time": "2026-11-30T13:05:02.312033+08:00", "event": "query", "roster": 29, "step": 5, "block": "SC4552:1568", "score": 0.0480052486854862}
+{"time": "2026-11-30T13:05:04.369645+08:00", "event": "query", "roster": 29, "step": 6, "block": "SC4332:1090", "score": 0.05537490199966387}
+{"time": "2026-11-30T13:05:06.539428+08:00", "event": "query", "roster": 29, "step": 7, "block": "SC4822:1750", "score": 0.0701788935297117}
+{"time": "2026-11-30T13:05:08.662020+08:00", "event": "query", "roster": 29, "step": 8, "block": "SC4332:1870", "score": 0.07060979142705533}
+{"time": "2026-11-30T13:05:11.077904+08:00", "event": "fit_complete", "roster": 29, "arm": "upass_block", "draw": 1}
+{"time": "2026-11-30T13:05:13.568538+08:00", "event": "fit_complete", "roster": 29, "arm": "kcenter", "draw": 1}
+{"time": "2026-11-30T13:05:16.027038+08:00", "event": "fit_complete", "roster": 29, "arm": "kcenter", "draw": 2}
+{"time": "2026-11-30T13:05:18.661786+08:00", "event": "fit_complete", "roster": 29, "arm": "kcenter", "draw": 3}
+{"time": "2026-11-30T13:05:21.136354+08:00", "event": "fit_complete", "roster": 29, "arm": "random", "draw": 1}
+{"time": "2026-11-30T13:05:23.642850+08:00", "event": "fit_complete", "roster": 29, "arm": "random", "draw": 2}
+{"time": "2026-11-30T13:05:25.911589+08:00", "event": "fit_complete", "roster": 29, "arm": "random", "draw": 3}
+{"time": "2026-11-30T13:05:25.917062+08:00", "event": "roster_complete", "roster": 29, "completed": 25, "total": 26, "seconds": 41.06}
+{"time": "2026-11-30T13:05:29.727471+08:00", "event": "fit_complete", "roster": 30, "arm": "coverage", "draw": 1}
+{"time": "2026-11-30T13:05:32.309530+08:00", "event": "fit_complete", "roster": 30, "arm": "coverage", "draw": 2}
+{"time": "2026-11-30T13:05:34.907559+08:00", "event": "fit_complete", "roster": 30, "arm": "coverage", "draw": 3}
+{"time": "2026-11-30T13:05:36.858754+08:00", "event": "query", "roster": 30, "step": 1, "block": "SC4741:1128", "score": 0.2604380467419917}
+{"time": "2026-11-30T13:05:38.635436+08:00", "event": "query", "roster": 30, "step": 2, "block": "SC4742:1612", "score": 0.10174804459422714}
+{"time": "2026-11-30T13:05:40.458938+08:00", "event": "query", "roster": 30, "step": 3, "block": "SC4612:1740", "score": 0.1917944678405159}
+{"time": "2026-11-30T13:05:42.301652+08:00", "event": "query", "roster": 30, "step": 4, "block": "SC4612:1920", "score": 0.1340984914496174}
+{"time": "2026-11-30T13:05:44.342041+08:00", "event": "query", "roster": 30, "step": 5, "block": "SC4742:1072", "score": 0.09231394096532679}
+{"time": "2026-11-30T13:05:46.352576+08:00", "event": "query", "roster": 30, "step": 6, "block": "SC4612:1980", "score": 0.09150939965486109}
+{"time": "2026-11-30T13:05:48.435643+08:00", "event": "query", "roster": 30, "step": 7, "block": "SC4812:1630", "score": 0.10270263422356543}
+{"time": "2026-11-30T13:05:50.544692+08:00", "event": "query", "roster": 30, "step": 8, "block": "SC4402:1120", "score": 0.08171253127056355}
+{"time": "2026-11-30T13:05:52.928673+08:00", "event": "fit_complete", "roster": 30, "arm": "upass_block", "draw": 1}
+{"time": "2026-11-30T13:05:55.153076+08:00", "event": "fit_complete", "roster": 30, "arm": "kcenter", "draw": 1}
+{"time": "2026-11-30T13:05:57.514338+08:00", "event": "fit_complete", "roster": 30, "arm": "kcenter", "draw": 2}
+{"time": "2026-11-30T13:05:59.435072+08:00", "event": "fit_complete", "roster": 30, "arm": "kcenter", "draw": 3}
+{"time": "2026-11-30T13:06:01.868134+08:00", "event": "fit_complete", "roster": 30, "arm": "random", "draw": 1}
+{"time": "2026-11-30T13:06:04.383754+08:00", "event": "fit_complete", "roster": 30, "arm": "random", "draw": 2}
+{"time": "2026-11-30T13:06:07.242338+08:00", "event": "fit_complete", "roster": 30, "arm": "random", "draw": 3}
+{"time": "2026-11-30T13:06:07.247915+08:00", "event": "roster_complete", "roster": 30, "completed": 26, "total": 26, "seconds": 42.3}
+{"time": "2026-11-30T13:06:08.023511+08:00", "event": "completed", "rosters": 26, "final_fits": 260, "seconds": 1131.57}

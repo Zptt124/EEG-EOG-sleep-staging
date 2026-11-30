@@ -1,0 +1,117 @@
+{"time": "2026-11-30T14:31:06.487858+08:00", "event": "start", "phase": "freeze"}
+{"time": "2026-11-30T14:32:09.062401+08:00", "event": "source_roster_frozen", "experiment": "allocation", "roster": 2, "fits": 9}
+{"time": "2026-11-30T14:32:32.230674+08:00", "event": "source_roster_frozen", "experiment": "allocation", "roster": 10, "fits": 18}
+{"time": "2026-11-30T14:32:55.146270+08:00", "event": "source_roster_frozen", "experiment": "allocation", "roster": 11, "fits": 27}
+{"time": "2026-11-30T14:33:18.105272+08:00", "event": "source_roster_frozen", "experiment": "allocation", "roster": 12, "fits": 36}
+{"time": "2026-11-30T14:33:40.060497+08:00", "event": "source_roster_frozen", "experiment": "allocation", "roster": 13, "fits": 45}
+{"time": "2026-11-30T14:34:02.724154+08:00", "event": "source_roster_frozen", "experiment": "allocation", "roster": 15, "fits": 54}
+{"time": "2026-11-30T14:34:25.047783+08:00", "event": "source_roster_frozen", "experiment": "allocation", "roster": 16, "fits": 63}
+{"time": "2026-11-30T14:34:48.258891+08:00", "event": "source_roster_frozen", "experiment": "allocation", "roster": 17, "fits": 72}
+{"time": "2026-11-30T14:35:11.696721+08:00", "event": "source_roster_frozen", "experiment": "allocation", "roster": 18, "fits": 81}
+{"time": "2026-11-30T14:35:34.879997+08:00", "event": "source_roster_frozen", "experiment": "allocation", "roster": 19, "fits": 90}
+{"time": "2026-11-30T14:35:58.206663+08:00", "event": "source_roster_frozen", "experiment": "allocation", "roster": 20, "fits": 99}
+{"time": "2026-11-30T14:36:21.068634+08:00", "event": "source_roster_frozen", "experiment": "allocation", "roster": 24, "fits": 108}
+{"time": "2026-11-30T14:36:44.111103+08:00", "event": "source_roster_frozen", "experiment": "allocation", "roster": 26, "fits": 117}
+{"time": "2026-11-30T14:37:06.455237+08:00", "event": "source_roster_frozen", "experiment": "allocation", "roster": 27, "fits": 126}
+{"time": "2026-11-30T14:37:29.111238+08:00", "event": "source_roster_frozen", "experiment": "allocation", "roster": 28, "fits": 135}
+{"time": "2026-11-30T14:37:51.598552+08:00", "event": "source_roster_frozen", "experiment": "allocation", "roster": 30, "fits": 144}
+{"time": "2026-11-30T14:38:09.271404+08:00", "event": "source_roster_frozen", "experiment": "selection", "roster": 1, "fits": 151}
+{"time": "2026-11-30T14:38:27.084505+08:00", "event": "source_roster_frozen", "experiment": "selection", "roster": 2, "fits": 158}
+{"time": "2026-11-30T14:38:44.686578+08:00", "event": "source_roster_frozen", "experiment": "selection", "roster": 3, "fits": 165}
+{"time": "2026-11-30T14:39:02.271788+08:00", "event": "source_roster_frozen", "experiment": "selection", "roster": 5, "fits": 172}
+{"time": "2026-11-30T14:39:20.070783+08:00", "event": "source_roster_frozen", "experiment": "selection", "roster": 7, "fits": 179}
+{"time": "2026-11-30T14:39:37.728655+08:00", "event": "source_roster_frozen", "experiment": "selection", "roster": 8, "fits": 186}
+{"time": "2026-11-30T14:39:54.705328+08:00", "event": "source_roster_frozen", "experiment": "selection", "roster": 9, "fits": 193}
+{"time": "2026-11-30T14:40:11.886142+08:00", "event": "source_roster_frozen", "experiment": "selection", "roster": 10, "fits": 200}
+{"time": "2026-11-30T14:40:29.479763+08:00", "event": "source_roster_frozen", "experiment": "selection", "roster": 11, "fits": 207}
+{"time": "2026-11-30T14:40:46.763659+08:00", "event": "source_roster_frozen", "experiment": "selection", "roster": 12, "fits": 214}
+{"time": "2026-11-30T14:41:03.913237+08:00", "event": "source_roster_frozen", "experiment": "selection", "roster": 13, "fits": 221}
+{"time": "2026-11-30T14:41:21.178177+08:00", "event": "source_roster_frozen", "experiment": "selection", "roster": 14, "fits": 228}
+{"time": "2026-11-30T14:41:38.611308+08:00", "event": "source_roster_frozen", "experiment": "selection", "roster": 15, "fits": 235}
+{"time": "2026-11-30T14:41:55.502553+08:00", "event": "source_roster_frozen", "experiment": "selection", "roster": 16, "fits": 242}
+{"time": "2026-11-30T14:42:13.303057+08:00", "event": "source_roster_frozen", "experiment": "selection", "roster": 17, "fits": 249}
+{"time": "2026-11-30T14:42:30.932301+08:00", "event": "source_roster_frozen", "experiment": "selection", "roster": 18, "fits": 256}
+{"time": "2026-11-30T14:42:48.455891+08:00", "event": "source_roster_frozen", "experiment": "selection", "roster": 19, "fits": 263}
+{"time": "2026-11-30T14:43:06.073030+08:00", "event": "source_roster_frozen", "experiment": "selection", "roster": 20, "fits": 270}
+{"time": "2026-11-30T14:43:23.750781+08:00", "event": "source_roster_frozen", "experiment": "selection", "roster": 21, "fits": 277}
+{"time": "2026-11-30T14:43:41.672701+08:00", "event": "source_roster_frozen", "experiment": "selection", "roster": 22, "fits": 284}
+{"time": "2026-11-30T14:43:59.344877+08:00", "event": "source_roster_frozen", "experiment": "selection", "roster": 24, "fits": 291}
+{"time": "2026-11-30T14:44:17.098948+08:00", "event": "source_roster_frozen", "experiment": "selection", "roster": 26, "fits": 298}
+{"time": "2026-11-30T14:44:34.829432+08:00", "event": "source_roster_frozen", "experiment": "selection", "roster": 27, "fits": 305}
+{"time": "2026-11-30T14:44:52.090226+08:00", "event": "source_roster_frozen", "experiment": "selection", "roster": 28, "fits": 312}
+{"time": "2026-11-30T14:45:09.701162+08:00", "event": "source_roster_frozen", "experiment": "selection", "roster": 29, "fits": 319}
+{"time": "2026-11-30T14:45:27.703940+08:00", "event": "source_roster_frozen", "experiment": "selection", "roster": 30, "fits": 326}
+{"time": "2026-11-30T14:45:28.004339+08:00", "event": "frozen", "fits": 326}
+{"time": "2026-11-30T14:47:58.486200+08:00", "event": "start", "phase": "score"}
+{"time": "2026-11-30T14:48:39.373483+08:00", "event": "hmc_features_ready", "subject": "SN002", "scored": 856, "checked": 1, "total": 50}
+{"time": "2026-11-30T14:49:09.457608+08:00", "event": "hmc_features_ready", "subject": "SN013", "scored": 1004, "checked": 2, "total": 50}
+{"time": "2026-11-30T14:49:34.632069+08:00", "event": "hmc_features_ready", "subject": "SN015", "scored": 867, "checked": 3, "total": 50}
+{"time": "2026-11-30T14:49:59.625238+08:00", "event": "hmc_features_ready", "subject": "SN018", "scored": 862, "checked": 4, "total": 50}
+{"time": "2026-11-30T14:50:27.034543+08:00", "event": "hmc_features_ready", "subject": "SN021", "scored": 956, "checked": 5, "total": 50}
+{"time": "2026-11-30T14:50:51.829577+08:00", "event": "hmc_features_ready", "subject": "SN024", "scored": 857, "checked": 6, "total": 50}
+{"time": "2026-11-30T14:51:17.524854+08:00", "event": "hmc_features_ready", "subject": "SN026", "scored": 883, "checked": 7, "total": 50}
+{"time": "2026-11-30T14:51:42.570765+08:00", "event": "hmc_features_ready", "subject": "SN027", "scored": 872, "checked": 8, "total": 50}
+{"time": "2026-11-30T14:52:09.390984+08:00", "event": "hmc_features_ready", "subject": "SN029", "scored": 951, "checked": 9, "total": 50}
+{"time": "2026-11-30T14:52:31.947408+08:00", "event": "hmc_features_ready", "subject": "SN031", "scored": 773, "checked": 10, "total": 50}
+{"time": "2026-11-30T14:52:57.443314+08:00", "event": "hmc_features_ready", "subject": "SN034", "scored": 887, "checked": 11, "total": 50}
+{"time": "2026-11-30T14:53:20.527740+08:00", "event": "hmc_features_ready", "subject": "SN036", "scored": 808, "checked": 12, "total": 50}
+{"time": "2026-11-30T14:53:43.551188+08:00", "event": "hmc_features_ready", "subject": "SN040", "scored": 801, "checked": 13, "total": 50}
+{"time": "2026-11-30T14:54:16.676540+08:00", "event": "hmc_features_ready", "subject": "SN042", "scored": 1150, "checked": 14, "total": 50}
+{"time": "2026-11-30T14:54:43.313055+08:00", "event": "hmc_features_ready", "subject": "SN050", "scored": 932, "checked": 15, "total": 50}
+{"time": "2026-11-30T14:55:09.790322+08:00", "event": "hmc_features_ready", "subject": "SN051", "scored": 929, "checked": 16, "total": 50}
+{"time": "2026-11-30T14:55:37.588230+08:00", "event": "hmc_features_ready", "subject": "SN055", "scored": 995, "checked": 17, "total": 50}
+{"time": "2026-11-30T14:56:14.021081+08:00", "event": "hmc_features_ready", "subject": "SN063", "scored": 1240, "checked": 18, "total": 50}
+{"time": "2026-11-30T14:56:38.405880+08:00", "event": "hmc_features_ready", "subject": "SN068", "scored": 841, "checked": 19, "total": 50}
+{"time": "2026-11-30T14:56:59.815448+08:00", "event": "hmc_features_ready", "subject": "SN069", "scored": 737, "checked": 20, "total": 50}
+{"time": "2026-11-30T14:57:31.587585+08:00", "event": "hmc_features_ready", "subject": "SN071", "scored": 1090, "checked": 21, "total": 50}
+{"time": "2026-11-30T14:57:56.453231+08:00", "event": "hmc_features_ready", "subject": "SN078", "scored": 874, "checked": 22, "total": 50}
+{"time": "2026-11-30T14:58:28.477907+08:00", "event": "hmc_features_ready", "subject": "SN079", "scored": 1117, "checked": 23, "total": 50}
+{"time": "2026-11-30T14:58:50.030800+08:00", "event": "hmc_features_ready", "subject": "SN082", "scored": 745, "checked": 24, "total": 50}
+{"time": "2026-11-30T14:59:18.983010+08:00", "event": "hmc_features_ready", "subject": "SN085", "scored": 1006, "checked": 25, "total": 50}
+{"time": "2026-11-30T14:59:39.204880+08:00", "event": "hmc_features_ready", "subject": "SN086", "scored": 697, "checked": 26, "total": 50}
+{"time": "2026-11-30T15:00:03.508053+08:00", "event": "hmc_features_ready", "subject": "SN087", "scored": 835, "checked": 27, "total": 50}
+{"time": "2026-11-30T15:00:25.375608+08:00", "event": "hmc_features_ready", "subject": "SN091", "scored": 752, "checked": 28, "total": 50}
+{"time": "2026-11-30T15:00:55.423664+08:00", "event": "hmc_features_ready", "subject": "SN097", "scored": 1050, "checked": 29, "total": 50}
+{"time": "2026-11-30T15:01:19.568016+08:00", "event": "hmc_features_ready", "subject": "SN102", "scored": 840, "checked": 30, "total": 50}
+{"time": "2026-11-30T15:01:48.146077+08:00", "event": "hmc_features_ready", "subject": "SN103", "scored": 984, "checked": 31, "total": 50}
+{"time": "2026-11-30T15:02:14.037603+08:00", "event": "hmc_features_ready", "subject": "SN105", "scored": 838, "checked": 32, "total": 50}
+{"time": "2026-11-30T15:02:45.566175+08:00", "event": "hmc_features_ready", "subject": "SN110", "scored": 961, "checked": 33, "total": 50}
+{"time": "2026-11-30T15:03:16.501244+08:00", "event": "hmc_features_ready", "subject": "SN111", "scored": 1077, "checked": 34, "total": 50}
+{"time": "2026-11-30T15:03:40.608130+08:00", "event": "hmc_features_ready", "subject": "SN112", "scored": 848, "checked": 35, "total": 50}
+{"time": "2026-11-30T15:04:07.151673+08:00", "event": "hmc_features_ready", "subject": "SN113", "scored": 892, "checked": 36, "total": 50}
+{"time": "2026-11-30T15:04:34.469372+08:00", "event": "hmc_features_ready", "subject": "SN119", "scored": 916, "checked": 37, "total": 50}
+{"time": "2026-11-30T15:04:58.624614+08:00", "event": "hmc_features_ready", "subject": "SN120", "scored": 813, "checked": 38, "total": 50}
+{"time": "2026-11-30T15:05:29.912345+08:00", "event": "hmc_features_ready", "subject": "SN121", "scored": 1083, "checked": 39, "total": 50}
+{"time": "2026-11-30T15:05:54.249870+08:00", "event": "hmc_features_ready", "subject": "SN122", "scored": 845, "checked": 40, "total": 50}
+{"time": "2026-11-30T15:06:20.414270+08:00", "event": "hmc_features_ready", "subject": "SN128", "scored": 926, "checked": 41, "total": 50}
+{"time": "2026-11-30T15:06:47.714304+08:00", "event": "hmc_features_ready", "subject": "SN131", "scored": 961, "checked": 42, "total": 50}
+{"time": "2026-11-30T15:07:25.607452+08:00", "event": "hmc_features_ready", "subject": "SN140", "scored": 1311, "checked": 43, "total": 50}
+{"time": "2026-11-30T15:07:55.748037+08:00", "event": "hmc_features_ready", "subject": "SN141", "scored": 1065, "checked": 44, "total": 50}
+{"time": "2026-11-30T15:08:18.458271+08:00", "event": "hmc_features_ready", "subject": "SN144", "scored": 793, "checked": 45, "total": 50}
+{"time": "2026-11-30T15:08:40.867408+08:00", "event": "hmc_features_ready", "subject": "SN145", "scored": 785, "checked": 46, "total": 50}
+{"time": "2026-11-30T15:09:05.775102+08:00", "event": "hmc_features_ready", "subject": "SN148", "scored": 866, "checked": 47, "total": 50}
+{"time": "2026-11-30T15:09:30.613890+08:00", "event": "hmc_features_ready", "subject": "SN149", "scored": 863, "checked": 48, "total": 50}
+{"time": "2026-11-30T15:09:54.668077+08:00", "event": "hmc_features_ready", "subject": "SN151", "scored": 844, "checked": 49, "total": 50}
+{"time": "2026-11-30T15:10:23.117609+08:00", "event": "hmc_features_ready", "subject": "SN152", "scored": 999, "checked": 50, "total": 50}
+{"time": "2026-11-30T15:10:30.608565+08:00", "event": "scoring_progress", "completed": 16, "total": 326}
+{"time": "2026-11-30T15:10:35.448519+08:00", "event": "scoring_progress", "completed": 32, "total": 326}
+{"time": "2026-11-30T15:10:40.258334+08:00", "event": "scoring_progress", "completed": 48, "total": 326}
+{"time": "2026-11-30T15:10:44.914904+08:00", "event": "scoring_progress", "completed": 64, "total": 326}
+{"time": "2026-11-30T15:10:49.693682+08:00", "event": "scoring_progress", "completed": 80, "total": 326}
+{"time": "2026-11-30T15:10:54.705700+08:00", "event": "scoring_progress", "completed": 96, "total": 326}
+{"time": "2026-11-30T15:10:59.622560+08:00", "event": "scoring_progress", "completed": 112, "total": 326}
+{"time": "2026-11-30T15:11:04.472603+08:00", "event": "scoring_progress", "completed": 128, "total": 326}
+{"time": "2026-11-30T15:11:09.309990+08:00", "event": "scoring_progress", "completed": 144, "total": 326}
+{"time": "2026-11-30T15:11:13.905398+08:00", "event": "scoring_progress", "completed": 160, "total": 326}
+{"time": "2026-11-30T15:11:18.605181+08:00", "event": "scoring_progress", "completed": 176, "total": 326}
+{"time": "2026-11-30T15:11:23.658636+08:00", "event": "scoring_progress", "completed": 192, "total": 326}
+{"time": "2026-11-30T15:11:28.425708+08:00", "event": "scoring_progress", "completed": 208, "total": 326}
+{"time": "2026-11-30T15:11:33.281960+08:00", "event": "scoring_progress", "completed": 224, "total": 326}
+{"time": "2026-11-30T15:11:38.026784+08:00", "event": "scoring_progress", "completed": 240, "total": 326}
+{"time": "2026-11-30T15:11:42.599472+08:00", "event": "scoring_progress", "completed": 256, "total": 326}
+{"time": "2026-11-30T15:11:47.352323+08:00", "event": "scoring_progress", "completed": 272, "total": 326}
+{"time": "2026-11-30T15:11:52.168602+08:00", "event": "scoring_progress", "completed": 288, "total": 326}
+{"time": "2026-11-30T15:11:56.872083+08:00", "event": "scoring_progress", "completed": 304, "total": 326}
+{"time": "2026-11-30T15:12:01.830658+08:00", "event": "scoring_progress", "completed": 320, "total": 326}
+{"time": "2026-11-30T15:12:03.657866+08:00", "event": "scoring_progress", "completed": 326, "total": 326}
+{"time": "2026-11-30T15:12:06.012110+08:00", "event": "completed", "participants": 50, "fits": 326}

@@ -1,0 +1,17 @@
+contrast,participant,delta_pp
+coverage_minus_random,SC400,-0.5613489051660849
+coverage_minus_random,SC422,0.2008227019008686
+coverage_minus_random,SC432,0.20188673703465554
+coverage_minus_random,SC435,-0.6802466166710062
+coverage_minus_random,SC441,-0.7076145573229908
+coverage_minus_random,SC451,2.112566954366315
+coverage_minus_random,SC470,0.19879490718835768
+coverage_minus_random,SC473,-0.11105019277997741
+coverage_minus_upass,SC400,-1.004953352842307
+coverage_minus_upass,SC422,-0.3543196010503564
+coverage_minus_upass,SC432,0.23604925920655973
+coverage_minus_upass,SC435,0.07649324513626965
+coverage_minus_upass,SC441,-0.9783324805276692
+coverage_minus_upass,SC451,0.8332473161880287
+coverage_minus_upass,SC470,-0.14494515020743393
+coverage_minus_upass,SC473,-0.45624941878983805
