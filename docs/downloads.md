@@ -14,7 +14,7 @@
 | 第 III 组输入来源 | [ISRUC 官方数据](https://sleeptight.isr.uc.pt/index.html@page_id=48.html) · [评分锁定方案](https://github.com/Zptt124/EEG-EOG-sleep-staging/blob/f0419a86290fe7be71b75e0c5462ada94ee717b4/experiment4/week4/isruc_c_followup_20261130/cohort_lock.json) |
 | 第 III 组实验结果与复算 | [11 月 30 日归档](https://github.com/Zptt124/EEG-EOG-sleep-staging/tree/f0419a86290fe7be71b75e0c5462ada94ee717b4/experiment4/week4/isruc_c_followup_20261130) |
 
-早期实验①的预处理数据、预测及运行记录见[原交付目录](../%E4%BA%A4%E4%BB%98%E5%8C%85/%E5%AE%9E%E9%AA%8C%E2%91%A0%E4%BA%A4%E4%BB%98%E5%8C%85_20261018)。
+早期实验①的预处理数据、预测及运行记录见[原交付目录](../experiment1/delivery-20261018)。
 
 ## 逐文件下载与校验
 

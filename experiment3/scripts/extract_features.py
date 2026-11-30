@@ -18,7 +18,7 @@ from scipy.signal import resample_poly
 ROOT = Path(__file__).resolve().parents[1]
 UPSTREAM = ROOT / 'vendor/EEGDM'
 SOURCE = ROOT.parent
-DATA = SOURCE / '交付包/实验①交付包_20261018/2_预处理数据与脚本_给B和C/data/processed'
+DATA = SOURCE / 'experiment1/delivery-20261018/2_预处理数据与脚本_给B和C/data/processed'
 SHA = '0fe2d385d074834f3c22d9458798da49b2e5a58bd817284f130aae8814f5c1ef'
 sys.path.insert(0, str(UPSTREAM))
 from model.diffusion_model import Wavenet

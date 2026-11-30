@@ -1,8 +1,8 @@
 # 第三周工作安排
 
-[四天方案 PDF](docs/week3/work_plan_W3.pdf) · [第三周交接](HANDOFF.md#第三周交接)
+[四天方案 PDF](../week3/work_plan_W3.pdf) · [第三周交接](../../HANDOFF.md#第三周交接)
 
-本轮在 Sleep-EDF Expanded 的 Sleep Cassette 子集上完成四项跨受试者实验。使用 Fpz-Cz EEG、水平 EOG 和 30 秒分期 epoch。按[固定受试者划分](manifests/split_subjects.csv)使用 54 人训练、8 人开发验证、16 人封存测试。沿用[固定标签预算名单](manifests/label_subsets_v2.csv)，以 14 人为核心比较，使用 5 人复验，A 补 54 人全标签参考。预训练只读取训练池的无标签信号。选参、标准化和 checkpoint 选择使用训练侧数据，使用的分期标签计入对应预算。配置锁定后在开发集统一汇总。
+本轮在 Sleep-EDF Expanded 的 Sleep Cassette 子集上完成四项跨受试者实验。使用 Fpz-Cz EEG、水平 EOG 和 30 秒分期 epoch。按[固定受试者划分](../../manifests/split_subjects.csv)使用 54 人训练、8 人开发验证、16 人封存测试。沿用[固定标签预算名单](../../manifests/label_subsets_v2.csv)，以 14 人为核心比较，使用 5 人复验，A 补 54 人全标签参考。预训练只读取训练池的无标签信号。选参、标准化和 checkpoint 选择使用训练侧数据，使用的分期标签计入对应预算。配置锁定后在开发集统一汇总。
 
 主指标为 Macro-F1 和 N1 F1，补充 N1 precision/recall、各阶段 F1、混淆矩阵与逐人差值。以 `sample_id` 对齐预测，按受试者配对计算区间，记录开发集反复使用和样本规模的限制。运行需记录配置、名单、seed、模型来源和逐段预测。第二周继续适配和严格一致性筛选暂停追加。跨数据集预训练待成本明确后再排期。
 
@@ -50,14 +50,14 @@
 
 实验A 已完成,结果与证据:
 
-- 基线选择与核查:[reports/week3/a_baseline_selection.md](reports/week3/a_baseline_selection.md)
+- 基线选择与核查:[reports/week3/a_baseline_selection.md](../../reports/week3/a_baseline_selection.md)
   (选定 ContraWR;SleepTransformer 只做协议与实现核查)
 - W2 CNN run 复用核查(主矩阵 CNN 侧 9 格 + EOG 对照 6 格):12/12 通过
-  [reports/week3/a_w3_reuse_check.md](reports/week3/a_w3_reuse_check.md)
+  [reports/week3/a_w3_reuse_check.md](../../reports/week3/a_w3_reuse_check.md)
 - 9 个 ContraWR run 六件套:Release
   [a-contrawr-w3-v01-20261108](https://github.com/Zptt124/EEG-EOG-sleep-staging/releases/tag/a-contrawr-w3-v01-20261108)
 - 18 格主矩阵、配对差、EOG 对照、N1/REM 错误去向、曲线、资源表:
-  [reports/week3/a_w3_results.md](reports/week3/a_w3_results.md) 与
+  [reports/week3/a_w3_results.md](../../reports/week3/a_w3_results.md) 与
   reports/week3/{a_w3_main_grid,a_w3_paired_deltas,a_w3_eog_contrast,
   a_w3_n1_rem_errors,run_registry,metrics_summary,resource_profile,
   paired_comparison}.csv

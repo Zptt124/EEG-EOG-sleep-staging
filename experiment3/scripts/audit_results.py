@@ -8,7 +8,7 @@ from sklearn.metrics import accuracy_score, precision_recall_fscore_support, con
 
 ROOT=Path(__file__).resolve().parents[1]
 A=ROOT.parent
-DELIVERY=A/'交付包/实验①交付包_20261018'
+DELIVERY=A/'experiment1/delivery-20261018'
 RUN=ROOT/'runs/E3_EEG_label100_seed0_provisional_v01'
 FEATURE=ROOT/'features/eeg_cond14_v01'
 OUT=ROOT/'reports/result_audit'

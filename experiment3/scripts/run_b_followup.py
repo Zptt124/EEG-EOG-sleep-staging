@@ -73,7 +73,7 @@ def main():
         dump(OUT/outname,metrics)
         return df,metrics
 
-    acsv=A/'交付包/实验①交付包_20261018/3_验证集预测_给D/predictions_val_EEG.csv'
+    acsv=A/'experiment1/delivery-20261018/3_验证集预测_给D/predictions_val_EEG.csv'
     af,am=evaluate_run(acsv,'metrics_official_CNN100.json')
     cf,cm=evaluate_run(BASE/'predictions_val.csv','metrics_official_E3_100.json')
     old=json.loads((BASE/'metrics_provisional.json').read_text())

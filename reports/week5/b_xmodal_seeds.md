@@ -1,6 +1,6 @@
 # W5 · B：跨模态三组补 head seed 3、4（2026-11-24）
 
-按 [W5 实验安排](../../WEEK5.md) B 线：同窗 EEG、错时 EEG、无 EEG 三套 30k backbone 权重固定不动，下游一律做 EOG-only linear probe。5 人档和 14 人档各补 head seed 3、4，共 **12 个新增最终结果，已全部完成**。与 W4 已有的 seed 0–2 合并，做逐 seed 比较和按人配对比较，看 W4 的判读会不会变。
+按 [W5 实验安排](../../docs/weeks/week-05.md) B 线：同窗 EEG、错时 EEG、无 EEG 三套 30k backbone 权重固定不动，下游一律做 EOG-only linear probe。5 人档和 14 人档各补 head seed 3、4，共 **12 个新增最终结果，已全部完成**。与 W4 已有的 seed 0–2 合并，做逐 seed 比较和按人配对比较，看 W4 的判读会不会变。
 
 **一句话结论**：补到 5 个 head seed 后，W4 的判读不变，仍未确认稳定的跨模态收益。N1 AP 六个配对区间仍全部跨 0；α 调整后 N1 F1 也全部跨 0。最稳定的信号是 5 人档上同窗−无 EEG 的原始 Macro-F1 为 −0.78 [−1.23, −0.30]，5 个 seed 都为负，幅度和 head seed 自身的波动是同一量级。
 

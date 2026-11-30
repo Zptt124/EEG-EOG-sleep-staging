@@ -6,7 +6,7 @@ import numpy as np
 
 root = Path(__file__).resolve().parents[1]
 repo = root.parent
-package = repo / '交付包/实验①交付包_20261018'
+package = repo / 'experiment1/delivery-20261018'
 data = package / '2_预处理数据与脚本_给B和C/data/processed'
 def rows(path):
     with path.open(encoding='utf-8-sig', newline='') as f:

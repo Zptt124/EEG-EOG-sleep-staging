@@ -1,6 +1,6 @@
 # 第二周小文件与登记
 
-本目录的CSV仅定义交接字段；除`task_status.csv`外初始均为表头，不包含实验结果。完整run按[RUN_TEMPLATE](../../RUN_TEMPLATE.md)在团队存储保存。共同要求见[protocol_v2](../../docs/week2/protocol_v2.md)。
+本目录的CSV仅定义交接字段；除`task_status.csv`外初始均为表头，不包含实验结果。完整run按[RUN_TEMPLATE](../../docs/templates/run-template.md)在团队存储保存。共同要求见[protocol_v2](../../docs/week2/protocol_v2.md)。
 
 | 文件 | 维护方 | 用途 |
 | --- | --- | --- |
@@ -30,4 +30,4 @@
 
 配对表`delta_*`统一comparison减reference，`uncertainty_unit`写subject；`training_seed_summary`写五seed波动的独立汇总位置，不把种子×人当独立样本。区间含0不代表等效，当前8人仅开发集证据。
 
-窗口字段`*_is_real`用0/1：复制中心填充时为0，中心本身始终真实；不得跨夜、跨人或跨缺口。伪标签`accepted`用0/1，`weight`为实际学生权重，拒绝项也保留。缺少额外交付（如适配loss、阈值内折、N1错向等）时按[WEEK2.md](../../WEEK2.md)增添对应真实产物，不由这些索引表代替。
+窗口字段`*_is_real`用0/1：复制中心填充时为0，中心本身始终真实；不得跨夜、跨人或跨缺口。伪标签`accepted`用0/1，`weight`为实际学生权重，拒绝项也保留。缺少额外交付（如适配loss、阈值内折、N1错向等）时按[WEEK2.md](../../docs/weeks/week-02.md)增添对应真实产物，不由这些索引表代替。

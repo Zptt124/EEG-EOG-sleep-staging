@@ -30,4 +30,4 @@
 
 本地保存config.yaml、history.csv、best.ckpt（若训练）、metrics.json、predictions_val.csv。metrics应包含各类support、precision/recall/F1和固定类别顺序。纯概率融合保存配方和源run，不需要伪造模型权重。未完成的实验不编造指标。
 
-第二周规则及六件套细节见[公共协议](docs/week2/protocol_v2.md)。正式下游seed0–4均须登记；五个头seed不能写成五个主干适配重复。原始日志与失败重跑保留，权重和大特征交团队存储，Git仅保存小文件和索引。
+第二周规则及六件套细节见[公共协议](../week2/protocol_v2.md)。正式下游seed0–4均须登记；五个头seed不能写成五个主干适配重复。原始日志与失败重跑保留，权重和大特征交团队存储，Git仅保存小文件和索引。

@@ -73,7 +73,7 @@ EEG–EOG 睡眠分期研究涵盖监督基线、少标签学习、时间上下�
 
 ## 第五周 W5（2026-11-23 至 2026-11-27）
 
-[W5 实验安排](WEEK5.md) · [时间安排 PDF](docs/week5/work_plan_W5.pdf) · [交接登记](HANDOFF.md#第五周交接) · [周五结果登记](WEEK5.md#周五结果登记)
+[W5 实验安排](docs/weeks/week-05.md) · [时间安排 PDF](docs/week5/work_plan_W5.pdf) · [交接登记](HANDOFF.md#第五周交接) · [周五结果登记](docs/weeks/week-05.md#周五结果登记)
 
 本周四条实验线并行推进，**11 月 27 日（周五）**统一登记各自的结果。下游沿用 5 人和 14 人标签预算，按人五折选轮，在 8 人开发集评分。16 人测试集继续封存。
 
@@ -99,7 +99,7 @@ EEG–EOG 睡眠分期研究涵盖监督基线、少标签学习、时间上下�
 
 ## 第三周 W3
 
-[第三周工作安排](WEEK3.md) · [四天方案 PDF](docs/week3/work_plan_W3.pdf) · [交接登记](HANDOFF.md#第三周交接)
+[第三周工作安排](docs/weeks/week-03.md) · [四天方案 PDF](docs/week3/work_plan_W3.pdf) · [交接登记](HANDOFF.md#第三周交接)
 
 **C 第三周交付。** [固定 20 轮主对照与扩展](experiment3/week3/README.md)于 11 月 9 日入库。[训练侧五折选轮主对照](experiment3/week3/inner_cv_v01/README.md)于 11 月 12 日完成并补充三组 C1 与 B 线性头的配对结果。
 
@@ -120,9 +120,9 @@ A 比较睡眠分期基线、标签效率与 EEG/EOG 输入。B 检验 pooling�
 
 第二周依据2026-10-26修订的[第二周工作文档](docs/week2/work_plan_W2_v1.1.pdf)，按阶段与交接条件推进，不对应固定日期。第一周已经得到冻结特征及融合的初步结果；尚未证明EEGDM稳定优于公平CNN，也未解决N1的稳定识别。
 
-- [WEEK2.md](WEEK2.md)：A/B/C/D任务矩阵、推进顺序与完成标准。
+- [WEEK2.md](docs/weeks/week-02.md)：A/B/C/D任务矩阵、推进顺序与完成标准。
 - [公共协议v2](docs/week2/protocol_v2.md)：数据权限、预算、选模、上下文和评价规则。
-- [交接登记](HANDOFF.md)、[运行模板](RUN_TEMPLATE.md)与[协作规则](CONTRIBUTING.md)。
+- [交接登记](HANDOFF.md)、[运行模板](docs/templates/run-template.md)与[协作规则](CONTRIBUTING.md)。
 - [预算名单](manifests/label_subsets_v2.csv)、[人数/片段/类别统计](manifests/label_counts_v2.csv)：沿用B的seed2024排序，仅新增前5人的label10；[来源与复核说明](docs/week2/budget_provenance.json)。名单已由B完成21项核验，见[核验记录](reports/week2/b_v2_verification.md)；C已完成的本地实验见上方交付入口。
 - [GitHub核查与更新记录](docs/week2/github_audit.md)、[任务状态](reports/week2/task_status.csv)、[运行登记](reports/week2/run_registry.csv)。公共主表待B统一登记；C的80份运行索引见交付入口。
 
@@ -146,7 +146,7 @@ A 比较睡眠分期基线、标签效率与 EEG/EOG 输入。B 检验 pooling�
 | C | `b6ee02852d379cc2ee748d817cb421de619cac89` | [冻结EEG表征与结果](https://github.com/Zptt124/EEG-EOG-sleep-staging/tree/b6ee02852d379cc2ee748d817cb421de619cac89/experiment3) | [PR #2](https://github.com/Zptt124/EEG-EOG-sleep-staging/pull/2)，draft |
 | D | `f00a16ba73bdabed65c819a9bfd2d9e7fe6198ed` | [EOG、融合、多种子与错误分析](https://github.com/Zptt124/EEG-EOG-sleep-staging/tree/f00a16ba73bdabed65c819a9bfd2d9e7fe6198ed/experiment4) | [PR #3](https://github.com/Zptt124/EEG-EOG-sleep-staging/pull/3)，open |
 
-[WEEK1.md](WEEK1.md)保留第一周清单；旧勾选与“待交付”是当时记录，当前入口以上表为准。历史数据及结果见[第一周报告](reports/结果报告.md)和[文件清单](文件清单.md)。
+[WEEK1.md](docs/weeks/week-01.md)保留第一周清单；旧勾选与“待交付”是当时记录，当前入口以上表为准。历史数据及结果见[第一周报告](reports/结果报告.md)和[文件清单](docs/file-index.md)。
 
 ## 获取与复核预算
 

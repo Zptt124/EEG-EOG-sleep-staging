@@ -23,9 +23,9 @@
 
 ## 第五周交接
 
-以 [W5 实验安排](WEEK5.md)和[时间安排 PDF](docs/week5/work_plan_W5.pdf)为准。A 和 B 自行取用已有发布资产。若 C 缺 self-cond 30k 权重或分层特征，D 在开工时将现成资产放入共用目录一次。
+以 [W5 实验安排](docs/weeks/week-05.md)和[时间安排 PDF](docs/week5/work_plan_W5.pdf)为准。A 和 B 自行取用已有发布资产。若 C 缺 self-cond 30k 权重或分层特征，D 在开工时将现成资产放入共用目录一次。
 
-11 月 27 日（周五），四人各在[共用结果表](WEEK5.md#周五结果登记)登记一行，附结果链接和一句结论。A 从同一张表汇总汇报草稿。
+11 月 27 日（周五），四人各在[共用结果表](docs/weeks/week-05.md#周五结果登记)登记一行，附结果链接和一句结论。A 从同一张表汇总汇报草稿。
 
 **2026-11-24 B 跨模态补 head seed（12/12 完成）：** 用 W4 同一份三组 EOG 特征（SHA 与 W4 登记一致）和 34 号探针，在 5 人和 14 人档补 seed 3、4。试跑重算 W4 的 seed 0，预测逐字节一致。30 个 run 经 39 号复评自检 30/30 通过。合并 seed 0–4 后，N1 AP 和 α 调整后 N1 F1 的六个配对区间仍全部跨 0，W4 判读不变。详见 [reports/week5/b_xmodal_seeds.md](reports/week5/b_xmodal_seeds.md)。完整 run 包见 Release [b-w5-xmodal-seeds-v01-20261124](https://github.com/Zptt124/EEG-EOG-sleep-staging/releases/tag/b-w5-xmodal-seeds-v01-20261124)。
 
@@ -43,7 +43,7 @@
 
 ## 第三周交接
 
-以[第三周工作安排](WEEK3.md)和[四天方案 PDF](docs/week3/work_plan_W3.pdf)为准。交付时记录配置、模型来源、run ID、样本索引与接收核验。
+以[第三周工作安排](docs/weeks/week-03.md)和[四天方案 PDF](docs/week3/work_plan_W3.pdf)为准。交付时记录配置、模型来源、run ID、样本索引与接收核验。
 
 | 交付方 → 接收方 | 第三周产物 |
 | --- | --- |
@@ -83,7 +83,7 @@ A → B:登记表 reports/week3/{run_registry,metrics_summary,resource_profile,p
 **2026-10-31 C第二周交付：** [实验③结果与复评入口](experiment3/week2/README.md)已备妥3轮适配、80份验证预测、配置/历史/指标及N1分析；10%双模态平均退步、25%基本持平，未证明稳定适配收益。B已发布v2名单核验和80份预测复评；D共同EOG来源认可及实际接收验收仍待补；测试集封存。第一周C材料保留在[原目录](experiment3/README.md)。
 
 
-第二周以[工作文档](docs/week2/work_plan_W2_v1.1.pdf)、[WEEK2清单](WEEK2.md)及[协议](docs/week2/protocol_v2.md)为准。完成即滚动交接，不等待所有run或全组同阶段。交付记录写commit、版本/SHA、run_id、存储位置、接收人及接收核验；PR中的链接不代表对方已经收到或验收。
+第二周以[工作文档](docs/week2/work_plan_W2_v1.1.pdf)、[WEEK2清单](docs/weeks/week-02.md)及[协议](docs/week2/protocol_v2.md)为准。完成即滚动交接，不等待所有run或全组同阶段。交付记录写commit、版本/SHA、run_id、存储位置、接收人及接收核验；PR中的链接不代表对方已经收到或验收。
 
 ## 第二周交接条件
 
@@ -101,7 +101,7 @@ A → B:登记表 reports/week3/{run_registry,metrics_summary,resource_profile,p
 
 | 交付 | 固定版本与位置 | 合并/接收说明 |
 | --- | --- | --- |
-| A划分、153个NPZ、CNN、预测 | main `02f120ee80c1c7a7822c33746ce92017632f1faa`；`manifests/`、`scripts/`、`交付包/实验①交付包_20261018/`、`reports/run_index.md` | 已在main；54/8/16，旧单次CNN不自动满足W2矩阵 |
+| A划分、153个NPZ、CNN、预测 | main `02f120ee80c1c7a7822c33746ce92017632f1faa`；`manifests/`、`scripts/`、[当前交付包入口](experiment1/README.md)、`reports/run_index.md` | 已在main；54/8/16，旧单次CNN不自动满足W2矩阵 |
 | B官方evaluate.py、名单、少标签结果 | [6e7df99](https://github.com/Zptt124/EEG-EOG-sleep-staging/tree/6e7df9978c48c84bbef4d2f7e9d66e9ccd93b923)，[PR #1](https://github.com/Zptt124/EEG-EOG-sleep-staging/pull/1) | 已发布未合并；main仍为A临时评价脚本 |
 | C冻结EEG特征、100/25%结果 | [b6ee028/experiment3](https://github.com/Zptt124/EEG-EOG-sleep-staging/tree/b6ee02852d379cc2ee748d817cb421de619cac89/experiment3)，[PR #2](https://github.com/Zptt124/EEG-EOG-sleep-staging/pull/2) | draft未合并；不等于主干适配已完成 |
 | D EOG特征、多种子融合与N1分析 | [f00a16b/experiment4](https://github.com/Zptt124/EEG-EOG-sleep-staging/tree/f00a16ba73bdabed65c819a9bfd2d9e7fe6198ed/experiment4)，[PR #3](https://github.com/Zptt124/EEG-EOG-sleep-staging/pull/3) | 已发布未合并；不等于D0/D1/D2已完成 |

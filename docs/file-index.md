@@ -1,6 +1,6 @@
 # 第二周新增入口（2026-10-27）
 
-原第一周清单保留在下方。第二周以[WEEK2.md](WEEK2.md)、[公共协议v2](docs/week2/protocol_v2.md)及[源PDF](docs/week2/work_plan_W2_v1.1.pdf)为准。
+原第一周清单保留在下方。第二周以[WEEK2.md](weeks/week-02.md)、[公共协议v2](week2/protocol_v2.md)及[源PDF](week2/work_plan_W2_v1.1.pdf)为准。
 
 - `docs/week2/github_audit.md`：与GitHub当前交付的差异、更新范围及限制。
 - `docs/week2/budget_provenance.json`：固定来源commit与输入/输出SHA。
@@ -12,22 +12,22 @@
 # 文件清单:每个文件是什么、干什么用、给谁用
 
 > A 整理,2026-10-18。仓库里所有文件的用途速查。逐段预测大表、完整运行记录与预处理数据
-> 同时收录在 `交付包/` 目录(见第三部分),与团队开发目录(`scripts/` 等)内容一致。
+> 同时收录在 `experiment1/delivery-20261018/` 目录(见第三部分),与团队开发目录(`scripts/` 等)内容一致。
 
-## 一、仓库根目录(团队协作框架)
+## 一、仓库文档与协作入口
 
 | 文件 | 是什么 | 用途 | 给谁 |
 |------|--------|------|------|
 | `README.md` | 仓库总说明 | 课题目标、分工、共同协议、目录约定、当前状态 | 全组 |
-| `WEEK1.md` | 第一周工作清单 | 四个实验的检查项(勾选进度) | 全组 |
+| `docs/weeks/week-01.md` | 第一周工作清单 | 四个实验的检查项(勾选进度) | 全组 |
 | `HANDOFF.md` | 交接登记表 | 每次交付的 commit/版本/run_id/位置登记 | 全组 |
 | `CONTRIBUTING.md` | 协作规则 | 分支、PR、共用接口、提交前检查 | 全组 |
-| `RUN_TEMPLATE.md` | 运行记录模板 | 每个 run 的 README 要填的字段 | 全组 |
-| `predictions_val.template.csv` | 预测表表头模板 | 统一 11 列格式(sample_id..p_REM) | 全组 |
-| `split_subjects.template.csv` | 划分表表头模板 | 统一 4 列格式 | 全组 |
-| `protocol.example.yaml` | 配置示例(未定稿) | 团队待确认的配置模板 | 全组 |
+| `docs/templates/run-template.md` | 运行记录模板 | 每个 run 的 README 要填的字段 | 全组 |
+| `docs/templates/predictions_val.template.csv` | 预测表表头模板 | 统一 11 列格式(sample_id..p_REM) | 全组 |
+| `docs/templates/split_subjects.template.csv` | 划分表表头模板 | 统一 4 列格式 | 全组 |
+| `docs/templates/protocol.example.yaml` | 配置示例(未定稿) | 团队待确认的配置模板 | 全组 |
 | `.gitignore` | 忽略规则 | 原始数据/权重/运行目录不入库(交付包除外) | 全组 |
-| `文件清单.md` | 本文件 | 全仓库文件用途速查 | 全组 |
+| `docs/file-index.md` | 本文件 | 全仓库文件用途速查 | 全组 |
 
 ## 二、A 的成果(交付包已在main,commit 02f120e)
 
@@ -67,7 +67,7 @@
 
 ## 三、交付包(完整分发版,含数据与运行记录)
 
-`交付包/实验①交付包_20261018/` —— 与 D 盘同名交付包内容一致(不含各子文件夹的手动 zip 副本)。
+[`experiment1/delivery-20261018/`](../experiment1/delivery-20261018/) —— 与 D 盘原交付包内容一致(不含各子文件夹的手动 zip 副本)。
 
 | 路径 | 是什么 | 用途 | 给谁 |
 |------|--------|------|------|

@@ -18,7 +18,7 @@ sys.path.insert(0, str(Path(__file__).resolve().parent.parent / "src" / "evaluat
 import evaluate as ev  # noqa: E402
 from common import BASE, DOCS, RUNS  # noqa: E402
 
-PKG = BASE / "交付包" / "实验①交付包_20261018" / "3_验证集预测_给D"
+PKG = BASE / "experiment1" / "delivery-20261018" / "3_验证集预测_给D"
 SEEDS = [2024, 2025, 2026]
 PRIMARY = 2024
 

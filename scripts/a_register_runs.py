@@ -357,7 +357,7 @@ def main():
     ap.add_argument("--overwrite", action="store_true")
     ap.add_argument("--storage-prefix", default=None,
                     help="团队存储 URI 前缀(必填,如 Release 下载 URL + #片段)")
-    ap.add_argument("--reuse-storage-prefix", default="交付包/实验①交付包_20261018",
+    ap.add_argument("--reuse-storage-prefix", default="experiment1/delivery-20261018/5_运行记录_完整run文件夹",
                     help="第一周复用 run 的位置前缀(仓库相对路径,默认交付包)")
     ap.add_argument("--repo-root", default=str(Path(__file__).resolve().parent.parent))
     args = ap.parse_args()

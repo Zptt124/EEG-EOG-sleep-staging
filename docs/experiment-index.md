@@ -20,7 +20,7 @@
 | 2026-11-28 | BiGRU 头、两档预算与关灯窗口复验 | [BiGRU](../experiment3/week5_budget_bigru_20261128/README.md) · [两档预算](../experiment3/week6_budget_extension_20261128/README.md) · [关灯窗口](../experiment3/window_budget_c_20261128/README.md) |
 | 2026-11-26 至 27 | 加人、加深与原人另一夜 | [第 1 周 C 结果](../experiment3/week1_budget_20261126/results/README.md) · [第 2 周 C 结果](../experiment3/week2_budget_20261127/results/README.md) |
 
-周计划和交接记录见 [W1](../WEEK1.md)、[W2](../WEEK2.md)、[W3](../WEEK3.md)、[W5](../WEEK5.md) 及 [HANDOFF](../HANDOFF.md)。
+周计划和交接记录见 [W1](weeks/week-01.md)、[W2](weeks/week-02.md)、[W3](weeks/week-03.md)、[W5](weeks/week-05.md) 及 [HANDOFF](../HANDOFF.md)。
 
 ## 复现指南
 
