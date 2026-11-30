@@ -29,6 +29,8 @@
 
 ## 第五周交接
 
+**2026-11-25 B 复评 A temporal context（PR #28）与 D 连续 30 秒（PR #27）：** A 的 12 个 run 用 43 号（复用 39 号流程）复评 12/12 一致，配对差与 A 的表最大差 2.8e-7；B 用 34 号在同一份特征上重跑 single 臂 label10 seed0，y_pred 逐段相同。待 A 处理：WEEK5.md 与 main 冲突，`paired_adjusted.csv` 的 label10 N1 AP 列，训练侧 OOF 方向与 dev 相反（5 人档 BiGRU OOF 0.703 < single 0.710），metrics.json 中的盘符路径。D 的汇总表与代码核对无误，5 秒基线与 A、B 逐 seed 相同；30 秒 probe 预测、run 小文件和 α 调整表未交，暂不能逐段复评；合并顺序 #23 → #27。详见 [reports/week5/b_review_a_d_w5.md](reports/week5/b_review_a_d_w5.md)。
+
 以 [W5 实验安排](docs/weeks/week-05.md)和[时间安排 PDF](docs/week5/work_plan_W5.pdf)为准。A 和 B 自行取用已有发布资产。若 C 缺 self-cond 30k 权重或分层特征，D 在开工时将现成资产放入共用目录一次。
 
 11 月 27 日（周五），四人各在[共用结果表](docs/weeks/week-05.md#周五结果登记)登记一行，附结果链接和一句结论。A 从同一张表汇总汇报草稿。
