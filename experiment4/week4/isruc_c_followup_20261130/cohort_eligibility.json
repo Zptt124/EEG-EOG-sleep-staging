@@ -1,0 +1,17 @@
+{
+  "analysis": "locked external validation",
+  "cohort": "ISRUC-Sleep Group III",
+  "candidate_subjects": 10,
+  "official_source": "https://sleeptight.isr.uc.pt/index.html@page_id=48.html",
+  "raw_signals": "NEMAR ISRUC-Sleep v1.0.1 original EDF-compatible recordings, SHA-256 verified",
+  "labels_and_windows": "Official Group III Google Drive, original scorer 1 TXT and XLSX",
+  "independence": "Official ISRUC documentation defines Groups I and III as independent. The frozen training and selection provenance uses Sleep-EDF. Archived ISRUC scoring and adaptation in the checked records use Group I. No prior use or scoring of Group III was found in the available project records.",
+  "audit_evidence": [
+    "Archive d9b4130 and output/isruc_sleep_edf_external_20261129/source_provenance.json",
+    "output/isruc_sleep_edf_external_20261129/config.json and frozen_weights.json",
+    "output/sleep_edf_budget_pilot_20261129/config.json and selection locks",
+    "Local output, experiment3 and archived worktree text search for Group/Subgroup/Cohort III, ISRUC S3, BIDS sub-III identifiers and nm000111"
+  ],
+  "limits": "Audit addresses available project records and dataset identifiers. A cross-dataset person-identity crosswalk was unavailable.",
+  "include_if": "Compatible EEG/EOG montage with declared microvolt units and 200 Hz native samples, aligned expert 1 TXT/XLSX and unique expert 1 lights-off/lights-on markers. Exclude nights with missing or ambiguous markers to preserve the archived window."
+}

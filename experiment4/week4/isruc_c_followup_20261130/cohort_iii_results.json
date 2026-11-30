@@ -1,0 +1,14 @@
+{
+  "analysis": "locked external validation",
+  "participants": 7,
+  "centers": 6284,
+  "units_per_arm": 78,
+  "V8_macro_f1_pct": 7.409263903762882,
+  "kcenter10_macro_f1_pct": 7.307754593822264,
+  "delta_pp": 0.10150930994061724,
+  "ci_low_pp": -1.1330215732746594,
+  "ci_high_pp": 1.3278658760173396,
+  "width_pp": 2.4608874492919988,
+  "threshold_met": false,
+  "scoring_lock_sha256": "71cc220b41f6f67e68293503d593bca27693cc9af46393f3477920f70eed96ee"
+}

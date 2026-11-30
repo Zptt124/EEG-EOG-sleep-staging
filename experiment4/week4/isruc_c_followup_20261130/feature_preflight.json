@@ -1,0 +1,149 @@
+[
+  {
+    "subject": "III001",
+    "feature_shape": [
+      954,
+      384
+    ],
+    "scored": 953,
+    "first_center": 0,
+    "last_center": 952,
+    "first_window": [
+      0,
+      0,
+      1
+    ],
+    "last_window": [
+      951,
+      952,
+      953
+    ],
+    "seconds": 25.939141824000004
+  },
+  {
+    "subject": "III002",
+    "feature_shape": [
+      941,
+      384
+    ],
+    "scored": 940,
+    "first_center": 0,
+    "last_center": 939,
+    "first_window": [
+      954,
+      954,
+      955
+    ],
+    "last_window": [
+      1892,
+      1893,
+      1894
+    ],
+    "seconds": 25.150952163
+  },
+  {
+    "subject": "III004",
+    "feature_shape": [
+      794,
+      384
+    ],
+    "scored": 793,
+    "first_center": 0,
+    "last_center": 792,
+    "first_window": [
+      1895,
+      1895,
+      1896
+    ],
+    "last_window": [
+      2686,
+      2687,
+      2688
+    ],
+    "seconds": 21.181392141000003
+  },
+  {
+    "subject": "III006",
+    "feature_shape": [
+      853,
+      384
+    ],
+    "scored": 852,
+    "first_center": 0,
+    "last_center": 851,
+    "first_window": [
+      2689,
+      2689,
+      2690
+    ],
+    "last_window": [
+      3539,
+      3540,
+      3541
+    ],
+    "seconds": 22.20671213099999
+  },
+  {
+    "subject": "III008",
+    "feature_shape": [
+      1000,
+      384
+    ],
+    "scored": 999,
+    "first_center": 0,
+    "last_center": 998,
+    "first_window": [
+      3542,
+      3542,
+      3543
+    ],
+    "last_window": [
+      4539,
+      4540,
+      4541
+    ],
+    "seconds": 26.417066097000003
+  },
+  {
+    "subject": "III009",
+    "feature_shape": [
+      969,
+      384
+    ],
+    "scored": 953,
+    "first_center": 0,
+    "last_center": 952,
+    "first_window": [
+      4542,
+      4542,
+      4543
+    ],
+    "last_window": [
+      5493,
+      5494,
+      5495
+    ],
+    "seconds": 31.087826536999984
+  },
+  {
+    "subject": "III010",
+    "feature_shape": [
+      796,
+      384
+    ],
+    "scored": 794,
+    "first_center": 1,
+    "last_center": 794,
+    "first_window": [
+      5511,
+      5512,
+      5513
+    ],
+    "last_window": [
+      6304,
+      6305,
+      6306
+    ],
+    "seconds": 20.38388687599999
+  }
+]

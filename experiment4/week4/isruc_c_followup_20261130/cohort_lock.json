@@ -1,0 +1,517 @@
+{
+  "eligibility": {
+    "analysis": "locked external validation",
+    "cohort": "ISRUC-Sleep Group III",
+    "candidate_subjects": 10,
+    "official_source": "https://sleeptight.isr.uc.pt/index.html@page_id=48.html",
+    "raw_signals": "NEMAR ISRUC-Sleep v1.0.1 original EDF-compatible recordings, SHA-256 verified",
+    "labels_and_windows": "Official Group III Google Drive, original scorer 1 TXT and XLSX",
+    "independence": "Official ISRUC documentation defines Groups I and III as independent. The frozen training and selection provenance uses Sleep-EDF. Archived ISRUC scoring and adaptation in the checked records use Group I. No prior use or scoring of Group III was found in the available project records.",
+    "audit_evidence": [
+      "Archive d9b4130 and output/isruc_sleep_edf_external_20261129/source_provenance.json",
+      "output/isruc_sleep_edf_external_20261129/config.json and frozen_weights.json",
+      "output/sleep_edf_budget_pilot_20261129/config.json and selection locks",
+      "Local output, experiment3 and archived worktree text search for Group/Subgroup/Cohort III, ISRUC S3, BIDS sub-III identifiers and nm000111"
+    ],
+    "limits": "Audit addresses available project records and dataset identifiers. A cross-dataset person-identity crosswalk was unavailable.",
+    "include_if": "Compatible EEG/EOG montage with declared microvolt units and 200 Hz native samples, aligned expert 1 TXT/XLSX and unique expert 1 lights-off/lights-on markers. Exclude nights with missing or ambiguous markers to preserve the archived window."
+  },
+  "records": [
+    {
+      "subject": "III001",
+      "hashes": {
+        "edf": "5c53f0c7c915f02f8d80683058eb2a8bdf143604ba8ec52573443efd29e06a58",
+        "txt": "c0a9d175d843c81d8ffffa7074060c6ec94f49622973f73bf950adc234df6d78",
+        "xlsx": "378bb848f536ca243d4f55465bd3240dbd4bebdc6dd733accf9a4c008ee5c944"
+      },
+      "epochs": 954,
+      "label_epochs": 954,
+      "channels": [
+        "F4-A1",
+        "LOC-A2",
+        "ROC-A1"
+      ],
+      "lights_markers": {
+        "off": [
+          0
+        ],
+        "on": [
+          953
+        ]
+      },
+      "header_physical_max_uv": [
+        25.0,
+        25.0,
+        25.0
+      ],
+      "included": true,
+      "start": 0,
+      "stop": 953,
+      "reason": ""
+    },
+    {
+      "subject": "III002",
+      "hashes": {
+        "edf": "66ff76bfa50af6aa36ea66d3ccbf4811b661e569d1f270e47537d6cab5adb8b3",
+        "txt": "28d634ef4e183d0296957a402b770339e83f3b2b8aafc87135943541dce73e75",
+        "xlsx": "ac321918759435329ef1941f3ae0af4eb3a4bc5f2ba21072a418a2d6864d798c"
+      },
+      "epochs": 941,
+      "label_epochs": 941,
+      "channels": [
+        "F4-A1",
+        "LOC-A2",
+        "ROC-A1"
+      ],
+      "lights_markers": {
+        "off": [
+          0
+        ],
+        "on": [
+          940
+        ]
+      },
+      "header_physical_max_uv": [
+        25.0,
+        25.0,
+        25.0
+      ],
+      "included": true,
+      "start": 0,
+      "stop": 940,
+      "reason": ""
+    },
+    {
+      "subject": "III003",
+      "hashes": {
+        "edf": "8b195037d8310bb56f591812450ba73e82873bc17cf262a4b8d46e532608561f",
+        "txt": "6e578966a86482b1055b2adf788ed933367f3f43971fbda36a72f24d9d695b15",
+        "xlsx": "dfcd0e2ee5a1443a4692539e895e566eb80d3e8bee105500aae376c6fd37eadb"
+      },
+      "epochs": 824,
+      "label_epochs": 824,
+      "channels": [
+        "F4-A1",
+        "LOC-A2",
+        "ROC-A1"
+      ],
+      "lights_markers": {
+        "off": [],
+        "on": []
+      },
+      "header_physical_max_uv": [
+        25.0,
+        25.0,
+        25.0
+      ],
+      "included": false,
+      "reason": "Missing or ambiguous scorer 1 lights markers"
+    },
+    {
+      "subject": "III004",
+      "hashes": {
+        "edf": "d0be04603009355b4d98f30e9145ec77e47cb4d325e6729090e06a6526144920",
+        "txt": "1c1a8e90c605d0aae1d2242f985b0ceeeb5c91cc9abe98e2a4aa9f4d23493177",
+        "xlsx": "48986d14c3f17ffc876f121b2455ef142886011eada3d42a966bfe87f20141fb"
+      },
+      "epochs": 794,
+      "label_epochs": 794,
+      "channels": [
+        "F4-A1",
+        "LOC-A2",
+        "ROC-A1"
+      ],
+      "lights_markers": {
+        "off": [
+          0
+        ],
+        "on": [
+          793
+        ]
+      },
+      "header_physical_max_uv": [
+        25.0,
+        25.0,
+        25.0
+      ],
+      "included": true,
+      "start": 0,
+      "stop": 793,
+      "reason": ""
+    },
+    {
+      "subject": "III005",
+      "hashes": {
+        "edf": "dad3509f677216e21bbfac6eea30eeb00f5d58efa485fc89db7415abe256f274",
+        "txt": "153ae6509817d15e022344c0ab34338d22ff3d5710fe7a0ab6cdc970c72434b8",
+        "xlsx": "3cadb7d5d02655c31cfa46ab89da21038489dbde33affa84b5afb890135e6843"
+      },
+      "epochs": 944,
+      "label_epochs": 944,
+      "channels": [
+        "F4-A1",
+        "LOC-A2",
+        "ROC-A1"
+      ],
+      "lights_markers": {
+        "off": [],
+        "on": []
+      },
+      "header_physical_max_uv": [
+        25.0,
+        25.0,
+        25.0
+      ],
+      "included": false,
+      "reason": "Missing or ambiguous scorer 1 lights markers"
+    },
+    {
+      "subject": "III006",
+      "hashes": {
+        "edf": "10082842c79e8f80a11ce6be8218fc92b735796a8fed7f5a1593c9a2d87ee883",
+        "txt": "0220e34c9d84b4422eb623b4650d3378acd8a14f3a1a5f7238c8b940f34c813f",
+        "xlsx": "48feba58b0446efcbb05253e25124267c8fea8fc933424e7dd9d6cb7622f8e5a"
+      },
+      "epochs": 853,
+      "label_epochs": 853,
+      "channels": [
+        "F4-A1",
+        "LOC-A2",
+        "ROC-A1"
+      ],
+      "lights_markers": {
+        "off": [
+          0
+        ],
+        "on": [
+          852
+        ]
+      },
+      "header_physical_max_uv": [
+        25.0,
+        25.0,
+        25.0
+      ],
+      "included": true,
+      "start": 0,
+      "stop": 852,
+      "reason": ""
+    },
+    {
+      "subject": "III007",
+      "hashes": {
+        "edf": "a2010d7fe9ae4c890c24dab529e1a64d7094faa1b13afa72b5f51c34de5cd0a5",
+        "txt": "101b9a8e378244a6748804d73f5430d991ee18450e8dcf5703693c813f30ebbb",
+        "xlsx": "54a28faadc078ba8f52304d0dda35163281d777f5a0024888519c66fc6b3b064"
+      },
+      "epochs": 814,
+      "label_epochs": 814,
+      "channels": [
+        "F4-A1",
+        "LOC-A2",
+        "ROC-A1"
+      ],
+      "lights_markers": {
+        "off": [
+          16
+        ],
+        "on": []
+      },
+      "header_physical_max_uv": [
+        25.0,
+        25.0,
+        25.0
+      ],
+      "included": false,
+      "reason": "Missing or ambiguous scorer 1 lights markers"
+    },
+    {
+      "subject": "III008",
+      "hashes": {
+        "edf": "2e19d5396de0f9ad0b747e906464ca4f241a168149479d8cf2a527e11ba86744",
+        "txt": "635fff727921173f563d4c884fd31a2455a4714d23f3d22f8c4adecf869655fd",
+        "xlsx": "ab83a304a494465d2524c39b1982378349c68e7f211c3e89c08aded8930683b3"
+      },
+      "epochs": 1000,
+      "label_epochs": 1000,
+      "channels": [
+        "F4-A1",
+        "LOC-A2",
+        "ROC-A1"
+      ],
+      "lights_markers": {
+        "off": [
+          0
+        ],
+        "on": [
+          999
+        ]
+      },
+      "header_physical_max_uv": [
+        25.0,
+        25.0,
+        25.0
+      ],
+      "included": true,
+      "start": 0,
+      "stop": 999,
+      "reason": ""
+    },
+    {
+      "subject": "III009",
+      "hashes": {
+        "edf": "603f4419716510ae041a244b1f82d366c14e9277f98288491b5f103cffb9aa29",
+        "txt": "dea996a534e1ec2166a84cb41cc8bc19fa2e013c0e1291d2ce61a23fd799c106",
+        "xlsx": "001ebc9fbccdd753d598f24d03a6cdee1bd95adcff3b854c7485d0dd7ed58c4e"
+      },
+      "epochs": 969,
+      "label_epochs": 969,
+      "channels": [
+        "F4-A1",
+        "LOC-A2",
+        "ROC-A1"
+      ],
+      "lights_markers": {
+        "off": [
+          0
+        ],
+        "on": [
+          953
+        ]
+      },
+      "header_physical_max_uv": [
+        25.0,
+        25.0,
+        25.0
+      ],
+      "included": true,
+      "start": 0,
+      "stop": 953,
+      "reason": ""
+    },
+    {
+      "subject": "III010",
+      "hashes": {
+        "edf": "3fe1f8ac44037d464c50699da84e13bd35ab930e1ad9f9cf64d6ac764c6bb5c3",
+        "txt": "8f5146de7e627ab0e11888cc0fb2c8c1bc9668556c2a91f5ac5db3a5e1a56d39",
+        "xlsx": "b8c216777a59aac3ee73548351989653d019679891c9734b15c161b99e445887"
+      },
+      "epochs": 796,
+      "label_epochs": 796,
+      "channels": [
+        "F4-A1",
+        "LOC-A2",
+        "ROC-A1"
+      ],
+      "lights_markers": {
+        "off": [
+          1
+        ],
+        "on": [
+          795
+        ]
+      },
+      "header_physical_max_uv": [
+        25.0,
+        25.0,
+        25.0
+      ],
+      "included": true,
+      "start": 1,
+      "stop": 795,
+      "reason": ""
+    }
+  ],
+  "weights": {
+    "01_01_coverage_b08_k1_seed0": "670e6c167501130033990d122cf44795266729b8d1fc5123466c151f776bc17c",
+    "01_01_kcenter_b10_k1_seed0": "7ace3f5db03aee5438d08e7294bbf4955f65d990f8db0e9d3652b52fc089f779",
+    "01_02_coverage_b08_k1_seed0": "f9f48cb347c4d0d88e9e26ee16ad155ebdc11b797c7e1c61c8b2551236344445",
+    "01_02_kcenter_b10_k1_seed0": "8c5a4aacb7e41a5dedf7bb6b3c58e06f7d31c822bebdb8d72aabc6307f97fae1",
+    "01_03_coverage_b08_k1_seed0": "165da8e201210ec8c5198b9cdb676372e5d893db44ba7bd9a0c2ead566ee661d",
+    "01_03_kcenter_b10_k1_seed0": "19bb47b317471effc092696ac74cfd7ffff66cbe3fcdc2f6db34a3ec83c747ed",
+    "02_01_coverage_b08_k1_seed0": "63d13c852b8f942e54ebd51ccdb2edc94bd871ef04a135959feb32f5c2ee632b",
+    "02_01_kcenter_b10_k1_seed0": "bd5741a7498324a02ba09105a0bed7afb557881fa8b5c24fabad2f55ce8ff3ee",
+    "02_02_coverage_b08_k1_seed0": "1ed561227d2a42f2983dcf42e31585f87330d3108e061e2d17e83a31f6348cb2",
+    "02_02_kcenter_b10_k1_seed0": "e0a9eaa5f88215a38e342289f87b1db7af2e344ae464055da828d20a750e8840",
+    "02_03_coverage_b08_k1_seed0": "6c648e72982df222ffeba5fed3f5ceb5d31b2ffb0751a2b715ea2602c0d6c39c",
+    "02_03_kcenter_b10_k1_seed0": "e0d359fdca03a923288ff1c88f4ab9fc1188128971ee3c64f48bb1bc09b07b36",
+    "03_01_coverage_b08_k1_seed0": "5b1c8f16e7c2463bb93b867fa98eb35f54a9885cf3c66db92c612e29e57391cf",
+    "03_01_kcenter_b10_k1_seed0": "f7ca31e61f0ea3bae31e694f4dff5fd98da11241217b8c3623c546f8673927fe",
+    "03_02_coverage_b08_k1_seed0": "391f7e31e2d82a1e9277ca32cff4fa3e87969097e61344abe992941a67746cb3",
+    "03_02_kcenter_b10_k1_seed0": "e5931af818e67777fc44a8d07db59878ed2b976f231b08931254a978ce5a664a",
+    "03_03_coverage_b08_k1_seed0": "5f0b9dc50f1ed8ebdc870a058365c659e548e1f066f388e91aee0e5ec9e135cf",
+    "03_03_kcenter_b10_k1_seed0": "6c6d3479e167960572a82050c60ac885bd8299134b1cc065ea2b6dc9b79736f4",
+    "05_01_coverage_b08_k1_seed0": "6f98565ece3d1ab27de7431a53321a79577d52384af79d79c5ee5da9c58cc6a3",
+    "05_01_kcenter_b10_k1_seed0": "4e8351741f29a3aa6c3203f90fbaf8ec61de39c7df990e9c5838b95680c9ef18",
+    "05_02_coverage_b08_k1_seed0": "50036bffdf4034549443ccd976da5d799e4f5ae1bae9cb60ad4ae4aa23278f8c",
+    "05_02_kcenter_b10_k1_seed0": "b574bcd7b8409691f2834f5fd09aedd3bda4762ad8429cb68b545a21ff4bc5f8",
+    "05_03_coverage_b08_k1_seed0": "7188a0efdc91dd89852201813a641217bec4840e47b0208fdc3574a4b731cc51",
+    "05_03_kcenter_b10_k1_seed0": "4a20d1fcbecae65937c4e5100d0675648ed125d53184ddf2287526203aaf33bc",
+    "07_01_coverage_b08_k1_seed0": "af202ef2b49afb81f6cb1faa49cd8732f7c21a0de81aa2146517ea240196a726",
+    "07_01_kcenter_b10_k1_seed0": "0ae59d1c2ce44c1a91ef7219abb237feca5cbdb38a9d17163683df7b2a38e13a",
+    "07_02_coverage_b08_k1_seed0": "0f6d427a1b0daa89f19edf95e3e8faa468ef3afcf2f38f8ff3f3562fb42c2b79",
+    "07_02_kcenter_b10_k1_seed0": "ea2e2410021ffc54a09a05d264110a4167f4f9230f4c9fef741aa6c15beb3da2",
+    "07_03_coverage_b08_k1_seed0": "cfccc5635e2f5f79ee209bd19f04e946b35fed0023eb9907589e4c3b34305556",
+    "07_03_kcenter_b10_k1_seed0": "51bbe6750da573d7d2feec58e6407cc274938fc9e90e8b2a39570f4297d37b69",
+    "08_01_coverage_b08_k1_seed0": "cf14b77a3d42e3821d92676e425d0978e0fc104b932e0eda0cb49c9fe04c15e8",
+    "08_01_kcenter_b10_k1_seed0": "a798fe1a727128371b9528d9ca2fa6263f3aa7d2c717e76a3e1b5885b2e989b9",
+    "08_02_coverage_b08_k1_seed0": "cb32ca25aad74c58525b96ae425c5c2ccd8d90afe0430adb8b1a5078b24d7956",
+    "08_02_kcenter_b10_k1_seed0": "9afcb82c579878095c5febaedd22e800a17757c7137b6fd39ad2f5c587e9d72f",
+    "08_03_coverage_b08_k1_seed0": "1a261daf98640d2e9ced81781a4e387ad7b897373b3c55dc18f7b917174357c8",
+    "08_03_kcenter_b10_k1_seed0": "0bd684c9d0c58d11b54e8769b440662a7c9cfa68044e4a46abcb3b184a3e7982",
+    "09_01_coverage_b08_k1_seed0": "21430c08ea201cf71a4e4f366ce28e2b327cfc389dc22bcbf34e1ed7e53ee737",
+    "09_01_kcenter_b10_k1_seed0": "a260ed6274ec0f672a6f9d56337f288dc38ca7b27bf41cc56d5bf796be6710e4",
+    "09_02_coverage_b08_k1_seed0": "ec741f1378638af303410acd942072e6e05d7d8576291039fee5cf6f52483e93",
+    "09_02_kcenter_b10_k1_seed0": "6f15ff155bf9153614874cc33ddc1acfb11ecc0bf45b5340ea68ef32bd692854",
+    "09_03_coverage_b08_k1_seed0": "51d571359eaf949f71026697ccf1f38036b239f01fb3e27c57ac1e750199848a",
+    "09_03_kcenter_b10_k1_seed0": "f0a14925b63faa1236f8008090393afd3e90296a1df7cb699f8fcaf53398e586",
+    "10_01_coverage_b08_k1_seed0": "20f54c7ac82a2ce6f58bf20e5a2424964ba3df10f64d77ff36d92c049ded05c5",
+    "10_01_kcenter_b10_k1_seed0": "521c50c20b915a8c71b2396a61f2364eb0ae5cc887157d247d60fa7478072a68",
+    "10_02_coverage_b08_k1_seed0": "790387ea476c15b5fedf036063636b6ad813e53e74529afe06b4dbca31a9ad24",
+    "10_02_kcenter_b10_k1_seed0": "793561ece1085ee48d3d3f0954e5753fc0cda61c5cc9b0282c869c3061d72b51",
+    "10_03_coverage_b08_k1_seed0": "9558c00d736d0dcbe5ba5b695c8bdcabba35b90e07e9d02086a9cffd641703de",
+    "10_03_kcenter_b10_k1_seed0": "d021c8974135fcc6861b3b7c34361c879ed26a7c88cdfdd5dee49d1c1effec76",
+    "11_01_coverage_b08_k1_seed0": "c86538706537d49f0a450558c17290373455b8a0ee5840055bfc7fd0bafb9a4e",
+    "11_01_kcenter_b10_k1_seed0": "2b9fa8e5b4296c07a3f61a89b560d7eb4cb828f513edf4e7767643e94e04ead8",
+    "11_02_coverage_b08_k1_seed0": "5a1819ba7b7c3c81ae4fba2d00c3189b455ddadd8c17f9955da06ddefce804df",
+    "11_02_kcenter_b10_k1_seed0": "73fa580b9a0dc19d9ede95e8ab33bf63cd71a555e32cfc240ecad35e19ff2b52",
+    "11_03_coverage_b08_k1_seed0": "6bc32ef2513254a2d4e88429f2fe019caf6c6fd51078f2cf931b73eb5112866b",
+    "11_03_kcenter_b10_k1_seed0": "8ad8d54443508f23bb01ca2d0d933b2f3e61ab5ab0534a39349d6025e7d210a8",
+    "12_01_coverage_b08_k1_seed0": "9696a4173c1e4835c153f8976b96f40db410d15e52a495477e5c49bd897a834c",
+    "12_01_kcenter_b10_k1_seed0": "6cadae16cc87df6a409dc19b4149bdfccadb089b9c9425b633b724a8f9aca3ea",
+    "12_02_coverage_b08_k1_seed0": "38aff712a4a3d6eb2a33b45bb73d9d5f689034156c9644390ca2412fbc9638a7",
+    "12_02_kcenter_b10_k1_seed0": "641176b66de49cb5450e74f2fbc314025f99d46230acbd8038b8ef9956f68cfe",
+    "12_03_coverage_b08_k1_seed0": "539b352b5e0762fc9b93c80799d620436165428a6578c60074f3ed3c64dcc23b",
+    "12_03_kcenter_b10_k1_seed0": "397aa852dec14e8a47c7ad22d4a3316c808fcf2b67f7f9c80f8cdf030042fa2f",
+    "13_01_coverage_b08_k1_seed0": "1af559d2b1a92b96688556fd0e656238a7e7d86b0f9aaa7aba04966e18fe9495",
+    "13_01_kcenter_b10_k1_seed0": "4ea19252df6df8738d559d218b34d23a0e89947bac00ece8bc8f8820b2d45023",
+    "13_02_coverage_b08_k1_seed0": "53bfcde013def65c26121166e2b6da3c1f46b79a0db826e25aa0e73d840fb8bd",
+    "13_02_kcenter_b10_k1_seed0": "79e9cb58e934ff00cbd89903869b315901c54eaae0e64f18bab5c8ba15540975",
+    "13_03_coverage_b08_k1_seed0": "5132620d82cedbf8a1b9e6ba42495982e3806184871ce50606bffdd69710aa05",
+    "13_03_kcenter_b10_k1_seed0": "001133536ba41dce1a8fc9240d4561f3ba793631bb91b85fb6505b36c79d1791",
+    "14_01_coverage_b08_k1_seed0": "761ca34ccd185a12c17b3aeb43eee0fbc7ff15c1da70d29497e380768ae43964",
+    "14_01_kcenter_b10_k1_seed0": "6313dafb6b35567284228ce99f4986bbd85b09f6af6c68cafedc1e1709dd49a7",
+    "14_02_coverage_b08_k1_seed0": "2c0c45199a4fc6f3918f55fecad5725d48450715101506d13c31fe1feec6db03",
+    "14_02_kcenter_b10_k1_seed0": "c15c3074928fb2b3d030c656b23f7fedd4b914d7c7f4d22e3b86cfb8aad6939e",
+    "14_03_coverage_b08_k1_seed0": "d9621e8e98f80450c16902d83cb5394a7ae63ada3ab4c5394d17872aaa2c7b97",
+    "14_03_kcenter_b10_k1_seed0": "c90956fe3e30e65297d1bcd9d6fa53e72860eda7c960e81a328eb6c314ed2fc0",
+    "15_01_coverage_b08_k1_seed0": "bf44dca7f96127fb2b70636293e3a5eaa7b27f73212168e94813d0a46288a61a",
+    "15_01_kcenter_b10_k1_seed0": "00ddbd519e9db0ea3da386327960c7a812ac3549cdaed5a516eab0797a3156f2",
+    "15_02_coverage_b08_k1_seed0": "8964e583ed2f8a36d964431a8eaffbc953d682ee8a036d805cf08d200ee4293a",
+    "15_02_kcenter_b10_k1_seed0": "b76bcf3c98684b275df7500428a2feacaadc3fc870fd50aca26392bd246189bd",
+    "15_03_coverage_b08_k1_seed0": "61a0980fba777ebf920776ea56774d5d6def5d06d956f18f7e3eb80a18a88b31",
+    "15_03_kcenter_b10_k1_seed0": "7961f6dc45fdd49aedaf018d589952b7df150871432e95283505990e1dca4c2f",
+    "16_01_coverage_b08_k1_seed0": "c1b11ab1aae418b31483f0715411ad8191ef91f92effc6644de531f0f78edc5a",
+    "16_01_kcenter_b10_k1_seed0": "a25201f370277001a8b2632ecba559e76aa8cbc7d4cd735ae085ac2efcc06540",
+    "16_02_coverage_b08_k1_seed0": "8b85eaa4f149a7750f3cbe00a3dd19a376e4db394552550c9193c5b2a8a73ca4",
+    "16_02_kcenter_b10_k1_seed0": "d7e70ace0b25d1c0502aba2f037de76fe75994c1d7e9936d9277186560491399",
+    "16_03_coverage_b08_k1_seed0": "8eba161619e9995a92a8d700760ba70ebaad94d609f1c4b959ba3342ec2cd9fc",
+    "16_03_kcenter_b10_k1_seed0": "b9dc92d586118362eb010c91632062bdb263a724cd717de6da57242bfb2429db",
+    "17_01_coverage_b08_k1_seed0": "6853dedb06566fe394f5887612bb23917f654499b6f2a6ae504597ef60f72961",
+    "17_01_kcenter_b10_k1_seed0": "451a7bfc3e4050f8787d5245f323882addaa65aaa64e0a2b21fcdd2bdf2d0bf6",
+    "17_02_coverage_b08_k1_seed0": "673330bdf90218f20aa8900daaa6d7fcb12c7e7f704b988de324deea28953313",
+    "17_02_kcenter_b10_k1_seed0": "5a5745d6dd63b7c77dd2c464714b050f69bcd5a1d004da953cd505a929928408",
+    "17_03_coverage_b08_k1_seed0": "32ada55853ac6e8f35a206b6020cb4109596597f2bc0f0696145c8c678cccd1d",
+    "17_03_kcenter_b10_k1_seed0": "7be2d2cb4a3c6340e2b05228f8e7dc8c72ef08950a9b25e8cde750e77bf0e169",
+    "18_01_coverage_b08_k1_seed0": "d704c4df27510ee507c43a3858d0299ec30fe22c707bddc070715a359d5d29f7",
+    "18_01_kcenter_b10_k1_seed0": "dcf7f05577e2bb48c3032a62be5200ca77a9cbbba59247f52613407bdab26981",
+    "18_02_coverage_b08_k1_seed0": "b3f689552a962127a807046c09f932e34c7bf577e3d796c708844f78e6bf30ce",
+    "18_02_kcenter_b10_k1_seed0": "0e2f7152da3ae5ba43d5fb7117b102550d788cbfaec73ca75e55fc5c735054af",
+    "18_03_coverage_b08_k1_seed0": "0e54cba201d14ea7d8390314df0308337b9120c9b9871b8b578ee5b1a9adbd31",
+    "18_03_kcenter_b10_k1_seed0": "2d8d5086f14201a16e0a174c8bdc7b602fc9c72a53c7806aab3c0224226d2882",
+    "19_01_coverage_b08_k1_seed0": "3b6e369aee98e8431a993c5f880f380d99578bc04e3c71edd399fbdca633c0b0",
+    "19_01_kcenter_b10_k1_seed0": "f31d1db7a397c58c95f5ac191cfb765e384227be5db3135bb51ed633275b6f68",
+    "19_02_coverage_b08_k1_seed0": "447a6e9305fb9e2d8084302e6f81fcbbc19941790c409ac20df094dc9243ce4c",
+    "19_02_kcenter_b10_k1_seed0": "2a3ee4e2416efb95a2071c25cae3c3f493d16b72462360e97c2531976fce26d4",
+    "19_03_coverage_b08_k1_seed0": "9ef4ccc9d0bab226655c3d6674ceae8cd22e7d47dc9154090ad237f5a303ae05",
+    "19_03_kcenter_b10_k1_seed0": "d0cbbf6942e8974f971f0f9635ddc7325d81d6b2cd6147e5a507381fee28a1b9",
+    "20_01_coverage_b08_k1_seed0": "35067699f02d64a43d6eeb5dedcf3d93ff49fc14f33bc33f38a03203fb46aa3b",
+    "20_01_kcenter_b10_k1_seed0": "a611476c2a79641ab0e68e5be78551e57facd1a599282bd3efc63bc7a23dc05e",
+    "20_02_coverage_b08_k1_seed0": "97aaf2cc05dbdfb77bb399012070bdd19f8363762dce739c4a7d4bbac61210c4",
+    "20_02_kcenter_b10_k1_seed0": "555562b50a97c4d8f90b045838b98b9998d97de36db649f8fc16ce1140b830fc",
+    "20_03_coverage_b08_k1_seed0": "43456c2622dcf7e046a1e0dd232f38c41b1bd2f74f2c4bf38ee7021a63f63872",
+    "20_03_kcenter_b10_k1_seed0": "6572b7b387481ab1a36a33137137ef044ce7694942fe709343d67e2eda18c18c",
+    "21_01_coverage_b08_k1_seed0": "1f283d05d5c9a2c882aec8e7ac7e185846068034278ae0a6f399cf19e90a41e8",
+    "21_01_kcenter_b10_k1_seed0": "9a8d54da157d1ef71ba2037d7f53f6bb13fa1c93661a2a11e2e0ce09fd5ebc7c",
+    "21_02_coverage_b08_k1_seed0": "c6517ff3f8614f86214e0507fa21aa782462afdaa152e8ce4fe319d7c3b33f6a",
+    "21_02_kcenter_b10_k1_seed0": "f692833e5fa456259d4ff87b9f3ed545bb40a6068f957e4553ba5f8fd6fbacae",
+    "21_03_coverage_b08_k1_seed0": "38e230c92bb4ad8fb48c218eace803593dda93a8fbb0a3feb1dd976adfc22b43",
+    "21_03_kcenter_b10_k1_seed0": "ee37bf0e58f75a26727c44fa7cc60db18694c4753b825e176ab7f125f4c740e0",
+    "22_01_coverage_b08_k1_seed0": "7b95c7ed9b89e35a6708de8e91521a401181de6d04be5513ada384c9e5a36278",
+    "22_01_kcenter_b10_k1_seed0": "62216ad9d01e62e6a309559ecbb36a42b222bfc21debf7fc37b655217ccad91a",
+    "22_02_coverage_b08_k1_seed0": "3079c4e353b721a4457ca28d32890d758a636256d11994ea13f9472e09201b71",
+    "22_02_kcenter_b10_k1_seed0": "89bb6dcf218524cdeee22766b480cd00541bc4fee15d3baafeefc2f59745fda9",
+    "22_03_coverage_b08_k1_seed0": "4a986e058d60c508876f19e7ef8708ffda1fd43d38348713335eecf5dc921780",
+    "22_03_kcenter_b10_k1_seed0": "75856db2d601e4ea040937fa4fb852ff444efd602ac5cd4dee54eec42301f235",
+    "24_01_coverage_b08_k1_seed0": "fbea01d408baa6aaea74da452cb0fa8b2f29b2d1266bcd6ed78ac1b3dc568323",
+    "24_01_kcenter_b10_k1_seed0": "cac5954ef714b58e3daf2bba50b0f49cc2f4a25f0dc3d4a9b849f4dbe2481e8f",
+    "24_02_coverage_b08_k1_seed0": "5b00b4a47d386845925f03182783f7a00ef8d60dff7b9ecb40fac5f8c84ca3f4",
+    "24_02_kcenter_b10_k1_seed0": "cb241f0b71de0de5e9a0e2df64029f2d96e537112456dc8d94a63f4cd5fceb1e",
+    "24_03_coverage_b08_k1_seed0": "892d0b7de6a8d3a69aa47bd8beed6bc4106a07ef985d227adb28d36f1800d4c2",
+    "24_03_kcenter_b10_k1_seed0": "a2bbc074d4d53629dbbe61139020b1570b2bc57e21d2712b90e13973e2fcea81",
+    "26_01_coverage_b08_k1_seed0": "690ee82df18b48297f90566156d74c511996421232a10df0a4fad75be426c63a",
+    "26_01_kcenter_b10_k1_seed0": "1f245119cad8c54730af85061e02258ee122418beb79b7e1311fe0c00c4b42bb",
+    "26_02_coverage_b08_k1_seed0": "233f3ddc7415e9959027af4e718ff4f3d4740943fe88d604c33f1c8a90d674d7",
+    "26_02_kcenter_b10_k1_seed0": "6b1a8dd540b2e48a7949ef21f4580a3160243511007d8ce6babdb6440099232e",
+    "26_03_coverage_b08_k1_seed0": "b2918c3c4211717492ccce1d244205cfba6232fb1a62536314558139022670ed",
+    "26_03_kcenter_b10_k1_seed0": "d7f319efc8a5c7fe741df577a48d7d2fe206390b385e57b5a949bb0890322263",
+    "27_01_coverage_b08_k1_seed0": "1c892d12e20907f8055673647f6b0f5dac5bafbe9b255a03e3472b9afc81d2bc",
+    "27_01_kcenter_b10_k1_seed0": "161f0949ff137f3e9de37133b005e867462a72096935eddadcf87a7a74096e34",
+    "27_02_coverage_b08_k1_seed0": "8c83da0e21445335cc2ab604f861e5af3a1db174c476539e9c4886b4e9c338c3",
+    "27_02_kcenter_b10_k1_seed0": "235f6a3dfb46db275014f8c06a0c9622ed752f2c431bfbf13f49e0eecd0f3d91",
+    "27_03_coverage_b08_k1_seed0": "c8d22d366308ef941e1c03c02145db55fe9d1f220ccfbae2793416b3db029c99",
+    "27_03_kcenter_b10_k1_seed0": "af03d5f8c9b09ead0942f6db2f7797385a92aa74cb9b6bfc563adf390532f099",
+    "28_01_coverage_b08_k1_seed0": "b3eb63a5d72c5062ca68f59d630f6f0bee20d66def06f19a349763fcd5b01276",
+    "28_01_kcenter_b10_k1_seed0": "78bbb71da67868d6ac8bf301c8cb6e628eae9cf7fcb62e03ee3047d0cc65c558",
+    "28_02_coverage_b08_k1_seed0": "f9b845a8e9ec8865f7c1460b3073eaad8d85a7d5cf3d4641972980336b098cc3",
+    "28_02_kcenter_b10_k1_seed0": "926c99b31122646baabef5da92cbdb9c0f66f12aefde33efa35907c1b74afafb",
+    "28_03_coverage_b08_k1_seed0": "edea9500a41129e1e70b38406ec37e33169aa9c4155782bfbba79042108d14ff",
+    "28_03_kcenter_b10_k1_seed0": "74c99fdec72cb930f8195778f1266a004da79e71f9198eddc9588d18e728562c",
+    "29_01_coverage_b08_k1_seed0": "6bbc992190e2d671a59512a8d8f2f647e1540211245568379094ef160c8e611f",
+    "29_01_kcenter_b10_k1_seed0": "a69ac2959d1b5faa7e63a2798a18dbf69024a198c45948017ec979c61f5f4f6d",
+    "29_02_coverage_b08_k1_seed0": "8c2a528524d5a0fdccd04f0f8b1e1c77d61511bba5eeba476c845cf824cdc4be",
+    "29_02_kcenter_b10_k1_seed0": "faf15d337a8cd0ea982e94705698e59cc6c7b221e9a41a6553a39dc84037f64d",
+    "29_03_coverage_b08_k1_seed0": "cac7b484f24c30b2bd38aea21af4a2b0c2ca1ff284416d294e32f6a4dd4e0a9a",
+    "29_03_kcenter_b10_k1_seed0": "77c1442e6634485daed55479f27a00f3b51eacd3a32f72d43ff0eae668921f1e",
+    "30_01_coverage_b08_k1_seed0": "870e9b4abcc4d6123c8353c3114f1d0924a853dabf0863ec8e43f0597bf8a821",
+    "30_01_kcenter_b10_k1_seed0": "67dd4a0f2f02c99c5bf77a49a3ce8a3e19122e497803a127d1daa1646f0671a7",
+    "30_02_coverage_b08_k1_seed0": "bc15e493dc3d55e441fefe2b5c94ac4fc290b1e13e283b58767a18e6a8321208",
+    "30_02_kcenter_b10_k1_seed0": "4fe5d2da416fd085014bbfbb513dcab7b4ee812b3041982d2c0e3c7aced56d69",
+    "30_03_coverage_b08_k1_seed0": "0e0c410f205c8e4f3122fef9eaf356d5eba78003f51fe2d0e1bc78c4eab7ed79",
+    "30_03_kcenter_b10_k1_seed0": "cf4c9e63c14b0f68b0fa30aaa18e2a26039f260b9937961ee9e68af64b7b1616"
+  },
+  "source_weights_receipt": "584eb5d863af4dbb9ec421af02777c8bdb7e29519fcf7e70ecbd3b3b6036c687",
+  "archive_config": "a8ac7467e1e88d19046c71672c01a0dbf376c28ccb06da623650683e29c01536",
+  "source_digests": {
+    "this_script": "531045725e451ab3f31710f405be2dac7b3ed33aae33187be27a89c0d543f987",
+    "bootstrap": "a1e222b056c960fdc0f53c0bf7bf5490b430940c04f7796192eb6d59e39fae5f",
+    "extractor": "2f9e0d86a5ce7ba97c4070d02f4ec64cddd54516c9eaeb3d0624787d195d64ce"
+  },
+  "scoring_window": "scorer 1 lights-off inclusive, lights-on exclusive, valid stage centers",
+  "class_order": [
+    "W",
+    "N1",
+    "N2",
+    "N3",
+    "REM"
+  ],
+  "labels": "official expert 1 TXT cross-checked against original XLSX",
+  "preprocessing": "native µV; 200→100 Hz resample_poly across continuous recording; EEG then EOG difference",
+  "context": "same-night physical ±1, clip only at physical night boundaries",
+  "score": "pool participant counts per model, 3 equal repeats, 26 equal rosters",
+  "bootstrap": {
+    "seed": 20261129,
+    "generator": "PCG64",
+    "draws": 10000,
+    "shared": [
+      "participants",
+      "rosters"
+    ],
+    "independent": "within-arm repeats",
+    "interval": [
+      2.5,
+      97.5
+    ],
+    "threshold_pp": -1.0
+  }
+}
