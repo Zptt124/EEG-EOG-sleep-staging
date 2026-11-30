@@ -1,6 +1,6 @@
 # EEG–EOG 实验总览
 
-[项目首页](../README.md) · [数据与下载](downloads.md) · [复现指南](#复现指南)
+[项目首页](../README.md) · [数据与下载](downloads.md) · [复现指南](#复现指南) · [PR 与历史归档](pr-disposition.md)
 
 | 实验 | 研究内容 | 结果与记录 | 下载 |
 | --- | --- | --- | --- |
