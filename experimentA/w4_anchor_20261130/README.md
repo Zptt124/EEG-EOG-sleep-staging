@@ -13,6 +13,7 @@
 | `night_masks.csv` | 每晚评分掩码与核对：窗口、三分段界、三个预留区（各 40 段）、可用物理特征范围、候选数与评分区中心数、排除原因与索引标志 | (roster_id, record_id, night_source) |
 | `audit.json` | 规则、种子与输入输出 SHA-256、假设、K1 缺口敏感性、HMC/SHHS 待查登记 | — |
 | `crosscheck.json` | 与 C 锁定元数据的 74 条逐项核对 + 独立重推导不变量自检 | — |
+| `candidate_blocks_evaluator.csv` | **评估者夜候选补表（v03）**：32 晚、3,296 块（合法 2,240），规则同 v02，供 C 的块外评分与覆盖分查询（B 复核提出；评估者夜不参与任何训练） | (record_id, block_id) |
 
 ## 关键口径
 

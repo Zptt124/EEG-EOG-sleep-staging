@@ -243,6 +243,38 @@ def main():
         if r["base_in_dev16"] != "[]" or r["new_in_dev16"] != "[]" or r["base_in_heldout"] != "[]":
             problems.append(("isolation", r["roster"], "roster people overlap evaluators/heldout"))
 
+    # 评估者夜候选补表（v03）
+    supp = read_rows(a.plan / "candidate_blocks_evaluator.csv")
+    if len(supp) != len({(r["record_id"], r["block_id"]) for r in supp}):
+        problems.append(("supp", "evaluator supplement key not unique"))
+    supp_valid = 0
+    for r in supp:
+        mask = next((x for x in masks if x["record_id"] == r["record_id"]
+                     and x["night_source"] == "evaluator"), None)
+        if mask is None or not mask["window_first"]:
+            problems.append(("supp", r["record_id"], "evaluator mask missing"))
+            continue
+        first, end = int(mask["window_first"]), int(mask["window_end"])
+        s, e = int(r["first_epoch"]), int(r["last_epoch"])
+        if not (first <= s and e < end) or e - s + 1 != BLOCK or (s - first) % STEP != 0:
+            problems.append(("supp", r["record_id"], r["block_id"], "geometry out of window/step"))
+            continue
+        m = manifest[r["record_id"]]
+        w, _ = window_of(r["record_id"], m["subject_id"], int(m["night"]), m["psg_file"], lights, header_cache)
+        record_end = w["record_end"] if w else 0
+        zones = [tuple(map(int, z.split("-"))) for z in mask["reserve_zones"].split(";")]
+        reserve_centers = [x for z in zones for x in range(z[0], z[1])]
+        expected = ("excluded_k1_reserve"
+                    if k1_physical(range(s, s + BLOCK), record_end)
+                    & k1_physical(reserve_centers, record_end)
+                    else "valid")
+        if r["status"] != expected:
+            problems.append(("supp", r["record_id"], r["block_id"],
+                             f"status {r['status']} != re-derived {expected}"))
+        supp_valid += r["status"] == "valid"
+    if supp_valid != 2240:
+        problems.append(("supp", f"valid count {supp_valid} != 2240"))
+
     print(f"Independent re-derivation: {len(problems) - len(mismatches)} problems beyond C cross-check")
     (a.plan / "crosscheck.json").write_text(
         json.dumps(dict(c_metadata_mismatches=mismatches,

@@ -184,21 +184,30 @@
     "评分区按 9 小时夜间窗口三等分、每分段中点前后各 10 分钟；截断夜按实际窗口等分",
     "候选调试人员为隔离主体，评估者与 held-out 均不参与调试；调试人员与名单人员的隔离按逐名单口径（严格全隔离不可行，见 strict_debug_rule）"
   ],
-  "version": 2,
+  "version": 3,
   "changelog": [
     "v01：K1 按特征连续段口径（M/? 缺口断开）",
-    "v02：K1 改为物理邻段（c-1/c/c+1，只在记录两端夹取）；修复评估区在缓存范围外时 K1 输入为空导致的漏检（B 复核：531 块应多排除，其中 394 块直接压在评估区上）"
+    "v02：K1 改为物理邻段（c-1/c/c+1，只在记录两端夹取）；修复评估区在缓存范围外时 K1 输入为空导致的漏检（B 复核：531 块应多排除，其中 394 块直接压在评估区上）",
+    "v03：新增评估者夜候选补表 candidate_blocks_evaluator.csv（B/C 需求，32 夜 3,296 块、合法 2,240，规则同 v02）"
   ],
   "environment": {
     "python": "3.11.15",
     "numpy": "1.26.4"
+  },
+  "evaluator_supplement": {
+    "purpose": "C 的块外评分与覆盖分查询需要评估者夜的候选网格（B 复核提出）",
+    "nights": 32,
+    "candidates": 3296,
+    "valid": 2240,
+    "note": "评估者夜不参与任何训练；规则与候选夜相同（v02 窗口/60 段/10 段步长/物理 K1）"
   },
   "locks": {
     "people.csv": "7a20cb8f8d4213d7206514357216fe4a835a8be988879e02ce7eb187bc301a21",
     "roster_isolation.csv": "76f4110baeb59684f5a25da0378cefe9315e9ca3fcbc5e3630d8b14e1e3487eb",
     "candidate_blocks.csv": "3b69c75fcd5cfb337309970096f877da76d8b175f4b24a564ca06460c72da685",
     "night_masks.csv": "5fdca8893ac05da7b07c2ca603a50bedb00af075d0f7c6ff3ad9ad9b7aa959dc",
-    "k1_physical_fix.csv": "7ba3ca05e3dc038891baca98f250588a76d28a82b37a5ae0886d82bfff90f872"
+    "k1_physical_fix.csv": "7ba3ca05e3dc038891baca98f250588a76d28a82b37a5ae0886d82bfff90f872",
+    "candidate_blocks_evaluator.csv": "42984898be80beb46c0b5344ba96452c2c8e44c60a4333e0da3d5e0cdf6d4660"
   },
   "inputs": {
     "xls_sha256": "93d65494096d375ee302f1ce3a0506575b17a918b93d7cdaa5a2b32727366080",

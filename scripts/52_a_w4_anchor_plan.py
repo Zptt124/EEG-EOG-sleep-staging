@@ -339,6 +339,7 @@ def main():
                 flags=";".join(flags) if flags else ""))
 
     # 评估者与调试夜的评分掩码（主比较用预留区，块外时段并列报告）
+    evaluator_candidate_rows = []
     for rec in sorted(set(evaluator_records) | set(debug_records)):
         subject = manifest[rec]["subject_id"]
         night_role = "evaluator" if subject in dev16 else "debug"
@@ -352,8 +353,10 @@ def main():
                 out_of_zone_count="", flags=window_reasons.get(rec, "no_window")))
             continue
         first, end = window["first_epoch"], window["end_epoch"]
+        record_end = window["record_end_epoch"]
         bounds, zones = thirds_and_zones(first, end)
         cache_eps = cache.get(rec, [])
+        cache_set = set(cache_eps)
         zone_set = {e for z in zones for e in range(z[0], z[1])}
         scoring = [e for e in cache_eps if e in zone_set]
         out_of_zone = [e for e in cache_eps if e not in zone_set]
@@ -375,6 +378,22 @@ def main():
             n_candidates="", n_valid_candidates="",
             scoring_center_count=len(scoring), out_of_zone_count=len(out_of_zone),
             flags=";".join(flags) if flags else ""))
+        # 评估者夜候选补表（v03，B/C 需求）：与候选夜同一套 v02 规则（窗口/60 段/10 段步长/
+        # 物理 K1），无起点块可重叠；评估者夜不参与任何训练，仅供 C 的块外评分与覆盖分查询
+        if night_role == "evaluator":
+            reserve_centers = [e for z in zones for e in range(z[0], z[1])]
+            reserve_k1 = k1_input_physical(reserve_centers, record_end)
+            for start in range(first, end - BLOCK + 1, STEP):
+                block_centers = range(start, start + BLOCK)
+                if k1_input_physical(block_centers, record_end) & reserve_k1:
+                    status = "excluded_k1_reserve"
+                else:
+                    status = "valid"
+                evaluator_candidate_rows.append(dict(
+                    roster_id="", subject_id=subject, record_id=rec,
+                    block_id=(start - first) // STEP + 1, first_epoch=start,
+                    last_epoch=start + BLOCK - 1, night_source=night_role, status=status,
+                    n_epochs_in_cache=len(cache_set.intersection(block_centers)), reason=""))
 
     # 人员表（一人一行：角色可叠加，逐人记录数/合格夜数/名单出现次数）
     base_counts = Counter(s for v in roster_people.values() for s in v["base"])
@@ -408,6 +427,7 @@ def main():
     write_rows(out / "candidate_blocks.csv", candidate_rows)
     write_rows(out / "night_masks.csv", mask_rows)
     write_rows(out / "k1_physical_fix.csv", newly_excluded)
+    write_rows(out / "candidate_blocks_evaluator.csv", evaluator_candidate_rows)
 
     audit = dict(
         task="整夜锚点实验 A 线：名单、候选与评分掩码",
@@ -463,15 +483,23 @@ def main():
             "评分区按 9 小时夜间窗口三等分、每分段中点前后各 10 分钟；截断夜按实际窗口等分",
             "候选调试人员为隔离主体，评估者与 held-out 均不参与调试；调试人员与名单人员的"
             "隔离按逐名单口径（严格全隔离不可行，见 strict_debug_rule）"],
-        version=2,
+        version=3,
         changelog=[
             "v01：K1 按特征连续段口径（M/? 缺口断开）",
             "v02：K1 改为物理邻段（c-1/c/c+1，只在记录两端夹取）；修复评估区在缓存范围外时"
-            " K1 输入为空导致的漏检（B 复核：531 块应多排除，其中 394 块直接压在评估区上）"],
+            " K1 输入为空导致的漏检（B 复核：531 块应多排除，其中 394 块直接压在评估区上）",
+            "v03：新增评估者夜候选补表 candidate_blocks_evaluator.csv（B/C 需求，32 夜 "
+            "3,296 块、合法 2,240，规则同 v02）"],
         environment=dict(python=platform.python_version(), numpy=np.__version__),
+        evaluator_supplement=dict(
+            purpose="C 的块外评分与覆盖分查询需要评估者夜的候选网格（B 复核提出）",
+            nights=len(set(r["record_id"] for r in evaluator_candidate_rows)),
+            candidates=len(evaluator_candidate_rows),
+            valid=sum(1 for r in evaluator_candidate_rows if r["status"] == "valid"),
+            note="评估者夜不参与任何训练；规则与候选夜相同（v02 窗口/60 段/10 段步长/物理 K1）"),
         locks={name: sha256(out / name) for name in
                ("people.csv", "roster_isolation.csv", "candidate_blocks.csv", "night_masks.csv",
-                "k1_physical_fix.csv")},
+                "k1_physical_fix.csv", "candidate_blocks_evaluator.csv")},
         inputs=dict(
             xls_sha256=sha256(a.xls), index_sha256=sha256(a.index),
             anchor_blocks_sha256=sha256(Path("experiment3/window_budget_c_20261128/results/anchor_blocks.csv")),
