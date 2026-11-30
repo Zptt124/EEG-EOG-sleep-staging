@@ -44,6 +44,7 @@ def main():
     ap.add_argument("--grid-coarse", default="grid6")
     ap.add_argument("--eps-tags", nargs="+", default=["eps0", "final_provisional", "eps0.2"])
     ap.add_argument("--out", default="results/provisional")
+    ap.add_argument("--compare", default="", help="tag of an alternative final run for a per-person comparison")
     ap.add_argument("--config-name", default="calibration_config_provisional.json")
     ap.add_argument("--status", default="PROVISIONAL - tuned on B's provisional debug nights/zones built from the plan text")
     args = ap.parse_args()
@@ -108,6 +109,36 @@ def main():
         g6.to_csv(RES / "strength_grid_6rosters_coarse.csv", index=False)
     eps = pd.concat([pd.read_csv(OUT / "calib" / t / "grid_summary.csv") for t in args.eps_tags])
     eps.to_csv(RES / "label_smoothing_check.csv", index=False)
+
+    # negative-gain blocks by number of stages present in the block (night-level zone Macro-F1)
+    blocks["n_stages"] = blocks.present_stages.str.len()
+    ng = blocks.groupby("n_stages").agg(blocks=("gain", "size"), mean_gain_pp=("gain", lambda v: v.mean() * 100),
+                                        negative_fraction=("gain", lambda v: (v < 0).mean())).reset_index()
+    ng.loc[len(ng)] = ["all", len(blocks), blocks.gain.mean() * 100, (blocks.gain < 0).mean()]
+    ng.round(4).to_csv(RES / "negative_gain_by_stage_count.csv", index=False)
+
+    if args.compare:
+        alt = pd.read_pickle(OUT / "calib" / args.compare / "nights.pkl")
+        alt_rows = []
+        for (r, s_), g in alt.groupby(["roster", "subject_id"]):
+            cu = np.sum(np.stack(g["cm_uncal"].to_numpy()), 0)
+            cmb = np.sum(np.stack(g["cm_mean_block"].to_numpy()), 0)
+            cf = np.sum(np.stack(g["cm_full"].to_numpy()), 0)
+            alt_rows.append({"roster": r, "subject_id": s_, "alt_gain_mean_block_pp": float(f1(cmb)[0] - f1(cu)[0]),
+                             "alt_gain_full_pp": float(f1(cf)[0] - f1(cu)[0]), "alt_dW_block": float(g.dW_block_mean.mean())})
+        cmp_ = pp.merge(pd.DataFrame(alt_rows), on=["roster", "subject_id"])
+        cmp_["dW_block"] = cmp_.apply(lambda x: float(nights[(nights.roster == x.roster) & (nights.subject_id == x.subject_id)]
+                                                      .dW_block_mean.mean()), axis=1)
+        cmp_["diff_mean_block_pp"] = cmp_.gain_mean_block_pp - cmp_.alt_gain_mean_block_pp
+        cmp_[["roster", "subject_id", "gain_mean_block_pp", "alt_gain_mean_block_pp", "diff_mean_block_pp",
+              "gain_full_pp", "alt_gain_full_pp", "dW_block", "alt_dW_block"]].round(3).to_csv(
+            RES / f"compare_vs_{args.compare}_by_roster.csv", index=False)
+        cmp_.groupby("subject_id").agg(rosters=("roster", "size"), selected=("gain_mean_block_pp", "mean"),
+                                       alternative=("alt_gain_mean_block_pp", "mean"),
+                                       diff_mean=("diff_mean_block_pp", "mean"), diff_min=("diff_mean_block_pp", "min"),
+                                       diff_max=("diff_mean_block_pp", "max"), dW_selected=("dW_block", "mean"),
+                                       dW_alternative=("alt_dW_block", "mean")).round(3).to_csv(
+            RES / f"compare_vs_{args.compare}_by_person.csv")
 
     cfg = json.loads((FINAL / "config.json").read_text())
     locked = {

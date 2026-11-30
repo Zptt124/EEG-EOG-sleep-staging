@@ -38,13 +38,22 @@ def load_a_module(path):
     return mod
 
 
+def k1_physical(centres, n_epochs):
+    """Input epochs C's K1 model reads for these centres: c-1, c, c+1 clamped to [0, n_epochs)."""
+    return {min(max(e, 0), n_epochs - 1) for c in centres for e in (c - 1, c, c + 1)}
+
+
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--a-dir", type=Path, required=True, help="A's experimentA/w4_anchor_20261130 files")
     ap.add_argument("--a-script", type=Path, required=True, help="A's scripts/52_a_w4_anchor_plan.py")
+    ap.add_argument("--k1", choices=["a_runs", "physical"], default="physical",
+                    help="legality rule: physical = what C's model reads (centre +-1 physical epoch, clamped to "
+                         "the recording only; gaps and window edges do not break the window); a_runs = A's "
+                         "feature-contiguous-run rule in 1107d6b")
     args = ap.parse_args()
     a = load_a_module(args.a_script)
-    out = OUT / "prep_A"
+    out = OUT / ("prep_A" if args.k1 == "a_runs" else "prep_A_phys")
     out.mkdir(parents=True, exist_ok=True)
 
     nm = pd.read_csv(args.a_dir / "night_masks.csv")
@@ -54,6 +63,18 @@ def main():
     cache = idx.groupby("record_id").epoch_index.apply(list).to_dict()
 
     dbg = nm[nm.night_source == "debug"]
+    # labels: provisional set + any debug record outside physical_context (e.g. SC4411),
+    # whose length comes from its PSG EDF header (fetched with an HTTP Range request).
+    all_labels = dict(np.load(OUT / "prep" / "labels.npz"))
+    added = {}
+    for rec in sorted(set(dbg.record_id) - set(all_labels)):
+        hdr = next(RAW.glob(f"{rec}*-PSG_header.bin")).read_bytes()
+        n = int(int(hdr[236:244]) * float(hdr[244:252]) // 30)
+        _, events = read_hypnogram(next(RAW.glob(f"{rec}*-Hypnogram.edf")))
+        all_labels[rec] = epoch_labels(events, n)
+        p = np.load(ROOT / "data" / "processed" / f"{rec}.npz")
+        added[rec] = {"psg_epochs": n, "processed_agree": int((all_labels[rec][p["epoch_index"]] == p["labels"]).sum()),
+                      "processed_epochs": int(len(p["epoch_index"]))}
     rec_rows, cand_rows, full_rows, xc = [], [], [], {"compared": 0, "status_mismatch": 0, "zone_mismatch": 0}
     for r in dbg.itertuples():
         first, end = int(r.window_first), int(r.window_end)
@@ -62,7 +83,12 @@ def main():
         xc["zone_mismatch"] += int([tuple(z) for z in z_a] != zones)
         runs = a.contiguous_runs(cache.get(r.record_id, []))
         reserve = [e for z0, z1 in zones for e in range(z0, z1)]
-        reserve_k1 = a.k1_input(reserve, runs, (first, end))
+        n_rec = len(all_labels[r.record_id])
+        if args.k1 == "a_runs":
+            k1 = lambda cs: a.k1_input(cs, runs, (first, end))          # noqa: E731
+        else:
+            k1 = lambda cs: k1_physical(cs, n_rec)                     # noqa: E731
+        reserve_k1 = k1(reserve)
         row = {"record_id": r.record_id, "subject_id": r.subject_id, "window_start": first, "window_stop": end,
                "status": "ok", "a_flags": r.flags}
         for k, (z0, z1) in enumerate(zones):
@@ -70,13 +96,13 @@ def main():
         rec_rows.append(row)
         for start in range(first, end - a.BLOCK + 1, a.STEP):
             centres = range(start, start + a.BLOCK)
-            legal = not (a.k1_input(centres, runs, (first, end)) & reserve_k1)
+            legal = not (k1(centres) & reserve_k1)
             cand_rows.append({"record_id": r.record_id, "block_id": (start - first) // a.STEP + 1,
                               "start_epoch": start, "stop_epoch": start + a.BLOCK, "legal": legal,
                               "reason": "" if legal else "excluded_k1_reserve"})
         zone_set = set(reserve)
         for c in range(first, end):
-            if c not in zone_set and not (a.k1_input([c], runs, (first, end)) & reserve_k1):
+            if c not in zone_set and not (k1([c]) & reserve_k1):
                 full_rows.append({"record_id": r.record_id, "epoch_index": c})
 
     cand = pd.DataFrame(cand_rows)
@@ -86,6 +112,20 @@ def main():
     xc["compared"] = len(m)
     xc["status_mismatch"] = int(((m.status == "valid") != m.legal).sum())
     xc["start_mismatch"] = int((m.first_epoch != m.start_epoch).sum())
+    xc["k1_rule"] = args.k1
+    # Across A's whole candidate table: A-valid blocks whose physical K1 inputs meet the reserve
+    # K1 inputs (zones are interior, so record-end clamping never matters here).
+    zmap = {(x.roster_id if pd.notna(x.roster_id) else None, x.record_id): x.reserve_zones for x in nm.itertuples()}
+    zrec = {rec: z for (_, rec), z in zmap.items()}
+    newly = []
+    for x in cb[cb.status == "valid"].itertuples():
+        zs = [tuple(int(v) for v in z.split("-")) for z in zrec[x.record_id].split(";")]
+        rk = {e for z0, z1 in zs for c in range(z0, z1) for e in (c - 1, c, c + 1)}
+        bk = {e for c in range(x.first_epoch, x.last_epoch + 1) for e in (c - 1, c, c + 1)}
+        if bk & rk:
+            newly.append({"roster_id": x.roster_id, "record_id": x.record_id, "block_id": x.block_id})
+    pd.DataFrame(newly).to_csv(out / "a_valid_excluded_by_physical_k1.csv", index=False)
+    xc["a_valid_blocks_excluded_by_physical_k1"] = len(newly)
 
     pool = []
     for x in iso.itertuples():
@@ -96,19 +136,7 @@ def main():
     cand.to_csv(out / "candidates.csv", index=False)
     pd.DataFrame(pool).to_csv(out / "debug_pool.csv", index=False)
     pd.DataFrame(full_rows).to_csv(out / "full_centres.csv", index=False)
-    # labels: provisional set + any debug record outside physical_context (e.g. SC4411),
-    # whose length comes from its PSG EDF header (fetched with an HTTP Range request).
-    labels = dict(np.load(OUT / "prep" / "labels.npz"))
-    added = {}
-    for rec in sorted(set(dbg.record_id) - set(labels)):
-        hdr = next(RAW.glob(f"{rec}*-PSG_header.bin")).read_bytes()
-        n = int(int(hdr[236:244]) * float(hdr[244:252]) // 30)
-        _, events = read_hypnogram(next(RAW.glob(f"{rec}*-Hypnogram.edf")))
-        labels[rec] = epoch_labels(events, n)
-        p = np.load(ROOT / "data" / "processed" / f"{rec}.npz")
-        added[rec] = {"psg_epochs": n, "processed_agree": int((labels[rec][p["epoch_index"]] == p["labels"]).sum()),
-                      "processed_epochs": int(len(p["epoch_index"]))}
-    np.savez_compressed(out / "labels.npz", **labels)
+    np.savez_compressed(out / "labels.npz", **all_labels)
     xc["labels_added"] = added
     xc.update(a_inputs={f: file_sha256(args.a_dir / f) for f in
                         ("night_masks.csv", "roster_isolation.csv", "candidate_blocks.csv", "people.csv")},

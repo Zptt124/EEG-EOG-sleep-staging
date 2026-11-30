@@ -1,0 +1,6 @@
+stage,blocks_with_stage,recall_change_with_pp,blocks_without_stage,recall_change_without_pp,recall_change_best_block_pp,recall_change_full_pp
+W,8996,3.199,3788,-3.412,10.859,10.761
+N1,8725,5.928,4059,3.706,21.973,-0.351
+N2,9365,9.628,3419,-4.838,16.348,18.996
+N3,4100,12.745,8684,11.304,19.916,10.527
+REM,4928,35.752,7856,-0.957,42.878,29.024

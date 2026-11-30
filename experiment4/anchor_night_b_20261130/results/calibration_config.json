@@ -1,12 +1,12 @@
 {
-  "status": "LOCKED on A's delivery (feat/a-w4-anchor 1107d6b): A's debug people per roster_isolation, A's night_masks zones, A-rule candidate blocks on the debug nights",
+  "status": "PENDING FORMAL LOCK. K1 = physical neighbours as C's model reads them (centre +-1, clamped to the recording only). Inputs: A's 1107d6b debug people/zones; legality recomputed with the physical rule by B (reproduces A's 531 extra exclusions exactly). Rerun on A's updated candidate table/mask version before C starts.",
   "model": "K1 BiGRU (ContextHead) trained on the roster's 20 anchor blocks; proj + GRU frozen; final Linear(128,5) = 645 parameters updated",
   "optimizer": "Adam(betas=(0.9, 0.999), eps=1e-8), new state for every trial block",
   "learning_rate": 0.003,
   "steps": 200,
   "label_smoothing": 0.1,
   "replay_weight_alpha": 1.0,
-  "penalty_lambda": 0.01,
+  "penalty_lambda": 0.1,
   "reductions": {
     "block_ce": "mean over the block's scorable centres (label smoothing applied)",
     "replay_ce": "mean over the step's replay batch (no smoothing)",
@@ -24,21 +24,21 @@
       1.0
     ],
     "lam": [
-      0.01
+      0.1
     ],
     "eps": 0.1,
     "checkpoints": [
       200
     ],
     "final": true,
-    "tag": "A_final",
-    "prep": "prep_A",
+    "tag": "phys_lam0.1",
+    "prep": "prep_A_phys",
     "n_configs": 1,
     "optimizer": "Adam (torch defaults betas=(0.9,0.999), eps=1e-8), new state per trial",
     "block_ce": "mean over the trial's scorable centres, label smoothing eps",
     "replay_ce": "mean over the step's replay batch (16 per present stage), no smoothing",
     "penalty": "lambda * sum of squares of (W|b) - (W0|b0) over 645 parameters",
     "model_mode": "eval (dropout off); proj and GRU frozen via cached hidden states",
-    "provisional_inputs": false
+    "provisional_inputs": true
   }
 }
