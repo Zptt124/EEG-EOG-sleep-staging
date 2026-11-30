@@ -2,9 +2,9 @@
 
 依据 11-30《整夜锚点实验工作安排》第 3 页，以及组里对上一轮结果的反馈：K1 统一按 C 模型实际读取的物理邻段；λ 改选 0.1；结论限定在 4 名调试人员；负增益块要报告，并保留在主比较中。
 
-**状态：等 A 更新候选表后正式锁定。** 本目录现在的结果使用 A 交付（`feat/a-w4-anchor` 1107d6b）中的调试人员和评估区，候选块合法性由 B 按物理邻段规则重新计算。B 的实现在 A 整张候选表上恰好多排除 531 块，与 A 审计中的敏感性计数一致。A 发布按新规则更新的候选表和掩码版本后，B 用新版重跑：状态逐块一致才正式锁定，再交给 C。
+**状态：已正式锁定（12-01），可交给 C。** 输入为 A 的 v02 交付（`feat/a-w4-anchor` 1049c9d），K1 已统一为物理邻段。用 v02 文件重建的调试夜输入（候选块、评估区、调试池、全标签中心）与本目录结果所用输入逐字节相同，结果不变。A 整张候选表 40,097 行与物理规则逐块一致（合法块与评估区 K1 相交 0 块，K1 排除块中无误排）；A 的 `k1_physical_fix.csv`（531 块，其中 394 块直接压在评估区上）与 B 的清单完全相同。核对记录：[`results/logs/a_v02_lock_check.json`](results/logs/a_v02_lock_check.json)。
 
-## 配置（待正式锁定）
+## 锁定配置
 
 | 项 | 值 |
 | --- | --- |
@@ -123,4 +123,4 @@ python 06_deliverables.py --final phys_lam0.1 --compare phys_lam0.01 --grid phys
 python 07_verify_k1.py                                 # 有缺口夜的逐中心 K1 核对
 ```
 
-`results/` 进 git；`outputs/`（基础模型、逐块结果、回放索引全表）在 Release `b-anchor-calib-v01-20261130`。物理 K1 版本的产物待正式锁定后再发 v02。输入来源：Release `cd-context-readout-preflight-20261129`（`physical_context.npz`，sha256 `4993959e…`）、`d-w6-shared-cache-v01-20261126`（index sha256 `1ac6de0a…`，与 A 审计一致）、PhysioNet sleep-edfx 1.0.0。运行环境：torch 2.14.1，CPU，确定性算法。
+`results/` 进 git；`outputs/`（基础模型、逐块结果、回放索引全表）在 Release `b-anchor-calib-v01-20261130`。物理 K1 锁定版本的产物在 Release `b-anchor-calib-v02-20261201`。输入来源：Release `cd-context-readout-preflight-20261129`（`physical_context.npz`，sha256 `4993959e…`）、`d-w6-shared-cache-v01-20261126`（index sha256 `1ac6de0a…`，与 A 审计一致）、PhysioNet sleep-edfx 1.0.0。运行环境：torch 2.14.1，CPU，确定性算法。

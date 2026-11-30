@@ -1,5 +1,5 @@
 {
-  "status": "PENDING FORMAL LOCK. K1 = physical neighbours as C's model reads them (centre +-1, clamped to the recording only). Inputs: A's 1107d6b debug people/zones; legality recomputed with the physical rule by B (reproduces A's 531 extra exclusions exactly). Rerun on A's updated candidate table/mask version before C starts.",
+  "status": "LOCKED 2026-12-01. K1 = physical neighbours as C's model reads them (centre +-1, clamped to the recording only). Inputs: A's v02 delivery (feat/a-w4-anchor 1049c9d; candidate_blocks.csv sha256 3b69c75f..., night_masks.csv 5fdca889...). Rebuilt inputs are byte-identical to those the results were computed on; A's 40,097 candidate rows agree with the physical rule block by block; A's k1_physical_fix.csv (531 blocks, 394 direct overlap) equals B's list.",
   "model": "K1 BiGRU (ContextHead) trained on the roster's 20 anchor blocks; proj + GRU frozen; final Linear(128,5) = 645 parameters updated",
   "optimizer": "Adam(betas=(0.9, 0.999), eps=1e-8), new state for every trial block",
   "learning_rate": 0.003,
