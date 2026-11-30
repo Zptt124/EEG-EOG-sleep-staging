@@ -1,0 +1,126 @@
+"""Write B's deliverable tables from the provisional final run and the grid.
+
+results/
+  three_config_table.csv      per roster + overall: uncal / mean single block / best block / full
+  per_person_by_roster.csv    debug-night results per (roster, person), with stage support
+  per_person_summary.csv      the same averaged over rosters per person
+  stage_recall_change.csv     per stage: recall change for blocks with vs without that stage, best, full
+  strength_grid.csv           26-roster grid: gains and relative final-layer change per setting
+  label_smoothing_check.csv   eps 0 / 0.1 / 0.2 at the provisional setting
+  calibration_config_provisional.json
+"""
+import json
+import shutil
+import sys
+from pathlib import Path
+
+import numpy as np
+import pandas as pd
+
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+from b_common import HERE, OUT, STAGES  # noqa: E402
+
+FINAL = OUT / "calib" / "final_provisional"
+RES = HERE / "results"
+
+
+def f1(cm):
+    cm = np.asarray(cm, float).reshape(-1, 5, 5)
+    tp = np.einsum("nii->ni", cm)
+    den = cm.sum(2) + cm.sum(1)
+    return np.where(den > 0, 2 * tp / np.maximum(den, 1e-12), 0).mean(1) * 100
+
+
+def recall(cm):
+    cm = np.asarray(cm, float).reshape(-1, 5, 5)
+    tp = np.einsum("nii->ni", cm)
+    sup = cm.sum(2)
+    return np.where(sup > 0, tp / np.maximum(sup, 1e-12), np.nan)
+
+
+def main():
+    RES.mkdir(exist_ok=True)
+    nights = pd.read_pickle(FINAL / "nights.pkl")
+    blocks = pd.read_pickle(FINAL / "blocks.pkl")
+
+    # per (roster, person): pooled zone counts over that person's nights
+    rows = []
+    for (r, s), g in nights.groupby(["roster", "subject_id"]):
+        cms = {k: np.sum(np.stack(g[f"cm_{k}"].to_numpy()), 0) for k in ("uncal", "mean_block", "best_block", "full")}
+        row = {"roster": r, "subject_id": s, "nights": len(g), "zone_centres": int(cms["uncal"].sum()),
+               **{f"support_{st}": int(np.asarray(cms["uncal"]).reshape(5, 5)[i].sum()) for i, st in enumerate(STAGES)},
+               "legal_blocks": int(g.n_blocks.sum())}
+        for k, cm in cms.items():
+            row[f"f1_{k}"] = float(f1(cm)[0])
+        for k in ("mean_block", "best_block", "full"):
+            row[f"gain_{k}_pp"] = row[f"f1_{k}"] - row["f1_uncal"]
+        rows.append(row)
+    pp = pd.DataFrame(rows)
+    pp.round(3).to_csv(RES / "per_person_by_roster.csv", index=False)
+    cols = ["f1_uncal", "f1_mean_block", "f1_best_block", "f1_full",
+            "gain_mean_block_pp", "gain_best_block_pp", "gain_full_pp"]
+    ps = pp.groupby("subject_id").agg(rosters=("roster", "nunique"), nights=("nights", "first"),
+                                      **{c: (c, "mean") for c in cols}).reset_index()
+    ps.round(3).to_csv(RES / "per_person_summary.csv", index=False)
+
+    # three-config table: per roster (persons averaged), then overall (rosters averaged)
+    rt = pp.groupby("roster").agg(persons=("subject_id", "nunique"), **{c: (c, "mean") for c in cols}).reset_index()
+    ov = rt[cols].mean().to_frame().T
+    ov.insert(0, "persons", pp.subject_id.nunique())
+    ov.insert(0, "roster", "overall (rosters equal weight)")
+    sd = rt[cols].std().to_frame().T
+    sd.insert(0, "persons", np.nan)
+    sd.insert(0, "roster", "SD across rosters")
+    pd.concat([rt, ov, sd]).round(3).to_csv(RES / "three_config_table.csv", index=False)
+
+    # stage recall change: blocks with / without each stage (block-level, zone recall), best, full
+    nkey = nights.set_index(["roster", "record_id"])
+    r0 = recall(np.stack(nkey.loc[list(zip(blocks.roster, blocks.record_id)), "cm_uncal"].to_numpy()))
+    rb = recall(np.stack(blocks.cm_after.to_numpy()))
+    d = (rb - r0) * 100
+    srows = []
+    for i, st in enumerate(STAGES):
+        has = blocks.present_stages.str.contains(str(i)).to_numpy()
+        srows.append({"stage": st,
+                      "blocks_with_stage": int(has.sum()), "recall_change_with_pp": float(np.nanmean(d[has, i])),
+                      "blocks_without_stage": int((~has).sum()),
+                      "recall_change_without_pp": float(np.nanmean(d[~has, i])),
+                      "recall_change_best_block_pp": float(np.nanmean(
+                          (recall(np.stack(nights.cm_best_block.to_numpy())) - recall(np.stack(nights.cm_uncal.to_numpy())))[:, i]) * 100),
+                      "recall_change_full_pp": float(np.nanmean(
+                          (recall(np.stack(nights.cm_full.to_numpy())) - recall(np.stack(nights.cm_uncal.to_numpy())))[:, i]) * 100)})
+    pd.DataFrame(srows).round(3).to_csv(RES / "stage_recall_change.csv", index=False)
+
+    g = pd.read_csv(OUT / "calib" / "grid26" / "grid_summary.csv")
+    g.to_csv(RES / "strength_grid.csv", index=False)
+    g6 = pd.read_csv(OUT / "calib" / "grid6" / "grid_summary.csv")
+    g6.to_csv(RES / "strength_grid_6rosters_coarse.csv", index=False)
+    eps = pd.concat([pd.read_csv(OUT / "calib" / t / "grid_summary.csv") for t in ("eps0", "final_provisional", "eps0.2")])
+    eps.to_csv(RES / "label_smoothing_check.csv", index=False)
+
+    cfg = json.loads((FINAL / "config.json").read_text())
+    locked = {
+        "status": "PROVISIONAL - tuned on B's provisional debug nights/zones built from the plan text; "
+                  "re-run on A's locked roster/candidate/mask tables before locking",
+        "model": "K1 BiGRU (ContextHead) trained on the roster's 20 anchor blocks; proj + GRU frozen; "
+                 "final Linear(128,5) = 645 parameters updated",
+        "optimizer": "Adam(betas=(0.9, 0.999), eps=1e-8), new state for every trial block",
+        "learning_rate": 0.01, "steps": 100, "label_smoothing": 0.1,
+        "replay_weight_alpha": 1.0, "penalty_lambda": 0.01,
+        "reductions": {"block_ce": "mean over the block's scorable centres (label smoothing applied)",
+                       "replay_ce": "mean over the step's replay batch (no smoothing)",
+                       "penalty": "sum of squared differences over all 645 parameters (weight and bias)"},
+        "replay": "outputs/replay/replay_index.csv.gz: 16 centres per present anchor stage per step, "
+                  "PCG64(20261130 + roster), steps 0-299 (first 100 used)",
+        "start_point": "w0 = the roster base model's final layer; every block restarts from w0",
+        "model_mode": "eval (dropout off)",
+        "source_run": cfg,
+    }
+    (RES / "calibration_config_provisional.json").write_text(json.dumps(locked, indent=2, ensure_ascii=False))
+    shutil.copy(OUT / "replay" / "replay_meta.json", RES / "replay_meta.json")
+    print(pd.read_csv(RES / "three_config_table.csv").tail(2).to_string(index=False))
+    print(pd.read_csv(RES / "stage_recall_change.csv").to_string(index=False))
+
+
+if __name__ == "__main__":
+    main()

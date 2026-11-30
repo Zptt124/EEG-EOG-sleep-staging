@@ -1,0 +1,43 @@
+{
+  "status": "PROVISIONAL - tuned on B's provisional debug nights/zones built from the plan text; re-run on A's locked roster/candidate/mask tables before locking",
+  "model": "K1 BiGRU (ContextHead) trained on the roster's 20 anchor blocks; proj + GRU frozen; final Linear(128,5) = 645 parameters updated",
+  "optimizer": "Adam(betas=(0.9, 0.999), eps=1e-8), new state for every trial block",
+  "learning_rate": 0.01,
+  "steps": 100,
+  "label_smoothing": 0.1,
+  "replay_weight_alpha": 1.0,
+  "penalty_lambda": 0.01,
+  "reductions": {
+    "block_ce": "mean over the block's scorable centres (label smoothing applied)",
+    "replay_ce": "mean over the step's replay batch (no smoothing)",
+    "penalty": "sum of squared differences over all 645 parameters (weight and bias)"
+  },
+  "replay": "outputs/replay/replay_index.csv.gz: 16 centres per present anchor stage per step, PCG64(20261130 + roster), steps 0-299 (first 100 used)",
+  "start_point": "w0 = the roster base model's final layer; every block restarts from w0",
+  "model_mode": "eval (dropout off)",
+  "source_run": {
+    "rosters": null,
+    "lr": [
+      0.01
+    ],
+    "alpha": [
+      1.0
+    ],
+    "lam": [
+      0.01
+    ],
+    "eps": 0.1,
+    "checkpoints": [
+      100
+    ],
+    "final": true,
+    "tag": "final_provisional",
+    "n_configs": 1,
+    "optimizer": "Adam (torch defaults betas=(0.9,0.999), eps=1e-8), new state per trial",
+    "block_ce": "mean over the trial's scorable centres, label smoothing eps",
+    "replay_ce": "mean over the step's replay batch (16 per present stage), no smoothing",
+    "penalty": "lambda * sum of squares of (W|b) - (W0|b0) over 645 parameters",
+    "model_mode": "eval (dropout off); proj and GRU frozen via cached hidden states",
+    "provisional_inputs": true
+  }
+}
