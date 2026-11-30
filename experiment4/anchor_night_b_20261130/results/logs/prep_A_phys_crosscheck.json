@@ -1,0 +1,35 @@
+{
+  "compared": 2027,
+  "status_mismatch": 63,
+  "zone_mismatch": 0,
+  "start_mismatch": 0,
+  "k1_rule": "physical",
+  "a_valid_blocks_excluded_by_physical_k1": 531,
+  "labels_added": {
+    "SC4411": {
+      "psg_epochs": 2728,
+      "processed_agree": 1078,
+      "processed_epochs": 1078
+    }
+  },
+  "a_inputs": {
+    "night_masks.csv": "cdf4a4da6761319580768e68e7eefcd48c285eb7f9393be0ed1931d6358afcca",
+    "roster_isolation.csv": "76f4110baeb59684f5a25da0378cefe9315e9ca3fcbc5e3630d8b14e1e3487eb",
+    "candidate_blocks.csv": "c4a9c676a4e328c822993d404820c07e8326bff87ca233564636541f46821748",
+    "people.csv": "7a20cb8f8d4213d7206514357216fe4a835a8be988879e02ce7eb187bc301a21"
+  },
+  "a_script_sha256": "ad48aa227b9abb24f1000b4bf9accfc905796b2b0946d05dd5d5374f9ca4dadd",
+  "debug_nights": 8,
+  "blocks": 824,
+  "legal_blocks": 560,
+  "debug_nights_per_roster": {
+    "count": 26.0,
+    "mean": 7.0,
+    "std": 1.4142135623730951,
+    "min": 4.0,
+    "25%": 6.0,
+    "50%": 8.0,
+    "75%": 8.0,
+    "max": 8.0
+  }
+}

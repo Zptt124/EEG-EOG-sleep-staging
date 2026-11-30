@@ -1,0 +1,20 @@
+{
+  "a_commit": "1049c9d",
+  "a_candidate_blocks_sha256": "3b69c75fcd5cfb337309970096f877da76d8b175f4b24a564ca06460c72da685",
+  "a_night_masks_sha256": "5fdca8893ac05da7b07c2ca603a50bedb00af075d0f7c6ff3ad9ad9b7aa959dc",
+  "debug_rows_compared": 2027,
+  "debug_status_mismatch": 0,
+  "rebuilt_inputs_identical": {
+    "records.csv": true,
+    "candidates.csv": true,
+    "debug_pool.csv": true,
+    "full_centres.csv": true
+  },
+  "full_table_rows": 40097,
+  "full_table_valid": 24219,
+  "valid_but_k1_hits_reserve": 0,
+  "k1_excluded_but_clean": 0,
+  "k1_physical_fix_blocks": 531,
+  "k1_physical_fix_direct_overlap": 394,
+  "k1_physical_fix_equals_b_list": true
+}
