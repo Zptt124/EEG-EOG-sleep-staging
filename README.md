@@ -1,5 +1,15 @@
 # EEG–EOG 睡眠分期研究
 
+EEG–EOG 睡眠分期研究涵盖监督基线、少标签学习、时间上下文、跨模态适配和外部队列验证。
+
+[最新结果](#最新结果) · [实验总览](docs/experiment-index.md) · [数据与下载](docs/downloads.md) · [复现指南](docs/experiment-index.md#复现指南)
+
+## 最新结果
+
+**2026-11-30 · C · ISRUC 外部验证。** 第 III 组纳入 7 人。8 块 V 和 10 块 k-center 的 Macro-F1 分别为 7.41% 和 7.31%，差值为 +0.10 个百分点，95% 区间为 [−1.13, +1.33] 个百分点。证据不足以确认少标两块仍能保持近似表现。报告同时记录第 I 组 17 晚的深睡错分和 6 晚原始波形回放。
+
+[实验报告](https://github.com/Zptt124/EEG-EOG-sleep-staging/blob/f0419a86290fe7be71b75e0c5462ada94ee717b4/experiment4/week4/isruc_c_followup_20261130/results.md) · [逐人混淆计数与复算脚本](https://github.com/Zptt124/EEG-EOG-sleep-staging/tree/f0419a86290fe7be71b75e0c5462ada94ee717b4/experiment4/week4/isruc_c_followup_20261130) · [ISRUC 数据与模型](docs/downloads.md#isruc-数据与模型)
+
 ## 2026-11-28 补充验证
 
 固定 1,200 段起点、追加 600 段时，「新人新夜 − 原人原夜」的五类 Macro-F1 差在 Sleep-EDF 开发复验为 **+1.53 个百分点**，在 Ying 外部队列为 **+1.79 个百分点**。外部复验达到预设推进标准，4 个评估折同向。「原人另一夜 − 原人原夜」在两个队列的区间均跨零。
