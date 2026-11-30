@@ -74,7 +74,7 @@ def window_of(record, subject, night, psg_file, lights, header_cache):
     end = min(floor((offset + WINDOW_HOURS * 3600) / 30), floor(duration / 30))
     if end <= first:
         return None, "empty_window"
-    return dict(first=first, end=end), None
+    return dict(first=first, end=end, record_end=floor(duration / 30)), None
 
 
 def thirds_zones(first, end):
@@ -88,16 +88,13 @@ def thirds_zones(first, end):
     return bounds, zones
 
 
-def k1_feat(centers, runs, window):
+def k1_physical(centers, record_end):
+    """物理邻段 K1（v02）：{t-1, t, t+1}，只在记录两端 [0, record_end) 夹取。"""
     out = set()
     for t in centers:
-        if t < window[0] or t >= window[1]:
+        if t < 0 or t >= record_end:
             continue
-        for a, b in runs:
-            if a <= t < b:
-                lo, hi = max(t - K_RADIUS, a, window[0]), min(t + K_RADIUS + 1, b, window[1])
-                out.update(range(lo, hi))
-                break
+        out.update(range(max(t - K_RADIUS, 0), min(t + K_RADIUS + 1, record_end)))
     return out
 
 
@@ -183,19 +180,16 @@ def main():
         if not (first <= s and e < end) or e - s + 1 != BLOCK or (s - first) % STEP != 0:
             problems.append(("status", roster, rec, r["block_id"], "geometry out of window/step"))
             continue
-        runs = []
-        for x in cache.get(rec, []):
-            if runs and x == runs[-1][1]:
-                runs[-1][1] = x + 1
-            else:
-                runs.append([x, x + 1])
+        m = manifest[rec]
+        w, _ = window_of(rec, m["subject_id"], int(m["night"]), m["psg_file"], lights, header_cache)
+        record_end = w["record_end"] if w else 0
         zones = [tuple(map(int, z.split("-"))) for z in mask["reserve_zones"].split(";")]
         reserve_centers = [x for z in zones for x in range(z[0], z[1])]
-        reserve_k1 = k1_feat(reserve_centers, runs, (first, end))
+        reserve_k1 = k1_physical(reserve_centers, record_end)
         expected = "valid"
         if anchors.get((int(roster), rec), set()) & set(range(s, s + BLOCK)):
             expected = "excluded_anchor_overlap"
-        elif k1_feat(range(s, s + BLOCK), runs, (first, end)) & reserve_k1:
+        elif k1_physical(range(s, s + BLOCK), record_end) & reserve_k1:
             expected = "excluded_k1_reserve"
         if r["status"] != expected:
             problems.append(("status", roster, rec, r["block_id"],

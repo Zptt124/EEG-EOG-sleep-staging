@@ -26,7 +26,9 @@ from urllib.request import Request, urlopen
 
 import numpy as np
 
-K_RADIUS = 1            # K1 = 中心及前后各 1 段（3 段输入）；沿用 C/D 联合实验 K1/K5/K10 命名，待组会确认
+K_RADIUS = 1            # K1 = 中心及前后各 1 段（3 段输入）；依据 C/D 联合实验 k1_neighbors.csv（prev/next=±1）
+K1_POLICY = "physical"  # v02（B 复核后定）：物理邻段，中心读 c-1/c/c+1，只在记录两端夹取；
+                        # 不按特征缓存段断开（评估区在缓存范围外时旧规则 K1 为空，漏检直接重叠）
 BLOCK = 60              # 候选块 30 分钟 = 60 段
 STEP = 10               # 候选起点步长 5 分钟 = 10 段
 WINDOW_HOURS = 9
@@ -118,7 +120,8 @@ def record_window(subject, night, record, psg_file, lights):
         return None, "empty_window"
     return dict(subject_id=subject, record_id=record, night=night, psg_file=psg_file,
                 edf_start_sec=start, duration_sec=duration, lights_off_sec=marker,
-                lights_off_offset_sec=offset, first_epoch=first, end_epoch=end), None
+                lights_off_offset_sec=offset, first_epoch=first, end_epoch=end,
+                record_end_epoch=floor(duration / 30)), None
 
 
 def thirds_and_zones(first, end):
@@ -134,7 +137,7 @@ def thirds_and_zones(first, end):
 
 
 def contiguous_runs(epochs):
-    """物理连续段（按缺口断开），用于 K1 窗口的夜界与缺口规则。"""
+    """物理连续段（按缺口断开）。v02 的 K1 已不用此口径，保留供参考。"""
     runs = []
     for e in sorted(epochs):
         if runs and e == runs[-1][1]:
@@ -144,9 +147,19 @@ def contiguous_runs(epochs):
     return [(a, b) for a, b in runs]
 
 
-def k1_input(centers, runs, window):
-    """K1 输入集合（特征连续段口径）：每个中心取 {t-1, t, t+1}，只在同一特征
-    连续段内（M/? 剔除造成的缺口断开，缺口处输入置零加掩码）、不跨夜间窗口边界。"""
+def k1_input_physical(centers, record_end):
+    """K1 输入集合（物理邻段口径，v02）：每个中心取 {t-1, t, t+1}，只在记录两端
+    [0, record_end) 夹取。不按特征缓存段断开——评估区落在缓存范围外时也能算出 K1。"""
+    result = set()
+    for t in centers:
+        if t < 0 or t >= record_end:
+            continue
+        result.update(range(max(t - K_RADIUS, 0), min(t + K_RADIUS + 1, record_end)))
+    return result
+
+
+def k1_input_v01(centers, runs, window):
+    """v01 特征连续段口径的 K1（保留用于计算"新排除"清单与旧新差异）。"""
     result = set()
     for t in centers:
         if t < window[0] or t >= window[1]:
@@ -157,17 +170,6 @@ def k1_input(centers, runs, window):
                 hi = min(t + K_RADIUS + 1, run_end, window[1])
                 result.update(range(lo, hi))
                 break
-    return result
-
-
-def k1_input_positional(centers, window):
-    """K1 输入集合（物理位置口径）：{t-1, t, t+1} 按物理索引取，只夹到窗口边界。
-    用于敏感性计数：若组会裁定缺口不破窗，与预留区相交的合法候选应再排除。"""
-    result = set()
-    for t in centers:
-        if t < window[0] or t >= window[1]:
-            continue
-        result.update(range(max(t - K_RADIUS, window[0]), min(t + K_RADIUS + 1, window[1])))
     return result
 
 
@@ -256,7 +258,8 @@ def main():
             window_reasons[rec] = reason
 
     candidate_rows, mask_rows, roster_isolation = [], [], []
-    k1_positional_only = 0  # 按物理位置口径（不破缺口）会被额外排除、按特征连续段口径合法的候选数
+    newly_excluded = []  # v01 合法、v02 按物理 K1 排除的块（与 B 的 a_valid_excluded_by_physical_k1.csv 对照）
+    direct_overlap_count = 0  # 其中直接压在评估区上的块数
     for roster in paired_rosters:
         roster_cells = sorted(cells[roster])
         base, new = roster_people[roster]["base"], roster_people[roster]["new"]
@@ -280,11 +283,12 @@ def main():
                     out_of_zone_count="", flags=window_reasons.get(record, "no_window")))
                 continue
             first, end = window["first_epoch"], window["end_epoch"]
+            record_end = window["record_end_epoch"]
             bounds, zones = thirds_and_zones(first, end)
-            runs = contiguous_runs(cache.get(record, []))
             reserve_centers = [e for z in zones for e in range(z[0], z[1])]
-            reserve_k1 = k1_input(reserve_centers, runs, (first, end))
-            reserve_k1_pos = k1_input_positional(reserve_centers, (first, end))
+            reserve_k1 = k1_input_physical(reserve_centers, record_end)
+            runs = contiguous_runs(cache.get(record, []))
+            reserve_k1_v01 = k1_input_v01(reserve_centers, runs, (first, end))
             cache_eps = cache.get(record, [])
             cache_set = set(cache_eps)
             cache_in_window = [e for e in cache_eps if first <= e < end]
@@ -296,13 +300,18 @@ def main():
                 n_in_cache = len(cache_set.intersection(block_centers))
                 if roster_anchors.get(record, set()) & set(block_centers):
                     status = "excluded_anchor_overlap"
-                elif k1_input(block_centers, runs, (first, end)) & reserve_k1:
+                elif k1_input_physical(block_centers, record_end) & reserve_k1:
                     status = "excluded_k1_reserve"
+                    if not (k1_input_v01(block_centers, runs, (first, end)) & reserve_k1_v01):
+                        direct = bool(set(block_centers) & zone_set)
+                        newly_excluded.append(dict(
+                            roster_id=roster, subject_id=subject, record_id=record,
+                            block_id=(start - first) // STEP + 1, first_epoch=start,
+                            last_epoch=start + BLOCK - 1, direct_overlap="yes" if direct else "no"))
+                        direct_overlap_count += direct
                 else:
                     status = "valid"
                     valid += 1
-                    if k1_input_positional(block_centers, (first, end)) & reserve_k1_pos:
-                        k1_positional_only += 1
                 candidate_rows.append(dict(
                     roster_id=roster, subject_id=subject, record_id=record,
                     block_id=(start - first) // STEP + 1, first_epoch=start,
@@ -398,6 +407,7 @@ def main():
     write_rows(out / "roster_isolation.csv", roster_isolation)
     write_rows(out / "candidate_blocks.csv", candidate_rows)
     write_rows(out / "night_masks.csv", mask_rows)
+    write_rows(out / "k1_physical_fix.csv", newly_excluded)
 
     audit = dict(
         task="整夜锚点实验 A 线：名单、候选与评分掩码",
@@ -417,11 +427,19 @@ def main():
         valid_candidates=sum(1 for r in candidate_rows if r["status"] == "valid"),
         excluded_anchor=sum(1 for r in candidate_rows if r["status"] == "excluded_anchor_overlap"),
         excluded_k1=sum(1 for r in candidate_rows if r["status"] == "excluded_k1_reserve"),
-        k1_gap_sensitivity=dict(
-            policy="特征连续段口径：M/? 剔除造成的缺口断开 K1 窗口（缺口处输入置零加掩码）",
-            positional_only_excluded=("若按物理位置口径（缺口不破窗），另有 "
-                                      f"{k1_positional_only} 个当前合法候选会与预留区 K1 相交，"
-                                      "须再排除；两者待组会确认")),
+        k1_policy=dict(
+            rule="k1_physical（v02，B 复核后定）：中心读 c-1/c/c+1，只在记录两端夹取；"
+                 "不按特征缓存段断开",
+            rationale="评估区落在 w6 缓存范围外时，特征连续段口径算不出 K1 输入，漏检直接重叠；"
+                      "C 的特征包补齐这些段后，若用旧表校准会读到评估区标签（泄漏）",
+            newly_excluded=len(newly_excluded),
+            newly_excluded_direct_overlap=direct_overlap_count,
+            previous_policy=dict(
+                rule="特征连续段口径（v01）：M/? 缺口断开 K1 窗口、缺口处输入置零加掩码",
+                valid_under_v01=24750,
+                excluded_k1_under_v01=10922,
+            ),
+        ),
         k1_evidence=("C/D 联合实验发布 cd-context-readout-preflight-20261129 的 k1_audit.zip "
                      "中 k1_neighbors.csv 逐中心给出 prev/next = 中心±1（物理邻段，3 段 BiGRU），"
                      "K1/K5/K10 单元命名与之对应；K1 = 中心及前后各 1 段"),
@@ -439,15 +457,21 @@ def main():
             shhs_status="待查：SHHS 访问/资格未登记",
             pending=["获取 HMC 原 50 人名单来源", "登记 HMC 已有访问与评分记录", "SHHS 资格核查"]),
         assumptions=[
-            "K1 = 中心及前后各 1 段（3 段输入），特征连续段内、不跨夜间窗口边界；"
-            "依据 C/D 联合实验 k1_neighbors.csv（见 k1_evidence）",
+            "K1 = 中心及前后各 1 段（3 段输入），物理邻段、只在记录两端夹取（k1_physical，"
+            "依据 B 复核意见与 C/D 联合实验 k1_neighbors.csv）",
             "候选夜 = 上一轮关灯窗口 26 份可配对名单的 15 个（人员, 记录）单元/名单",
             "评分区按 9 小时夜间窗口三等分、每分段中点前后各 10 分钟；截断夜按实际窗口等分",
             "候选调试人员为隔离主体，评估者与 held-out 均不参与调试；调试人员与名单人员的"
             "隔离按逐名单口径（严格全隔离不可行，见 strict_debug_rule）"],
+        version=2,
+        changelog=[
+            "v01：K1 按特征连续段口径（M/? 缺口断开）",
+            "v02：K1 改为物理邻段（c-1/c/c+1，只在记录两端夹取）；修复评估区在缓存范围外时"
+            " K1 输入为空导致的漏检（B 复核：531 块应多排除，其中 394 块直接压在评估区上）"],
         environment=dict(python=platform.python_version(), numpy=np.__version__),
         locks={name: sha256(out / name) for name in
-               ("people.csv", "roster_isolation.csv", "candidate_blocks.csv", "night_masks.csv")},
+               ("people.csv", "roster_isolation.csv", "candidate_blocks.csv", "night_masks.csv",
+                "k1_physical_fix.csv")},
         inputs=dict(
             xls_sha256=sha256(a.xls), index_sha256=sha256(a.index),
             anchor_blocks_sha256=sha256(Path("experiment3/window_budget_c_20261128/results/anchor_blocks.csv")),

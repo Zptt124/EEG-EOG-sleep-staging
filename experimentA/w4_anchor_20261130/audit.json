@@ -146,12 +146,19 @@
   "debug_rule": "训练池内、排除 16 评估者、至少 2 个有窗夜，按（名单出现次数最少, 编号）取前 4，最大化逐名单可用性；与名单人员的隔离按逐名单口径给出",
   "strict_debug_rule": "严格全隔离（额外排除 held-out 与全部名单人员）可用 0 人，取前 4 为 []；若少于所需人数，使用逐名单隔离口径",
   "n_candidate_rows": 40097,
-  "valid_candidates": 24750,
+  "valid_candidates": 24219,
   "excluded_anchor": 4425,
-  "excluded_k1": 10922,
-  "k1_gap_sensitivity": {
-    "policy": "特征连续段口径：M/? 剔除造成的缺口断开 K1 窗口（缺口处输入置零加掩码）",
-    "positional_only_excluded": "若按物理位置口径（缺口不破窗），另有 531 个当前合法候选会与预留区 K1 相交，须再排除；两者待组会确认"
+  "excluded_k1": 11453,
+  "k1_policy": {
+    "rule": "k1_physical（v02，B 复核后定）：中心读 c-1/c/c+1，只在记录两端夹取；不按特征缓存段断开",
+    "rationale": "评估区落在 w6 缓存范围外时，特征连续段口径算不出 K1 输入，漏检直接重叠；C 的特征包补齐这些段后，若用旧表校准会读到评估区标签（泄漏）",
+    "newly_excluded": 531,
+    "newly_excluded_direct_overlap": 394,
+    "previous_policy": {
+      "rule": "特征连续段口径（v01）：M/? 缺口断开 K1 窗口、缺口处输入置零加掩码",
+      "valid_under_v01": 24750,
+      "excluded_k1_under_v01": 10922
+    }
   },
   "k1_evidence": "C/D 联合实验发布 cd-context-readout-preflight-20261129 的 k1_audit.zip 中 k1_neighbors.csv 逐中心给出 prev/next = 中心±1（物理邻段，3 段 BiGRU），K1/K5/K10 单元命名与之对应；K1 = 中心及前后各 1 段",
   "thirds_note": "评分区按实际夜间窗口等分三段；截于记录末尾的夜（共 2 条记录）按实际窗口长度等分，与上一轮 C 的固定 3 小时候选层是不同口径",
@@ -172,10 +179,15 @@
     ]
   },
   "assumptions": [
-    "K1 = 中心及前后各 1 段（3 段输入），特征连续段内、不跨夜间窗口边界；依据 C/D 联合实验 k1_neighbors.csv（见 k1_evidence）",
+    "K1 = 中心及前后各 1 段（3 段输入），物理邻段、只在记录两端夹取（k1_physical，依据 B 复核意见与 C/D 联合实验 k1_neighbors.csv）",
     "候选夜 = 上一轮关灯窗口 26 份可配对名单的 15 个（人员, 记录）单元/名单",
     "评分区按 9 小时夜间窗口三等分、每分段中点前后各 10 分钟；截断夜按实际窗口等分",
     "候选调试人员为隔离主体，评估者与 held-out 均不参与调试；调试人员与名单人员的隔离按逐名单口径（严格全隔离不可行，见 strict_debug_rule）"
+  ],
+  "version": 2,
+  "changelog": [
+    "v01：K1 按特征连续段口径（M/? 缺口断开）",
+    "v02：K1 改为物理邻段（c-1/c/c+1，只在记录两端夹取）；修复评估区在缓存范围外时 K1 输入为空导致的漏检（B 复核：531 块应多排除，其中 394 块直接压在评估区上）"
   ],
   "environment": {
     "python": "3.11.15",
@@ -184,8 +196,9 @@
   "locks": {
     "people.csv": "7a20cb8f8d4213d7206514357216fe4a835a8be988879e02ce7eb187bc301a21",
     "roster_isolation.csv": "76f4110baeb59684f5a25da0378cefe9315e9ca3fcbc5e3630d8b14e1e3487eb",
-    "candidate_blocks.csv": "c4a9c676a4e328c822993d404820c07e8326bff87ca233564636541f46821748",
-    "night_masks.csv": "cdf4a4da6761319580768e68e7eefcd48c285eb7f9393be0ed1931d6358afcca"
+    "candidate_blocks.csv": "3b69c75fcd5cfb337309970096f877da76d8b175f4b24a564ca06460c72da685",
+    "night_masks.csv": "5fdca8893ac05da7b07c2ca603a50bedb00af075d0f7c6ff3ad9ad9b7aa959dc",
+    "k1_physical_fix.csv": "7ba3ca05e3dc038891baca98f250588a76d28a82b37a5ae0886d82bfff90f872"
   },
   "inputs": {
     "xls_sha256": "93d65494096d375ee302f1ce3a0506575b17a918b93d7cdaa5a2b32727366080",
