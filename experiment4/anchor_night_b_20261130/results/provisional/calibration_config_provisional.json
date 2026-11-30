@@ -1,5 +1,5 @@
 {
-  "status": "PROVISIONAL - tuned on B's provisional debug nights/zones built from the plan text; re-run on A's locked roster/candidate/mask tables before locking",
+  "status": "PROVISIONAL - tuned on B's provisional debug nights/zones built from the plan text",
   "model": "K1 BiGRU (ContextHead) trained on the roster's 20 anchor blocks; proj + GRU frozen; final Linear(128,5) = 645 parameters updated",
   "optimizer": "Adam(betas=(0.9, 0.999), eps=1e-8), new state for every trial block",
   "learning_rate": 0.01,
@@ -12,7 +12,7 @@
     "replay_ce": "mean over the step's replay batch (no smoothing)",
     "penalty": "sum of squared differences over all 645 parameters (weight and bias)"
   },
-  "replay": "outputs/replay/replay_index.csv.gz: 16 centres per present anchor stage per step, PCG64(20261130 + roster), steps 0-299 (first 100 used)",
+  "replay": "outputs/replay/replay_index.csv.gz: 16 centres per present anchor stage per step, PCG64(20261130 + roster), steps 0-299 (first `steps` used)",
   "start_point": "w0 = the roster base model's final layer; every block restarts from w0",
   "model_mode": "eval (dropout off)",
   "source_run": {

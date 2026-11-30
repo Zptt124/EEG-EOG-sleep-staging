@@ -127,7 +127,7 @@ def pad(seqs, dim=129):
 
 
 # ---------------------------------------------------------------- per-roster data
-def roster_data(base_path, x_all, pos, labels, rec_df, cand_df, pool_df, rep_df, max_steps):
+def roster_data(base_path, x_all, pos, labels, rec_df, cand_df, pool_df, rep_df, max_steps, full_df=None):
     base = torch.load(base_path, weights_only=False)
     roster = int(base["roster"])
     model = ContextHead(384)
@@ -156,7 +156,11 @@ def roster_data(base_path, x_all, pos, labels, rec_df, cand_df, pool_df, rep_df,
         h = aug(hidden_states(model, mean, std, x_all, crow))
         cidx = {c: i for i, c in enumerate(cent)}
         zc = [c for a, b in zones for c in range(a, b) if c in cidx]
-        full = [c for c in cent if all(not (max(c - 1, 0) < zb and za < min(c + 2, n)) for za, zb in z_in)]
+        if full_df is not None:      # A-rule legal full-label centres (01b_prepare_from_A.py)
+            allowed = set(full_df.loc[full_df.record_id == rec, "epoch_index"])
+            full = [c for c in cent if c in allowed]
+        else:
+            full = [c for c in cent if all(not (max(c - 1, 0) < zb and za < min(c + 2, n)) for za, zb in z_in)]
         blocks = []
         for b in cand_df[(cand_df.record_id == rec) & cand_df.legal].itertuples():
             bc = [c for c in range(b.start_epoch, b.stop_epoch) if c in cidx]
@@ -254,6 +258,7 @@ def main():
     ap.add_argument("--checkpoints", type=int, nargs="+", default=[10, 25, 50, 100, 200, 300])
     ap.add_argument("--final", action="store_true")
     ap.add_argument("--tag", required=True)
+    ap.add_argument("--prep", default="prep", help="outputs/<prep> input set: prep (provisional) or prep_A")
     args = ap.parse_args()
 
     os.environ.setdefault("CUBLAS_WORKSPACE_CONFIG", ":4096:8")
@@ -262,10 +267,12 @@ def main():
     out = OUT / "calib" / args.tag
     out.mkdir(parents=True, exist_ok=True)
     x_all, pos, _ = load_features()
-    labels = np.load(OUT / "prep" / "labels.npz")
-    rec_df = pd.read_csv(OUT / "prep" / "records.csv")
-    cand_df = pd.read_csv(OUT / "prep" / "candidates.csv")
-    pool_df = pd.read_csv(OUT / "prep" / "debug_pool.csv")
+    prep = OUT / args.prep
+    labels = np.load(prep / "labels.npz")
+    rec_df = pd.read_csv(prep / "records.csv")
+    cand_df = pd.read_csv(prep / "candidates.csv")
+    pool_df = pd.read_csv(prep / "debug_pool.csv")
+    full_df = pd.read_csv(prep / "full_centres.csv") if (prep / "full_centres.csv").exists() else None
     rep_df = pd.read_csv(OUT / "replay" / "replay_index.csv.gz")
     configs = list(itertools.product(args.lr, args.alpha, args.lam))
     max_steps = max(args.checkpoints)
@@ -275,14 +282,14 @@ def main():
         "replay_ce": "mean over the step's replay batch (16 per present stage), no smoothing",
         "penalty": "lambda * sum of squares of (W|b) - (W0|b0) over 645 parameters",
         "model_mode": "eval (dropout off); proj and GRU frozen via cached hidden states",
-        "provisional_inputs": True}, indent=2))
+        "provisional_inputs": args.prep != "prep_A", "prep": args.prep}, indent=2))
     paths = sorted((OUT / "base").glob("roster_*.pt"))
     if args.rosters:
         paths = [p for p in paths if int(p.stem.split("_")[1]) in args.rosters]
     all_nights, all_blocks = [], []
     for p in paths:
         t0 = time.time()
-        data = roster_data(p, x_all, pos, labels, rec_df, cand_df, pool_df, rep_df, max_steps)
+        data = roster_data(p, x_all, pos, labels, rec_df, cand_df, pool_df, rep_df, max_steps, full_df)
         nr, br = run_roster(data, configs, args.checkpoints, args.eps, args.final)
         all_nights += nr
         all_blocks += br

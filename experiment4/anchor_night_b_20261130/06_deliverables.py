@@ -7,8 +7,9 @@ results/
   stage_recall_change.csv     per stage: recall change for blocks with vs without that stage, best, full
   strength_grid.csv           26-roster grid: gains and relative final-layer change per setting
   label_smoothing_check.csv   eps 0 / 0.1 / 0.2 at the provisional setting
-  calibration_config_provisional.json
+  calibration_config(_provisional).json
 """
+import argparse
 import json
 import shutil
 import sys
@@ -20,8 +21,6 @@ import pandas as pd
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 from b_common import HERE, OUT, STAGES  # noqa: E402
 
-FINAL = OUT / "calib" / "final_provisional"
-RES = HERE / "results"
 
 
 def f1(cm):
@@ -39,7 +38,18 @@ def recall(cm):
 
 
 def main():
-    RES.mkdir(exist_ok=True)
+    ap = argparse.ArgumentParser()
+    ap.add_argument("--final", default="final_provisional")
+    ap.add_argument("--grid", default="grid26")
+    ap.add_argument("--grid-coarse", default="grid6")
+    ap.add_argument("--eps-tags", nargs="+", default=["eps0", "final_provisional", "eps0.2"])
+    ap.add_argument("--out", default="results/provisional")
+    ap.add_argument("--config-name", default="calibration_config_provisional.json")
+    ap.add_argument("--status", default="PROVISIONAL - tuned on B's provisional debug nights/zones built from the plan text")
+    args = ap.parse_args()
+    FINAL = OUT / "calib" / args.final
+    RES = HERE / args.out
+    RES.mkdir(parents=True, exist_ok=True)
     nights = pd.read_pickle(FINAL / "nights.pkl")
     blocks = pd.read_pickle(FINAL / "blocks.pkl")
 
@@ -91,32 +101,32 @@ def main():
                           (recall(np.stack(nights.cm_full.to_numpy())) - recall(np.stack(nights.cm_uncal.to_numpy())))[:, i]) * 100)})
     pd.DataFrame(srows).round(3).to_csv(RES / "stage_recall_change.csv", index=False)
 
-    g = pd.read_csv(OUT / "calib" / "grid26" / "grid_summary.csv")
+    g = pd.read_csv(OUT / "calib" / args.grid / "grid_summary.csv")
     g.to_csv(RES / "strength_grid.csv", index=False)
-    g6 = pd.read_csv(OUT / "calib" / "grid6" / "grid_summary.csv")
-    g6.to_csv(RES / "strength_grid_6rosters_coarse.csv", index=False)
-    eps = pd.concat([pd.read_csv(OUT / "calib" / t / "grid_summary.csv") for t in ("eps0", "final_provisional", "eps0.2")])
+    if args.grid_coarse:
+        g6 = pd.read_csv(OUT / "calib" / args.grid_coarse / "grid_summary.csv")
+        g6.to_csv(RES / "strength_grid_6rosters_coarse.csv", index=False)
+    eps = pd.concat([pd.read_csv(OUT / "calib" / t / "grid_summary.csv") for t in args.eps_tags])
     eps.to_csv(RES / "label_smoothing_check.csv", index=False)
 
     cfg = json.loads((FINAL / "config.json").read_text())
     locked = {
-        "status": "PROVISIONAL - tuned on B's provisional debug nights/zones built from the plan text; "
-                  "re-run on A's locked roster/candidate/mask tables before locking",
+        "status": args.status,
         "model": "K1 BiGRU (ContextHead) trained on the roster's 20 anchor blocks; proj + GRU frozen; "
                  "final Linear(128,5) = 645 parameters updated",
         "optimizer": "Adam(betas=(0.9, 0.999), eps=1e-8), new state for every trial block",
-        "learning_rate": 0.01, "steps": 100, "label_smoothing": 0.1,
-        "replay_weight_alpha": 1.0, "penalty_lambda": 0.01,
+        "learning_rate": cfg["lr"][0], "steps": max(cfg["checkpoints"]), "label_smoothing": cfg["eps"],
+        "replay_weight_alpha": cfg["alpha"][0], "penalty_lambda": cfg["lam"][0],
         "reductions": {"block_ce": "mean over the block's scorable centres (label smoothing applied)",
                        "replay_ce": "mean over the step's replay batch (no smoothing)",
                        "penalty": "sum of squared differences over all 645 parameters (weight and bias)"},
         "replay": "outputs/replay/replay_index.csv.gz: 16 centres per present anchor stage per step, "
-                  "PCG64(20261130 + roster), steps 0-299 (first 100 used)",
+                  "PCG64(20261130 + roster), steps 0-299 (first `steps` used)",
         "start_point": "w0 = the roster base model's final layer; every block restarts from w0",
         "model_mode": "eval (dropout off)",
         "source_run": cfg,
     }
-    (RES / "calibration_config_provisional.json").write_text(json.dumps(locked, indent=2, ensure_ascii=False))
+    (RES / args.config_name).write_text(json.dumps(locked, indent=2, ensure_ascii=False))
     shutil.copy(OUT / "replay" / "replay_meta.json", RES / "replay_meta.json")
     print(pd.read_csv(RES / "three_config_table.csv").tail(2).to_string(index=False))
     print(pd.read_csv(RES / "stage_recall_change.csv").to_string(index=False))

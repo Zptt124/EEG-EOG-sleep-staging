@@ -1,0 +1,138 @@
+{
+  "max_steps": 300,
+  "per_stage_per_step": 16,
+  "sampling": "equal count per present stage, uniform with replacement within stage",
+  "seed_rule": "PCG64(20261130 + roster)",
+  "rosters": {
+    "1": {
+      "seed": 20261131,
+      "missing_stages": [],
+      "batch_per_step": 80
+    },
+    "2": {
+      "seed": 20261132,
+      "missing_stages": [],
+      "batch_per_step": 80
+    },
+    "3": {
+      "seed": 20261133,
+      "missing_stages": [],
+      "batch_per_step": 80
+    },
+    "5": {
+      "seed": 20261135,
+      "missing_stages": [],
+      "batch_per_step": 80
+    },
+    "7": {
+      "seed": 20261137,
+      "missing_stages": [],
+      "batch_per_step": 80
+    },
+    "8": {
+      "seed": 20261138,
+      "missing_stages": [],
+      "batch_per_step": 80
+    },
+    "9": {
+      "seed": 20261139,
+      "missing_stages": [],
+      "batch_per_step": 80
+    },
+    "10": {
+      "seed": 20261140,
+      "missing_stages": [],
+      "batch_per_step": 80
+    },
+    "11": {
+      "seed": 20261141,
+      "missing_stages": [],
+      "batch_per_step": 80
+    },
+    "12": {
+      "seed": 20261142,
+      "missing_stages": [],
+      "batch_per_step": 80
+    },
+    "13": {
+      "seed": 20261143,
+      "missing_stages": [],
+      "batch_per_step": 80
+    },
+    "14": {
+      "seed": 20261144,
+      "missing_stages": [],
+      "batch_per_step": 80
+    },
+    "15": {
+      "seed": 20261145,
+      "missing_stages": [],
+      "batch_per_step": 80
+    },
+    "16": {
+      "seed": 20261146,
+      "missing_stages": [],
+      "batch_per_step": 80
+    },
+    "17": {
+      "seed": 20261147,
+      "missing_stages": [],
+      "batch_per_step": 80
+    },
+    "18": {
+      "seed": 20261148,
+      "missing_stages": [],
+      "batch_per_step": 80
+    },
+    "19": {
+      "seed": 20261149,
+      "missing_stages": [],
+      "batch_per_step": 80
+    },
+    "20": {
+      "seed": 20261150,
+      "missing_stages": [],
+      "batch_per_step": 80
+    },
+    "21": {
+      "seed": 20261151,
+      "missing_stages": [],
+      "batch_per_step": 80
+    },
+    "22": {
+      "seed": 20261152,
+      "missing_stages": [],
+      "batch_per_step": 80
+    },
+    "24": {
+      "seed": 20261154,
+      "missing_stages": [],
+      "batch_per_step": 80
+    },
+    "26": {
+      "seed": 20261156,
+      "missing_stages": [],
+      "batch_per_step": 80
+    },
+    "27": {
+      "seed": 20261157,
+      "missing_stages": [],
+      "batch_per_step": 80
+    },
+    "28": {
+      "seed": 20261158,
+      "missing_stages": [],
+      "batch_per_step": 80
+    },
+    "29": {
+      "seed": 20261159,
+      "missing_stages": [],
+      "batch_per_step": 80
+    },
+    "30": {
+      "seed": 20261160,
+      "missing_stages": [],
+      "batch_per_step": 80
+    }
+  }
+}
