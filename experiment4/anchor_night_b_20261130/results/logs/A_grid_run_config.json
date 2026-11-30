@@ -1,0 +1,36 @@
+{
+  "rosters": null,
+  "lr": [
+    0.003,
+    0.01,
+    0.03
+  ],
+  "alpha": [
+    0.0,
+    1.0,
+    3.0
+  ],
+  "lam": [
+    0.0,
+    0.01,
+    0.1
+  ],
+  "eps": 0.1,
+  "checkpoints": [
+    10,
+    25,
+    50,
+    100,
+    200
+  ],
+  "final": false,
+  "tag": "A_grid",
+  "prep": "prep_A",
+  "n_configs": 27,
+  "optimizer": "Adam (torch defaults betas=(0.9,0.999), eps=1e-8), new state per trial",
+  "block_ce": "mean over the trial's scorable centres, label smoothing eps",
+  "replay_ce": "mean over the step's replay batch (16 per present stage), no smoothing",
+  "penalty": "lambda * sum of squares of (W|b) - (W0|b0) over 645 parameters",
+  "model_mode": "eval (dropout off); proj and GRU frozen via cached hidden states",
+  "provisional_inputs": false
+}
