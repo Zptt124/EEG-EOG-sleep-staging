@@ -1,0 +1,43 @@
+{
+  "overall": {
+    "reserved": {
+      "mean_pp": 1.5148528993852204,
+      "ci95_pp": [
+        0.16067694574098954,
+        2.875984240527557
+      ]
+    },
+    "all_outside": {
+      "mean_pp": 0.9934194401236544,
+      "ci95_pp": [
+        0.1336484092737926,
+        1.9014486320938853
+      ]
+    }
+  },
+  "night_level_negative_gain": {
+    "reserved": {
+      "coverage": 0.23317307692307693,
+      "uniform": 0.2663804945054945
+    },
+    "all_outside": {
+      "coverage": 0.12139423076923077,
+      "uniform": 0.15467032967033004
+    }
+  },
+  "rosters": 26,
+  "subjects": 16,
+  "nights": 32,
+  "candidate_calibrations": 58240,
+  "verified_matrices": 232960,
+  "mean_gains_pp": {
+    "reserved": {
+      "coverage_gain_pp": 7.023908103003466,
+      "random_gain_pp": 5.509055203618246
+    },
+    "all_outside": {
+      "coverage_gain_pp": 7.140630476042944,
+      "random_gain_pp": 6.14721103591929
+    }
+  }
+}

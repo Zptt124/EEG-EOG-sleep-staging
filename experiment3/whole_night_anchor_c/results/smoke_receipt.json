@@ -1,0 +1,12 @@
+{
+  "status": "PASS, evaluator pool derived locally",
+  "roster": 1,
+  "record": "SC4091",
+  "legal_derived": 70,
+  "calibrated": 70,
+  "steps": 200,
+  "reserve_centers": 119,
+  "all_scoring_centers": 1132,
+  "leakage_candidates": 0,
+  "replay_labels_checked": 16000
+}

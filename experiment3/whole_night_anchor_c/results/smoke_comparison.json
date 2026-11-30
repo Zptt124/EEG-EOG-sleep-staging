@@ -1,0 +1,42 @@
+{
+  "record_id": "SC4091",
+  "roster": 1,
+  "CPU_vs_CUDA": {
+    "block_id": {
+      "compared": 70,
+      "different": 0
+    },
+    "epoch": {
+      "compared": 1132,
+      "different": 0
+    },
+    "truth": {
+      "compared": 1132,
+      "different": 0
+    },
+    "before": {
+      "compared": 1132,
+      "different": 0
+    },
+    "after": {
+      "compared": 79240,
+      "different": 1
+    },
+    "reserved_before": {
+      "compared": 1750,
+      "different": 0
+    },
+    "reserved_after": {
+      "compared": 1750,
+      "different": 0
+    },
+    "outside_before": {
+      "compared": 1750,
+      "different": 0
+    },
+    "outside_after": {
+      "compared": 1750,
+      "different": 2
+    }
+  }
+}

@@ -1,0 +1,246 @@
+{
+  "checks": "Rebuilt both before/after mask counts from keyed predictions",
+  "rosters": [
+    {
+      "roster": 1,
+      "candidates": 2240,
+      "seconds": 8.393187581,
+      "sha256": {
+        "roster_01.csv": "cd386691ec3d12592b8abdd004d302a0c64a8368366d27b895005ce048738f0f",
+        "roster_01.npz": "f6ff612861c973c073db876ba28e98a472838a67a07bfef9e4c298b2d8c40d2a"
+      }
+    },
+    {
+      "roster": 2,
+      "candidates": 2240,
+      "seconds": 2.915551401000002,
+      "sha256": {
+        "roster_02.csv": "f74d64cf75e51fbb81d130eb21e8653464783b639d94e00d32db57e6e8f0b3a9",
+        "roster_02.npz": "d65edbc12ceeedbf29792aa1df247beb02d30991873042fbf16db6fd3420d06b"
+      }
+    },
+    {
+      "roster": 3,
+      "candidates": 2240,
+      "seconds": 2.9261826230000025,
+      "sha256": {
+        "roster_03.csv": "1c41cd687161124c34bbe28b3805e490a68a76afc78d5f1e278c715ca1ed20b5",
+        "roster_03.npz": "5f8a60b2d6578f0f39fc8ff7d1258723d75e29e92dda15faf1d6b30f54330ee7"
+      }
+    },
+    {
+      "roster": 5,
+      "candidates": 2240,
+      "seconds": 2.924896203000003,
+      "sha256": {
+        "roster_05.csv": "3754880ab2cd84fab6f03764ed6711b951432437f2a0e07e08ab2a1dbab30780",
+        "roster_05.npz": "4e595e64346460141e588f4d8b80490ec1cbee54b2eae32dec478b6ee856c9d0"
+      }
+    },
+    {
+      "roster": 7,
+      "candidates": 2240,
+      "seconds": 2.958706352,
+      "sha256": {
+        "roster_07.csv": "4fa5836ee2d6d205fdf7df57167bb1b3fe64402fd8f709fa03618e6e2a5fb1a3",
+        "roster_07.npz": "ed299349d3e66a98738ccf0dc30276da6347beb66f2a0684f7be818388fac23d"
+      }
+    },
+    {
+      "roster": 8,
+      "candidates": 2240,
+      "seconds": 2.893802222000005,
+      "sha256": {
+        "roster_08.csv": "55a98f2973ccc1f8a22afbcd027fa4b7dc8c78075d6c849184354b2cd34a7555",
+        "roster_08.npz": "342530331164388adee04e8395f4dd0c826feef254fd50619775852d7c39b100"
+      }
+    },
+    {
+      "roster": 9,
+      "candidates": 2240,
+      "seconds": 2.9282789710000046,
+      "sha256": {
+        "roster_09.csv": "e21a2005c1431caa52b47619749b8f497cfa01ab5e536784e7fdfc72429aeaaf",
+        "roster_09.npz": "933d53ff1876635b05b2cc2a867690e95e628fe80e732b1fd003948edd93681a"
+      }
+    },
+    {
+      "roster": 10,
+      "candidates": 2240,
+      "seconds": 3.4195432650000015,
+      "sha256": {
+        "roster_10.csv": "610f555af20f03bff9657a850b54ea0fbacabacdb53756877c4346676f9a7087",
+        "roster_10.npz": "894dd13630ac84a811769c38cee2f25d86d202e60290e9bc550f9fbbed80d23b"
+      }
+    },
+    {
+      "roster": 11,
+      "candidates": 2240,
+      "seconds": 3.076727614999996,
+      "sha256": {
+        "roster_11.csv": "6de696e32db262fbac80dad0c59121371aef8c57c3b6ff4cfa9b48d5fd2e9bc3",
+        "roster_11.npz": "68aed5e24da5030b8ea13fa76b220eea19ab9ca6a55eb9647c8083f97c7b304e"
+      }
+    },
+    {
+      "roster": 12,
+      "candidates": 2240,
+      "seconds": 3.0005742700000013,
+      "sha256": {
+        "roster_12.csv": "e049d8187cf9ab7c91de9c9622078a81092094db7dc0a9b0f5e78249b92ea1a1",
+        "roster_12.npz": "130f57431fdff20f0bc0ddc58be743bbfe2ec45ca916595056ff442688d6566f"
+      }
+    },
+    {
+      "roster": 13,
+      "candidates": 2240,
+      "seconds": 2.9049736319999937,
+      "sha256": {
+        "roster_13.csv": "7d815cb1f0dfdc3dad7e80b4b9fec1d8542902c60e6059746e65e56ef871fecb",
+        "roster_13.npz": "311ada91df9adc3af4c0e05f2f2baf63e84b00a16cc571821fa8a88195c5bc98"
+      }
+    },
+    {
+      "roster": 14,
+      "candidates": 2240,
+      "seconds": 3.009206851000002,
+      "sha256": {
+        "roster_14.csv": "01dc77761b7cd86dd0b45eee71888c6215a814c8e2383aadfb40ae47b181c2e9",
+        "roster_14.npz": "ba07f8bec96cc7ab885521b5138637cd7528b2b4f76262b86251559d4c66a8c7"
+      }
+    },
+    {
+      "roster": 15,
+      "candidates": 2240,
+      "seconds": 3.120906298999998,
+      "sha256": {
+        "roster_15.csv": "576b29e81c290b20cebe57c9ef517b8eb865d16637c500a5163ffce4885da9ac",
+        "roster_15.npz": "9377832c9d5699e1fdeb5fb29252440e165881fad76c9657a407f0318581f1b5"
+      }
+    },
+    {
+      "roster": 16,
+      "candidates": 2240,
+      "seconds": 2.865823508999995,
+      "sha256": {
+        "roster_16.csv": "739ff5bea2545c5620d0d679ef01ff584cc3771ae8c7296e46cd499f87c73584",
+        "roster_16.npz": "73adb104a466c6c7746aa99a5d2ae1aefb6f7f2120700ffb64b7cfe306469c70"
+      }
+    },
+    {
+      "roster": 17,
+      "candidates": 2240,
+      "seconds": 3.054507618999992,
+      "sha256": {
+        "roster_17.csv": "1309f3a3c49d6cac313cff1caa351e450db33440cdcbfd74d8fb70938fda8337",
+        "roster_17.npz": "ad66027bdf1e2d47c922c3acd5c5355c2a8c1ada6e0a41cb3d3a0cc8e25fab5f"
+      }
+    },
+    {
+      "roster": 18,
+      "candidates": 2240,
+      "seconds": 3.132905066999996,
+      "sha256": {
+        "roster_18.csv": "b3d83a078ff08095813cd03cf575294d4e6464d09df21d33a2f8de4b0457c4d2",
+        "roster_18.npz": "d23db20fbcbbbde74a9adec3d2b12cecb693215fe94dfc496f9f0d07fa8b6769"
+      }
+    },
+    {
+      "roster": 19,
+      "candidates": 2240,
+      "seconds": 2.902541302000003,
+      "sha256": {
+        "roster_19.csv": "8242d5a5ea82bd33e233f9c128dfe928d1091b12fb401944164c14e461bcc6ce",
+        "roster_19.npz": "fa8081199933ab7fcabb6cde557d56d08eafe22d7db034a5775944395c591f81"
+      }
+    },
+    {
+      "roster": 20,
+      "candidates": 2240,
+      "seconds": 2.818754680000012,
+      "sha256": {
+        "roster_20.csv": "3f6f8638d49f934c127e6bcf9300fec6ec28f396089f7f4965566accfb62676b",
+        "roster_20.npz": "0e46d932a5fb5e24e00a8d9723132f9cb309a589ecd75474b1d7bc75e7e346f2"
+      }
+    },
+    {
+      "roster": 21,
+      "candidates": 2240,
+      "seconds": 3.1729024229999965,
+      "sha256": {
+        "roster_21.csv": "b3ed36be94977423be1ea13b53d5685fe6952a876ec0691d8437427bb9caa709",
+        "roster_21.npz": "086e7826ebff6379a35dab9aa82309c07bf06e537a87b4affc09fd8992961e20"
+      }
+    },
+    {
+      "roster": 22,
+      "candidates": 2240,
+      "seconds": 2.9314361760000054,
+      "sha256": {
+        "roster_22.csv": "d4d8dac92a579d641a655a6f697008e4e0766d0f50a420696f3165920efda6db",
+        "roster_22.npz": "9cdfdad1d062ebb2d302a0bd1071e56ab9055feb647e900a56f527928c0d6e8c"
+      }
+    },
+    {
+      "roster": 24,
+      "candidates": 2240,
+      "seconds": 2.8515018500000053,
+      "sha256": {
+        "roster_24.csv": "ede6bb0da181cd1d45b9e785f598171ab6be1567c89accaa6920130798404115",
+        "roster_24.npz": "4c1dd26611c739ae224648d4ef8dacb22b8d5002570d337552377e7808dcad8c"
+      }
+    },
+    {
+      "roster": 26,
+      "candidates": 2240,
+      "seconds": 2.8038039729999866,
+      "sha256": {
+        "roster_26.csv": "7e3e0b341c68ac79101d9da5e4210292970fa0e06b7247ae610556fe6dc4b677",
+        "roster_26.npz": "09e8db8f8489ae3e78177f664af9cf237e2ee5b3e0d1bbdd3785de3f44443041"
+      }
+    },
+    {
+      "roster": 27,
+      "candidates": 2240,
+      "seconds": 2.7955050949999958,
+      "sha256": {
+        "roster_27.csv": "6e3433ee50d009ed1365b28855c8bd22b35ae1cfcfa12961b036284640f83b64",
+        "roster_27.npz": "dd60220d97fcee5c1a24a564aa889b66b05b7d1c6b559e3ff794e4db633f9e1a"
+      }
+    },
+    {
+      "roster": 28,
+      "candidates": 2240,
+      "seconds": 3.038521406000001,
+      "sha256": {
+        "roster_28.csv": "16fa8c2a08e47aa2b81d68ae3263f9f87326ecd522896fa9f374eabf498b98c8",
+        "roster_28.npz": "d41b0c8fb4afd4d31c3b3adcb944c81f9f759cf435c44cb9e0db302015907804"
+      }
+    },
+    {
+      "roster": 29,
+      "candidates": 2240,
+      "seconds": 3.120691352999998,
+      "sha256": {
+        "roster_29.csv": "01c6a7fd0b7e0149bd1e934e6e68673adfbbdb8e5057e6aab41af3a5ab441e52",
+        "roster_29.npz": "4fb07be56e797550b4bb3afa8dee578e1737ace272eb1bbef698ecf7904f9085"
+      }
+    },
+    {
+      "roster": 30,
+      "candidates": 2240,
+      "seconds": 2.8264460989999947,
+      "sha256": {
+        "roster_30.csv": "b78d451ab2a7ceb0ab4b7e1f1059777fe5f8e286ff8f84c76d06fb76deb2cc49",
+        "roster_30.npz": "3d7584893c6b96d2a9c50a05ab57831616d53a4f68034129dc74529bf5a259e4"
+      }
+    }
+  ],
+  "result_sha256": {
+    "results.json": "8fba050957917f1ae5abda63b2d60f29ec9ad2ec433ae5d986ceb527c11bacf3",
+    "summary.json": "21ae4992ff1584179e03a0334b100268670fb614ff094f32714f143e9ac1f2bd",
+    "per_roster_subject.csv": "584ddcdda53ce2bae903223f8a00ef162d6432c81b8d87f61c7c0c046a33a424",
+    "per_subject.csv": "b19696a72840deaa08480285774b586d5882d47df68918229086b20c4a078da4",
+    "protocol_lock.json": "214c91efdf73c9be6fc8514cbd0f2125d34400901e2a5b23e7459ba182d90de7"
+  }
+}

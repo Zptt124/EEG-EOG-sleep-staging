@@ -1,0 +1,152 @@
+{
+  "A": "c77728f",
+  "A_locks": {
+    "people.csv": "7a20cb8f8d4213d7206514357216fe4a835a8be988879e02ce7eb187bc301a21",
+    "roster_isolation.csv": "76f4110baeb59684f5a25da0378cefe9315e9ca3fcbc5e3630d8b14e1e3487eb",
+    "candidate_blocks.csv": "3b69c75fcd5cfb337309970096f877da76d8b175f4b24a564ca06460c72da685",
+    "night_masks.csv": "5fdca8893ac05da7b07c2ca603a50bedb00af075d0f7c6ff3ad9ad9b7aa959dc",
+    "k1_physical_fix.csv": "7ba3ca05e3dc038891baca98f250588a76d28a82b37a5ae0886d82bfff90f872",
+    "candidate_blocks_evaluator.csv": "42984898be80beb46c0b5344ba96452c2c8e44c60a4333e0da3d5e0cdf6d4660"
+  },
+  "B": "0cddb63",
+  "calibration_config_sha256": "db5d935aafc91ba0427452a0c24e8b12490c10207afddfc3c71326a06383b0b5",
+  "B_assets": {
+    "base_models.zip": "85c73bfa95abb7a018f76737c500ed06d87aa790612a72de76bbac3da8b69cdd",
+    "calib_phys_final.zip": "3ac07ff3a5d9d97288a2bdd36fdb3a217290c747077ed075badbc1f71f849725",
+    "prep_A_phys.zip": "38ce011bd4597bfaf355c7719e5c06b6872dba24f9a934765bc1c6cc462bf3c8",
+    "replay_index.csv.gz": "1932233dd16fcf3068f88885587c3f911d240828410f9eab539f9fa9d1e081ba",
+    "replay_meta.json": "da09758b74d50074d89e9f745f72a26118f8c54e75be28bcf743bb08b66d71fb"
+  },
+  "physical_features_sha256": "4993959e040b95a4bbd38f95bbf6f1b27ecd90bbfd88fa4e4ae75b2e6a170f37",
+  "shared_feature_sources": {
+    "purpose": "shared 384-d cache for the new-round week 1 budget and temporal lines",
+    "run_name": "W4_D_main_m64x12_seed0_v01",
+    "checkpoint": "ckpt_step30000.pt",
+    "checkpoint_sha256": "21c8514ea7761ef383d70b3e26ac19ea33ad0e7ccacfe690812ad359b0118e5b",
+    "step": 30000,
+    "weights": "ema_model",
+    "timestep_sampling": "uniform",
+    "window_sec": 5,
+    "readout": "diffusion_t=1, no noise, query=gate, null switches; layers 10-12 of 12 (all-layer columns 576:768); per-1s std (correction=1), mean over 30 positions",
+    "layers": [
+      10,
+      11,
+      12
+    ],
+    "pool_sec": 1,
+    "dim_per_modality": 192,
+    "concat_order": [
+      "eeg_std",
+      "eog_std"
+    ],
+    "dtype": "float32",
+    "n_samples": 154124,
+    "n_records": 122,
+    "n_subjects": 62,
+    "n_by_role": {
+      "pretrain_train": 114041,
+      "heldout_val": 18897,
+      "dev": 21186
+    },
+    "records": null,
+    "row_order": "train pool in pretrain_epoch_index.csv order, then dev by record_id and epoch_index",
+    "sources": {
+      "pretrain_epoch_index": "e3632bce543a90b64c19dc1f1884c2f56a85eed7ce13062f6ce15f70239baa24",
+      "val_reference_v1": "0f71748d782e400a2c0c398db0d66b60fe81b59dfc7e32d439dc350e4adb66e2",
+      "pretrain_split_w4_v01": "470c23f7d49b4de6a3a896243e379ffc3b7a637d64b3e70c813b1c03522dffa0",
+      "split_subjects": "1420db02a89907c0bf4ca66316718b711b0fcb682d61d96965ffb9a96423c10f"
+    },
+    "sealed_test_read": false,
+    "check_against_w4_all_layers": {
+      "source": "step30000_ema_model_pool1s",
+      "overlap": 53496,
+      "eeg_std": {
+        "bitwise_equal": true,
+        "max_abs_diff": 0.0
+      },
+      "eog_std": {
+        "bitwise_equal": true,
+        "max_abs_diff": 0.0
+      }
+    },
+    "seconds": 4523.203504821002,
+    "epochs_per_second": 34.07408042457714,
+    "peak_gpu_mib": 2264.2890625,
+    "index_sha256": "1ac6de0ae3dd13ab8ce2344f45aceac7049a9571ebfd27db3776b52ce7fac19b",
+    "files": {
+      "eeg_std": {
+        "shape": [
+          154124,
+          192
+        ],
+        "sha256": "b7953b8f44c434e69111dfda043a1ca24d4a32acb61fa540dfd38dc8c799c928"
+      },
+      "eog_std": {
+        "shape": [
+          154124,
+          192
+        ],
+        "sha256": "6869cb5c0beecc44c26246d85902dd338b8bba39afbe6c8a5f705130a03a13dc"
+      }
+    }
+  },
+  "supplemental_feature_sha256": {
+    "SC4021.npz": "440d29b91985dab71b657574afd3589b0ba2bf66130b4272f806e5be0cf0d504",
+    "SC4022.npz": "19ad628e17cb7a4d63ce14d75c064afc91e106d0c36ad23ced49dcd73c92335d",
+    "SC4061.npz": "e4c6e3d7d9f921a9fc004427111a26a7a4ac0179b01e803c0204d844cb4329b1",
+    "SC4062.npz": "dcf0fadb3df6047589a4e375cf9876d1cb3f4d0399b9992e6cb364c5026e26a8",
+    "SC4092.npz": "d4428d9a1e2893488c4c63f036073473a3f4db2e8318441f1943626c7a84201a",
+    "SC4171.npz": "b50f8dbbc1d111c79065016e1e3b2e0f436ec9b93bea1edd87d349c6b0b93088",
+    "SC4172.npz": "4540442d6f5e0dddb9463045ac2a22c088c4e5e028a302ec06cf07e76cff38dd",
+    "SC4181.npz": "a66bf26768e1552ed4ca4bdca7b6b34ee3abe5a9a20a59ae39bbe8c7d3373ca8",
+    "SC4182.npz": "ba8555596714348a5217e490159de0cdce531e174cb881bc4caf9ceaa61389d3",
+    "SC4271.npz": "2c2b563adf7affef6f1baf9d52f2891bc39e5a93e80ad2ebe5e3f666eb986a1a",
+    "SC4292.npz": "cba3ec941215d4a437470a7a5760484a7a7c60a3ce7a8de43ebf06071a9d9b51",
+    "SC4301.npz": "86e09fece58e7e0d6f2da0181a0e6120871ccb397d382927c7455dc312db8b44",
+    "SC4302.npz": "d161f1d9523d7300200cb651ff9a125d8148a72abf282c406ee669dad9b3f1ab",
+    "SC4421.npz": "f6176d1714587920e77b039c724469ea9d8644e1774d763de3d916ee82cb4aed",
+    "SC4422.npz": "7ae3f239970050a57edd408a9d1645d081233121410c55d6c2e29820e5a0cbbd",
+    "SC4712.npz": "4a5365f21fac4bfbcc2d2c89fa77a06bdd3af911d49e3ef2910de2ae47bc8d34",
+    "SC4752.npz": "567ef42aa8cff65333895997e76cb12fbc7ae7301d41c2b76162bd627dbd07ab",
+    "SC4801.npz": "2e20b2a1397efc1f54c4752c9bc6b6557c5d533f41095c23d67678bc8b88a289"
+  },
+  "score_centers": 41498,
+  "fixed_reserve_centers": 3572,
+  "night_count": 32,
+  "rosters": [
+    1,
+    2,
+    3,
+    5,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20,
+    21,
+    22,
+    24,
+    26,
+    27,
+    28,
+    29,
+    30
+  ],
+  "coverage": "Float32, 384-D frozen center features standardized by B roster anchor mean/std, then rowwise L2; average max cosine against candidate centers over window positions outside candidate. Use complete physical K1 signal support from the verified union plus extracted supplement; no label filtering.",
+  "scoring": "Fixed A w6-derived reserve centers; all A w6 scoring centers outside each block for parallel results. Before and after use identical masks.",
+  "selection_seed": 20261201,
+  "bootstrap_seed": 20261202,
+  "draws": 10000,
+  "torch": "2.7.1+cu126",
+  "device": "NVIDIA GeForce RTX 4060 Laptop GPU",
+  "status": "inputs locked"
+}
