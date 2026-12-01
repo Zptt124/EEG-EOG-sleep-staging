@@ -1,0 +1,41 @@
+{
+  "main": "all 101 D-qualified HMC records",
+  "sensitivity_exclude": [
+    "SN032",
+    "SN033",
+    "SN115"
+  ],
+  "decision": "C approved D's PR #38 HMC scoring plan before model freeze",
+  "reference": "https://github.com/Zptt124/EEG-EOG-sleep-staging/pull/38",
+  "D_commit": "d52c656f25839774d791d1edddf889abd0e9bbd5",
+  "cohort_receipt": {
+    "records": 101,
+    "scoring_epochs": 91053,
+    "flagged": {
+      "extreme_eeg_amplitude": [
+        "SN032",
+        "SN033"
+      ],
+      "saturation_gt_1pct": [
+        "SN032",
+        "SN033",
+        "SN038",
+        "SN049"
+      ],
+      "flat_epochs_ge_10": [
+        "SN115"
+      ],
+      "no_N3_in_window": [
+        "SN032",
+        "SN033"
+      ]
+    },
+    "files": {
+      "hmc_independent_cohort_v01.csv": "f7fcda2b59cb5a86d1aed5372670c379dce44fced3435f67e76cfab8f91cff12",
+      "hmc_lead_mapping_v01.json": "58f3e42ea659e8060d0a92a91c3f67f825be46b0a0d6098398bb84a1c40a73c6"
+    },
+    "raw_sha256_list": "49447a9595a6f27a41619d8c0d852077ca9e2c5c1117a5c1c1e2820f8b539eba",
+    "audit_sha256": "79db9685cab120fc1dc343f6433dc72bbb4ad19dda720078ac264ef1ff2cdf94"
+  },
+  "confirmed_at_utc": "2026-12-01T05:09:29.761922+00:00"
+}

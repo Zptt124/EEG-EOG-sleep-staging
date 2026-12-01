@@ -1,0 +1,222 @@
+{
+  "B": "dd51194d78dec79f455e14fd26f9cd84228d5117",
+  "D": "d52c656f25839774d791d1edddf889abd0e9bbd5",
+  "selection_lock": {
+    "seed": 20261201,
+    "random_rule": "PCG64(SeedSequence([20261201, 3, roster, repeat])); per repeat, subjects in sorted order, each draws integers(n_legal) then integers(n_legal_far)",
+    "r_max": 200,
+    "dist_min_epochs": 60,
+    "labels_read": false,
+    "files": {
+      "selection_scores.csv": "2d05b337e04bd33077cba7183648047507e68f69d35aac6454b318ec879ac768",
+      "selection_keys.csv": "d48f55ac38700fd971d635ee0ac025cfd3f854e924f16cf1e57569f533b7292d",
+      "random_draws.csv.gz": "4b44706fa104826a2196c18e8fa9ffa7643c96e5848fac39c2b053f50608132d",
+      "candidates.csv": "851557b916cadcd2ad08cdf05c455e8d757f7168151d0f6221f3a3d1d7f08beb",
+      "rosters.csv": "b717a2bfdeaefa19a7887298e002fb86d19b47d160b873affb325937da348924",
+      "new_subject_nights.csv": "58272d85d2b57f193cfc53e77e5816aef57409dd9887ebfb29563435ea6e28be"
+    }
+  },
+  "pseudo_rule_sha256": "6daac95a5646a982134d636557b5ee3cf6a68eb03e2728be302317ea7e8fc9e2",
+  "full_cohort_receipt": {
+    "records": 101,
+    "scoring_epochs": 91053,
+    "flagged": {
+      "extreme_eeg_amplitude": [
+        "SN032",
+        "SN033"
+      ],
+      "saturation_gt_1pct": [
+        "SN032",
+        "SN033",
+        "SN038",
+        "SN049"
+      ],
+      "flat_epochs_ge_10": [
+        "SN115"
+      ],
+      "no_N3_in_window": [
+        "SN032",
+        "SN033"
+      ]
+    },
+    "files": {
+      "hmc_independent_cohort_v01.csv": "f7fcda2b59cb5a86d1aed5372670c379dce44fced3435f67e76cfab8f91cff12",
+      "hmc_lead_mapping_v01.json": "58f3e42ea659e8060d0a92a91c3f67f825be46b0a0d6098398bb84a1c40a73c6"
+    },
+    "raw_sha256_list": "49447a9595a6f27a41619d8c0d852077ca9e2c5c1117a5c1c1e2820f8b539eba",
+    "audit_sha256": "79db9685cab120fc1dc343f6433dc72bbb4ad19dda720078ac264ef1ff2cdf94"
+  },
+  "real_stage_truth_stage": "after final freeze",
+  "rosters": [
+    1,
+    2,
+    3,
+    5,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20,
+    21,
+    22,
+    24,
+    26,
+    27,
+    28,
+    29,
+    30
+  ],
+  "seeds": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9
+  ],
+  "random_repeats": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9
+  ],
+  "primary_fits": 5980,
+  "matched_extra_fits": 5110,
+  "steps": 300,
+  "batch": 128,
+  "optimizer": "AdamW lr=0.001 wd=0.0001, update all K1 BiGRU parameters",
+  "normalization": "fixed roster B v02 mean and std",
+  "sampling": "uniform with replacement; paired training seed numbers",
+  "match": "unconditional, per roster/repeat/seed/subject; confidence desc and physical epoch asc; reuse identical training pools",
+  "statistics": {
+    "main": "D-B in percentage points, equal-subject five-class Macro-F1",
+    "bootstrap": 10000,
+    "seed": 2026120103,
+    "overlap_sensitivity_halfwidth_factor": 1.75,
+    "overlap_high_variance_reference_factor": 2.0,
+    "practical_margin_pp": 1.0
+  },
+  "first_round_asset_manifest": "c21a0d4a53998f61e4200e33e4e06444fa87a6abc3e7d8efae93bc2491ba11fc",
+  "w6": {
+    "purpose": "shared 384-d cache for the new-round week 1 budget and temporal lines",
+    "run_name": "W4_D_main_m64x12_seed0_v01",
+    "checkpoint": "ckpt_step30000.pt",
+    "checkpoint_sha256": "21c8514ea7761ef383d70b3e26ac19ea33ad0e7ccacfe690812ad359b0118e5b",
+    "step": 30000,
+    "weights": "ema_model",
+    "timestep_sampling": "uniform",
+    "window_sec": 5,
+    "readout": "diffusion_t=1, no noise, query=gate, null switches; layers 10-12 of 12 (all-layer columns 576:768); per-1s std (correction=1), mean over 30 positions",
+    "layers": [
+      10,
+      11,
+      12
+    ],
+    "pool_sec": 1,
+    "dim_per_modality": 192,
+    "concat_order": [
+      "eeg_std",
+      "eog_std"
+    ],
+    "dtype": "float32",
+    "n_samples": 154124,
+    "n_records": 122,
+    "n_subjects": 62,
+    "n_by_role": {
+      "pretrain_train": 114041,
+      "heldout_val": 18897,
+      "dev": 21186
+    },
+    "records": null,
+    "row_order": "train pool in pretrain_epoch_index.csv order, then dev by record_id and epoch_index",
+    "sources": {
+      "pretrain_epoch_index": "e3632bce543a90b64c19dc1f1884c2f56a85eed7ce13062f6ce15f70239baa24",
+      "val_reference_v1": "0f71748d782e400a2c0c398db0d66b60fe81b59dfc7e32d439dc350e4adb66e2",
+      "pretrain_split_w4_v01": "470c23f7d49b4de6a3a896243e379ffc3b7a637d64b3e70c813b1c03522dffa0",
+      "split_subjects": "1420db02a89907c0bf4ca66316718b711b0fcb682d61d96965ffb9a96423c10f"
+    },
+    "sealed_test_read": false,
+    "check_against_w4_all_layers": {
+      "source": "step30000_ema_model_pool1s",
+      "overlap": 53496,
+      "eeg_std": {
+        "bitwise_equal": true,
+        "max_abs_diff": 0.0
+      },
+      "eog_std": {
+        "bitwise_equal": true,
+        "max_abs_diff": 0.0
+      }
+    },
+    "seconds": 4523.203504821002,
+    "epochs_per_second": 34.07408042457714,
+    "peak_gpu_mib": 2264.2890625,
+    "index_sha256": "1ac6de0ae3dd13ab8ce2344f45aceac7049a9571ebfd27db3776b52ce7fac19b",
+    "files": {
+      "eeg_std": {
+        "shape": [
+          154124,
+          192
+        ],
+        "sha256": "b7953b8f44c434e69111dfda043a1ca24d4a32acb61fa540dfd38dc8c799c928"
+      },
+      "eog_std": {
+        "shape": [
+          154124,
+          192
+        ],
+        "sha256": "6869cb5c0beecc44c26246d85902dd338b8bba39afbe6c8a5f705130a03a13dc"
+      }
+    }
+  },
+  "w6_index": "1ac6de0ae3dd13ab8ce2344f45aceac7049a9571ebfd27db3776b52ce7fac19b",
+  "physical": "4993959e040b95a4bbd38f95bbf6f1b27ecd90bbfd88fa4e4ae75b2e6a170f37",
+  "b_calibration_shards": {
+    "1": "210984e124a7a4b2e57fa1e95d99c4fb091e88a3b058c481c9457fd818c77a31",
+    "2": "7cbc08143bdf287dad8fa1f1a464c82b71459c0ac560757fef563311d9714fda",
+    "3": "464179ba8ad7a5f28968c7a27f8fb154cc81f32431efae5bca2064d88e3b1fc7",
+    "5": "bc99bec9c2947fcd17087c9114273e9cdcb6ce4fca076f364657799b03c3a2e5",
+    "7": "5100f6c4dfd0f6cb06d44e08b155f61dd1aa494dd9bb90733be8faac249356fb",
+    "8": "f557a4e8cc155bbd47098a5a3d286f4cd17987ceff4093acb5470ef501d3bb49",
+    "9": "6ddf78cfc918536cea6199bb760c24d41ebff5b52319f833cec717e75c995090",
+    "10": "416b0958af57895f6f1aec19ba48bfd71b12f035ee04ec3724b86668470bee42",
+    "11": "9e839459dfbf6971bd1b73011654cc0d1ff728483369209f87abf924f5a18c87",
+    "12": "75f29ba101c4f12cc4394f8ae4c2c7e2405a940804ef9ec329c4c3b1e308d09f",
+    "13": "09759f43c35d5224cfeb721741523419aa8d9fa228ded16719f46fcecd56888e",
+    "14": "f0b2805c7c70c398c5c89971a4d18a202a3cda34ef6b00f657712e1d1ed93d47",
+    "15": "15a4f9207be53c834f41227198f8d3152c0368529425fa575a265b4d2677476d",
+    "16": "d4f40ee732d0c5f2c8f91281089a11709087fb28ca60e83f7b8a6ffe59c5f843",
+    "17": "45a3f83d64e5317589eb41bdebacb07dd923de8d680f5a62105c0bf49610b511",
+    "18": "846fd6a1db0a5d7ab47f6a4fb401a5dd1fc0b40d10171a8772a45019423b675b",
+    "19": "bdaca6f5e794d956493689b2d75d97054a28a48c5669117b90ff8495a5acc7f8",
+    "20": "74a731eae40d5f9695fcce9995842e78706c1d52c59e5e7e097d090e22f36b1b",
+    "21": "a268c42fdb3c790873ad5c4dbf6127570befd675ce6bcb2f556f84ec11ad66e2",
+    "22": "49732805c13b06addff1f07b227738ac62df68179b8c97ac9e2f512b5d60fa6b",
+    "24": "59f6db2f4b1827d304d884a32019cede75be2b32f5d32d7c0c73def35c62617a",
+    "26": "5af8cf6c75c27ceabd46dd4a304604ab42e339ab546090be124436ed03bb94a4",
+    "27": "87bd57f21ae68a28dc605c4fbaefa0f786477ad188c0ccdbc65dc4886096cef1",
+    "28": "2ceffa91804a40b6dc1f9c917026dc5c83f492784d9a68cce748b6eadad96800",
+    "29": "26aca5746600ee0db819266fb030667f393c593c17f5c05244ed1a76004b5bd6",
+    "30": "85fbbf911f7d4a49e902a9f7ead4c868308b9927b178a2f949cc14e8be9aaa38"
+  },
+  "script_sha256": "83d4d1aef2482b149ee00ac9cc560d2051d0d4c09f83900a9dc9c3d3d7e8f8c6"
+}

@@ -1,0 +1,241 @@
+{
+  "primary_cohort": {
+    "absolute_macro_f1_pct": {
+      "A": 42.09198608017611,
+      "B": 42.533835246818484,
+      "C": 42.50984802098911,
+      "D": 43.183224750122804,
+      "E": 42.40675084222181,
+      "matched_B": 42.56198148307637,
+      "matched_D": 43.181715447950296
+    },
+    "comparisons": {
+      "D-B": {
+        "delta_pp": 0.6493895033043214,
+        "multilayer_95_pp": [
+          -0.23524623135486172,
+          1.5293567435196411
+        ],
+        "subjects_only_95_pp": [
+          0.45165354423453197,
+          0.8461317475830417
+        ]
+      },
+      "C-A": {
+        "delta_pp": 0.41786194081300415,
+        "multilayer_95_pp": [
+          -0.5017027901074076,
+          1.3381042511819563
+        ],
+        "subjects_only_95_pp": [
+          0.09430065775353078,
+          0.737062082674572
+        ]
+      },
+      "B-A": {
+        "delta_pp": 0.44184916664237345,
+        "multilayer_95_pp": [
+          -0.14574287370187716,
+          1.0590319009999327
+        ],
+        "subjects_only_95_pp": [
+          0.2780575081533699,
+          0.6028919566828385
+        ]
+      },
+      "D-C": {
+        "delta_pp": 0.6733767291336907,
+        "multilayer_95_pp": [
+          0.0008918237716454085,
+          1.3642201877183455
+        ],
+        "subjects_only_95_pp": [
+          0.48919056885750234,
+          0.8596642308332099
+        ]
+      },
+      "interaction": {
+        "delta_pp": 0.2315275624913174,
+        "multilayer_95_pp": [
+          -0.4592407109992738,
+          0.929707422924562
+        ],
+        "subjects_only_95_pp": [
+          0.0267163710486208,
+          0.4431393039320814
+        ]
+      },
+      "E-B": {
+        "delta_pp": -0.12708440459667175,
+        "multilayer_95_pp": [
+          -0.9568881963017173,
+          0.6988556327538252
+        ],
+        "subjects_only_95_pp": [
+          -0.2844179071899175,
+          0.027581025022921455
+        ]
+      },
+      "E-D": {
+        "delta_pp": -0.7764739079009934,
+        "multilayer_95_pp": [
+          -1.963042626754324,
+          0.42791790340928276
+        ],
+        "subjects_only_95_pp": [
+          -1.0008863843328306,
+          -0.5546418943330933
+        ]
+      },
+      "matched_D-matched_B": {
+        "delta_pp": 0.6197339648739246,
+        "multilayer_95_pp": [
+          -0.16828219289876392,
+          1.4203046556531564
+        ],
+        "subjects_only_95_pp": [
+          0.42478488322803337,
+          0.8109940596039981
+        ]
+      }
+    },
+    "overlap_sensitivity_95_pp": [
+      -0.8969723469328004,
+      2.1910828590975795
+    ],
+    "direction": "\u4e3b\u533a\u95f4\u5305\u542b\u96f6",
+    "positive_beyond_practical_margin": false,
+    "wholly_within_practical_margin": false
+  },
+  "quality_sensitivity_98": {
+    "absolute_macro_f1_pct": {
+      "A": 42.633131300767666,
+      "B": 43.082842083603516,
+      "C": 43.03028073275912,
+      "D": 43.7303917503254,
+      "E": 42.95088560017464,
+      "matched_B": 43.11370508668731,
+      "matched_D": 43.723824152807396
+    },
+    "comparisons": {
+      "D-B": {
+        "delta_pp": 0.6475496667218907,
+        "multilayer_95_pp": [
+          -0.26735220887292366,
+          1.550756340487178
+        ],
+        "subjects_only_95_pp": [
+          0.44430195446074827,
+          0.8457465974040632
+        ]
+      },
+      "C-A": {
+        "delta_pp": 0.3971494319914513,
+        "multilayer_95_pp": [
+          -0.5459305943788691,
+          1.352588826644261
+        ],
+        "subjects_only_95_pp": [
+          0.07659787233168487,
+          0.7225423463903673
+        ]
+      },
+      "B-A": {
+        "delta_pp": 0.44971078283585103,
+        "multilayer_95_pp": [
+          -0.1607041745255607,
+          1.0684585135340658
+        ],
+        "subjects_only_95_pp": [
+          0.2843382304453285,
+          0.6138722951485504
+        ]
+      },
+      "D-C": {
+        "delta_pp": 0.7001110175662904,
+        "multilayer_95_pp": [
+          -0.0022627080644175616,
+          1.417713789667562
+        ],
+        "subjects_only_95_pp": [
+          0.510399572953967,
+          0.8835395046352743
+        ]
+      },
+      "interaction": {
+        "delta_pp": 0.2504002347304396,
+        "multilayer_95_pp": [
+          -0.467449726913323,
+          0.9539692362702696
+        ],
+        "subjects_only_95_pp": [
+          0.037203985499786124,
+          0.462724445845259
+        ]
+      },
+      "E-B": {
+        "delta_pp": -0.1319564834288784,
+        "multilayer_95_pp": [
+          -0.9700282582327244,
+          0.7087427149179452
+        ],
+        "subjects_only_95_pp": [
+          -0.28847246300655127,
+          0.028831718822591765
+        ]
+      },
+      "E-D": {
+        "delta_pp": -0.7795061501507691,
+        "multilayer_95_pp": [
+          -1.9881020098200453,
+          0.4576636996209752
+        ],
+        "subjects_only_95_pp": [
+          -1.0099603125521472,
+          -0.5580192505187852
+        ]
+      },
+      "matched_D-matched_B": {
+        "delta_pp": 0.6101190661200868,
+        "multilayer_95_pp": [
+          -0.20710593846996728,
+          1.4341030900509273
+        ],
+        "subjects_only_95_pp": [
+          0.41162224230147254,
+          0.8050078094102427
+        ]
+      }
+    },
+    "overlap_sensitivity_95_pp": [
+      -0.9491429148829619,
+      2.232547046497216
+    ],
+    "direction": "\u4e3b\u533a\u95f4\u5305\u542b\u96f6",
+    "positive_beyond_practical_margin": false,
+    "wholly_within_practical_margin": false
+  },
+  "high_repeat_added_subject_exclusion_range_pp": [
+    0.13784438166113977,
+    1.0186456452060781
+  ],
+  "overlap_exclusion_method": "One max-repeat added subject at a time; remove all of their rosters.",
+  "overlap_halfwidth_factors": {
+    "prespecified": 1.75,
+    "high_variance_reference": 2.0
+  },
+  "counts": {
+    "subjects": 101,
+    "nights": 101,
+    "scored_epochs": 91053,
+    "rosters": 26,
+    "fits_main": 5980,
+    "fits_matched_additional": 5110
+  },
+  "freeze_sha256": "2b7ded8b13be0e90c6d2f2a1e48306f98a5d910504aa724489322b952521ac5c",
+  "sha256": {
+    "subject_counts.npz": "d29287871b58c46e50cae467adea92a12df34b41fdda63d3d6396db440b30f8c",
+    "subject_scores.csv": "98fff941e296641aa5ef79e9870fdbabff0bf102a98e918e4c4e9b157e7b8bb6",
+    "overlap_leave_one_subject_out.csv": "02b9efdd5661be8212e0864c85075f00ddc14dd830b7786d97d94539f89a6c11"
+  }
+}
