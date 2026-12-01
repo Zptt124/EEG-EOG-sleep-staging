@@ -1,0 +1,15 @@
+{
+  "seed": 20261201,
+  "random_rule": "PCG64(SeedSequence([20261201, 3, roster, repeat])); per repeat, subjects in sorted order, each draws integers(n_legal) then integers(n_legal_far)",
+  "r_max": 200,
+  "dist_min_epochs": 60,
+  "labels_read": false,
+  "files": {
+    "selection_scores.csv": "2d05b337e04bd33077cba7183648047507e68f69d35aac6454b318ec879ac768",
+    "selection_keys.csv": "d48f55ac38700fd971d635ee0ac025cfd3f854e924f16cf1e57569f533b7292d",
+    "random_draws.csv.gz": "4b44706fa104826a2196c18e8fa9ffa7643c96e5848fac39c2b053f50608132d",
+    "candidates.csv": "851557b916cadcd2ad08cdf05c455e8d757f7168151d0f6221f3a3d1d7f08beb",
+    "rosters.csv": "b717a2bfdeaefa19a7887298e002fb86d19b47d160b873affb325937da348924",
+    "new_subject_nights.csv": "58272d85d2b57f193cfc53e77e5816aef57409dd9887ebfb29563435ea6e28be"
+  }
+}

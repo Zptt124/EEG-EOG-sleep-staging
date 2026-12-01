@@ -1,0 +1,22 @@
+{
+  "retained": {
+    "full": {
+      "pairs": 208,
+      "subjects": 45,
+      "nights": 45,
+      "rosters": 26,
+      "candidates_per_pair_mean": 67.51442307692308,
+      "candidates_unique": 3035
+    },
+    "far": {
+      "pairs": 208,
+      "subjects": 45,
+      "nights": 45,
+      "rosters": 26,
+      "candidates_per_pair_mean": 38.19230769230769,
+      "candidates_unique": 1717
+    }
+  },
+  "pseudo_range_centres_checked": 23353305,
+  "neg_gain_share_random_qc": 0.27361914669014487
+}
