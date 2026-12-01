@@ -1,0 +1,12 @@
+{
+  "audited": 101,
+  "eligible": 101,
+  "excluded": 0,
+  "exclusion_reasons": {},
+  "eligible_scored_all": 91366,
+  "eligible_scored_window": 91053,
+  "eligible_duration_h_median": 7.543055555555555,
+  "eligible_with_C4M1": 101,
+  "eligible_any_saturation_gt_0_1pct": 29,
+  "script_sha256": "5b515e290f664d42a37a0d70eef723cd644ed2dd727be96870b5d234810534f6"
+}
