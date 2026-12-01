@@ -98,6 +98,8 @@
 
 ## 交付给 C 的文件（`results/`）
 
+仓库根目录的 `.gitignore` 忽略 `*.gz`，其中 4 个小文件已强制加入仓库，`pseudo_centres_DE.csv.gz` 只放在 Release 里。
+
 | 文件 | 内容 |
 | --- | --- |
 | `rosters.csv` | 26 份名单 × 8 名新增被试及所用记录 |
@@ -110,7 +112,7 @@
 | `qc_*.csv`、`qc_bootstrap.csv` | 三组质检表、精确率曲线、逐对结果、区间 |
 | `pseudo_label_rule.json`、`pseudo_rule_by_group.csv` | 锁定规则、推导数字、各组在 τ 下的表 |
 | `pseudo_block_counts.csv.gz` | 每个合法块按规则接纳的各类段数和时长，供量匹配规划 |
-| `pseudo_centres_DE.csv.gz` | D、E 两臂选中块的块外中心：五类概率、预测类、置信度、是否接纳、权重 |
+| `pseudo_centres_DE.csv.gz` | D、E 两臂选中块的块外中心：五类概率、预测类、置信度、是否接纳、权重（6.6 MB，只在 Release 的 `b2_results.tar.gz` 里） |
 | `pseudo_overlap_check.json` | 人工标注与伪标签中心的交集：0（26 份名单共 14,043 个名单×合法块） |
 | `evaluator_window_recheck.csv` | 首轮评估者窗口的统一口径复算 |
 
