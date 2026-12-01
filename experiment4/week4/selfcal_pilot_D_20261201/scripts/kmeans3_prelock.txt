@@ -1,0 +1,48 @@
+prelocked_at: 2026-12-01 23:58 (+08:00); revised 2026-12-02 00:00 per group revision (verdict order, final table) before any formal score
+status: rules approved by the user for the group; formal run starts after this file is committed
+script: 11_kmeans3_perclass.py
+script_sha256: 83e421231abff575cf53d9d529412efc577364b9aa1b98f7f8113fa076f3599a
+superseded draft: baf40694... (23:58; differed only in verdict order and had no final table)
+imports: 05_validity.py sha256 b196a9c26c89c9655b8a56cdfc3a065ffbecf46784238f19592fcf2ff5ede41e (unchanged since 20:38 prelock)
+
+shared freeze list (C and D use the same)
+  cohort: HMC v1.1 dev-50, meta/dev50_records.txt sha256 5f16a55863ee5f8b3e0e8625c4825687c11af31619ac16affe0b436b2a5af93f
+  features: tta_pilot_feats/all/raw.npz sha256 b7ab2ac5bdb1e5717c7ae4e5fc83bd97245b91a3688515e42eb46cf9f46038dc
+            (W4 main 30k EMA, layers 10-12, 1 s std pooling, 384-d; W6 cache features_info sha256 392122c6...)
+  start models: B v02 base K1 BiGRU, rosters 01,05,09,13,17,21,26,30
+    roster_01 2d046e8f...  roster_05 cfa6d33e...  roster_09 9be96ad6...  roster_13 c96f9888...
+    roster_17 f656fca4...  roster_21 c9e0de05...  roster_26 fb2a9c16...  roster_30 ec09cf4b...
+  calibration engine: B round-1 04_calibrate.py sha256 918f205bc7492dc2c59b31e0e1e959e7bfa550e6edd969c72c4c32fdf21d0a4b (calibrate/pad only)
+  replay: b_anchor_v02/replay_index.csv.gz sha256 1932233dd16fcf3068f88885587c3f911d240828410f9eab539f9fa9d1e081ba, steps 0-199
+  calibration config: v02, Linear(128,5), Adam 3e-3, 200 steps, label smoothing 0.1, replay weight 1, L2-SP lambda 0.1
+  candidate rule: lights-off to lights-on window; thirds by epoch count [0,T//3),[T//3,2T//3),[2T//3,T); 20-epoch sub-blocks, step 5, fully inside the third; no stage labels used
+  D2 random seed: PCG64(SeedSequence([20261201, 7, roster, night_idx])), M=40 triples per night x roster (night_idx = sorted record order in raw.npz)
+  common mask: delta = 15 min (30 epochs) on each side of every labelled sub-block of both arms
+  scoring: per-subject 5-class Macro-F1, zero-denominator class F1 = 0 (05_validity.f1_batch)
+  block positions: selections.csv (record-level epoch_index starts) is the file C reuses for D2/D3
+
+arms
+  D1 cover 1x30 (as 07); D2 random 3x10 (as 07); D3 cover 3x10 greedy (as 07)
+  D4 NEW K-means 3x10: KMeans(K=5, k-means++, n_init=10, random_state=0) on the night's zs (same call as 05 kmeans5, sklearn 1.7.0),
+     centres L2-normalised; union score = mean over the 5 centres of max cosine to the union (equal cluster weight);
+     same greedy order, third locking and tie rule as D3 (replace only if > best + 1e-12 -> earliest third, earliest start)
+
+primary (only one): D3 - D4 at delta = 15 min, per-subject Macro-F1
+  CIs: subject bootstrap and subject x roster two-level bootstrap, 10,000 each, rng PCG64(2026120211)
+  verdict from the two-level CI, tau = 1 pp, equivalence checked FIRST:
+    -1 <= lower and upper <= +1 -> equivalent_within_tau (direction reported, e.g. [+0.2,+0.8] = equivalent, leaning cover)
+    else lower > 0 -> cover_leads; else upper < 0 -> kmeans_leads; else unresolved
+    lead_exceeds_tau only if the whole CI is above +1 (or below -1)
+final table (final_table.csv): rows cover3-kmeans3 (D3-D4), cover3-random3 (D3-D2), cover3-cover1 (D3-D1);
+  Macro-F1 diff + CIs, W/N1/N2/N3/REM diffs + two-level CIs, scorable subjects per class, remaining epochs, missing-class rate
+secondary: D4 - D2 (K-means 3x10 vs random 3x10)
+reproduction gate: D3 - D1 and D3 - D2 at delta 15 must equal 07's +2.63 / +3.14 within 0.02 pp, otherwise the script exits 1 and nothing is reported
+sensitivity: delta 0 and 30 min (Macro-F1 only)
+per-class (delta 15; pairs D3-D2, D3-D1, D3-D4, D4-D2):
+  per-subject: class diff missing for a pair instance whose common mask has no true segment of that class; average over samples, then rosters, ignoring missing; report scorable subjects per class, subject CI and two-level CI
+  pooled (reference only): per roster, sum (sample-averaged) common-mask confusion matrices over subjects, per-class F1, mean over rosters; subject bootstrap 2,000
+also reported: remaining epochs, empty-mask rate, missing-class rate, labelled stage counts per arm, D3/D4 identical-selection rate
+
+pilot: SN086, SN069, SN026, SN140 x roster 01, feasibility only (logs 159, 160 after revision): 172 calibrations in 53 s, all outputs written,
+  selections valid (one 20-epoch block per third), D3 and D4 differ on 4/4 nights. Pilot scores were not read; the plan does not change with them.
+not in this run: K other than 5, other split shapes (2x15, 6x5), cover_nc; any of these would be a new prelock

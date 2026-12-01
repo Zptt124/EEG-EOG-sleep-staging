@@ -1,0 +1,18 @@
+roster 1: 4 nights, 172 calibrations, 53s
+PILOT (feasibility only): outputs written; scores are not interpreted
+{
+ "absolute_keys": [
+  "D1",
+  "D2",
+  "D3",
+  "D4"
+ ],
+ "pairs": [
+  "D3-D1",
+  "D3-D2",
+  "D3-D4",
+  "D4-D2"
+ ],
+ "d3_d4_identical_selection_rate": 0.0
+}
+DONE
