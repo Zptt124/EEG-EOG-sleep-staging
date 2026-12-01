@@ -1,0 +1,558 @@
+{
+  "subjects": [
+    "SC400",
+    "SC401",
+    "SC403",
+    "SC408",
+    "SC410",
+    "SC411",
+    "SC412",
+    "SC414",
+    "SC415",
+    "SC416",
+    "SC419",
+    "SC421",
+    "SC422",
+    "SC423",
+    "SC425",
+    "SC428",
+    "SC431",
+    "SC432",
+    "SC433",
+    "SC434",
+    "SC435",
+    "SC436",
+    "SC440",
+    "SC441",
+    "SC443",
+    "SC444",
+    "SC449",
+    "SC450",
+    "SC451",
+    "SC452",
+    "SC453",
+    "SC455",
+    "SC457",
+    "SC459",
+    "SC461",
+    "SC463",
+    "SC466",
+    "SC467",
+    "SC470",
+    "SC472",
+    "SC473",
+    "SC474",
+    "SC476",
+    "SC477",
+    "SC481",
+    "SC482"
+  ],
+  "development": [
+    "SC402",
+    "SC406",
+    "SC409",
+    "SC417",
+    "SC418",
+    "SC427",
+    "SC429",
+    "SC430",
+    "SC442",
+    "SC448",
+    "SC456",
+    "SC462",
+    "SC465",
+    "SC471",
+    "SC475",
+    "SC480"
+  ],
+  "test": [
+    "SC404",
+    "SC405",
+    "SC407",
+    "SC413",
+    "SC420",
+    "SC424",
+    "SC426",
+    "SC437",
+    "SC438",
+    "SC445",
+    "SC446",
+    "SC447",
+    "SC454",
+    "SC458",
+    "SC460",
+    "SC464"
+  ],
+  "nights": [
+    {
+      "record": "SC4001",
+      "subject": "SC400",
+      "labels": 841
+    },
+    {
+      "record": "SC4002",
+      "subject": "SC400",
+      "labels": 1127
+    },
+    {
+      "record": "SC4011",
+      "subject": "SC401",
+      "labels": 1103
+    },
+    {
+      "record": "SC4012",
+      "subject": "SC401",
+      "labels": 1186
+    },
+    {
+      "record": "SC4031",
+      "subject": "SC403",
+      "labels": 952
+    },
+    {
+      "record": "SC4032",
+      "subject": "SC403",
+      "labels": 911
+    },
+    {
+      "record": "SC4081",
+      "subject": "SC408",
+      "labels": 1134
+    },
+    {
+      "record": "SC4082",
+      "subject": "SC408",
+      "labels": 1054
+    },
+    {
+      "record": "SC4101",
+      "subject": "SC410",
+      "labels": 1104
+    },
+    {
+      "record": "SC4102",
+      "subject": "SC410",
+      "labels": 1092
+    },
+    {
+      "record": "SC4111",
+      "subject": "SC411",
+      "labels": 928
+    },
+    {
+      "record": "SC4112",
+      "subject": "SC411",
+      "labels": 802
+    },
+    {
+      "record": "SC4121",
+      "subject": "SC412",
+      "labels": 1052
+    },
+    {
+      "record": "SC4122",
+      "subject": "SC412",
+      "labels": 977
+    },
+    {
+      "record": "SC4141",
+      "subject": "SC414",
+      "labels": 1004
+    },
+    {
+      "record": "SC4142",
+      "subject": "SC414",
+      "labels": 952
+    },
+    {
+      "record": "SC4151",
+      "subject": "SC415",
+      "labels": 952
+    },
+    {
+      "record": "SC4152",
+      "subject": "SC415",
+      "labels": 1762
+    },
+    {
+      "record": "SC4161",
+      "subject": "SC416",
+      "labels": 1144
+    },
+    {
+      "record": "SC4162",
+      "subject": "SC416",
+      "labels": 1003
+    },
+    {
+      "record": "SC4191",
+      "subject": "SC419",
+      "labels": 1535
+    },
+    {
+      "record": "SC4192",
+      "subject": "SC419",
+      "labels": 1274
+    },
+    {
+      "record": "SC4211",
+      "subject": "SC421",
+      "labels": 1578
+    },
+    {
+      "record": "SC4212",
+      "subject": "SC421",
+      "labels": 808
+    },
+    {
+      "record": "SC4221",
+      "subject": "SC422",
+      "labels": 1099
+    },
+    {
+      "record": "SC4222",
+      "subject": "SC422",
+      "labels": 1108
+    },
+    {
+      "record": "SC4231",
+      "subject": "SC423",
+      "labels": 904
+    },
+    {
+      "record": "SC4232",
+      "subject": "SC423",
+      "labels": 1729
+    },
+    {
+      "record": "SC4251",
+      "subject": "SC425",
+      "labels": 972
+    },
+    {
+      "record": "SC4252",
+      "subject": "SC425",
+      "labels": 1020
+    },
+    {
+      "record": "SC4281",
+      "subject": "SC428",
+      "labels": 1127
+    },
+    {
+      "record": "SC4282",
+      "subject": "SC428",
+      "labels": 1070
+    },
+    {
+      "record": "SC4311",
+      "subject": "SC431",
+      "labels": 1054
+    },
+    {
+      "record": "SC4312",
+      "subject": "SC431",
+      "labels": 1181
+    },
+    {
+      "record": "SC4321",
+      "subject": "SC432",
+      "labels": 1560
+    },
+    {
+      "record": "SC4322",
+      "subject": "SC432",
+      "labels": 1021
+    },
+    {
+      "record": "SC4331",
+      "subject": "SC433",
+      "labels": 1888
+    },
+    {
+      "record": "SC4332",
+      "subject": "SC433",
+      "labels": 1312
+    },
+    {
+      "record": "SC4341",
+      "subject": "SC434",
+      "labels": 1501
+    },
+    {
+      "record": "SC4342",
+      "subject": "SC434",
+      "labels": 1582
+    },
+    {
+      "record": "SC4351",
+      "subject": "SC435",
+      "labels": 976
+    },
+    {
+      "record": "SC4352",
+      "subject": "SC435",
+      "labels": 963
+    },
+    {
+      "record": "SC4362",
+      "subject": "SC436",
+      "labels": 824
+    },
+    {
+      "record": "SC4401",
+      "subject": "SC440",
+      "labels": 1064
+    },
+    {
+      "record": "SC4402",
+      "subject": "SC440",
+      "labels": 1072
+    },
+    {
+      "record": "SC4411",
+      "subject": "SC441",
+      "labels": 1078
+    },
+    {
+      "record": "SC4412",
+      "subject": "SC441",
+      "labels": 924
+    },
+    {
+      "record": "SC4431",
+      "subject": "SC443",
+      "labels": 699
+    },
+    {
+      "record": "SC4432",
+      "subject": "SC443",
+      "labels": 962
+    },
+    {
+      "record": "SC4441",
+      "subject": "SC444",
+      "labels": 1195
+    },
+    {
+      "record": "SC4442",
+      "subject": "SC444",
+      "labels": 1092
+    },
+    {
+      "record": "SC4491",
+      "subject": "SC449",
+      "labels": 1101
+    },
+    {
+      "record": "SC4492",
+      "subject": "SC449",
+      "labels": 1040
+    },
+    {
+      "record": "SC4501",
+      "subject": "SC450",
+      "labels": 1326
+    },
+    {
+      "record": "SC4502",
+      "subject": "SC450",
+      "labels": 1103
+    },
+    {
+      "record": "SC4511",
+      "subject": "SC451",
+      "labels": 1087
+    },
+    {
+      "record": "SC4512",
+      "subject": "SC451",
+      "labels": 954
+    },
+    {
+      "record": "SC4522",
+      "subject": "SC452",
+      "labels": 997
+    },
+    {
+      "record": "SC4531",
+      "subject": "SC453",
+      "labels": 1096
+    },
+    {
+      "record": "SC4532",
+      "subject": "SC453",
+      "labels": 1056
+    },
+    {
+      "record": "SC4551",
+      "subject": "SC455",
+      "labels": 1047
+    },
+    {
+      "record": "SC4552",
+      "subject": "SC455",
+      "labels": 1090
+    },
+    {
+      "record": "SC4571",
+      "subject": "SC457",
+      "labels": 1227
+    },
+    {
+      "record": "SC4572",
+      "subject": "SC457",
+      "labels": 1095
+    },
+    {
+      "record": "SC4591",
+      "subject": "SC459",
+      "labels": 1840
+    },
+    {
+      "record": "SC4592",
+      "subject": "SC459",
+      "labels": 1231
+    },
+    {
+      "record": "SC4611",
+      "subject": "SC461",
+      "labels": 1652
+    },
+    {
+      "record": "SC4612",
+      "subject": "SC461",
+      "labels": 1062
+    },
+    {
+      "record": "SC4631",
+      "subject": "SC463",
+      "labels": 1063
+    },
+    {
+      "record": "SC4632",
+      "subject": "SC463",
+      "labels": 1107
+    },
+    {
+      "record": "SC4661",
+      "subject": "SC466",
+      "labels": 2026
+    },
+    {
+      "record": "SC4662",
+      "subject": "SC466",
+      "labels": 1994
+    },
+    {
+      "record": "SC4671",
+      "subject": "SC467",
+      "labels": 1968
+    },
+    {
+      "record": "SC4672",
+      "subject": "SC467",
+      "labels": 1021
+    },
+    {
+      "record": "SC4701",
+      "subject": "SC470",
+      "labels": 1717
+    },
+    {
+      "record": "SC4702",
+      "subject": "SC470",
+      "labels": 1515
+    },
+    {
+      "record": "SC4721",
+      "subject": "SC472",
+      "labels": 1031
+    },
+    {
+      "record": "SC4722",
+      "subject": "SC472",
+      "labels": 1130
+    },
+    {
+      "record": "SC4731",
+      "subject": "SC473",
+      "labels": 2667
+    },
+    {
+      "record": "SC4732",
+      "subject": "SC473",
+      "labels": 2318
+    },
+    {
+      "record": "SC4741",
+      "subject": "SC474",
+      "labels": 2210
+    },
+    {
+      "record": "SC4742",
+      "subject": "SC474",
+      "labels": 1063
+    },
+    {
+      "record": "SC4761",
+      "subject": "SC476",
+      "labels": 1683
+    },
+    {
+      "record": "SC4762",
+      "subject": "SC476",
+      "labels": 2662
+    },
+    {
+      "record": "SC4771",
+      "subject": "SC477",
+      "labels": 1325
+    },
+    {
+      "record": "SC4772",
+      "subject": "SC477",
+      "labels": 1324
+    },
+    {
+      "record": "SC4811",
+      "subject": "SC481",
+      "labels": 1293
+    },
+    {
+      "record": "SC4812",
+      "subject": "SC481",
+      "labels": 1183
+    },
+    {
+      "record": "SC4821",
+      "subject": "SC482",
+      "labels": 1704
+    },
+    {
+      "record": "SC4822",
+      "subject": "SC482",
+      "labels": 1366
+    }
+  ],
+  "n_labels": 112626,
+  "class_counts": [
+    37466,
+    12138,
+    40150,
+    6930,
+    15942
+  ],
+  "seeds": [
+    0,
+    1,
+    2,
+    3,
+    4
+  ],
+  "epochs": 30,
+  "batch_size": 128,
+  "optimizer": "AdamW",
+  "lr": 0.001,
+  "weight_decay": 0.0001
+}
