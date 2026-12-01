@@ -1,0 +1,99 @@
+{
+  "stage": "exploratory pilot on HMC original-50 (used by C on 11-30; not confirmatory)",
+  "rosters": [
+    1,
+    5,
+    9,
+    13,
+    17,
+    21,
+    26,
+    30
+  ],
+  "subjects": 50,
+  "means_macro_f1_pct": {
+    "raw": {
+      "base": 41.72,
+      "before_same": 41.64,
+      "calib_random": 50.85,
+      "calib_cover": 54.01,
+      "calib_entropy": 50.98,
+      "calib_oracle": 62.47
+    },
+    "tma": {
+      "base": 28.77,
+      "before_same": 28.76,
+      "calib_random": 46.25,
+      "calib_cover": 51.36,
+      "calib_entropy": 43.9,
+      "calib_oracle": 60.59
+    }
+  },
+  "contrasts": {
+    "TMA vs raw, uncalibrated (base)": {
+      "mean_pp": -12.95,
+      "ci95_pp": [
+        -15.87,
+        -9.87
+      ],
+      "subjects_positive": "5/50"
+    },
+    "raw: self-calibration (random block) vs uncalibrated, same mask": {
+      "mean_pp": 9.21,
+      "ci95_pp": [
+        8.48,
+        9.94
+      ],
+      "subjects_positive": "50/50"
+    },
+    "TMA + self-calibration (random) vs raw uncalibrated, same mask": {
+      "mean_pp": 4.61,
+      "ci95_pp": [
+        2.81,
+        6.62
+      ],
+      "subjects_positive": "37/50"
+    },
+    "TMA vs raw, both self-calibrated (random)": {
+      "mean_pp": -4.6,
+      "ci95_pp": [
+        -6.25,
+        -2.93
+      ],
+      "subjects_positive": "9/50"
+    },
+    "raw: coverage block vs random": {
+      "mean_pp": 3.16,
+      "ci95_pp": [
+        2.1,
+        4.21
+      ],
+      "subjects_positive": "40/50"
+    },
+    "TMA: coverage block vs random": {
+      "mean_pp": 5.1,
+      "ci95_pp": [
+        3.86,
+        6.35
+      ],
+      "subjects_positive": "45/50"
+    },
+    "raw: entropy block vs random": {
+      "mean_pp": 0.13,
+      "ci95_pp": [
+        -0.47,
+        0.73
+      ],
+      "subjects_positive": "25/50"
+    },
+    "TMA: entropy block vs random": {
+      "mean_pp": -2.35,
+      "ci95_pp": [
+        -3.2,
+        -1.49
+      ],
+      "subjects_positive": "12/50"
+    }
+  },
+  "note": "subject bootstrap 10,000 over HMC subjects; rosters averaged and fixed; exploratory only"
+}

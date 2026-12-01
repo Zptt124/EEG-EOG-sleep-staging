@@ -1,0 +1,24 @@
+roster 1 done (50 nights)
+<pilot_dir>/05_validity.py:254: RuntimeWarning: Mean of empty slice
+  diff=float((fc - fo).mean()), diff_present=float(np.nanmean(fcp - fop)),
+roster 5 done (50 nights)
+<pilot_dir>/05_validity.py:254: RuntimeWarning: Mean of empty slice
+  diff=float((fc - fo).mean()), diff_present=float(np.nanmean(fcp - fop)),
+roster 9 done (50 nights)
+<pilot_dir>/05_validity.py:254: RuntimeWarning: Mean of empty slice
+  diff=float((fc - fo).mean()), diff_present=float(np.nanmean(fcp - fop)),
+roster 13 done (50 nights)
+<pilot_dir>/05_validity.py:254: RuntimeWarning: Mean of empty slice
+  diff=float((fc - fo).mean()), diff_present=float(np.nanmean(fcp - fop)),
+roster 17 done (50 nights)
+<pilot_dir>/05_validity.py:254: RuntimeWarning: Mean of empty slice
+  diff=float((fc - fo).mean()), diff_present=float(np.nanmean(fcp - fop)),
+roster 21 done (50 nights)
+<pilot_dir>/05_validity.py:254: RuntimeWarning: Mean of empty slice
+  diff=float((fc - fo).mean()), diff_present=float(np.nanmean(fcp - fop)),
+roster 26 done (50 nights)
+<pilot_dir>/05_validity.py:254: RuntimeWarning: Mean of empty slice
+  diff=float((fc - fo).mean()), diff_present=float(np.nanmean(fcp - fop)),
+roster 30 done (50 nights)
+{"perm - random": {"mean": 0.08, "ci95": [-0.1, 0.25], "positive": "30/50"}, "cover - random": {"mean": 3.05, "ci95": [1.97, 4.13], "positive": "40/50"}, "cover_nc - random": {"mean": 3.84, "ci95": [2.94, 4.8], "positive": "45/50"}, "entropy - random": {"mean": -0.33, "ci95": [-0.92, 0.27], "positive": "18/50"}, "kcenter - random": {"mean": 1.21, "ci95": [0.13, 2.27], "positive": "32/50"}, "kcenter95 - random": {"mean": 1.69, "ci95": [0.7, 2.68], "positive": "36/50"}, "kmeans5 - random": {"mean": 2.16, "ci95": [1.24, 3.08], "positive": "36/50"}, "withinvar - random": {"mean": 0.29, "ci95": [-1.0, 1.54], "positive": "30/50"}, "upass - random": {"mean": -0.41, "ci95": [-0.96, 0.11], "positive": "25/50"}, "mid25 - random": {"mean": 0.43, "ci95": [-0.56, 1.42], "positive": "27/50"}, "mid40 - random": {"mean": -0.57, "ci95": [-1.61, 0.48], "positive": "19/50"}, "mid50 - random": {"mean": 0.06, "ci95": [-1.11, 1.14], "positive": "29/50"}, "mid60 - random": {"mean": -0.1, "ci95": [-1.14, 0.97], "positive": "24/50"}, "oracle - random": {"mean": 10.85, "ci95": [10.03, 11.8], "positive": "50/50"}, "random_abs": 9.21}
+DONE

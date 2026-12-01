@@ -1,0 +1,3473 @@
+{
+ "stage": "exploratory validity check, HMC original-50, raw features, 8 rosters",
+ "rules_locked": {
+  "primary_delta_min": 30,
+  "cover_minus_random": {
+   "lower_gt": 0,
+   "point_ge": 1.5,
+   "max_decay_vs_delta0": 0.5
+  },
+  "cover_minus_mid50_and_perm": {
+   "lower_gt": 0,
+   "or_point_ge": 1.0
+  }
+ },
+ "comparisons": {
+  "cover - cover_nc": {
+   "delta_0min": {
+    "full": {
+     "mean": -0.83,
+     "ci95": [
+      -2.01,
+      0.26
+     ],
+     "positive": "19/50"
+    },
+    "present_classes": {
+     "mean": -0.83,
+     "ci95": [
+      -1.99,
+      0.23
+     ],
+     "positive": "19/50"
+    },
+    "mask_median_epochs": 786.375,
+    "frac_comparisons_missing_class": 0.02
+   },
+   "delta_5min": {
+    "full": {
+     "mean": -0.84,
+     "ci95": [
+      -1.99,
+      0.22
+     ],
+     "positive": "21/50"
+    },
+    "present_classes": {
+     "mean": -0.84,
+     "ci95": [
+      -1.99,
+      0.24
+     ],
+     "positive": "21/50"
+    },
+    "mask_median_epochs": 763.875,
+    "frac_comparisons_missing_class": 0.02
+   },
+   "delta_15min": {
+    "full": {
+     "mean": -0.83,
+     "ci95": [
+      -2.0,
+      0.22
+     ],
+     "positive": "19/50"
+    },
+    "present_classes": {
+     "mean": -0.83,
+     "ci95": [
+      -2.02,
+      0.22
+     ],
+     "positive": "19/50"
+    },
+    "mask_median_epochs": 704.5,
+    "frac_comparisons_missing_class": 0.02
+   },
+   "delta_30min": {
+    "full": {
+     "mean": -0.87,
+     "ci95": [
+      -2.09,
+      0.18
+     ],
+     "positive": "17/50"
+    },
+    "present_classes": {
+     "mean": -0.87,
+     "ci95": [
+      -2.07,
+      0.2
+     ],
+     "positive": "17/50"
+    },
+    "mask_median_epochs": 631.875,
+    "frac_comparisons_missing_class": 0.02
+   },
+   "delta_60min": {
+    "full": {
+     "mean": -0.75,
+     "ci95": [
+      -1.94,
+      0.36
+     ],
+     "positive": "17/50"
+    },
+    "present_classes": {
+     "mean": -0.94,
+     "ci95": [
+      -2.54,
+      0.45
+     ],
+     "positive": "17/50"
+    },
+    "mask_median_epochs": 493.125,
+    "frac_comparisons_missing_class": 0.06
+   },
+   "delta_90min": {
+    "full": {
+     "mean": -0.55,
+     "ci95": [
+      -1.79,
+      0.65
+     ],
+     "positive": "20/50"
+    },
+    "present_classes": {
+     "mean": -0.76,
+     "ci95": [
+      -2.41,
+      0.66
+     ],
+     "positive": "19/50"
+    },
+    "mask_median_epochs": 378.75,
+    "frac_comparisons_missing_class": 0.152
+   }
+  },
+  "cover - entropy": {
+   "delta_0min": {
+    "full": {
+     "mean": 3.2,
+     "ci95": [
+      1.95,
+      4.49
+     ],
+     "positive": "35/50"
+    },
+    "present_classes": {
+     "mean": 3.22,
+     "ci95": [
+      1.94,
+      4.55
+     ],
+     "positive": "35/50"
+    },
+    "mask_median_epochs": 757.5,
+    "frac_comparisons_missing_class": 0.02
+   },
+   "delta_5min": {
+    "full": {
+     "mean": 3.25,
+     "ci95": [
+      1.98,
+      4.52
+     ],
+     "positive": "35/50"
+    },
+    "present_classes": {
+     "mean": 3.27,
+     "ci95": [
+      1.98,
+      4.57
+     ],
+     "positive": "35/50"
+    },
+    "mask_median_epochs": 720.25,
+    "frac_comparisons_missing_class": 0.02
+   },
+   "delta_15min": {
+    "full": {
+     "mean": 3.2,
+     "ci95": [
+      1.96,
+      4.5
+     ],
+     "positive": "36/50"
+    },
+    "present_classes": {
+     "mean": 3.24,
+     "ci95": [
+      2.03,
+      4.48
+     ],
+     "positive": "36/50"
+    },
+    "mask_median_epochs": 648.375,
+    "frac_comparisons_missing_class": 0.025
+   },
+   "delta_30min": {
+    "full": {
+     "mean": 3.03,
+     "ci95": [
+      1.88,
+      4.2
+     ],
+     "positive": "35/50"
+    },
+    "present_classes": {
+     "mean": 3.06,
+     "ci95": [
+      1.89,
+      4.24
+     ],
+     "positive": "35/50"
+    },
+    "mask_median_epochs": 551.625,
+    "frac_comparisons_missing_class": 0.033
+   },
+   "delta_60min": {
+    "full": {
+     "mean": 2.85,
+     "ci95": [
+      1.7,
+      3.98
+     ],
+     "positive": "37/50"
+    },
+    "present_classes": {
+     "mean": 2.85,
+     "ci95": [
+      1.58,
+      4.09
+     ],
+     "positive": "37/50"
+    },
+    "mask_median_epochs": 412.125,
+    "frac_comparisons_missing_class": 0.1
+   },
+   "delta_90min": {
+    "full": {
+     "mean": 2.81,
+     "ci95": [
+      1.58,
+      4.03
+     ],
+     "positive": "37/50"
+    },
+    "present_classes": {
+     "mean": 2.92,
+     "ci95": [
+      1.51,
+      4.33
+     ],
+     "positive": "36/50"
+    },
+    "mask_median_epochs": 291.375,
+    "frac_comparisons_missing_class": 0.287
+   }
+  },
+  "cover - kcenter": {
+   "delta_0min": {
+    "full": {
+     "mean": 1.73,
+     "ci95": [
+      0.56,
+      2.99
+     ],
+     "positive": "28/50"
+    },
+    "present_classes": {
+     "mean": 1.76,
+     "ci95": [
+      0.58,
+      3.02
+     ],
+     "positive": "28/50"
+    },
+    "mask_median_epochs": 773.25,
+    "frac_comparisons_missing_class": 0.035
+   },
+   "delta_5min": {
+    "full": {
+     "mean": 1.79,
+     "ci95": [
+      0.6,
+      3.07
+     ],
+     "positive": "28/50"
+    },
+    "present_classes": {
+     "mean": 1.83,
+     "ci95": [
+      0.63,
+      3.12
+     ],
+     "positive": "28/50"
+    },
+    "mask_median_epochs": 745.75,
+    "frac_comparisons_missing_class": 0.048
+   },
+   "delta_15min": {
+    "full": {
+     "mean": 1.71,
+     "ci95": [
+      0.52,
+      2.97
+     ],
+     "positive": "27/50"
+    },
+    "present_classes": {
+     "mean": 1.75,
+     "ci95": [
+      0.55,
+      3.01
+     ],
+     "positive": "27/50"
+    },
+    "mask_median_epochs": 688.875,
+    "frac_comparisons_missing_class": 0.048
+   },
+   "delta_30min": {
+    "full": {
+     "mean": 1.67,
+     "ci95": [
+      0.43,
+      2.97
+     ],
+     "positive": "28/50"
+    },
+    "present_classes": {
+     "mean": 1.73,
+     "ci95": [
+      0.49,
+      3.09
+     ],
+     "positive": "28/50"
+    },
+    "mask_median_epochs": 609.75,
+    "frac_comparisons_missing_class": 0.058
+   },
+   "delta_60min": {
+    "full": {
+     "mean": 1.58,
+     "ci95": [
+      0.42,
+      2.81
+     ],
+     "positive": "29/50"
+    },
+    "present_classes": {
+     "mean": 1.6,
+     "ci95": [
+      0.39,
+      2.87
+     ],
+     "positive": "29/50"
+    },
+    "mask_median_epochs": 473.1875,
+    "frac_comparisons_missing_class": 0.105
+   },
+   "delta_90min": {
+    "full": {
+     "mean": 1.19,
+     "ci95": [
+      0.04,
+      2.36
+     ],
+     "positive": "31/50"
+    },
+    "present_classes": {
+     "mean": 1.43,
+     "ci95": [
+      0.01,
+      3.0
+     ],
+     "positive": "29/50"
+    },
+    "mask_median_epochs": 356.75,
+    "frac_comparisons_missing_class": 0.265
+   }
+  },
+  "cover - kcenter95": {
+   "delta_0min": {
+    "full": {
+     "mean": 1.32,
+     "ci95": [
+      0.39,
+      2.35
+     ],
+     "positive": "28/50"
+    },
+    "present_classes": {
+     "mean": 1.32,
+     "ci95": [
+      0.37,
+      2.36
+     ],
+     "positive": "28/50"
+    },
+    "mask_median_epochs": 794.375,
+    "frac_comparisons_missing_class": 0.02
+   },
+   "delta_5min": {
+    "full": {
+     "mean": 1.31,
+     "ci95": [
+      0.4,
+      2.29
+     ],
+     "positive": "28/50"
+    },
+    "present_classes": {
+     "mean": 1.31,
+     "ci95": [
+      0.4,
+      2.29
+     ],
+     "positive": "28/50"
+    },
+    "mask_median_epochs": 768.125,
+    "frac_comparisons_missing_class": 0.02
+   },
+   "delta_15min": {
+    "full": {
+     "mean": 1.25,
+     "ci95": [
+      0.37,
+      2.22
+     ],
+     "positive": "27/50"
+    },
+    "present_classes": {
+     "mean": 1.25,
+     "ci95": [
+      0.35,
+      2.24
+     ],
+     "positive": "27/50"
+    },
+    "mask_median_epochs": 722.875,
+    "frac_comparisons_missing_class": 0.02
+   },
+   "delta_30min": {
+    "full": {
+     "mean": 1.13,
+     "ci95": [
+      0.25,
+      2.09
+     ],
+     "positive": "26/50"
+    },
+    "present_classes": {
+     "mean": 1.13,
+     "ci95": [
+      0.26,
+      2.1
+     ],
+     "positive": "26/50"
+    },
+    "mask_median_epochs": 659.125,
+    "frac_comparisons_missing_class": 0.02
+   },
+   "delta_60min": {
+    "full": {
+     "mean": 1.38,
+     "ci95": [
+      0.47,
+      2.39
+     ],
+     "positive": "26/50"
+    },
+    "present_classes": {
+     "mean": 1.28,
+     "ci95": [
+      0.32,
+      2.33
+     ],
+     "positive": "26/50"
+    },
+    "mask_median_epochs": 528.125,
+    "frac_comparisons_missing_class": 0.058
+   },
+   "delta_90min": {
+    "full": {
+     "mean": 1.18,
+     "ci95": [
+      0.3,
+      2.12
+     ],
+     "positive": "28/50"
+    },
+    "present_classes": {
+     "mean": 1.07,
+     "ci95": [
+      0.05,
+      2.1
+     ],
+     "positive": "28/50"
+    },
+    "mask_median_epochs": 393.375,
+    "frac_comparisons_missing_class": 0.16
+   }
+  },
+  "cover - kmeans5": {
+   "delta_0min": {
+    "full": {
+     "mean": 0.89,
+     "ci95": [
+      -0.04,
+      1.77
+     ],
+     "positive": "29/50"
+    },
+    "present_classes": {
+     "mean": 0.87,
+     "ci95": [
+      -0.02,
+      1.76
+     ],
+     "positive": "29/50"
+    },
+    "mask_median_epochs": 785.875,
+    "frac_comparisons_missing_class": 0.02
+   },
+   "delta_5min": {
+    "full": {
+     "mean": 0.92,
+     "ci95": [
+      -0.01,
+      1.79
+     ],
+     "positive": "29/50"
+    },
+    "present_classes": {
+     "mean": 0.9,
+     "ci95": [
+      0.01,
+      1.78
+     ],
+     "positive": "29/50"
+    },
+    "mask_median_epochs": 760.625,
+    "frac_comparisons_missing_class": 0.02
+   },
+   "delta_15min": {
+    "full": {
+     "mean": 0.82,
+     "ci95": [
+      -0.08,
+      1.69
+     ],
+     "positive": "29/50"
+    },
+    "present_classes": {
+     "mean": 0.8,
+     "ci95": [
+      -0.11,
+      1.67
+     ],
+     "positive": "29/50"
+    },
+    "mask_median_epochs": 710.75,
+    "frac_comparisons_missing_class": 0.02
+   },
+   "delta_30min": {
+    "full": {
+     "mean": 0.74,
+     "ci95": [
+      -0.27,
+      1.68
+     ],
+     "positive": "27/50"
+    },
+    "present_classes": {
+     "mean": 0.71,
+     "ci95": [
+      -0.28,
+      1.67
+     ],
+     "positive": "27/50"
+    },
+    "mask_median_epochs": 628.125,
+    "frac_comparisons_missing_class": 0.025
+   },
+   "delta_60min": {
+    "full": {
+     "mean": 0.76,
+     "ci95": [
+      -0.17,
+      1.66
+     ],
+     "positive": "27/50"
+    },
+    "present_classes": {
+     "mean": 0.58,
+     "ci95": [
+      -0.63,
+      1.66
+     ],
+     "positive": "27/50"
+    },
+    "mask_median_epochs": 495.75,
+    "frac_comparisons_missing_class": 0.07
+   },
+   "delta_90min": {
+    "full": {
+     "mean": 0.61,
+     "ci95": [
+      -0.28,
+      1.47
+     ],
+     "positive": "23/50"
+    },
+    "present_classes": {
+     "mean": 0.4,
+     "ci95": [
+      -0.81,
+      1.47
+     ],
+     "positive": "23/50"
+    },
+    "mask_median_epochs": 384.75,
+    "frac_comparisons_missing_class": 0.198
+   }
+  },
+  "cover - mid25": {
+   "delta_0min": {
+    "full": {
+     "mean": 2.41,
+     "ci95": [
+      1.04,
+      3.8
+     ],
+     "positive": "33/50"
+    },
+    "present_classes": {
+     "mean": 2.46,
+     "ci95": [
+      1.04,
+      3.93
+     ],
+     "positive": "33/50"
+    },
+    "mask_median_epochs": 762.625,
+    "frac_comparisons_missing_class": 0.037
+   },
+   "delta_5min": {
+    "full": {
+     "mean": 2.32,
+     "ci95": [
+      0.94,
+      3.8
+     ],
+     "positive": "33/50"
+    },
+    "present_classes": {
+     "mean": 2.37,
+     "ci95": [
+      0.94,
+      3.84
+     ],
+     "positive": "33/50"
+    },
+    "mask_median_epochs": 734.25,
+    "frac_comparisons_missing_class": 0.037
+   },
+   "delta_15min": {
+    "full": {
+     "mean": 2.24,
+     "ci95": [
+      0.84,
+      3.7
+     ],
+     "positive": "32/50"
+    },
+    "present_classes": {
+     "mean": 2.3,
+     "ci95": [
+      0.86,
+      3.78
+     ],
+     "positive": "32/50"
+    },
+    "mask_median_epochs": 671.5,
+    "frac_comparisons_missing_class": 0.037
+   },
+   "delta_30min": {
+    "full": {
+     "mean": 2.14,
+     "ci95": [
+      0.79,
+      3.52
+     ],
+     "positive": "35/50"
+    },
+    "present_classes": {
+     "mean": 2.2,
+     "ci95": [
+      0.79,
+      3.69
+     ],
+     "positive": "35/50"
+    },
+    "mask_median_epochs": 579.625,
+    "frac_comparisons_missing_class": 0.037
+   },
+   "delta_60min": {
+    "full": {
+     "mean": 2.18,
+     "ci95": [
+      0.84,
+      3.48
+     ],
+     "positive": "38/50"
+    },
+    "present_classes": {
+     "mean": 2.29,
+     "ci95": [
+      0.81,
+      3.74
+     ],
+     "positive": "38/50"
+    },
+    "mask_median_epochs": 436.125,
+    "frac_comparisons_missing_class": 0.12
+   },
+   "delta_90min": {
+    "full": {
+     "mean": 1.78,
+     "ci95": [
+      0.35,
+      3.19
+     ],
+     "positive": "36/50"
+    },
+    "present_classes": {
+     "mean": 2.69,
+     "ci95": [
+      0.66,
+      4.96
+     ],
+     "positive": "36/50"
+    },
+    "mask_median_epochs": 314.0,
+    "frac_comparisons_missing_class": 0.318
+   }
+  },
+  "cover - mid40": {
+   "delta_0min": {
+    "full": {
+     "mean": 3.57,
+     "ci95": [
+      2.29,
+      4.96
+     ],
+     "positive": "40/50"
+    },
+    "present_classes": {
+     "mean": 3.59,
+     "ci95": [
+      2.29,
+      4.95
+     ],
+     "positive": "40/50"
+    },
+    "mask_median_epochs": 762.0,
+    "frac_comparisons_missing_class": 0.02
+   },
+   "delta_5min": {
+    "full": {
+     "mean": 3.51,
+     "ci95": [
+      2.25,
+      4.82
+     ],
+     "positive": "39/50"
+    },
+    "present_classes": {
+     "mean": 3.53,
+     "ci95": [
+      2.29,
+      4.89
+     ],
+     "positive": "39/50"
+    },
+    "mask_median_epochs": 726.0,
+    "frac_comparisons_missing_class": 0.02
+   },
+   "delta_15min": {
+    "full": {
+     "mean": 3.42,
+     "ci95": [
+      2.16,
+      4.73
+     ],
+     "positive": "39/50"
+    },
+    "present_classes": {
+     "mean": 3.43,
+     "ci95": [
+      2.17,
+      4.75
+     ],
+     "positive": "39/50"
+    },
+    "mask_median_epochs": 672.25,
+    "frac_comparisons_missing_class": 0.02
+   },
+   "delta_30min": {
+    "full": {
+     "mean": 3.31,
+     "ci95": [
+      2.14,
+      4.59
+     ],
+     "positive": "40/50"
+    },
+    "present_classes": {
+     "mean": 3.35,
+     "ci95": [
+      2.15,
+      4.64
+     ],
+     "positive": "40/50"
+    },
+    "mask_median_epochs": 602.125,
+    "frac_comparisons_missing_class": 0.04
+   },
+   "delta_60min": {
+    "full": {
+     "mean": 2.77,
+     "ci95": [
+      1.53,
+      4.12
+     ],
+     "positive": "38/50"
+    },
+    "present_classes": {
+     "mean": 2.75,
+     "ci95": [
+      1.52,
+      4.16
+     ],
+     "positive": "38/50"
+    },
+    "mask_median_epochs": 456.875,
+    "frac_comparisons_missing_class": 0.08
+   },
+   "delta_90min": {
+    "full": {
+     "mean": 2.01,
+     "ci95": [
+      0.63,
+      3.5
+     ],
+     "positive": "28/50"
+    },
+    "present_classes": {
+     "mean": 1.97,
+     "ci95": [
+      0.58,
+      3.51
+     ],
+     "positive": "28/50"
+    },
+    "mask_median_epochs": 330.25,
+    "frac_comparisons_missing_class": 0.215
+   }
+  },
+  "cover - mid50": {
+   "delta_0min": {
+    "full": {
+     "mean": 2.83,
+     "ci95": [
+      1.33,
+      4.45
+     ],
+     "positive": "33/50"
+    },
+    "present_classes": {
+     "mean": 2.84,
+     "ci95": [
+      1.39,
+      4.53
+     ],
+     "positive": "33/50"
+    },
+    "mask_median_epochs": 762.0,
+    "frac_comparisons_missing_class": 0.02
+   },
+   "delta_5min": {
+    "full": {
+     "mean": 2.76,
+     "ci95": [
+      1.29,
+      4.39
+     ],
+     "positive": "33/50"
+    },
+    "present_classes": {
+     "mean": 2.77,
+     "ci95": [
+      1.28,
+      4.45
+     ],
+     "positive": "33/50"
+    },
+    "mask_median_epochs": 729.0,
+    "frac_comparisons_missing_class": 0.02
+   },
+   "delta_15min": {
+    "full": {
+     "mean": 2.63,
+     "ci95": [
+      1.13,
+      4.28
+     ],
+     "positive": "33/50"
+    },
+    "present_classes": {
+     "mean": 2.68,
+     "ci95": [
+      1.19,
+      4.35
+     ],
+     "positive": "33/50"
+    },
+    "mask_median_epochs": 668.0,
+    "frac_comparisons_missing_class": 0.04
+   },
+   "delta_30min": {
+    "full": {
+     "mean": 2.55,
+     "ci95": [
+      1.11,
+      4.12
+     ],
+     "positive": "34/50"
+    },
+    "present_classes": {
+     "mean": 2.59,
+     "ci95": [
+      1.13,
+      4.19
+     ],
+     "positive": "34/50"
+    },
+    "mask_median_epochs": 584.5,
+    "frac_comparisons_missing_class": 0.04
+   },
+   "delta_60min": {
+    "full": {
+     "mean": 2.15,
+     "ci95": [
+      0.7,
+      3.71
+     ],
+     "positive": "34/50"
+    },
+    "present_classes": {
+     "mean": 2.22,
+     "ci95": [
+      0.76,
+      3.81
+     ],
+     "positive": "34/50"
+    },
+    "mask_median_epochs": 450.125,
+    "frac_comparisons_missing_class": 0.085
+   },
+   "delta_90min": {
+    "full": {
+     "mean": 2.08,
+     "ci95": [
+      0.54,
+      3.66
+     ],
+     "positive": "32/50"
+    },
+    "present_classes": {
+     "mean": 2.35,
+     "ci95": [
+      0.68,
+      4.1
+     ],
+     "positive": "32/50"
+    },
+    "mask_median_epochs": 326.0,
+    "frac_comparisons_missing_class": 0.195
+   }
+  },
+  "cover - mid60": {
+   "delta_0min": {
+    "full": {
+     "mean": 3.09,
+     "ci95": [
+      1.52,
+      4.76
+     ],
+     "positive": "34/50"
+    },
+    "present_classes": {
+     "mean": 3.1,
+     "ci95": [
+      1.49,
+      4.77
+     ],
+     "positive": "34/50"
+    },
+    "mask_median_epochs": 758.5,
+    "frac_comparisons_missing_class": 0.02
+   },
+   "delta_5min": {
+    "full": {
+     "mean": 3.16,
+     "ci95": [
+      1.57,
+      4.83
+     ],
+     "positive": "34/50"
+    },
+    "present_classes": {
+     "mean": 3.17,
+     "ci95": [
+      1.62,
+      4.85
+     ],
+     "positive": "34/50"
+    },
+    "mask_median_epochs": 729.0,
+    "frac_comparisons_missing_class": 0.02
+   },
+   "delta_15min": {
+    "full": {
+     "mean": 3.14,
+     "ci95": [
+      1.59,
+      4.82
+     ],
+     "positive": "36/50"
+    },
+    "present_classes": {
+     "mean": 3.15,
+     "ci95": [
+      1.58,
+      4.83
+     ],
+     "positive": "36/50"
+    },
+    "mask_median_epochs": 665.5,
+    "frac_comparisons_missing_class": 0.02
+   },
+   "delta_30min": {
+    "full": {
+     "mean": 2.99,
+     "ci95": [
+      1.34,
+      4.71
+     ],
+     "positive": "35/50"
+    },
+    "present_classes": {
+     "mean": 3.01,
+     "ci95": [
+      1.4,
+      4.72
+     ],
+     "positive": "35/50"
+    },
+    "mask_median_epochs": 581.5,
+    "frac_comparisons_missing_class": 0.02
+   },
+   "delta_60min": {
+    "full": {
+     "mean": 2.77,
+     "ci95": [
+      0.96,
+      4.77
+     ],
+     "positive": "32/50"
+    },
+    "present_classes": {
+     "mean": 2.75,
+     "ci95": [
+      0.9,
+      4.73
+     ],
+     "positive": "32/50"
+    },
+    "mask_median_epochs": 421.625,
+    "frac_comparisons_missing_class": 0.092
+   },
+   "delta_90min": {
+    "full": {
+     "mean": 2.62,
+     "ci95": [
+      0.86,
+      4.41
+     ],
+     "positive": "34/50"
+    },
+    "present_classes": {
+     "mean": 2.61,
+     "ci95": [
+      0.76,
+      4.54
+     ],
+     "positive": "35/50"
+    },
+    "mask_median_epochs": 300.375,
+    "frac_comparisons_missing_class": 0.23
+   }
+  },
+  "cover - oracle": {
+   "delta_0min": {
+    "full": {
+     "mean": -8.07,
+     "ci95": [
+      -9.36,
+      -6.92
+     ],
+     "positive": "0/50"
+    },
+    "present_classes": {
+     "mean": -8.11,
+     "ci95": [
+      -9.4,
+      -6.98
+     ],
+     "positive": "0/50"
+    },
+    "mask_median_epochs": 766.125,
+    "frac_comparisons_missing_class": 0.02
+   },
+   "delta_5min": {
+    "full": {
+     "mean": -8.0,
+     "ci95": [
+      -9.28,
+      -6.85
+     ],
+     "positive": "0/50"
+    },
+    "present_classes": {
+     "mean": -8.05,
+     "ci95": [
+      -9.32,
+      -6.89
+     ],
+     "positive": "0/50"
+    },
+    "mask_median_epochs": 736.0,
+    "frac_comparisons_missing_class": 0.022
+   },
+   "delta_15min": {
+    "full": {
+     "mean": -7.9,
+     "ci95": [
+      -9.16,
+      -6.73
+     ],
+     "positive": "0/50"
+    },
+    "present_classes": {
+     "mean": -7.95,
+     "ci95": [
+      -9.2,
+      -6.79
+     ],
+     "positive": "0/50"
+    },
+    "mask_median_epochs": 674.75,
+    "frac_comparisons_missing_class": 0.022
+   },
+   "delta_30min": {
+    "full": {
+     "mean": -8.0,
+     "ci95": [
+      -9.35,
+      -6.8
+     ],
+     "positive": "0/50"
+    },
+    "present_classes": {
+     "mean": -8.12,
+     "ci95": [
+      -9.53,
+      -6.86
+     ],
+     "positive": "0/50"
+    },
+    "mask_median_epochs": 579.25,
+    "frac_comparisons_missing_class": 0.035
+   },
+   "delta_60min": {
+    "full": {
+     "mean": -7.35,
+     "ci95": [
+      -8.58,
+      -6.23
+     ],
+     "positive": "0/50"
+    },
+    "present_classes": {
+     "mean": -7.71,
+     "ci95": [
+      -9.22,
+      -6.41
+     ],
+     "positive": "0/50"
+    },
+    "mask_median_epochs": 430.625,
+    "frac_comparisons_missing_class": 0.1
+   },
+   "delta_90min": {
+    "full": {
+     "mean": -6.65,
+     "ci95": [
+      -7.74,
+      -5.63
+     ],
+     "positive": "0/50"
+    },
+    "present_classes": {
+     "mean": -7.4,
+     "ci95": [
+      -8.79,
+      -6.16
+     ],
+     "positive": "0/50"
+    },
+    "mask_median_epochs": 310.375,
+    "frac_comparisons_missing_class": 0.268
+   }
+  },
+  "cover - perm": {
+   "delta_0min": {
+    "full": {
+     "mean": 2.91,
+     "ci95": [
+      1.86,
+      3.97
+     ],
+     "positive": "38/50"
+    },
+    "present_classes": {
+     "mean": 2.93,
+     "ci95": [
+      1.87,
+      4.0
+     ],
+     "positive": "38/50"
+    },
+    "mask_median_epochs": 755.5,
+    "frac_comparisons_missing_class": 0.026
+   },
+   "delta_5min": {
+    "full": {
+     "mean": 2.92,
+     "ci95": [
+      1.87,
+      3.96
+     ],
+     "positive": "38/50"
+    },
+    "present_classes": {
+     "mean": 2.95,
+     "ci95": [
+      1.9,
+      4.01
+     ],
+     "positive": "38/50"
+    },
+    "mask_median_epochs": 717.5,
+    "frac_comparisons_missing_class": 0.029
+   },
+   "delta_15min": {
+    "full": {
+     "mean": 2.9,
+     "ci95": [
+      1.9,
+      3.9
+     ],
+     "positive": "39/50"
+    },
+    "present_classes": {
+     "mean": 2.93,
+     "ci95": [
+      1.92,
+      3.97
+     ],
+     "positive": "39/50"
+    },
+    "mask_median_epochs": 637.5,
+    "frac_comparisons_missing_class": 0.033
+   },
+   "delta_30min": {
+    "full": {
+     "mean": 2.73,
+     "ci95": [
+      1.72,
+      3.72
+     ],
+     "positive": "39/50"
+    },
+    "present_classes": {
+     "mean": 2.76,
+     "ci95": [
+      1.76,
+      3.74
+     ],
+     "positive": "39/50"
+    },
+    "mask_median_epochs": 553.1875,
+    "frac_comparisons_missing_class": 0.041
+   },
+   "delta_60min": {
+    "full": {
+     "mean": 2.63,
+     "ci95": [
+      1.66,
+      3.61
+     ],
+     "positive": "37/50"
+    },
+    "present_classes": {
+     "mean": 2.68,
+     "ci95": [
+      1.59,
+      3.77
+     ],
+     "positive": "37/50"
+    },
+    "mask_median_epochs": 421.375,
+    "frac_comparisons_missing_class": 0.1
+   },
+   "delta_90min": {
+    "full": {
+     "mean": 2.44,
+     "ci95": [
+      1.48,
+      3.4
+     ],
+     "positive": "36/50"
+    },
+    "present_classes": {
+     "mean": 2.66,
+     "ci95": [
+      1.53,
+      3.78
+     ],
+     "positive": "37/50"
+    },
+    "mask_median_epochs": 300.625,
+    "frac_comparisons_missing_class": 0.266
+   }
+  },
+  "cover - random": {
+   "delta_0min": {
+    "full": {
+     "mean": 3.0,
+     "ci95": [
+      1.91,
+      4.06
+     ],
+     "positive": "40/50"
+    },
+    "present_classes": {
+     "mean": 3.02,
+     "ci95": [
+      1.94,
+      4.08
+     ],
+     "positive": "40/50"
+    },
+    "mask_median_epochs": 755.5,
+    "frac_comparisons_missing_class": 0.024
+   },
+   "delta_5min": {
+    "full": {
+     "mean": 3.02,
+     "ci95": [
+      1.92,
+      4.1
+     ],
+     "positive": "39/50"
+    },
+    "present_classes": {
+     "mean": 3.04,
+     "ci95": [
+      1.96,
+      4.14
+     ],
+     "positive": "39/50"
+    },
+    "mask_median_epochs": 717.5,
+    "frac_comparisons_missing_class": 0.026
+   },
+   "delta_15min": {
+    "full": {
+     "mean": 3.01,
+     "ci95": [
+      1.93,
+      4.08
+     ],
+     "positive": "38/50"
+    },
+    "present_classes": {
+     "mean": 3.04,
+     "ci95": [
+      1.96,
+      4.09
+     ],
+     "positive": "38/50"
+    },
+    "mask_median_epochs": 637.5,
+    "frac_comparisons_missing_class": 0.03
+   },
+   "delta_30min": {
+    "full": {
+     "mean": 2.88,
+     "ci95": [
+      1.86,
+      3.9
+     ],
+     "positive": "38/50"
+    },
+    "present_classes": {
+     "mean": 2.91,
+     "ci95": [
+      1.87,
+      3.96
+     ],
+     "positive": "39/50"
+    },
+    "mask_median_epochs": 537.5,
+    "frac_comparisons_missing_class": 0.04
+   },
+   "delta_60min": {
+    "full": {
+     "mean": 2.86,
+     "ci95": [
+      1.84,
+      3.85
+     ],
+     "positive": "39/50"
+    },
+    "present_classes": {
+     "mean": 2.93,
+     "ci95": [
+      1.78,
+      4.1
+     ],
+     "positive": "39/50"
+    },
+    "mask_median_epochs": 400.75,
+    "frac_comparisons_missing_class": 0.103
+   },
+   "delta_90min": {
+    "full": {
+     "mean": 2.63,
+     "ci95": [
+      1.71,
+      3.54
+     ],
+     "positive": "38/50"
+    },
+    "present_classes": {
+     "mean": 2.88,
+     "ci95": [
+      1.76,
+      4.0
+     ],
+     "positive": "38/50"
+    },
+    "mask_median_epochs": 291.125,
+    "frac_comparisons_missing_class": 0.273
+   }
+  },
+  "cover - upass": {
+   "delta_0min": {
+    "full": {
+     "mean": 3.2,
+     "ci95": [
+      1.87,
+      4.5
+     ],
+     "positive": "37/50"
+    },
+    "present_classes": {
+     "mean": 3.22,
+     "ci95": [
+      1.91,
+      4.56
+     ],
+     "positive": "37/50"
+    },
+    "mask_median_epochs": 759.0,
+    "frac_comparisons_missing_class": 0.02
+   },
+   "delta_5min": {
+    "full": {
+     "mean": 3.28,
+     "ci95": [
+      1.98,
+      4.63
+     ],
+     "positive": "37/50"
+    },
+    "present_classes": {
+     "mean": 3.31,
+     "ci95": [
+      2.01,
+      4.65
+     ],
+     "positive": "37/50"
+    },
+    "mask_median_epochs": 722.75,
+    "frac_comparisons_missing_class": 0.02
+   },
+   "delta_15min": {
+    "full": {
+     "mean": 3.27,
+     "ci95": [
+      1.95,
+      4.58
+     ],
+     "positive": "37/50"
+    },
+    "present_classes": {
+     "mean": 3.3,
+     "ci95": [
+      2.01,
+      4.62
+     ],
+     "positive": "37/50"
+    },
+    "mask_median_epochs": 650.9375,
+    "frac_comparisons_missing_class": 0.022
+   },
+   "delta_30min": {
+    "full": {
+     "mean": 3.16,
+     "ci95": [
+      1.9,
+      4.45
+     ],
+     "positive": "38/50"
+    },
+    "present_classes": {
+     "mean": 3.21,
+     "ci95": [
+      1.91,
+      4.5
+     ],
+     "positive": "38/50"
+    },
+    "mask_median_epochs": 562.1875,
+    "frac_comparisons_missing_class": 0.04
+   },
+   "delta_60min": {
+    "full": {
+     "mean": 3.12,
+     "ci95": [
+      1.85,
+      4.39
+     ],
+     "positive": "37/50"
+    },
+    "present_classes": {
+     "mean": 3.15,
+     "ci95": [
+      1.69,
+      4.53
+     ],
+     "positive": "37/50"
+    },
+    "mask_median_epochs": 406.1875,
+    "frac_comparisons_missing_class": 0.107
+   },
+   "delta_90min": {
+    "full": {
+     "mean": 2.99,
+     "ci95": [
+      1.81,
+      4.18
+     ],
+     "positive": "41/50"
+    },
+    "present_classes": {
+     "mean": 3.13,
+     "ci95": [
+      1.7,
+      4.56
+     ],
+     "positive": "41/50"
+    },
+    "mask_median_epochs": 297.625,
+    "frac_comparisons_missing_class": 0.268
+   }
+  },
+  "cover - withinvar": {
+   "delta_0min": {
+    "full": {
+     "mean": 2.78,
+     "ci95": [
+      1.28,
+      4.42
+     ],
+     "positive": "35/50"
+    },
+    "present_classes": {
+     "mean": 2.78,
+     "ci95": [
+      1.28,
+      4.43
+     ],
+     "positive": "35/50"
+    },
+    "mask_median_epochs": 782.75,
+    "frac_comparisons_missing_class": 0.022
+   },
+   "delta_5min": {
+    "full": {
+     "mean": 2.96,
+     "ci95": [
+      1.46,
+      4.63
+     ],
+     "positive": "36/50"
+    },
+    "present_classes": {
+     "mean": 2.97,
+     "ci95": [
+      1.44,
+      4.62
+     ],
+     "positive": "36/50"
+    },
+    "mask_median_epochs": 755.375,
+    "frac_comparisons_missing_class": 0.025
+   },
+   "delta_15min": {
+    "full": {
+     "mean": 3.06,
+     "ci95": [
+      1.57,
+      4.71
+     ],
+     "positive": "35/50"
+    },
+    "present_classes": {
+     "mean": 3.07,
+     "ci95": [
+      1.58,
+      4.68
+     ],
+     "positive": "35/50"
+    },
+    "mask_median_epochs": 702.375,
+    "frac_comparisons_missing_class": 0.025
+   },
+   "delta_30min": {
+    "full": {
+     "mean": 2.98,
+     "ci95": [
+      1.49,
+      4.61
+     ],
+     "positive": "35/50"
+    },
+    "present_classes": {
+     "mean": 3.01,
+     "ci95": [
+      1.53,
+      4.59
+     ],
+     "positive": "35/50"
+    },
+    "mask_median_epochs": 609.125,
+    "frac_comparisons_missing_class": 0.045
+   },
+   "delta_60min": {
+    "full": {
+     "mean": 2.93,
+     "ci95": [
+      1.41,
+      4.58
+     ],
+     "positive": "36/50"
+    },
+    "present_classes": {
+     "mean": 2.95,
+     "ci95": [
+      1.42,
+      4.64
+     ],
+     "positive": "37/50"
+    },
+    "mask_median_epochs": 470.375,
+    "frac_comparisons_missing_class": 0.095
+   },
+   "delta_90min": {
+    "full": {
+     "mean": 2.24,
+     "ci95": [
+      0.89,
+      3.66
+     ],
+     "positive": "32/50"
+    },
+    "present_classes": {
+     "mean": 2.46,
+     "ci95": [
+      0.83,
+      4.19
+     ],
+     "positive": "33/50"
+    },
+    "mask_median_epochs": 364.625,
+    "frac_comparisons_missing_class": 0.25
+   }
+  },
+  "cover_nc - random": {
+   "delta_0min": {
+    "full": {
+     "mean": 3.82,
+     "ci95": [
+      2.89,
+      4.77
+     ],
+     "positive": "45/50"
+    },
+    "present_classes": {
+     "mean": 3.85,
+     "ci95": [
+      2.91,
+      4.82
+     ],
+     "positive": "45/50"
+    },
+    "mask_median_epochs": 755.5,
+    "frac_comparisons_missing_class": 0.023
+   },
+   "delta_5min": {
+    "full": {
+     "mean": 3.85,
+     "ci95": [
+      2.94,
+      4.8
+     ],
+     "positive": "45/50"
+    },
+    "present_classes": {
+     "mean": 3.88,
+     "ci95": [
+      2.95,
+      4.84
+     ],
+     "positive": "45/50"
+    },
+    "mask_median_epochs": 717.5,
+    "frac_comparisons_missing_class": 0.025
+   },
+   "delta_15min": {
+    "full": {
+     "mean": 3.86,
+     "ci95": [
+      2.95,
+      4.84
+     ],
+     "positive": "43/50"
+    },
+    "present_classes": {
+     "mean": 3.9,
+     "ci95": [
+      2.98,
+      4.82
+     ],
+     "positive": "43/50"
+    },
+    "mask_median_epochs": 637.5,
+    "frac_comparisons_missing_class": 0.028
+   },
+   "delta_30min": {
+    "full": {
+     "mean": 3.82,
+     "ci95": [
+      2.88,
+      4.76
+     ],
+     "positive": "44/50"
+    },
+    "present_classes": {
+     "mean": 3.88,
+     "ci95": [
+      2.95,
+      4.84
+     ],
+     "positive": "44/50"
+    },
+    "mask_median_epochs": 537.5,
+    "frac_comparisons_missing_class": 0.04
+   },
+   "delta_60min": {
+    "full": {
+     "mean": 3.88,
+     "ci95": [
+      2.96,
+      4.82
+     ],
+     "positive": "43/50"
+    },
+    "present_classes": {
+     "mean": 4.04,
+     "ci95": [
+      3.06,
+      5.05
+     ],
+     "positive": "43/50"
+    },
+    "mask_median_epochs": 403.25,
+    "frac_comparisons_missing_class": 0.103
+   },
+   "delta_90min": {
+    "full": {
+     "mean": 3.25,
+     "ci95": [
+      2.27,
+      4.22
+     ],
+     "positive": "42/50"
+    },
+    "present_classes": {
+     "mean": 3.51,
+     "ci95": [
+      2.41,
+      4.62
+     ],
+     "positive": "39/50"
+    },
+    "mask_median_epochs": 294.0,
+    "frac_comparisons_missing_class": 0.286
+   }
+  },
+  "entropy - random": {
+   "delta_0min": {
+    "full": {
+     "mean": -0.17,
+     "ci95": [
+      -0.76,
+      0.43
+     ],
+     "positive": "19/50"
+    },
+    "present_classes": {
+     "mean": -0.18,
+     "ci95": [
+      -0.77,
+      0.43
+     ],
+     "positive": "19/50"
+    },
+    "mask_median_epochs": 755.5,
+    "frac_comparisons_missing_class": 0.023
+   },
+   "delta_5min": {
+    "full": {
+     "mean": -0.19,
+     "ci95": [
+      -0.78,
+      0.43
+     ],
+     "positive": "21/50"
+    },
+    "present_classes": {
+     "mean": -0.19,
+     "ci95": [
+      -0.79,
+      0.42
+     ],
+     "positive": "21/50"
+    },
+    "mask_median_epochs": 717.3125,
+    "frac_comparisons_missing_class": 0.025
+   },
+   "delta_15min": {
+    "full": {
+     "mean": -0.2,
+     "ci95": [
+      -0.78,
+      0.39
+     ],
+     "positive": "21/50"
+    },
+    "present_classes": {
+     "mean": -0.2,
+     "ci95": [
+      -0.79,
+      0.41
+     ],
+     "positive": "21/50"
+    },
+    "mask_median_epochs": 643.4375,
+    "frac_comparisons_missing_class": 0.032
+   },
+   "delta_30min": {
+    "full": {
+     "mean": -0.18,
+     "ci95": [
+      -0.77,
+      0.4
+     ],
+     "positive": "24/50"
+    },
+    "present_classes": {
+     "mean": -0.19,
+     "ci95": [
+      -0.78,
+      0.4
+     ],
+     "positive": "24/50"
+    },
+    "mask_median_epochs": 540.3125,
+    "frac_comparisons_missing_class": 0.048
+   },
+   "delta_60min": {
+    "full": {
+     "mean": -0.05,
+     "ci95": [
+      -0.61,
+      0.52
+     ],
+     "positive": "26/50"
+    },
+    "present_classes": {
+     "mean": -0.03,
+     "ci95": [
+      -0.63,
+      0.57
+     ],
+     "positive": "28/50"
+    },
+    "mask_median_epochs": 387.4375,
+    "frac_comparisons_missing_class": 0.104
+   },
+   "delta_90min": {
+    "full": {
+     "mean": -0.13,
+     "ci95": [
+      -0.7,
+      0.42
+     ],
+     "positive": "23/50"
+    },
+    "present_classes": {
+     "mean": -0.13,
+     "ci95": [
+      -0.81,
+      0.54
+     ],
+     "positive": "23/50"
+    },
+    "mask_median_epochs": 286.625,
+    "frac_comparisons_missing_class": 0.272
+   }
+  },
+  "kcenter - random": {
+   "delta_0min": {
+    "full": {
+     "mean": 1.21,
+     "ci95": [
+      0.11,
+      2.29
+     ],
+     "positive": "33/50"
+    },
+    "present_classes": {
+     "mean": 1.23,
+     "ci95": [
+      0.13,
+      2.33
+     ],
+     "positive": "33/50"
+    },
+    "mask_median_epochs": 755.5,
+    "frac_comparisons_missing_class": 0.024
+   },
+   "delta_5min": {
+    "full": {
+     "mean": 1.22,
+     "ci95": [
+      0.14,
+      2.3
+     ],
+     "positive": "32/50"
+    },
+    "present_classes": {
+     "mean": 1.23,
+     "ci95": [
+      0.14,
+      2.3
+     ],
+     "positive": "32/50"
+    },
+    "mask_median_epochs": 717.375,
+    "frac_comparisons_missing_class": 0.037
+   },
+   "delta_15min": {
+    "full": {
+     "mean": 1.25,
+     "ci95": [
+      0.19,
+      2.32
+     ],
+     "positive": "33/50"
+    },
+    "present_classes": {
+     "mean": 1.27,
+     "ci95": [
+      0.19,
+      2.34
+     ],
+     "positive": "33/50"
+    },
+    "mask_median_epochs": 643.0625,
+    "frac_comparisons_missing_class": 0.041
+   },
+   "delta_30min": {
+    "full": {
+     "mean": 1.16,
+     "ci95": [
+      0.08,
+      2.21
+     ],
+     "positive": "33/50"
+    },
+    "present_classes": {
+     "mean": 1.17,
+     "ci95": [
+      0.11,
+      2.24
+     ],
+     "positive": "33/50"
+    },
+    "mask_median_epochs": 541.1875,
+    "frac_comparisons_missing_class": 0.059
+   },
+   "delta_60min": {
+    "full": {
+     "mean": 1.04,
+     "ci95": [
+      0.06,
+      2.02
+     ],
+     "positive": "32/50"
+    },
+    "present_classes": {
+     "mean": 1.05,
+     "ci95": [
+      0.01,
+      2.07
+     ],
+     "positive": "32/50"
+    },
+    "mask_median_epochs": 399.25,
+    "frac_comparisons_missing_class": 0.109
+   },
+   "delta_90min": {
+    "full": {
+     "mean": 0.92,
+     "ci95": [
+      0.05,
+      1.81
+     ],
+     "positive": "34/50"
+    },
+    "present_classes": {
+     "mean": 0.78,
+     "ci95": [
+      -0.55,
+      1.94
+     ],
+     "positive": "35/50"
+    },
+    "mask_median_epochs": 295.4375,
+    "frac_comparisons_missing_class": 0.277
+   }
+  },
+  "kcenter95 - random": {
+   "delta_0min": {
+    "full": {
+     "mean": 1.65,
+     "ci95": [
+      0.68,
+      2.62
+     ],
+     "positive": "35/50"
+    },
+    "present_classes": {
+     "mean": 1.68,
+     "ci95": [
+      0.68,
+      2.67
+     ],
+     "positive": "35/50"
+    },
+    "mask_median_epochs": 755.5,
+    "frac_comparisons_missing_class": 0.023
+   },
+   "delta_5min": {
+    "full": {
+     "mean": 1.67,
+     "ci95": [
+      0.7,
+      2.66
+     ],
+     "positive": "35/50"
+    },
+    "present_classes": {
+     "mean": 1.7,
+     "ci95": [
+      0.76,
+      2.68
+     ],
+     "positive": "35/50"
+    },
+    "mask_median_epochs": 717.5,
+    "frac_comparisons_missing_class": 0.025
+   },
+   "delta_15min": {
+    "full": {
+     "mean": 1.66,
+     "ci95": [
+      0.67,
+      2.64
+     ],
+     "positive": "35/50"
+    },
+    "present_classes": {
+     "mean": 1.7,
+     "ci95": [
+      0.74,
+      2.68
+     ],
+     "positive": "35/50"
+    },
+    "mask_median_epochs": 637.5,
+    "frac_comparisons_missing_class": 0.029
+   },
+   "delta_30min": {
+    "full": {
+     "mean": 1.56,
+     "ci95": [
+      0.65,
+      2.46
+     ],
+     "positive": "33/50"
+    },
+    "present_classes": {
+     "mean": 1.61,
+     "ci95": [
+      0.65,
+      2.53
+     ],
+     "positive": "33/50"
+    },
+    "mask_median_epochs": 532.75,
+    "frac_comparisons_missing_class": 0.038
+   },
+   "delta_60min": {
+    "full": {
+     "mean": 1.44,
+     "ci95": [
+      0.51,
+      2.39
+     ],
+     "positive": "34/50"
+    },
+    "present_classes": {
+     "mean": 1.52,
+     "ci95": [
+      0.51,
+      2.52
+     ],
+     "positive": "34/50"
+    },
+    "mask_median_epochs": 393.0625,
+    "frac_comparisons_missing_class": 0.1
+   },
+   "delta_90min": {
+    "full": {
+     "mean": 1.35,
+     "ci95": [
+      0.49,
+      2.18
+     ],
+     "positive": "34/50"
+    },
+    "present_classes": {
+     "mean": 1.64,
+     "ci95": [
+      0.62,
+      2.61
+     ],
+     "positive": "34/50"
+    },
+    "mask_median_epochs": 289.8125,
+    "frac_comparisons_missing_class": 0.255
+   }
+  },
+  "kmeans5 - random": {
+   "delta_0min": {
+    "full": {
+     "mean": 2.09,
+     "ci95": [
+      1.16,
+      3.03
+     ],
+     "positive": "36/50"
+    },
+    "present_classes": {
+     "mean": 2.13,
+     "ci95": [
+      1.2,
+      3.07
+     ],
+     "positive": "36/50"
+    },
+    "mask_median_epochs": 755.5,
+    "frac_comparisons_missing_class": 0.024
+   },
+   "delta_5min": {
+    "full": {
+     "mean": 2.08,
+     "ci95": [
+      1.15,
+      3.04
+     ],
+     "positive": "36/50"
+    },
+    "present_classes": {
+     "mean": 2.12,
+     "ci95": [
+      1.18,
+      3.08
+     ],
+     "positive": "36/50"
+    },
+    "mask_median_epochs": 717.5,
+    "frac_comparisons_missing_class": 0.026
+   },
+   "delta_15min": {
+    "full": {
+     "mean": 2.02,
+     "ci95": [
+      1.1,
+      2.96
+     ],
+     "positive": "36/50"
+    },
+    "present_classes": {
+     "mean": 2.07,
+     "ci95": [
+      1.15,
+      3.02
+     ],
+     "positive": "36/50"
+    },
+    "mask_median_epochs": 637.5,
+    "frac_comparisons_missing_class": 0.03
+   },
+   "delta_30min": {
+    "full": {
+     "mean": 1.92,
+     "ci95": [
+      1.02,
+      2.82
+     ],
+     "positive": "35/50"
+    },
+    "present_classes": {
+     "mean": 1.98,
+     "ci95": [
+      1.03,
+      2.92
+     ],
+     "positive": "36/50"
+    },
+    "mask_median_epochs": 532.5,
+    "frac_comparisons_missing_class": 0.048
+   },
+   "delta_60min": {
+    "full": {
+     "mean": 1.87,
+     "ci95": [
+      0.96,
+      2.77
+     ],
+     "positive": "36/50"
+    },
+    "present_classes": {
+     "mean": 2.02,
+     "ci95": [
+      1.04,
+      3.01
+     ],
+     "positive": "36/50"
+    },
+    "mask_median_epochs": 397.25,
+    "frac_comparisons_missing_class": 0.101
+   },
+   "delta_90min": {
+    "full": {
+     "mean": 1.71,
+     "ci95": [
+      0.86,
+      2.54
+     ],
+     "positive": "38/50"
+    },
+    "present_classes": {
+     "mean": 2.04,
+     "ci95": [
+      1.08,
+      3.0
+     ],
+     "positive": "38/50"
+    },
+    "mask_median_epochs": 302.625,
+    "frac_comparisons_missing_class": 0.25
+   }
+  },
+  "mid25 - random": {
+   "delta_0min": {
+    "full": {
+     "mean": 0.48,
+     "ci95": [
+      -0.51,
+      1.48
+     ],
+     "positive": "26/50"
+    },
+    "present_classes": {
+     "mean": 0.52,
+     "ci95": [
+      -0.51,
+      1.54
+     ],
+     "positive": "26/50"
+    },
+    "mask_median_epochs": 755.5,
+    "frac_comparisons_missing_class": 0.024
+   },
+   "delta_5min": {
+    "full": {
+     "mean": 0.54,
+     "ci95": [
+      -0.45,
+      1.54
+     ],
+     "positive": "26/50"
+    },
+    "present_classes": {
+     "mean": 0.58,
+     "ci95": [
+      -0.45,
+      1.63
+     ],
+     "positive": "26/50"
+    },
+    "mask_median_epochs": 715.5,
+    "frac_comparisons_missing_class": 0.026
+   },
+   "delta_15min": {
+    "full": {
+     "mean": 0.61,
+     "ci95": [
+      -0.38,
+      1.63
+     ],
+     "positive": "26/50"
+    },
+    "present_classes": {
+     "mean": 0.65,
+     "ci95": [
+      -0.37,
+      1.71
+     ],
+     "positive": "26/50"
+    },
+    "mask_median_epochs": 635.5,
+    "frac_comparisons_missing_class": 0.032
+   },
+   "delta_30min": {
+    "full": {
+     "mean": 0.56,
+     "ci95": [
+      -0.42,
+      1.55
+     ],
+     "positive": "27/50"
+    },
+    "present_classes": {
+     "mean": 0.61,
+     "ci95": [
+      -0.38,
+      1.68
+     ],
+     "positive": "27/50"
+    },
+    "mask_median_epochs": 527.75,
+    "frac_comparisons_missing_class": 0.042
+   },
+   "delta_60min": {
+    "full": {
+     "mean": 0.44,
+     "ci95": [
+      -0.49,
+      1.41
+     ],
+     "positive": "25/50"
+    },
+    "present_classes": {
+     "mean": 0.48,
+     "ci95": [
+      -0.51,
+      1.54
+     ],
+     "positive": "25/50"
+    },
+    "mask_median_epochs": 377.75,
+    "frac_comparisons_missing_class": 0.111
+   },
+   "delta_90min": {
+    "full": {
+     "mean": 0.1,
+     "ci95": [
+      -0.89,
+      1.17
+     ],
+     "positive": "25/50"
+    },
+    "present_classes": {
+     "mean": -0.35,
+     "ci95": [
+      -2.05,
+      1.13
+     ],
+     "positive": "25/50"
+    },
+    "mask_median_epochs": 239.5,
+    "frac_comparisons_missing_class": 0.336
+   }
+  },
+  "mid40 - random": {
+   "delta_0min": {
+    "full": {
+     "mean": -0.61,
+     "ci95": [
+      -1.65,
+      0.44
+     ],
+     "positive": "19/50"
+    },
+    "present_classes": {
+     "mean": -0.62,
+     "ci95": [
+      -1.67,
+      0.41
+     ],
+     "positive": "19/50"
+    },
+    "mask_median_epochs": 755.5,
+    "frac_comparisons_missing_class": 0.023
+   },
+   "delta_5min": {
+    "full": {
+     "mean": -0.58,
+     "ci95": [
+      -1.63,
+      0.47
+     ],
+     "positive": "20/50"
+    },
+    "present_classes": {
+     "mean": -0.58,
+     "ci95": [
+      -1.63,
+      0.45
+     ],
+     "positive": "20/50"
+    },
+    "mask_median_epochs": 715.5,
+    "frac_comparisons_missing_class": 0.025
+   },
+   "delta_15min": {
+    "full": {
+     "mean": -0.52,
+     "ci95": [
+      -1.58,
+      0.5
+     ],
+     "positive": "19/50"
+    },
+    "present_classes": {
+     "mean": -0.52,
+     "ci95": [
+      -1.58,
+      0.51
+     ],
+     "positive": "19/50"
+    },
+    "mask_median_epochs": 635.5,
+    "frac_comparisons_missing_class": 0.028
+   },
+   "delta_30min": {
+    "full": {
+     "mean": -0.45,
+     "ci95": [
+      -1.51,
+      0.59
+     ],
+     "positive": "20/50"
+    },
+    "present_classes": {
+     "mean": -0.43,
+     "ci95": [
+      -1.48,
+      0.64
+     ],
+     "positive": "20/50"
+    },
+    "mask_median_epochs": 535.5,
+    "frac_comparisons_missing_class": 0.056
+   },
+   "delta_60min": {
+    "full": {
+     "mean": -0.1,
+     "ci95": [
+      -1.12,
+      0.88
+     ],
+     "positive": "24/50"
+    },
+    "present_classes": {
+     "mean": -0.07,
+     "ci95": [
+      -1.1,
+      0.95
+     ],
+     "positive": "23/50"
+    },
+    "mask_median_epochs": 385.5,
+    "frac_comparisons_missing_class": 0.106
+   },
+   "delta_90min": {
+    "full": {
+     "mean": 0.2,
+     "ci95": [
+      -0.8,
+      1.18
+     ],
+     "positive": "25/50"
+    },
+    "present_classes": {
+     "mean": 0.23,
+     "ci95": [
+      -0.8,
+      1.26
+     ],
+     "positive": "23/50"
+    },
+    "mask_median_epochs": 314.5,
+    "frac_comparisons_missing_class": 0.253
+   }
+  },
+  "mid50 - random": {
+   "delta_0min": {
+    "full": {
+     "mean": 0.11,
+     "ci95": [
+      -1.07,
+      1.17
+     ],
+     "positive": "31/50"
+    },
+    "present_classes": {
+     "mean": 0.11,
+     "ci95": [
+      -1.05,
+      1.14
+     ],
+     "positive": "31/50"
+    },
+    "mask_median_epochs": 755.5,
+    "frac_comparisons_missing_class": 0.024
+   },
+   "delta_5min": {
+    "full": {
+     "mean": 0.11,
+     "ci95": [
+      -1.04,
+      1.16
+     ],
+     "positive": "30/50"
+    },
+    "present_classes": {
+     "mean": 0.12,
+     "ci95": [
+      -1.03,
+      1.17
+     ],
+     "positive": "30/50"
+    },
+    "mask_median_epochs": 715.5,
+    "frac_comparisons_missing_class": 0.027
+   },
+   "delta_15min": {
+    "full": {
+     "mean": 0.21,
+     "ci95": [
+      -0.92,
+      1.26
+     ],
+     "positive": "29/50"
+    },
+    "present_classes": {
+     "mean": 0.19,
+     "ci95": [
+      -0.93,
+      1.24
+     ],
+     "positive": "29/50"
+    },
+    "mask_median_epochs": 635.5,
+    "frac_comparisons_missing_class": 0.05
+   },
+   "delta_30min": {
+    "full": {
+     "mean": 0.19,
+     "ci95": [
+      -0.96,
+      1.25
+     ],
+     "positive": "27/50"
+    },
+    "present_classes": {
+     "mean": 0.14,
+     "ci95": [
+      -1.0,
+      1.23
+     ],
+     "positive": "27/50"
+    },
+    "mask_median_epochs": 535.5,
+    "frac_comparisons_missing_class": 0.058
+   },
+   "delta_60min": {
+    "full": {
+     "mean": 0.5,
+     "ci95": [
+      -0.67,
+      1.58
+     ],
+     "positive": "28/50"
+    },
+    "present_classes": {
+     "mean": 0.51,
+     "ci95": [
+      -0.7,
+      1.7
+     ],
+     "positive": "28/50"
+    },
+    "mask_median_epochs": 385.5,
+    "frac_comparisons_missing_class": 0.104
+   },
+   "delta_90min": {
+    "full": {
+     "mean": 0.67,
+     "ci95": [
+      -0.41,
+      1.68
+     ],
+     "positive": "32/50"
+    },
+    "present_classes": {
+     "mean": 0.71,
+     "ci95": [
+      -0.52,
+      1.85
+     ],
+     "positive": "32/50"
+    },
+    "mask_median_epochs": 249.5,
+    "frac_comparisons_missing_class": 0.242
+   }
+  },
+  "mid60 - random": {
+   "delta_0min": {
+    "full": {
+     "mean": -0.11,
+     "ci95": [
+      -1.2,
+      0.95
+     ],
+     "positive": "24/50"
+    },
+    "present_classes": {
+     "mean": -0.11,
+     "ci95": [
+      -1.18,
+      0.96
+     ],
+     "positive": "24/50"
+    },
+    "mask_median_epochs": 755.5,
+    "frac_comparisons_missing_class": 0.023
+   },
+   "delta_5min": {
+    "full": {
+     "mean": -0.16,
+     "ci95": [
+      -1.26,
+      0.92
+     ],
+     "positive": "24/50"
+    },
+    "present_classes": {
+     "mean": -0.15,
+     "ci95": [
+      -1.21,
+      0.94
+     ],
+     "positive": "24/50"
+    },
+    "mask_median_epochs": 715.5,
+    "frac_comparisons_missing_class": 0.025
+   },
+   "delta_15min": {
+    "full": {
+     "mean": -0.12,
+     "ci95": [
+      -1.26,
+      0.98
+     ],
+     "positive": "24/50"
+    },
+    "present_classes": {
+     "mean": -0.12,
+     "ci95": [
+      -1.24,
+      0.98
+     ],
+     "positive": "24/50"
+    },
+    "mask_median_epochs": 635.5,
+    "frac_comparisons_missing_class": 0.028
+   },
+   "delta_30min": {
+    "full": {
+     "mean": -0.24,
+     "ci95": [
+      -1.34,
+      0.84
+     ],
+     "positive": "23/50"
+    },
+    "present_classes": {
+     "mean": -0.24,
+     "ci95": [
+      -1.35,
+      0.86
+     ],
+     "positive": "23/50"
+    },
+    "mask_median_epochs": 535.5,
+    "frac_comparisons_missing_class": 0.035
+   },
+   "delta_60min": {
+    "full": {
+     "mean": -0.12,
+     "ci95": [
+      -1.27,
+      1.0
+     ],
+     "positive": "22/50"
+    },
+    "present_classes": {
+     "mean": -0.16,
+     "ci95": [
+      -1.33,
+      1.02
+     ],
+     "positive": "22/50"
+    },
+    "mask_median_epochs": 385.5,
+    "frac_comparisons_missing_class": 0.112
+   },
+   "delta_90min": {
+    "full": {
+     "mean": 0.06,
+     "ci95": [
+      -1.08,
+      1.2
+     ],
+     "positive": "24/50"
+    },
+    "present_classes": {
+     "mean": 0.21,
+     "ci95": [
+      -0.99,
+      1.42
+     ],
+     "positive": "25/50"
+    },
+    "mask_median_epochs": 315.0,
+    "frac_comparisons_missing_class": 0.248
+   }
+  },
+  "oracle - random": {
+   "delta_0min": {
+    "full": {
+     "mean": 10.95,
+     "ci95": [
+      10.1,
+      11.89
+     ],
+     "positive": "50/50"
+    },
+    "present_classes": {
+     "mean": 11.02,
+     "ci95": [
+      10.18,
+      11.96
+     ],
+     "positive": "50/50"
+    },
+    "mask_median_epochs": 755.5,
+    "frac_comparisons_missing_class": 0.023
+   },
+   "delta_5min": {
+    "full": {
+     "mean": 10.85,
+     "ci95": [
+      10.03,
+      11.82
+     ],
+     "positive": "50/50"
+    },
+    "present_classes": {
+     "mean": 10.93,
+     "ci95": [
+      10.08,
+      11.88
+     ],
+     "positive": "50/50"
+    },
+    "mask_median_epochs": 715.5,
+    "frac_comparisons_missing_class": 0.026
+   },
+   "delta_15min": {
+    "full": {
+     "mean": 10.73,
+     "ci95": [
+      9.87,
+      11.68
+     ],
+     "positive": "50/50"
+    },
+    "present_classes": {
+     "mean": 10.83,
+     "ci95": [
+      9.94,
+      11.79
+     ],
+     "positive": "50/50"
+    },
+    "mask_median_epochs": 637.375,
+    "frac_comparisons_missing_class": 0.031
+   },
+   "delta_30min": {
+    "full": {
+     "mean": 10.58,
+     "ci95": [
+      9.72,
+      11.47
+     ],
+     "positive": "50/50"
+    },
+    "present_classes": {
+     "mean": 10.72,
+     "ci95": [
+      9.86,
+      11.69
+     ],
+     "positive": "50/50"
+    },
+    "mask_median_epochs": 531.40625,
+    "frac_comparisons_missing_class": 0.048
+   },
+   "delta_60min": {
+    "full": {
+     "mean": 10.05,
+     "ci95": [
+      9.26,
+      10.98
+     ],
+     "positive": "50/50"
+    },
+    "present_classes": {
+     "mean": 10.44,
+     "ci95": [
+      9.55,
+      11.44
+     ],
+     "positive": "50/50"
+    },
+    "mask_median_epochs": 383.3125,
+    "frac_comparisons_missing_class": 0.11
+   },
+   "delta_90min": {
+    "full": {
+     "mean": 9.01,
+     "ci95": [
+      8.28,
+      9.82
+     ],
+     "positive": "50/50"
+    },
+    "present_classes": {
+     "mean": 10.01,
+     "ci95": [
+      9.08,
+      11.01
+     ],
+     "positive": "50/50"
+    },
+    "mask_median_epochs": 280.1875,
+    "frac_comparisons_missing_class": 0.282
+   }
+  },
+  "perm - random": {
+   "delta_0min": {
+    "full": {
+     "mean": 0.08,
+     "ci95": [
+      -0.1,
+      0.25
+     ],
+     "positive": "30/50"
+    },
+    "present_classes": {
+     "mean": 0.08,
+     "ci95": [
+      -0.1,
+      0.25
+     ],
+     "positive": "30/50"
+    },
+    "mask_median_epochs": 755.5,
+    "frac_comparisons_missing_class": 0.027
+   },
+   "delta_5min": {
+    "full": {
+     "mean": 0.09,
+     "ci95": [
+      -0.09,
+      0.27
+     ],
+     "positive": "29/50"
+    },
+    "present_classes": {
+     "mean": 0.09,
+     "ci95": [
+      -0.1,
+      0.27
+     ],
+     "positive": "29/50"
+    },
+    "mask_median_epochs": 715.5,
+    "frac_comparisons_missing_class": 0.031
+   },
+   "delta_15min": {
+    "full": {
+     "mean": 0.09,
+     "ci95": [
+      -0.09,
+      0.26
+     ],
+     "positive": "30/50"
+    },
+    "present_classes": {
+     "mean": 0.09,
+     "ci95": [
+      -0.1,
+      0.27
+     ],
+     "positive": "30/50"
+    },
+    "mask_median_epochs": 635.5,
+    "frac_comparisons_missing_class": 0.038
+   },
+   "delta_30min": {
+    "full": {
+     "mean": 0.1,
+     "ci95": [
+      -0.08,
+      0.28
+     ],
+     "positive": "32/50"
+    },
+    "present_classes": {
+     "mean": 0.11,
+     "ci95": [
+      -0.09,
+      0.29
+     ],
+     "positive": "32/50"
+    },
+    "mask_median_epochs": 535.5,
+    "frac_comparisons_missing_class": 0.05
+   },
+   "delta_60min": {
+    "full": {
+     "mean": 0.16,
+     "ci95": [
+      -0.02,
+      0.33
+     ],
+     "positive": "33/50"
+    },
+    "present_classes": {
+     "mean": 0.17,
+     "ci95": [
+      -0.02,
+      0.34
+     ],
+     "positive": "32/50"
+    },
+    "mask_median_epochs": 385.5,
+    "frac_comparisons_missing_class": 0.112
+   },
+   "delta_90min": {
+    "full": {
+     "mean": 0.15,
+     "ci95": [
+      -0.01,
+      0.3
+     ],
+     "positive": "33/50"
+    },
+    "present_classes": {
+     "mean": 0.15,
+     "ci95": [
+      -0.02,
+      0.32
+     ],
+     "positive": "32/50"
+    },
+    "mask_median_epochs": 281.3125,
+    "frac_comparisons_missing_class": 0.275
+   }
+  },
+  "upass - random": {
+   "delta_0min": {
+    "full": {
+     "mean": -0.31,
+     "ci95": [
+      -0.87,
+      0.23
+     ],
+     "positive": "26/50"
+    },
+    "present_classes": {
+     "mean": -0.32,
+     "ci95": [
+      -0.89,
+      0.21
+     ],
+     "positive": "26/50"
+    },
+    "mask_median_epochs": 755.5,
+    "frac_comparisons_missing_class": 0.023
+   },
+   "delta_5min": {
+    "full": {
+     "mean": -0.36,
+     "ci95": [
+      -0.93,
+      0.18
+     ],
+     "positive": "24/50"
+    },
+    "present_classes": {
+     "mean": -0.37,
+     "ci95": [
+      -0.94,
+      0.17
+     ],
+     "positive": "24/50"
+    },
+    "mask_median_epochs": 717.625,
+    "frac_comparisons_missing_class": 0.025
+   },
+   "delta_15min": {
+    "full": {
+     "mean": -0.37,
+     "ci95": [
+      -0.96,
+      0.18
+     ],
+     "positive": "24/50"
+    },
+    "present_classes": {
+     "mean": -0.39,
+     "ci95": [
+      -0.97,
+      0.16
+     ],
+     "positive": "24/50"
+    },
+    "mask_median_epochs": 643.875,
+    "frac_comparisons_missing_class": 0.029
+   },
+   "delta_30min": {
+    "full": {
+     "mean": -0.44,
+     "ci95": [
+      -1.03,
+      0.13
+     ],
+     "positive": "22/50"
+    },
+    "present_classes": {
+     "mean": -0.46,
+     "ci95": [
+      -1.07,
+      0.11
+     ],
+     "positive": "23/50"
+    },
+    "mask_median_epochs": 540.25,
+    "frac_comparisons_missing_class": 0.048
+   },
+   "delta_60min": {
+    "full": {
+     "mean": -0.44,
+     "ci95": [
+      -1.01,
+      0.1
+     ],
+     "positive": "20/50"
+    },
+    "present_classes": {
+     "mean": -0.47,
+     "ci95": [
+      -1.07,
+      0.11
+     ],
+     "positive": "21/50"
+    },
+    "mask_median_epochs": 381.9375,
+    "frac_comparisons_missing_class": 0.104
+   },
+   "delta_90min": {
+    "full": {
+     "mean": -0.5,
+     "ci95": [
+      -1.05,
+      0.01
+     ],
+     "positive": "19/50"
+    },
+    "present_classes": {
+     "mean": -0.56,
+     "ci95": [
+      -1.19,
+      0.07
+     ],
+     "positive": "20/50"
+    },
+    "mask_median_epochs": 280.875,
+    "frac_comparisons_missing_class": 0.252
+   }
+  },
+  "withinvar - random": {
+   "delta_0min": {
+    "full": {
+     "mean": 0.22,
+     "ci95": [
+      -1.13,
+      1.44
+     ],
+     "positive": "29/50"
+    },
+    "present_classes": {
+     "mean": 0.25,
+     "ci95": [
+      -1.08,
+      1.49
+     ],
+     "positive": "29/50"
+    },
+    "mask_median_epochs": 755.5,
+    "frac_comparisons_missing_class": 0.025
+   },
+   "delta_5min": {
+    "full": {
+     "mean": 0.11,
+     "ci95": [
+      -1.2,
+      1.37
+     ],
+     "positive": "29/50"
+    },
+    "present_classes": {
+     "mean": 0.13,
+     "ci95": [
+      -1.22,
+      1.41
+     ],
+     "positive": "29/50"
+    },
+    "mask_median_epochs": 715.5,
+    "frac_comparisons_missing_class": 0.029
+   },
+   "delta_15min": {
+    "full": {
+     "mean": 0.11,
+     "ci95": [
+      -1.21,
+      1.36
+     ],
+     "positive": "30/50"
+    },
+    "present_classes": {
+     "mean": 0.13,
+     "ci95": [
+      -1.16,
+      1.35
+     ],
+     "positive": "30/50"
+    },
+    "mask_median_epochs": 636.5,
+    "frac_comparisons_missing_class": 0.032
+   },
+   "delta_30min": {
+    "full": {
+     "mean": -0.01,
+     "ci95": [
+      -1.33,
+      1.21
+     ],
+     "positive": "28/50"
+    },
+    "present_classes": {
+     "mean": -0.01,
+     "ci95": [
+      -1.28,
+      1.21
+     ],
+     "positive": "29/50"
+    },
+    "mask_median_epochs": 531.0625,
+    "frac_comparisons_missing_class": 0.045
+   },
+   "delta_60min": {
+    "full": {
+     "mean": 0.05,
+     "ci95": [
+      -1.25,
+      1.28
+     ],
+     "positive": "28/50"
+    },
+    "present_classes": {
+     "mean": 0.03,
+     "ci95": [
+      -1.32,
+      1.3
+     ],
+     "positive": "28/50"
+    },
+    "mask_median_epochs": 393.75,
+    "frac_comparisons_missing_class": 0.095
+   },
+   "delta_90min": {
+    "full": {
+     "mean": 0.47,
+     "ci95": [
+      -0.69,
+      1.61
+     ],
+     "positive": "30/50"
+    },
+    "present_classes": {
+     "mean": 0.68,
+     "ci95": [
+      -0.64,
+      1.97
+     ],
+     "positive": "31/50"
+    },
+    "mask_median_epochs": 294.75,
+    "frac_comparisons_missing_class": 0.24
+   }
+  }
+ },
+ "net_gain_delta0": {
+  "perm - random": {
+   "mean": 0.08,
+   "ci95": [
+    -0.1,
+    0.25
+   ],
+   "positive": "30/50"
+  },
+  "cover - random": {
+   "mean": 3.05,
+   "ci95": [
+    1.97,
+    4.13
+   ],
+   "positive": "40/50"
+  },
+  "cover_nc - random": {
+   "mean": 3.84,
+   "ci95": [
+    2.94,
+    4.8
+   ],
+   "positive": "45/50"
+  },
+  "entropy - random": {
+   "mean": -0.33,
+   "ci95": [
+    -0.92,
+    0.27
+   ],
+   "positive": "18/50"
+  },
+  "kcenter - random": {
+   "mean": 1.21,
+   "ci95": [
+    0.13,
+    2.27
+   ],
+   "positive": "32/50"
+  },
+  "kcenter95 - random": {
+   "mean": 1.69,
+   "ci95": [
+    0.7,
+    2.68
+   ],
+   "positive": "36/50"
+  },
+  "kmeans5 - random": {
+   "mean": 2.16,
+   "ci95": [
+    1.24,
+    3.08
+   ],
+   "positive": "36/50"
+  },
+  "withinvar - random": {
+   "mean": 0.29,
+   "ci95": [
+    -1.0,
+    1.54
+   ],
+   "positive": "30/50"
+  },
+  "upass - random": {
+   "mean": -0.41,
+   "ci95": [
+    -0.96,
+    0.11
+   ],
+   "positive": "25/50"
+  },
+  "mid25 - random": {
+   "mean": 0.43,
+   "ci95": [
+    -0.56,
+    1.42
+   ],
+   "positive": "27/50"
+  },
+  "mid40 - random": {
+   "mean": -0.57,
+   "ci95": [
+    -1.61,
+    0.48
+   ],
+   "positive": "19/50"
+  },
+  "mid50 - random": {
+   "mean": 0.06,
+   "ci95": [
+    -1.11,
+    1.14
+   ],
+   "positive": "29/50"
+  },
+  "mid60 - random": {
+   "mean": -0.1,
+   "ci95": [
+    -1.14,
+    0.97
+   ],
+   "positive": "24/50"
+  },
+  "oracle - random": {
+   "mean": 10.85,
+   "ci95": [
+    10.03,
+    11.8
+   ],
+   "positive": "50/50"
+  },
+  "random_abs": 9.21
+ },
+ "block_stage_counts": {
+  "random": 3.3,
+  "perm": 3.29,
+  "cover": 4.11,
+  "cover_nc": 4.28,
+  "entropy": 3.09,
+  "kcenter": 3.84,
+  "kcenter95": 3.89,
+  "kmeans5": 3.87,
+  "withinvar": 3.52,
+  "upass": 3.08,
+  "mid25": 3.36,
+  "mid40": 3.1,
+  "mid50": 3.16,
+  "mid60": 3.2,
+  "oracle": 3.9
+ },
+ "per_class_f1": {
+  "cover": {
+   "W": 57.3,
+   "N1": 27.1,
+   "N2": 67.8,
+   "N3": 61.5,
+   "REM": 56.2
+  },
+  "cover_nc": {
+   "W": 56.3,
+   "N1": 28.6,
+   "N2": 69.6,
+   "N3": 64.9,
+   "REM": 55.1
+  },
+  "oracle": {
+   "W": 66.1,
+   "N1": 34.3,
+   "N2": 73.9,
+   "N3": 71.8,
+   "REM": 66.3
+  },
+  "random": {
+   "W": 53.8,
+   "N1": 25.6,
+   "N2": 65.1,
+   "N3": 60.2,
+   "REM": 49.6
+  }
+ }
+}

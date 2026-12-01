@@ -1,0 +1,9 @@
+roster 1 raw: base 43.44 calib_random 49.72
+roster 5 raw: base 47.48 calib_random 54.63
+roster 9 raw: base 32.36 calib_random 43.80
+roster 13 raw: base 34.27 calib_random 49.77
+roster 17 raw: base 33.18 calib_random 45.07
+roster 21 raw: base 52.82 calib_random 58.77
+roster 26 raw: base 40.08 calib_random 47.73
+roster 30 raw: base 50.13 calib_random 57.31
+DONE (single variant; run 04_summarize.py after both)

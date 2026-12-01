@@ -1,0 +1,9 @@
+roster 1 tma: base 28.80 calib_random 47.67
+roster 5 tma: base 39.44 calib_random 52.89
+roster 9 tma: base 20.18 calib_random 41.31
+roster 13 tma: base 31.12 calib_random 48.09
+roster 17 tma: base 35.16 calib_random 46.63
+roster 21 tma: base 31.81 calib_random 53.28
+roster 26 tma: base 33.87 calib_random 45.23
+roster 30 tma: base 9.81 calib_random 34.93
+DONE (single variant; run 04_summarize.py after both)
