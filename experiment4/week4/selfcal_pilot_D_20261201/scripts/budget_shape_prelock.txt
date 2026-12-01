@@ -1,0 +1,5 @@
+prelocked_at: 2026-12-01 22:35:40
+script_sha256: 63e11c545190e856a345f2f929931c64f47f1875072c4a71f8037f8c5e0c914f
+main_contrast: D3-D1 at delta=15 min common mask (per-subject 5-class Macro-F1; subject and subject x roster bootstrap)
+secondary: D2-D0 (random spread gain), D3-D2 (coverage gain after spreading); sensitivity delta 0 and 30; D1-D0 sanity
+pilot (SN086,SN069,SN026,SN140 x roster 1) is a feasibility check only; plan does not change with pilot scores

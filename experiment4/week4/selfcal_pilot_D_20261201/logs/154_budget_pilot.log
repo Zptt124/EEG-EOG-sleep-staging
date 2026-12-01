@@ -1,0 +1,328 @@
+roster 1: 4 nights, 504 calibrations, 27s
+{
+ "stage": "exploratory, HMC-50 raw, 8 rosters",
+ "m_random_triples": 40,
+ "absolute": {
+  "D0": {
+   "after": 46.77,
+   "before_same_mask": 36.71
+  },
+  "D1": {
+   "after": 57.07,
+   "before_same_mask": 36.66
+  },
+  "D2": {
+   "after": 51.87,
+   "before_same_mask": 36.7
+  },
+  "D3": {
+   "after": 64.42,
+   "before_same_mask": 37.32
+  }
+ },
+ "pairs": {
+  "D1-D0": {
+   "delta_0min": {
+    "mean": 10.02,
+    "subject_ci95": [
+     7.13,
+     12.83
+    ],
+    "two_level_ci95": [
+     7.13,
+     12.83
+    ],
+    "subjects_positive": "4/4",
+    "per_roster_range": [
+     10.02,
+     10.02
+    ],
+    "rosters_positive": "1/1",
+    "scorable_subjects": 4,
+    "diff_present": 10.02,
+    "mask_median": 687.0,
+    "empty_rate": 0.0,
+    "missing_class_rate": 0.0
+   },
+   "delta_15min": {
+    "mean": 10.06,
+    "subject_ci95": [
+     7.4,
+     12.58
+    ],
+    "two_level_ci95": [
+     7.4,
+     12.58
+    ],
+    "subjects_positive": "4/4",
+    "per_roster_range": [
+     10.06,
+     10.06
+    ],
+    "rosters_positive": "1/1",
+    "scorable_subjects": 4,
+    "diff_present": 10.06,
+    "mask_median": 582.0,
+    "empty_rate": 0.0,
+    "missing_class_rate": 0.0
+   },
+   "delta_30min": {
+    "mean": 10.17,
+    "subject_ci95": [
+     7.81,
+     12.4
+    ],
+    "two_level_ci95": [
+     7.81,
+     12.4
+    ],
+    "subjects_positive": "4/4",
+    "per_roster_range": [
+     10.17,
+     10.17
+    ],
+    "rosters_positive": "1/1",
+    "scorable_subjects": 4,
+    "diff_present": 10.24,
+    "mask_median": 496.0,
+    "empty_rate": 0.0,
+    "missing_class_rate": 0.022
+   }
+  },
+  "D2-D0": {
+   "delta_0min": {
+    "mean": 5.12,
+    "subject_ci95": [
+     4.03,
+     6.2
+    ],
+    "two_level_ci95": [
+     4.03,
+     6.2
+    ],
+    "subjects_positive": "4/4",
+    "per_roster_range": [
+     5.12,
+     5.12
+    ],
+    "rosters_positive": "1/1",
+    "scorable_subjects": 4,
+    "diff_present": 5.12,
+    "mask_median": 687.0,
+    "empty_rate": 0.0,
+    "missing_class_rate": 0.0
+   },
+   "delta_15min": {
+    "mean": 4.59,
+    "subject_ci95": [
+     3.53,
+     5.75
+    ],
+    "two_level_ci95": [
+     3.53,
+     5.75
+    ],
+    "subjects_positive": "4/4",
+    "per_roster_range": [
+     4.59,
+     4.59
+    ],
+    "rosters_positive": "1/1",
+    "scorable_subjects": 4,
+    "diff_present": 4.59,
+    "mask_median": 484.5,
+    "empty_rate": 0.0,
+    "missing_class_rate": 0.003
+   },
+   "delta_30min": {
+    "mean": 4.26,
+    "subject_ci95": [
+     3.23,
+     5.54
+    ],
+    "two_level_ci95": [
+     3.23,
+     5.54
+    ],
+    "subjects_positive": "4/4",
+    "per_roster_range": [
+     4.26,
+     4.26
+    ],
+    "rosters_positive": "1/1",
+    "scorable_subjects": 4,
+    "diff_present": 4.32,
+    "mask_median": 326.25,
+    "empty_rate": 0.0,
+    "missing_class_rate": 0.059
+   }
+  },
+  "D3-D1": {
+   "delta_0min": {
+    "mean": 7.94,
+    "subject_ci95": [
+     5.22,
+     10.0
+    ],
+    "two_level_ci95": [
+     5.22,
+     10.0
+    ],
+    "subjects_positive": "4/4",
+    "per_roster_range": [
+     7.94,
+     7.94
+    ],
+    "rosters_positive": "1/1",
+    "scorable_subjects": 4,
+    "diff_present": 7.94,
+    "mask_median": 687.0,
+    "empty_rate": 0.0,
+    "missing_class_rate": 0.0
+   },
+   "delta_15min": {
+    "mean": 8.19,
+    "subject_ci95": [
+     3.37,
+     11.18
+    ],
+    "two_level_ci95": [
+     3.37,
+     11.18
+    ],
+    "subjects_positive": "4/4",
+    "per_roster_range": [
+     8.19,
+     8.19
+    ],
+    "rosters_positive": "1/1",
+    "scorable_subjects": 4,
+    "diff_present": 8.19,
+    "mask_median": 482.0,
+    "empty_rate": 0.0,
+    "missing_class_rate": 0.0
+   },
+   "delta_30min": {
+    "mean": 9.19,
+    "subject_ci95": [
+     3.27,
+     13.65
+    ],
+    "two_level_ci95": [
+     3.27,
+     13.65
+    ],
+    "subjects_positive": "3/4",
+    "per_roster_range": [
+     9.19,
+     9.19
+    ],
+    "rosters_positive": "1/1",
+    "scorable_subjects": 4,
+    "diff_present": 9.18,
+    "mask_median": 305.0,
+    "empty_rate": 0.0,
+    "missing_class_rate": 0.25
+   }
+  },
+  "D3-D2": {
+   "delta_0min": {
+    "mean": 12.29,
+    "subject_ci95": [
+     9.99,
+     14.58
+    ],
+    "two_level_ci95": [
+     9.99,
+     14.58
+    ],
+    "subjects_positive": "4/4",
+    "per_roster_range": [
+     12.29,
+     12.29
+    ],
+    "rosters_positive": "1/1",
+    "scorable_subjects": 4,
+    "diff_present": 12.29,
+    "mask_median": 687.0,
+    "empty_rate": 0.0,
+    "missing_class_rate": 0.0
+   },
+   "delta_15min": {
+    "mean": 12.38,
+    "subject_ci95": [
+     10.48,
+     14.29
+    ],
+    "two_level_ci95": [
+     10.48,
+     14.29
+    ],
+    "subjects_positive": "4/4",
+    "per_roster_range": [
+     12.38,
+     12.38
+    ],
+    "rosters_positive": "1/1",
+    "scorable_subjects": 4,
+    "diff_present": 12.41,
+    "mask_median": 408.25,
+    "empty_rate": 0.0,
+    "missing_class_rate": 0.006
+   },
+   "delta_30min": {
+    "mean": 11.72,
+    "subject_ci95": [
+     8.69,
+     14.76
+    ],
+    "two_level_ci95": [
+     8.69,
+     14.76
+    ],
+    "subjects_positive": "4/4",
+    "per_roster_range": [
+     11.72,
+     11.72
+    ],
+    "rosters_positive": "1/1",
+    "scorable_subjects": 4,
+    "diff_present": 12.36,
+    "mask_median": 214.75,
+    "empty_rate": 0.0,
+    "missing_class_rate": 0.256
+   }
+  }
+ },
+ "label_counts_mean": {
+  "D0": {
+   "W": 14.8,
+   "N1": 5.5,
+   "N2": 18.4,
+   "N3": 13.9,
+   "REM": 7.5
+  },
+  "D1": {
+   "W": 11.2,
+   "N1": 8.5,
+   "N2": 21.2,
+   "N3": 5.8,
+   "REM": 13.2
+  },
+  "D2": {
+   "W": 15.2,
+   "N1": 5.5,
+   "N2": 19.1,
+   "N3": 12.4,
+   "REM": 7.8
+  },
+  "D3": {
+   "W": 17.0,
+   "N1": 10.5,
+   "N2": 16.2,
+   "N3": 9.0,
+   "REM": 7.2
+  }
+ }
+}
+DONE
