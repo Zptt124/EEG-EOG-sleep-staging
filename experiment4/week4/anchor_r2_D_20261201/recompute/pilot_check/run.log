@@ -1,0 +1,6 @@
+centres 41498, subjects 16
+C subject counts check: {'rows_D': 1728, 'rows_C': 1728, 'identical': 1728, 'mismatched': 0}
+main D-B: {"point_pp": 0.7459351831452881, "D_multilayer_95_pp": [-1.7091969281693293, 3.7980580281955825], "overlap_widened_95_pp": [-3.7744175368061716, 5.863278636832425]}
+C published match: {"D-B": {"point": true, "multilayer": true, "subject_only": true}, "C-A": {"point": true, "multilayer": true, "subject_only": true}, "B-A": {"point": true, "multilayer": true, "subject_only": true}, "D-C": {"point": true, "multilayer": true, "subject_only": true}, "(D-C)-(B-A)": {"point": true, "multilayer": true, "subject_only": true}, "E-B": {"point": true, "multilayer": true, "subject_only": true}, "E-D": {"point": true, "multilayer": true, "subject_only": true}}
+leave-one-new-subject-out D-B range: [-0.9698191284575057, 1.6468976246714042]
+DONE

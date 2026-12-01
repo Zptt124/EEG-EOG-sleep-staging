@@ -1,0 +1,354 @@
+{
+  "inputs": {
+    "predictions_sha256": "e6d77a91781c374e59c056a4114008ab10d0ba87c621c392cf24b40a88ec1c8e",
+    "fits_sha256": "4bb4b3de76a47e761a426b61f0d41c09e4ad67977884de25ccb9f68c0cdc8771",
+    "script_sha256": "344ed42ebbbabf64f48360018bb6826d67887c01dc584d344010ed4b89b737ec",
+    "c_finalize_sha256": "cf0233c17efcbc1ec51075ba6f4ca290efe32f5034bc4a8f96feba02d63cce00"
+  },
+  "grid": {
+    "arms": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E"
+    ],
+    "rosters": [
+      1,
+      8,
+      16,
+      24
+    ],
+    "seeds": [
+      0,
+      1,
+      2
+    ],
+    "repeats": [
+      0,
+      1,
+      2
+    ],
+    "subjects": 16,
+    "models": 108
+  },
+  "c_subject_counts_check": {
+    "rows_D": 1728,
+    "rows_C": 1728,
+    "identical": 1728,
+    "mismatched": 0
+  },
+  "main": {
+    "n_subjects": 16,
+    "absolute_macro_f1_pct": {
+      "A": 58.47009679087743,
+      "B": 57.295362697961956,
+      "C": 59.07427656846712,
+      "D": 58.04129788110723,
+      "E": 59.31310299389005
+    },
+    "contrasts": {
+      "D-B": {
+        "point_pp": 0.7459351831452881,
+        "D_multilayer_95_pp": [
+          -1.7091969281693293,
+          3.7980580281955825
+        ],
+        "overlap_widened_95_pp": [
+          -3.7744175368061716,
+          5.863278636832425
+        ]
+      },
+      "C-A": {
+        "point_pp": 0.604179777589688,
+        "D_multilayer_95_pp": [
+          -2.422331436497315,
+          3.8579742051834516
+        ],
+        "overlap_widened_95_pp": [
+          -4.777446052127602,
+          6.213088820813739
+        ]
+      },
+      "B-A": {
+        "point_pp": -1.1747340929154766,
+        "D_multilayer_95_pp": [
+          -2.1943705494697374,
+          -0.10199405366372886
+        ],
+        "overlap_widened_95_pp": [
+          -2.9790117353969907,
+          0.6826471322635244
+        ]
+      },
+      "D-C": {
+        "point_pp": -1.0329786873598765,
+        "D_multilayer_95_pp": [
+          -3.305896163890055,
+          1.1267745903395514
+        ],
+        "overlap_widened_95_pp": [
+          -4.968147696726158,
+          2.7890261231756543
+        ]
+      },
+      "(D-C)-(B-A)": {
+        "point_pp": 0.1417554055556005,
+        "D_multilayer_95_pp": [
+          -2.2861771936632524,
+          2.5048268217462843
+        ],
+        "overlap_widened_95_pp": [
+          -4.082803699441829,
+          4.301453327524861
+        ]
+      },
+      "E-B": {
+        "point_pp": 2.0177402959280952,
+        "D_multilayer_95_pp": [
+          0.04559882380051655,
+          4.527021488340369
+        ],
+        "overlap_widened_95_pp": [
+          -1.634934675401928,
+          6.207554987542814
+        ]
+      },
+      "E-D": {
+        "point_pp": 1.2718051127828072,
+        "D_multilayer_95_pp": [
+          -0.7658272942772084,
+          3.6442853073396164
+        ],
+        "overlap_widened_95_pp": [
+          -2.4196195198835175,
+          5.298077532945926
+        ]
+      }
+    }
+  },
+  "C_bootstrap_on_D_scores": {
+    "D-B": {
+      "point_pp": 0.7459351831452881,
+      "multilayer_95_pp": [
+        -1.653088333736152,
+        3.791838473743969
+      ],
+      "subject_only_95_pp": [
+        0.027465176225031467,
+        1.5027416445747037
+      ]
+    },
+    "C-A": {
+      "point_pp": 0.604179777589688,
+      "multilayer_95_pp": [
+        -2.5560816104134103,
+        3.8356437533738506
+      ],
+      "subject_only_95_pp": [
+        -0.27342817920566403,
+        1.4752793340548847
+      ]
+    },
+    "B-A": {
+      "point_pp": -1.1747340929154766,
+      "multilayer_95_pp": [
+        -2.2099732413831603,
+        -0.10302757590378225
+      ],
+      "subject_only_95_pp": [
+        -1.6751581658968822,
+        -0.6436092138882558
+      ]
+    },
+    "D-C": {
+      "point_pp": -1.0329786873598765,
+      "multilayer_95_pp": [
+        -3.195294197210199,
+        1.1007139399546335
+      ],
+      "subject_only_95_pp": [
+        -1.8353967749218056,
+        -0.23251903334243235
+      ]
+    },
+    "(D-C)-(B-A)": {
+      "point_pp": 0.1417554055556005,
+      "multilayer_95_pp": [
+        -2.181297874638555,
+        2.526719385887497
+      ],
+      "subject_only_95_pp": [
+        -0.338820098786604,
+        0.6045619660437911
+      ]
+    },
+    "E-B": {
+      "point_pp": 2.0177402959280952,
+      "multilayer_95_pp": [
+        0.07441362438697309,
+        4.473963998332851
+      ],
+      "subject_only_95_pp": [
+        0.9198276440142091,
+        3.2778414969145824
+      ]
+    },
+    "E-D": {
+      "point_pp": 1.2718051127828072,
+      "multilayer_95_pp": [
+        -0.7397650207384983,
+        3.51653530417764
+      ],
+      "subject_only_95_pp": [
+        0.1127126597121624,
+        2.5096413002765816
+      ]
+    }
+  },
+  "C_published_match": {
+    "D-B": {
+      "point": true,
+      "multilayer": true,
+      "subject_only": true
+    },
+    "C-A": {
+      "point": true,
+      "multilayer": true,
+      "subject_only": true
+    },
+    "B-A": {
+      "point": true,
+      "multilayer": true,
+      "subject_only": true
+    },
+    "D-C": {
+      "point": true,
+      "multilayer": true,
+      "subject_only": true
+    },
+    "(D-C)-(B-A)": {
+      "point": true,
+      "multilayer": true,
+      "subject_only": true
+    },
+    "E-B": {
+      "point": true,
+      "multilayer": true,
+      "subject_only": true
+    },
+    "E-D": {
+      "point": true,
+      "multilayer": true,
+      "subject_only": true
+    }
+  },
+  "leave_one_new_subject_out": {
+    "range_pp": [
+      -0.9698191284575057,
+      1.6468976246714042
+    ],
+    "by_subject": {
+      "SC400": {
+        "rosters_dropped": 1,
+        "D_minus_B_pp": 1.3178532870128832
+      },
+      "SC401": {
+        "rosters_dropped": 2,
+        "D_minus_B_pp": 1.6468976246714042
+      },
+      "SC403": {
+        "rosters_dropped": 1,
+        "D_minus_B_pp": -0.42662454840639014
+      },
+      "SC408": {
+        "rosters_dropped": 1,
+        "D_minus_B_pp": 0.9180209282669942
+      },
+      "SC410": {
+        "rosters_dropped": 1,
+        "D_minus_B_pp": 1.1744910657076566
+      },
+      "SC412": {
+        "rosters_dropped": 2,
+        "D_minus_B_pp": -0.3700705903386723
+      },
+      "SC415": {
+        "rosters_dropped": 1,
+        "D_minus_B_pp": 1.3178532870128832
+      },
+      "SC416": {
+        "rosters_dropped": 1,
+        "D_minus_B_pp": 1.3178532870128832
+      },
+      "SC419": {
+        "rosters_dropped": 1,
+        "D_minus_B_pp": 0.9180209282669942
+      },
+      "SC425": {
+        "rosters_dropped": 1,
+        "D_minus_B_pp": -0.42662454840639014
+      },
+      "SC434": {
+        "rosters_dropped": 2,
+        "D_minus_B_pp": -0.1550272583808323
+      },
+      "SC435": {
+        "rosters_dropped": 1,
+        "D_minus_B_pp": 0.9180209282669942
+      },
+      "SC436": {
+        "rosters_dropped": 1,
+        "D_minus_B_pp": 1.1744910657076566
+      },
+      "SC441": {
+        "rosters_dropped": 1,
+        "D_minus_B_pp": 0.9180209282669942
+      },
+      "SC444": {
+        "rosters_dropped": 1,
+        "D_minus_B_pp": 0.9180209282669942
+      },
+      "SC452": {
+        "rosters_dropped": 1,
+        "D_minus_B_pp": 1.1744910657076566
+      },
+      "SC461": {
+        "rosters_dropped": 1,
+        "D_minus_B_pp": 1.3178532870128832
+      },
+      "SC463": {
+        "rosters_dropped": 1,
+        "D_minus_B_pp": 1.1744910657076566
+      },
+      "SC466": {
+        "rosters_dropped": 2,
+        "D_minus_B_pp": -0.1550272583808323
+      },
+      "SC467": {
+        "rosters_dropped": 2,
+        "D_minus_B_pp": -0.1550272583808323
+      },
+      "SC470": {
+        "rosters_dropped": 1,
+        "D_minus_B_pp": 1.3178532870128832
+      },
+      "SC472": {
+        "rosters_dropped": 1,
+        "D_minus_B_pp": 1.1744910657076566
+      },
+      "SC473": {
+        "rosters_dropped": 3,
+        "D_minus_B_pp": -0.9698191284575057
+      },
+      "SC477": {
+        "rosters_dropped": 1,
+        "D_minus_B_pp": -0.42662454840639014
+      },
+      "SC481": {
+        "rosters_dropped": 1,
+        "D_minus_B_pp": 0.9180209282669942
+      }
+    }
+  }
+}
