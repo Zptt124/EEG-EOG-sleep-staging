@@ -1,0 +1,175 @@
+{
+  "phase": "development only",
+  "checked_models": 108,
+  "verified_subject_matrices": 1728,
+  "bootstrap_repetitions": 10000,
+  "bootstrap_seed": 2026120102,
+  "absolute_macro_f1_pct": {
+    "A": 58.47009679087743,
+    "B": 57.295362697961956,
+    "C": 59.07427656846712,
+    "D": 58.04129788110723,
+    "E": 59.31310299389005
+  },
+  "comparisons": {
+    "D-B": {
+      "point_pp": 0.7459351831452881,
+      "multilayer_95_pp": [
+        -1.6530883337361588,
+        3.791838473743969
+      ],
+      "subject_only_95_pp": [
+        0.027465176225037937,
+        1.5027416445747068
+      ]
+    },
+    "C-A": {
+      "point_pp": 0.6041797775896889,
+      "multilayer_95_pp": [
+        -2.5560816104134103,
+        3.8356437533738506
+      ],
+      "subject_only_95_pp": [
+        -0.2734281792056557,
+        1.4752793340548822
+      ]
+    },
+    "B-A": {
+      "point_pp": -1.1747340929154757,
+      "multilayer_95_pp": [
+        -2.2099732413831465,
+        -0.10302757590378918
+      ],
+      "subject_only_95_pp": [
+        -1.6751581658968788,
+        -0.6436092138882568
+      ]
+    },
+    "D-C": {
+      "point_pp": -1.0329786873598765,
+      "multilayer_95_pp": [
+        -3.195294197210192,
+        1.1007139399546335
+      ],
+      "subject_only_95_pp": [
+        -1.8353967749218083,
+        -0.23251903334243137
+      ]
+    },
+    "(D-C)-(B-A)": {
+      "point_pp": 0.14175540555559918,
+      "multilayer_95_pp": [
+        -2.181297874638562,
+        2.526719385887504
+      ],
+      "subject_only_95_pp": [
+        -0.33882009878660746,
+        0.6045619660437923
+      ]
+    },
+    "E-B": {
+      "point_pp": 2.0177402959280952,
+      "multilayer_95_pp": [
+        0.07441362438697292,
+        4.473963998332844
+      ],
+      "subject_only_95_pp": [
+        0.9198276440142109,
+        3.2778414969145855
+      ]
+    },
+    "E-D": {
+      "point_pp": 1.2718051127828072,
+      "multilayer_95_pp": [
+        -0.7397650207384842,
+        3.516535304177647
+      ],
+      "subject_only_95_pp": [
+        0.11271265971216415,
+        2.509641300276586
+      ]
+    }
+  },
+  "variance_for_D": {
+    "definition": "Pilot D-B contrasts in percentage points. Seed/draw crossed within each roster. Negative method-of-moments components are retained before truncation. Between-roster/subject values are observed marginal spread and contain fit noise.",
+    "component_order": [
+      "seed",
+      "random_draw",
+      "seed_x_random_draw"
+    ],
+    "pooled_seed_draw_variance_pp2": [
+      0.4094121753977963,
+      3.390196606348973,
+      1.7881598434186794
+    ],
+    "pooled_seed_draw_sd_pp": [
+      0.6398532452037704,
+      1.8412486541336488,
+      1.337220940390435
+    ],
+    "mean_subject_level_seed_draw_variance_pp2": [
+      3.6130031131031997,
+      11.410173186173274,
+      6.824030212037419
+    ],
+    "mean_subject_level_seed_draw_sd_pp": [
+      1.9007901286315645,
+      3.3778947861313373,
+      2.6122844814524737
+    ],
+    "observed_roster_mean_sd_pp": 2.397035850633623,
+    "observed_subject_mean_sd_pp": 1.5545902017689923,
+    "observed_roster_subject_interaction_sd_pp": 5.139612927415955
+  },
+  "mean_pseudo_epochs_per_night_by_class": {
+    "A": {
+      "n_pseudo_W": 0.0,
+      "n_pseudo_N1": 0.0,
+      "n_pseudo_N2": 0.0,
+      "n_pseudo_N3": 0.0,
+      "n_pseudo_REM": 0.0
+    },
+    "B": {
+      "n_pseudo_W": 132.6875,
+      "n_pseudo_N1": 0.0,
+      "n_pseudo_N2": 164.552083,
+      "n_pseudo_N3": 46.375,
+      "n_pseudo_REM": 41.677083
+    },
+    "C": {
+      "n_pseudo_W": 0.0,
+      "n_pseudo_N1": 0.0,
+      "n_pseudo_N2": 0.0,
+      "n_pseudo_N3": 0.0,
+      "n_pseudo_REM": 0.0
+    },
+    "D": {
+      "n_pseudo_W": 127.375,
+      "n_pseudo_N1": 0.0,
+      "n_pseudo_N2": 139.9375,
+      "n_pseudo_N3": 36.6875,
+      "n_pseudo_REM": 33.1875
+    },
+    "E": {
+      "n_pseudo_W": 142.15625,
+      "n_pseudo_N1": 0.0,
+      "n_pseudo_N2": 202.03125,
+      "n_pseudo_N3": 43.375,
+      "n_pseudo_REM": 44.71875
+    }
+  },
+  "relative_D_vs_B_pseudo_count": -0.12485130161107616,
+  "timing_seconds": {
+    "fit_plus_development_predictions_sum": 169.16857029000005,
+    "steady_median": 1.512916765,
+    "steady_p90": 1.591842031400003
+  },
+  "sha256": {
+    "pilot_protocol.json": "2fd9d7b6d68dd230ba8a184bc17956068af66ca7aee4ad6a1c43c3f8dc111153",
+    "fits.csv": "4bb4b3de76a47e761a426b61f0d41c09e4ad67977884de25ccb9f68c0cdc8771",
+    "subject_counts.csv": "9bcf82803c5691516d7df792e720eb82055948472cb4108ab49263ce7ec90679",
+    "selection_and_acceptance.csv": "4c0f2a28ee7913e707253002c874fab508b30e1c484f0acb03c428a7942d6753",
+    "development_predictions.npz": "e6d77a91781c374e59c056a4114008ab10d0ba87c621c392cf24b40a88ec1c8e",
+    "finalize_development.py": "cf0233c17efcbc1ec51075ba6f4ca290efe32f5034bc4a8f96feba02d63cce00"
+  }
+}

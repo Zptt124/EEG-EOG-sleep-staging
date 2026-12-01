@@ -1,0 +1,88 @@
+{
+  "phase": "development only",
+  "B": "dd51194d78dec79f455e14fd26f9cd84228d5117",
+  "D": "b5d15e5f179a408c5e4b1050b63f269a5defceca",
+  "selection": {
+    "seed": 20261201,
+    "random_rule": "PCG64(SeedSequence([20261201, 3, roster, repeat])); per repeat, subjects in sorted order, each draws integers(n_legal) then integers(n_legal_far)",
+    "r_max": 200,
+    "dist_min_epochs": 60,
+    "labels_read": false,
+    "files": {
+      "selection_scores.csv": "2d05b337e04bd33077cba7183648047507e68f69d35aac6454b318ec879ac768",
+      "selection_keys.csv": "d48f55ac38700fd971d635ee0ac025cfd3f854e924f16cf1e57569f533b7292d",
+      "random_draws.csv.gz": "4b44706fa104826a2196c18e8fa9ffa7643c96e5848fac39c2b053f50608132d",
+      "candidates.csv": "851557b916cadcd2ad08cdf05c455e8d757f7168151d0f6221f3a3d1d7f08beb",
+      "rosters.csv": "b717a2bfdeaefa19a7887298e002fb86d19b47d160b873affb325937da348924",
+      "new_subject_nights.csv": "58272d85d2b57f193cfc53e77e5816aef57409dd9887ebfb29563435ea6e28be"
+    }
+  },
+  "pseudo_rule_sha256": "6daac95a5646a982134d636557b5ee3cf6a68eb03e2728be302317ea7e8fc9e2",
+  "base_asset_manifest_sha256": "c21a0d4a53998f61e4200e33e4e06444fa87a6abc3e7d8efae93bc2491ba11fc",
+  "w6_index_sha256": "1ac6de0ae3dd13ab8ce2344f45aceac7049a9571ebfd27db3776b52ce7fac19b",
+  "w6_features": {
+    "eeg_std": {
+      "shape": [
+        154124,
+        192
+      ],
+      "sha256": "b7953b8f44c434e69111dfda043a1ca24d4a32acb61fa540dfd38dc8c799c928"
+    },
+    "eog_std": {
+      "shape": [
+        154124,
+        192
+      ],
+      "sha256": "6869cb5c0beecc44c26246d85902dd338b8bba39afbe6c8a5f705130a03a13dc"
+    }
+  },
+  "physical_features_sha256": "4993959e040b95a4bbd38f95bbf6f1b27ecd90bbfd88fa4e4ae75b2e6a170f37",
+  "calibration_shards": {
+    "1": "210984e124a7a4b2e57fa1e95d99c4fb091e88a3b058c481c9457fd818c77a31",
+    "8": "f557a4e8cc155bbd47098a5a3d286f4cd17987ceff4093acb5470ef501d3bb49",
+    "16": "d4f40ee732d0c5f2c8f91281089a11709087fb28ca60e83f7b8a6ffe59c5f843",
+    "24": "59f6db2f4b1827d304d884a32019cede75be2b32f5d32d7c0c73def35c62617a"
+  },
+  "subjects": [
+    "SC402",
+    "SC406",
+    "SC409",
+    "SC417",
+    "SC418",
+    "SC427",
+    "SC429",
+    "SC430",
+    "SC442",
+    "SC448",
+    "SC456",
+    "SC462",
+    "SC465",
+    "SC471",
+    "SC475",
+    "SC480"
+  ],
+  "scoring_centres": 41498,
+  "scoring_nights": 32,
+  "rosters": [
+    1,
+    8,
+    16,
+    24
+  ],
+  "seeds": [
+    0,
+    1,
+    2
+  ],
+  "repeats": 3,
+  "batch": 128,
+  "steps": 300,
+  "optimizer": "AdamW, lr=0.001, weight_decay=0.0001",
+  "train": "all K1 BiGRU parameters warm-started",
+  "normalization": "frozen roster base mean/std",
+  "sampling": "uniform with replacement from each arm's pool",
+  "device": "NVIDIA GeForce RTX 4060 Laptop GPU",
+  "torch": "2.7.1+cu126",
+  "numpy": "1.26.4",
+  "script_sha256": "3a0a31b4f407609aa1e4ba4a49dcbe8a36701d19a5bec8b0f5778713aa759495"
+}
