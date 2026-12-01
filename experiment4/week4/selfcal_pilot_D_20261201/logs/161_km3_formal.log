@@ -6,13 +6,13 @@ roster 17: 50 nights, 2150 calibrations, 869s
 roster 21: 50 nights, 2150 calibrations, 1023s
 roster 26: 50 nights, 2150 calibrations, 1161s
 roster 30: 50 nights, 2150 calibrations, 1303s
-/home/langt/sleep_project/week6/tta_pilot/11_kmeans3_perclass.py:290: RuntimeWarning: Mean of empty slice
+<local>/11_kmeans3_perclass.py:290: RuntimeWarning: Mean of empty slice
   subj = np.nanmean(A, 0)
-/home/langt/sleep_project/week6/tta_pilot/11_kmeans3_perclass.py:290: RuntimeWarning: Mean of empty slice
+<local>/11_kmeans3_perclass.py:290: RuntimeWarning: Mean of empty slice
   subj = np.nanmean(A, 0)
-/home/langt/sleep_project/week6/tta_pilot/11_kmeans3_perclass.py:290: RuntimeWarning: Mean of empty slice
+<local>/11_kmeans3_perclass.py:290: RuntimeWarning: Mean of empty slice
   subj = np.nanmean(A, 0)
-/home/langt/sleep_project/week6/tta_pilot/11_kmeans3_perclass.py:290: RuntimeWarning: Mean of empty slice
+<local>/11_kmeans3_perclass.py:290: RuntimeWarning: Mean of empty slice
   subj = np.nanmean(A, 0)
 {
  "stage": "exploratory, HMC-50 raw, 8 rosters",
