@@ -1,0 +1,7 @@
+mask check: {'expected': 91053, 'predicted': 91053, 'identical': True, 'missing': 0, 'extra': 0}
+centres 91053, subjects 101
+main D-B: {"point_pp": 0.6493895033043218, "D_multilayer_95_pp": [-0.2567178827468024, 1.5311972897284354], "overlap_widened_95_pp": [-0.9271860724250166, 2.2016654794066497]}
+sensitivity D-B: {"point_pp": 0.647549666721891, "D_multilayer_95_pp": [-0.27504824665196953, 1.5437737647896097], "overlap_widened_95_pp": [-0.9571065009425617, 2.225832019080202]}
+C published match: {"D-B": {"point": true, "multilayer": true, "subject_only": true}, "C-A": {"point": true, "multilayer": true, "subject_only": true}, "B-A": {"point": true, "multilayer": true, "subject_only": true}, "D-C": {"point": true, "multilayer": true, "subject_only": true}, "(D-C)-(B-A)": {"point": true, "multilayer": true, "subject_only": true}, "E-B": {"point": true, "multilayer": true, "subject_only": true}, "E-D": {"point": true, "multilayer": true, "subject_only": true}, "matched_D-matched_B": {"point": true, "multilayer": true, "subject_only": true}}
+leave-one-new-subject-out D-B range: [0.1378443816611395, 1.12712988394481]
+DONE

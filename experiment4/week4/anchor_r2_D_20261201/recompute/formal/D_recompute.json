@@ -1,0 +1,611 @@
+{
+  "inputs": {
+    "predictions_sha256": "per-roster files",
+    "fits_sha256": "417d16799120431814fe4eb3ca939b58e0979a331bc47973d5734f11278d73fc",
+    "script_sha256": "216bd1f6148df9460ad538d045a85fd7d30b2462a9af7978b07d8833c958df2c",
+    "centers_sha256": "75c1dc032a436b37f5afc861eab8fd7c2a889934e4065bcc7d11598453d266c1",
+    "hmc_truth_sha256": "f5e28352d7f7e5208f23fda4b83362e1e16a198a8e1cd056a1bdea6e3cda5ec6",
+    "c_finalize_sha256": "06bec0bb5680e7dce141d4e3fd8009117f07788941802278ce21eb2cd766643a"
+  },
+  "mask_check": {
+    "expected": 91053,
+    "predicted": 91053,
+    "identical": true,
+    "missing": 0,
+    "extra": 0
+  },
+  "grid": {
+    "arms": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E",
+      "matched_B",
+      "matched_D"
+    ],
+    "rosters": [
+      1,
+      2,
+      3,
+      5,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      24,
+      26,
+      27,
+      28,
+      29,
+      30
+    ],
+    "seeds": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9
+    ],
+    "repeats": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9
+    ],
+    "subjects": 101,
+    "models": 11180
+  },
+  "main": {
+    "n_subjects": 101,
+    "absolute_macro_f1_pct": {
+      "A": 42.09198608017611,
+      "B": 42.53383524681847,
+      "C": 42.50984802098911,
+      "D": 43.183224750122804,
+      "E": 42.40675084222182,
+      "matched_B": 42.56198148307639,
+      "matched_D": 43.18171544795029
+    },
+    "contrasts": {
+      "D-B": {
+        "point_pp": 0.6493895033043218,
+        "D_multilayer_95_pp": [
+          -0.2567178827468024,
+          1.5311972897284354
+        ],
+        "overlap_widened_95_pp": [
+          -0.9271860724250166,
+          2.2016654794066497
+        ]
+      },
+      "C-A": {
+        "point_pp": 0.41786194081300304,
+        "D_multilayer_95_pp": [
+          -0.4815330037324868,
+          1.3435177800973708
+        ],
+        "overlap_widened_95_pp": [
+          -1.1659270476686834,
+          2.027911824033567
+        ]
+      },
+      "B-A": {
+        "point_pp": 0.44184916664237206,
+        "D_multilayer_95_pp": [
+          -0.13080443040471026,
+          1.0433528526018234
+        ],
+        "overlap_widened_95_pp": [
+          -0.5711134115321604,
+          1.4836618337292737
+        ]
+      },
+      "D-C": {
+        "point_pp": 0.673376729133691,
+        "D_multilayer_95_pp": [
+          -0.008805055209431954,
+          1.3616646757275543
+        ],
+        "overlap_widened_95_pp": [
+          -0.5227312043108018,
+          1.8755908248289241
+        ]
+      },
+      "(D-C)-(B-A)": {
+        "point_pp": 0.23152756249131876,
+        "D_multilayer_95_pp": [
+          -0.47894375886390583,
+          0.923269019445023
+        ],
+        "overlap_widened_95_pp": [
+          -1.0047735507297542,
+          1.4490988113108714
+        ]
+      },
+      "E-B": {
+        "point_pp": -0.12708440459667142,
+        "D_multilayer_95_pp": [
+          -0.9592158244127682,
+          0.6967870877346125
+        ],
+        "overlap_widened_95_pp": [
+          -1.580216916468036,
+          1.3177881797898803
+        ]
+      },
+      "E-D": {
+        "point_pp": -0.7764739079009932,
+        "D_multilayer_95_pp": [
+          -1.9461035849513284,
+          0.4030584777645526
+        ],
+        "overlap_widened_95_pp": [
+          -2.8270393584697837,
+          1.2839942512830083
+        ]
+      },
+      "matched_D-matched_B": {
+        "point_pp": 0.6197339648739256,
+        "D_multilayer_95_pp": [
+          -0.17914530696326308,
+          1.4134889141083768
+        ],
+        "overlap_widened_95_pp": [
+          -0.7763831398651282,
+          2.010726747010242
+        ]
+      }
+    }
+  },
+  "sensitivity_excluding": {
+    "excluded": [
+      "SN032",
+      "SN033",
+      "SN115"
+    ],
+    "n_subjects": 98,
+    "absolute_macro_f1_pct": {
+      "A": 42.633131300767666,
+      "B": 43.082842083603516,
+      "C": 43.03028073275912,
+      "D": 43.7303917503254,
+      "E": 42.95088560017464,
+      "matched_B": 43.11370508668732,
+      "matched_D": 43.7238241528074
+    },
+    "contrasts": {
+      "D-B": {
+        "point_pp": 0.647549666721891,
+        "D_multilayer_95_pp": [
+          -0.27504824665196953,
+          1.5437737647896097
+        ],
+        "overlap_widened_95_pp": [
+          -0.9571065009425617,
+          2.225832019080202
+        ]
+      },
+      "C-A": {
+        "point_pp": 0.39714943199145153,
+        "D_multilayer_95_pp": [
+          -0.5540456112280582,
+          1.3092530859529534
+        ],
+        "overlap_widened_95_pp": [
+          -1.2527826226709373,
+          2.0079900973958327
+        ]
+      },
+      "B-A": {
+        "point_pp": 0.44971078283585086,
+        "D_multilayer_95_pp": [
+          -0.15141447506801542,
+          1.0736660994657632
+        ],
+        "overlap_widened_95_pp": [
+          -0.6108196905181822,
+          1.53307131491593
+        ]
+      },
+      "D-C": {
+        "point_pp": 0.7001110175662902,
+        "D_multilayer_95_pp": [
+          -0.0009153511418807096,
+          1.420325997397699
+        ],
+        "overlap_widened_95_pp": [
+          -0.533880856844223,
+          1.9532915031000413
+        ]
+      },
+      "(D-C)-(B-A)": {
+        "point_pp": 0.2504002347304394,
+        "D_multilayer_95_pp": [
+          -0.4845754779149649,
+          0.9595186503303745
+        ],
+        "overlap_widened_95_pp": [
+          -1.0261107760069672,
+          1.5010539484223768
+        ]
+      },
+      "E-B": {
+        "point_pp": -0.13195648342887803,
+        "D_multilayer_95_pp": [
+          -0.9776271229333716,
+          0.686500041636714
+        ],
+        "overlap_widened_95_pp": [
+          -1.6016748096471538,
+          1.310547728350496
+        ]
+      },
+      "E-D": {
+        "point_pp": -0.7795061501507691,
+        "D_multilayer_95_pp": [
+          -1.9718924188894154,
+          0.41204395509929875
+        ],
+        "overlap_widened_95_pp": [
+          -2.8658685591351833,
+          1.3060200953450665
+        ]
+      },
+      "matched_D-matched_B": {
+        "point_pp": 0.6101190661200862,
+        "D_multilayer_95_pp": [
+          -0.22915810586458302,
+          1.4066187828129473
+        ],
+        "overlap_widened_95_pp": [
+          -0.842574439118657,
+          2.0200351160670214
+        ]
+      }
+    }
+  },
+  "C_bootstrap_on_D_scores": {
+    "D-B": {
+      "point_pp": 0.6493895033043218,
+      "multilayer_95_pp": [
+        -0.23524623135486863,
+        1.529356743519641
+      ],
+      "subject_only_95_pp": [
+        0.4516535442345331,
+        0.8461317475830422
+      ]
+    },
+    "C-A": {
+      "point_pp": 0.41786194081300304,
+      "multilayer_95_pp": [
+        -0.5017027901074079,
+        1.3381042511819563
+      ],
+      "subject_only_95_pp": [
+        0.09430065775353008,
+        0.7370620826745706
+      ]
+    },
+    "B-A": {
+      "point_pp": 0.44184916664237206,
+      "multilayer_95_pp": [
+        -0.14574287370187716,
+        1.0590319009999327
+      ],
+      "subject_only_95_pp": [
+        0.27805750815336794,
+        0.6028919566828381
+      ]
+    },
+    "D-C": {
+      "point_pp": 0.673376729133691,
+      "multilayer_95_pp": [
+        0.0008918237716384807,
+        1.3642201877183529
+      ],
+      "subject_only_95_pp": [
+        0.4891905688575033,
+        0.8596642308332094
+      ]
+    },
+    "(D-C)-(B-A)": {
+      "point_pp": 0.23152756249131876,
+      "multilayer_95_pp": [
+        -0.4592407109992738,
+        0.929707422924555
+      ],
+      "subject_only_95_pp": [
+        0.02671637104862045,
+        0.44313930393208123
+      ]
+    },
+    "E-B": {
+      "point_pp": -0.12708440459667142,
+      "multilayer_95_pp": [
+        -0.9568881963017173,
+        0.6988556327538252
+      ],
+      "subject_only_95_pp": [
+        -0.28441790718991655,
+        0.027581025022921184
+      ]
+    },
+    "E-D": {
+      "point_pp": -0.7764739079009932,
+      "multilayer_95_pp": [
+        -1.963042626754324,
+        0.42791790340928276
+      ],
+      "subject_only_95_pp": [
+        -1.0008863843328306,
+        -0.5546418943330944
+      ]
+    },
+    "matched_D-matched_B": {
+      "point_pp": 0.6197339648739256,
+      "multilayer_95_pp": [
+        -0.16828219289876373,
+        1.4203046556531633
+      ],
+      "subject_only_95_pp": [
+        0.42478488322803526,
+        0.8109940596040001
+      ]
+    }
+  },
+  "C_published_match": {
+    "D-B": {
+      "point": true,
+      "multilayer": true,
+      "subject_only": true
+    },
+    "C-A": {
+      "point": true,
+      "multilayer": true,
+      "subject_only": true
+    },
+    "B-A": {
+      "point": true,
+      "multilayer": true,
+      "subject_only": true
+    },
+    "D-C": {
+      "point": true,
+      "multilayer": true,
+      "subject_only": true
+    },
+    "(D-C)-(B-A)": {
+      "point": true,
+      "multilayer": true,
+      "subject_only": true
+    },
+    "E-B": {
+      "point": true,
+      "multilayer": true,
+      "subject_only": true
+    },
+    "E-D": {
+      "point": true,
+      "multilayer": true,
+      "subject_only": true
+    },
+    "matched_D-matched_B": {
+      "point": true,
+      "multilayer": true,
+      "subject_only": true
+    }
+  },
+  "leave_one_new_subject_out": {
+    "range_pp": [
+      0.1378443816611395,
+      1.12712988394481
+    ],
+    "by_subject": {
+      "SC400": {
+        "rosters_dropped": 5,
+        "D_minus_B_pp": 0.5354023424429377
+      },
+      "SC401": {
+        "rosters_dropped": 4,
+        "D_minus_B_pp": 1.0330964997821779
+      },
+      "SC403": {
+        "rosters_dropped": 5,
+        "D_minus_B_pp": 0.8545926111994672
+      },
+      "SC408": {
+        "rosters_dropped": 4,
+        "D_minus_B_pp": 0.8152982427697562
+      },
+      "SC410": {
+        "rosters_dropped": 5,
+        "D_minus_B_pp": 0.16695390296487198
+      },
+      "SC411": {
+        "rosters_dropped": 5,
+        "D_minus_B_pp": 0.6966678599251255
+      },
+      "SC412": {
+        "rosters_dropped": 5,
+        "D_minus_B_pp": 0.9009201205005157
+      },
+      "SC414": {
+        "rosters_dropped": 5,
+        "D_minus_B_pp": 0.35375912531031195
+      },
+      "SC415": {
+        "rosters_dropped": 4,
+        "D_minus_B_pp": 0.6601130255016137
+      },
+      "SC416": {
+        "rosters_dropped": 4,
+        "D_minus_B_pp": 0.5513264091931037
+      },
+      "SC419": {
+        "rosters_dropped": 5,
+        "D_minus_B_pp": 0.7565757713686613
+      },
+      "SC421": {
+        "rosters_dropped": 4,
+        "D_minus_B_pp": 0.7996700265215267
+      },
+      "SC422": {
+        "rosters_dropped": 5,
+        "D_minus_B_pp": 0.73287311495386
+      },
+      "SC423": {
+        "rosters_dropped": 4,
+        "D_minus_B_pp": 0.21533100102340522
+      },
+      "SC425": {
+        "rosters_dropped": 5,
+        "D_minus_B_pp": 0.4882069561305673
+      },
+      "SC428": {
+        "rosters_dropped": 5,
+        "D_minus_B_pp": 0.753614191223001
+      },
+      "SC431": {
+        "rosters_dropped": 4,
+        "D_minus_B_pp": 0.6733354625467279
+      },
+      "SC432": {
+        "rosters_dropped": 4,
+        "D_minus_B_pp": 0.8677506614034196
+      },
+      "SC433": {
+        "rosters_dropped": 4,
+        "D_minus_B_pp": 0.3198356222405479
+      },
+      "SC434": {
+        "rosters_dropped": 4,
+        "D_minus_B_pp": 0.8238905908883758
+      },
+      "SC435": {
+        "rosters_dropped": 5,
+        "D_minus_B_pp": 0.7727525147602392
+      },
+      "SC436": {
+        "rosters_dropped": 5,
+        "D_minus_B_pp": 0.1378443816611395
+      },
+      "SC440": {
+        "rosters_dropped": 4,
+        "D_minus_B_pp": 0.7882808029535352
+      },
+      "SC441": {
+        "rosters_dropped": 5,
+        "D_minus_B_pp": 0.4509326522058551
+      },
+      "SC444": {
+        "rosters_dropped": 5,
+        "D_minus_B_pp": 0.8268004159922694
+      },
+      "SC449": {
+        "rosters_dropped": 5,
+        "D_minus_B_pp": 0.3812585339329419
+      },
+      "SC450": {
+        "rosters_dropped": 5,
+        "D_minus_B_pp": 0.5202287217031694
+      },
+      "SC451": {
+        "rosters_dropped": 4,
+        "D_minus_B_pp": 0.8062553948837926
+      },
+      "SC452": {
+        "rosters_dropped": 5,
+        "D_minus_B_pp": 0.5790207123407166
+      },
+      "SC453": {
+        "rosters_dropped": 5,
+        "D_minus_B_pp": 0.5492303684436917
+      },
+      "SC455": {
+        "rosters_dropped": 5,
+        "D_minus_B_pp": 0.290860852266916
+      },
+      "SC457": {
+        "rosters_dropped": 5,
+        "D_minus_B_pp": 0.5411127187477576
+      },
+      "SC459": {
+        "rosters_dropped": 4,
+        "D_minus_B_pp": 0.6986298287221769
+      },
+      "SC461": {
+        "rosters_dropped": 5,
+        "D_minus_B_pp": 0.7940946962272639
+      },
+      "SC463": {
+        "rosters_dropped": 4,
+        "D_minus_B_pp": 0.8418477998616811
+      },
+      "SC466": {
+        "rosters_dropped": 5,
+        "D_minus_B_pp": 1.0186456452060786
+      },
+      "SC467": {
+        "rosters_dropped": 5,
+        "D_minus_B_pp": 0.8950975784538932
+      },
+      "SC470": {
+        "rosters_dropped": 4,
+        "D_minus_B_pp": 1.12712988394481
+      },
+      "SC472": {
+        "rosters_dropped": 4,
+        "D_minus_B_pp": 0.5484020973588771
+      },
+      "SC473": {
+        "rosters_dropped": 5,
+        "D_minus_B_pp": 0.6321138989633076
+      },
+      "SC474": {
+        "rosters_dropped": 5,
+        "D_minus_B_pp": 0.5770657185332045
+      },
+      "SC476": {
+        "rosters_dropped": 5,
+        "D_minus_B_pp": 0.5673815909759676
+      },
+      "SC477": {
+        "rosters_dropped": 5,
+        "D_minus_B_pp": 0.504140345601301
+      },
+      "SC481": {
+        "rosters_dropped": 5,
+        "D_minus_B_pp": 0.7807320445278181
+      },
+      "SC482": {
+        "rosters_dropped": 4,
+        "D_minus_B_pp": 0.54236278953794
+      }
+    }
+  }
+}

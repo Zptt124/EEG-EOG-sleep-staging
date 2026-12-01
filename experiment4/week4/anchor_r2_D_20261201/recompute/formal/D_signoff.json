@@ -1,0 +1,60 @@
+{
+  "stage": "round 2 whole-night anchor: D independent recompute and signoff",
+  "signed_by": "D",
+  "signed_at": "2026-12-01T19:10:00+08:00",
+  "inputs": {
+    "c_release": "c-anchor-round2-formal-v01-20261201",
+    "c_branch_commit": "3d3f0f2",
+    "c_results_zip_sha256": "bf788da71d06402fcac9e55858bb79226b99dd849d92f0037452700099b076f8",
+    "hmc_truth_sha256_committed": "f5e28352d7f7e5208f23fda4b83362e1e16a198a8e1cd056a1bdea6e3cda5ec6",
+    "hmc_truth_sha256_used": "f5e28352d7f7e5208f23fda4b83362e1e16a198a8e1cd056a1bdea6e3cda5ec6",
+    "b_lock": "dd51194 / b-anchor-round2-v01-20261201"
+  },
+  "checks": {
+    "scoring_centres_equal_D_mask": true,
+    "models": 11180,
+    "ledger_issues": 0,
+    "ledger_rows": 8872,
+    "D_vs_B_relative_accepted": -0.0900803311918833,
+    "C_bootstrap_on_D_scores_reproduces_published": true,
+    "per_subject_arm_scores_max_abs_diff_vs_C": "< 3e-14",
+    "leave_one_out_on_C_28_high_repeat_subjects": "identical (max diff < 1e-15)"
+  },
+  "primary": {
+    "contrast": "D-B",
+    "point_pp": 0.6493895033043214,
+    "multilayer_95_pp_locked": [
+      -0.23524623135486172,
+      1.5293567435196411
+    ],
+    "D_own_implementation_95_pp": [
+      -0.2567178827468024,
+      1.5311972897284354
+    ],
+    "overlap_sensitivity_1_75x_pp": [
+      -0.8969723469328004,
+      2.1910828590975795
+    ],
+    "decision": "interval includes 0 and extends beyond [-1,+1]: insufficient evidence; report compatible range"
+  },
+  "sensitivity_98": {
+    "delta_pp": 0.6475496667218907,
+    "multilayer_95_pp": [
+      -0.26735220887292366,
+      1.550756340487178
+    ],
+    "subjects_only_95_pp": [
+      0.44430195446074827,
+      0.8457465974040632
+    ]
+  },
+  "high_repeat_exclusion_range_pp": [
+    0.13784438166113977,
+    1.0186456452060781
+  ],
+  "D_all_45_new_subject_exclusion_range_pp": [
+    0.1378443816611395,
+    1.12712988394481
+  ],
+  "assert_truth_hash": true
+}

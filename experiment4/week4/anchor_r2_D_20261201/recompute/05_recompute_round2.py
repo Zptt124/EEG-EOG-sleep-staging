@@ -16,7 +16,8 @@ import numpy as np
 import pandas as pd
 
 CONTRASTS = {"D-B": dict(D=1, B=-1), "C-A": dict(C=1, A=-1), "B-A": dict(B=1, A=-1), "D-C": dict(D=1, C=-1),
-             "(D-C)-(B-A)": dict(D=1, C=-1, B=-1, A=1), "E-B": dict(E=1, B=-1), "E-D": dict(E=1, D=-1)}
+             "(D-C)-(B-A)": dict(D=1, C=-1, B=-1, A=1), "E-B": dict(E=1, B=-1), "E-D": dict(E=1, D=-1),
+             "matched_D-matched_B": dict(matched_D=1, matched_B=-1)}
 
 
 def fail(msg):
@@ -89,6 +90,7 @@ def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--predictions", required=True)
     ap.add_argument("--fits", required=True)
+    ap.add_argument("--centers", default=None, help="formal format: centers.csv; --predictions is then the roster npz dir")
     ap.add_argument("--truth-kind", choices=["sleepedf", "hmc"], required=True)
     ap.add_argument("--truth", required=True, help="Sleep-EDF NPZ dir or D's HMC truth npz")
     ap.add_argument("--mask", default=None, help="HMC cohort csv with [start_epoch, stop_epoch) windows")
@@ -105,10 +107,30 @@ def main():
     a = ap.parse_args()
     out = Path(a.out)
     out.mkdir(parents=True, exist_ok=True)
-    res = dict(inputs=dict(predictions_sha256=sha(a.predictions), fits_sha256=sha(a.fits), script_sha256=sha(__file__)))
+    res = dict(inputs=dict(predictions_sha256=sha(a.predictions) if Path(a.predictions).is_file() else "per-roster files",
+                           fits_sha256=sha(a.fits), script_sha256=sha(__file__)))
 
-    P = np.load(a.predictions, allow_pickle=False)
-    records, epochs = P["record"].astype(str), P["epoch"].astype(np.int64)
+    if a.centers:   # 正式格式：评分中心单独存放，预测按名单分文件
+        cen = pd.read_csv(a.centers)
+        records, epochs = cen.record_id.astype(str).values, cen.epoch.astype(np.int64).values
+        res["inputs"]["centers_sha256"] = sha(a.centers)
+        cache = {}
+
+        def pred(row):
+            f = Path(a.predictions) / row.file
+            if f not in cache:
+                cache.clear()
+                cache[f] = np.load(f, allow_pickle=False)
+            return cache[f][row.model]
+    else:
+        P = np.load(a.predictions, allow_pickle=False)
+        records, epochs = P["record"].astype(str), P["epoch"].astype(np.int64)
+
+        def pred(row):
+            key = Path(row.model).stem
+            if key not in P.files:
+                fail(f"prediction array {key} missing")
+            return P[key]
     if pd.MultiIndex.from_arrays([records, epochs]).duplicated().any():
         fail("duplicate (record, epoch) keys in predictions")
     if a.truth_kind == "sleepedf":
@@ -141,19 +163,18 @@ def main():
     reps = sorted(fits.loc[fits.repeat >= 0, "repeat"].unique())
     Y = {x: np.full((len(rosters), len(seeds), len(reps) if x in rep_arms else 1, len(subjects)), np.nan) for x in arms}
     counts_rows = []
-    for f in fits.itertuples():
+    for f in fits.sort_values("file" if "file" in fits else "roster").itertuples():
         key = Path(f.model).stem
-        if key not in P.files:
-            fail(f"prediction array {key} missing")
-        p = P[key].astype(np.int64)
+        p = pred(f).astype(np.int64)
         if p.shape != y.shape or p.min() < 0 or p.max() > 4:
             fail(f"{key}: bad prediction array")
         c = np.zeros((len(subjects), 5, 5), np.int64)
         np.add.at(c, (s_pos, y, p), 1)
         k = reps.index(f.repeat) if f.arm in rep_arms else 0
         Y[f.arm][rosters.index(f.roster), seeds.index(f.seed), k] = macro_f1_pp(c)
-        for i, s in enumerate(subjects):
-            counts_rows.append((f.roster, f.arm, f.repeat, f.seed, s, c[i].tolist()))
+        if a.c_subject_counts:
+            for i, s in enumerate(subjects):
+                counts_rows.append((f.roster, f.arm, f.repeat, f.seed, s, c[i].tolist()))
     if any(np.isnan(v).any() for v in Y.values()):
         fail("incomplete roster x seed x repeat x subject grid")
     res["grid"] = dict(arms=arms, rosters=[int(x) for x in rosters], seeds=[int(x) for x in seeds],
@@ -186,6 +207,7 @@ def main():
         print(label, json.dumps({k: v for k, v in r["contrasts"].get("D-B", {}).items()}), flush=True)
         return r
 
+    pd.DataFrame({x: v.mean((0, 1, 2)) for x, v in Y.items()}, index=subjects).rename_axis("record_id").to_csv(out / "D_subject_scores.csv")
     res["main"] = analyse(Y, "main D-B:")
     if a.exclude:
         ex = [s for s in a.exclude.split(",") if s]
@@ -201,7 +223,12 @@ def main():
         exec(compile(ast.Module(body=[fn], type_ignores=[]), a.c_finalize, "exec"), ns)
         res["inputs"]["c_finalize_sha256"] = sha(a.c_finalize)
         Yc = {x: (v if x in rep_arms else v[:, :, :1]) for x, v in Y.items()}
-        est_c, people = ns["bootstrap"](Yc, np.random.default_rng(a.c_boot_seed), a.reps)
+        import inspect
+        params = list(inspect.signature(ns["bootstrap"]).parameters)
+        if params[1] == "seed":     # 正式版：bootstrap(design, seed, n_boot)，被试用多项式权重
+            est_c, people = ns["bootstrap"](Yc, a.c_boot_seed, a.reps)
+        else:                       # 联调版：bootstrap(by_arm, rng, n)，被试用索引
+            est_c, people = ns["bootstrap"](Yc, np.random.default_rng(a.c_boot_seed), a.reps)
         mbs = {x: v.mean(axis=(0, 1, 2)) for x, v in Yc.items()}
         rep = {}
         for name, w in CONTRASTS.items():
@@ -209,10 +236,17 @@ def main():
                 diff = sum(w[x] * est_c[x] for x in w)
                 ps = sum(w[x] * mbs[x] for x in w)
                 rep[name] = dict(point_pp=float(ps.mean()), multilayer_95_pp=np.quantile(diff, [0.025, 0.975]).tolist(),
-                                 subject_only_95_pp=np.quantile(ps[people].mean(1), [0.025, 0.975]).tolist())
+                                 subject_only_95_pp=np.quantile((people @ ps) if people.dtype.kind == "f" else ps[people].mean(1),
+                                                                [0.025, 0.975]).tolist())
         res["C_bootstrap_on_D_scores"] = rep
         if a.c_receipt:
-            pub = json.loads(Path(a.c_receipt).read_text())["comparisons"]
+            pub = json.loads(Path(a.c_receipt).read_text())
+            pub = pub.get("comparisons") or pub["primary_cohort"]["comparisons"]
+            alias = {"interaction": "(D-C)-(B-A)"}
+            pub = {alias.get(k, k): dict(point_pp=v.get("point_pp", v.get("delta_pp")),
+                                         multilayer_95_pp=v["multilayer_95_pp"],
+                                         subject_only_95_pp=v.get("subject_only_95_pp", v.get("subjects_only_95_pp")))
+                   for k, v in pub.items()}
             res["C_published_match"] = {k: dict(point=abs(rep[k]["point_pp"] - pub[k]["point_pp"]) < 1e-9,
                                                 multilayer=np.allclose(rep[k]["multilayer_95_pp"], pub[k]["multilayer_95_pp"], atol=1e-9),
                                                 subject_only=np.allclose(rep[k]["subject_only_95_pp"], pub[k]["subject_only_95_pp"], atol=1e-9))
