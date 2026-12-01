@@ -1,0 +1,29 @@
+{
+  "repeats": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9
+  ],
+  "groups": 260,
+  "seeds": 10,
+  "arms_untrimmed": {
+    "B": 0,
+    "D": 8
+  },
+  "subject_ties": 42,
+  "fits_without_qm": 5980,
+  "qm_refits": 5120,
+  "fits_total": 11100,
+  "mean_kept_per_subject": 334.5745192307692,
+  "mean_accepted_per_subject": {
+    "B": 403.43798076923076,
+    "D": 367.09615384615387
+  }
+}
