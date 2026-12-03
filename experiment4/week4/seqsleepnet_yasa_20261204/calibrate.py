@@ -4,6 +4,7 @@ from concurrent.futures import ThreadPoolExecutor
 from collections import Counter
 from copy import deepcopy
 import json
+import shutil
 import subprocess
 import time
 
@@ -47,11 +48,12 @@ def dod_frozen():
     assert lock["selected_sha256"] == digest(DOD / "selected_before_labels.json")
     assert lock["hmc_summary_sha256"] == digest(WORK / "hmc_calibration.json")
     ref = "exp/seqsleepnet-yasa-20261204"
-    local = subprocess.check_output(["git", "log", "-1", "--format=%H", "--", path.name],
+    git = "git.exe" if shutil.which("git.exe") else "git"
+    local = subprocess.check_output([git, "log", "-1", "--format=%H", "--", path.name],
                                     cwd=HERE, text=True).strip()
-    remote = subprocess.check_output(["git", "ls-remote", "origin", f"refs/heads/{ref}"],
+    remote = subprocess.check_output([git, "ls-remote", "origin", f"refs/heads/{ref}"],
                                      cwd=HERE, text=True).split()[0]
-    subprocess.run(["git", "merge-base", "--is-ancestor", local, remote], cwd=HERE, check=True)
+    subprocess.run([git, "merge-base", "--is-ancestor", local, remote], cwd=HERE, check=True)
     return digest(path)
 
 
@@ -350,12 +352,33 @@ def aggregate(cohort):
     write(WORK / f"{cohort}_calibration.json", out)
 
 
+def freeze_hmc():
+    pilot = json.loads((WORK / "hmc_four_arm/pilot.json").read_text())
+    assert set(pilot["rows"]) == set(SHORT_LONG) and pilot["head_parameters"] == 645
+    hmc = WORK / "hmc_calibration.json"
+    results = json.loads(hmc.read_text())
+    assert results["groups"]["all"]["participants"] == 50
+    shards = [WORK / "hmc_four_arm" / f"shard_{r:02}_{s}.json" for r in ROSTERS for s in CFG["seeds"]]
+    movements = [json.loads(p.read_text())["median_weight_change"] for p in shards]
+    assert min(movements) >= 1e-4
+    write(WORK / "calibration_freeze.json", dict(configuration=CAL,
+          decision="Original K1 calibration parameters retained after the HMC-only checks",
+          hmc_participants=50, hmc_shards=len(shards), head_parameters=645,
+          minimum_shard_median_weight_change=min(movements), pilot_timing=pilot["timing"],
+          hmc_summary_sha256=digest(hmc), script_sha256=digest(HERE / "calibrate.py"),
+          selected_sha256=digest(DOD / "selected_before_labels.json"),
+          config_sha256=digest(HERE / "config.json")))
+
+
 if __name__ == "__main__":
     cli = argparse.ArgumentParser(description=__doc__)
     cli.add_argument("cohort", choices=["hmc", "dod"])
-    cli.add_argument("action", choices=["pilot", "run", "aggregate"])
+    cli.add_argument("action", choices=["pilot", "run", "aggregate", "freeze"])
     opts = cli.parse_args()
-    if opts.action == "aggregate":
+    if opts.action == "freeze":
+        assert opts.cohort == "hmc"
+        freeze_hmc()
+    elif opts.action == "aggregate":
         aggregate(opts.cohort)
     else:
         run(opts.cohort, opts.action == "pilot")

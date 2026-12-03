@@ -94,7 +94,7 @@ def validate(model, data, micro):
         with torch.autocast("cuda", dtype=torch.float16):
             pred = model(torch.as_tensor(x[s], device="cuda")).argmax(-1).cpu().numpy()
         ok = y[s] >= 0
-        index = np.broadcast_to(subjects[s, None], ok.shape)[ok]
+        index = np.broadcast_to(subjects[s, None], ok.shape)[ok].astype(np.int64)
         codes = index * 25 + y[s][ok].astype(np.int64) * 5 + pred[ok]
         counts += np.bincount(codes, minlength=16 * 25).reshape(16, 5, 5)
     denom = counts.sum(1) + counts.sum(2)
