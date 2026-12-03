@@ -183,7 +183,8 @@ def hmc_gate():
             x, valid, yp = raw["x"], raw["valid"], raw["yasa"]
             lo, hi = old["window"]
             y = old["labels"][lo:hi]
-            k1 = k1_predictions(engine, legacy, old["raw"], valid)
+            # HMC used its archived contiguous K1 input even outside the lights window.
+            k1 = k1_predictions(engine, legacy, old["raw"], np.ones_like(valid))
         h, predictions = [], []
         target = cache / f"{record}.npz"
         if target.exists():
