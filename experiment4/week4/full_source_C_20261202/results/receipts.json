@@ -1,0 +1,12 @@
+{
+  "raw_sha256": "b7ab2ac5bdb1e5717c7ae4e5fc83bd97245b91a3688515e42eb46cf9f46038dc",
+  "selections_sha256": "e0decc433b49ad9ff2427bbd048cb671be8ab3958112a565a1dbdb1710c074b7",
+  "checkpoint_sha256": {
+    "0": "c3aa1b417d7e8354d0c055a2d7a1c125d065ef7ec262093451044ba7eb628a45",
+    "1": "d4a2af0ea2af41f771db82efc0479692a7536efeb485054b2be83a9db3de0ead",
+    "2": "e617a90b5ce0df8e5cd8ac2577b609860bafa1e2bd1b2885be331b9ffdaa05e5",
+    "3": "f723636fcbe9657457eca2bf7283e51550662aaf8406627d16bb9215580a289f",
+    "4": "b90e40c16a5436b7b7ea480e2aea77f5fa4e701be9470887334dad2ace20dc1a"
+  },
+  "reference": "已核对冻结 raw 文件 SHA-256，并复现归档中全部 16,400 套方案的逐类标注段数。D 远程分支当前只有预锁定提交，逐项起点已随 C 结果保存，待与 D 的独立清单核对"
+}
