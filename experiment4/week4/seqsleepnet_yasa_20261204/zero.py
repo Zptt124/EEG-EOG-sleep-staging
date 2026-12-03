@@ -3,7 +3,6 @@ import argparse
 from concurrent.futures import ThreadPoolExecutor
 import importlib.util
 import json
-from pathlib import Path
 import sys
 
 import numpy as np
@@ -62,7 +61,7 @@ def load_seq(seed):
 
 
 @torch.inference_mode()
-def seq_forward(model, spectra, valid, check=False, alternative=None):
+def seq_forward(model, spectra, valid, check=False, updated_head=None):
     ix, owner = window_positions(valid)
     hidden = np.zeros((len(valid), model.clf.in_features), dtype=np.float32)
     logits = np.zeros((len(valid), model.clf.out_features), dtype=np.float32)
@@ -76,8 +75,8 @@ def seq_forward(model, spectra, valid, check=False, alternative=None):
         logits_part = model.clf(h)
         if check:
             torch.testing.assert_close(logits_part, model(xx), **tolerance)
-        if alternative is not None:
-            logits_part = torch.einsum("...d,kd->...k", h, alternative[:, :-1]) + alternative[:, -1]
+        if updated_head is not None:
+            logits_part = updated_head(xx)
         hidden[own[keep]] = h.cpu().numpy()[keep]
         logits[own[keep]] = logits_part.cpu().numpy()[keep]
     assert np.isfinite(hidden).all() and np.isfinite(logits).all()

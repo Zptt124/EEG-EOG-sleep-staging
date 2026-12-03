@@ -61,7 +61,7 @@ def yasa_predict(volts, fs, valid):
     path = Path(YASA_MODEL)
     locked = json.loads((HERE / "acceptance.json").read_text())
     assert digest(path) == locked["yasa"]["sha256"]
-    pred = stager.predict(path_to_model=str(path)).as_int.to_numpy(dtype=np.int8)
+    pred = stager.predict(path_to_model=str(path)).as_int().to_numpy(dtype=np.int8)
     assert len(pred) == len(valid) and np.isin(pred, range(5)).all()
     pred[~valid] = -1
     return pred
