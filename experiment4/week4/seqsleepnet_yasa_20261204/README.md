@@ -44,7 +44,7 @@ python zero.py prepare
 python zero.py gate
 ```
 
-工程试跑状态与正式训练隔离；正式恢复使用每轮状态，最终推断使用每种子最佳权重。原始临床信号、标签、逐段预测和大型缓存只写入本地工作目录。公开产物为协议、可复现代码、输入验收、依赖与权重散列和匿名汇总。
+工程试跑状态与正式训练隔离；正式恢复使用每轮状态，最终推断使用每种子最佳权重。原始临床信号、标签、逐段预测和大型缓存只写入本地工作目录。公开产物为协议、可复现代码、输入验收、依赖与权重散列和匿名汇总。`publish_summary.py` 可从本地汇总复核并生成这些公开结果。
 
 HMC 门槛通过后，依次运行 `python calibrate.py hmc pilot`、`python calibrate.py hmc run`、`python calibrate.py hmc aggregate`、`python calibrate.py hmc freeze`。把生成的 `calibration_freeze.json` 放在脚本目录，连同 HMC 匿名汇总推到实验分支。验证冻结提交后运行 `python calibrate.py dod run` 和 `python calibrate.py dod aggregate`。
 
