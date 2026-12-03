@@ -13,7 +13,9 @@ This study transfers the four-arm fixed-budget HMC protocol at `271b871` to the 
 
 ## Run
 
-Use the same `EEG_PROJECT` and `EEG_RUN` environment and assets as the [HMC run](../strong_layout_C_20261203). Use the archived feature model at `76779eac`, its previously verified EEGDM vendor files and 30k checkpoint, and the frozen adapter `experiment4/week4/cd_context_20261129/isruc_preflight/extract_09.py` at `7f9abcc`. Python requires h5py in addition to the HMC dependencies.
+Use the same `EEG_PROJECT` and `EEG_RUN` environment and assets as the [HMC run](../strong_layout_C_20261203). Python requires h5py in addition to the HMC dependencies. The [frozen extractor](frozen_extractor) contains the original adapter from commit `7f9abcc` and the five extractor files from commit `76779eac`. The adapter verifies their SHA-256 hashes before loading the feature model.
+
+When running from this directory, set `ADAPTER` to `frozen_extractor/extract_09.py` and `ARCHIVE` to `frozen_extractor`. Set `VENDOR` to a local checkout of [EEGDM](https://github.com/jhpuah/EEGDM/tree/003b5a2a016b2f02788ea5693d8b7cd00b6bd969) at commit `003b5a2a016b2f02788ea5693d8b7cd00b6bd969`, and set `CHECKPOINT` to the archived 30k EMA checkpoint with SHA-256 `21c8514ea7761ef383d70b3e26ac19ea33ad0e7ccacfe690812ad359b0118e5b`. EEGDM and the checkpoint are obtained separately. The [adapter](frozen_extractor/extract_09.py) checks the exact vendor file hashes and the checkpoint on startup.
 
 1. Download the archives from Zenodo and verify both official checksums.
 2. Run `prepare.py --audit --input INPUT --work WORK` to verify channel and label-array metadata without reading label values. Review the results before scoring.
