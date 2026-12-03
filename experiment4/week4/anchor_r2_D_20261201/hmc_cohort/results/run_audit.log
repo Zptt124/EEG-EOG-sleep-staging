@@ -1,0 +1,122 @@
+records to audit 101; original50 excluded 50
+  1/101 SN001 eligible 
+  2/101 SN003 eligible 
+  3/101 SN004 eligible 
+  4/101 SN005 eligible 
+  5/101 SN006 eligible 
+  6/101 SN007 eligible 
+  7/101 SN008 eligible 
+  8/101 SN009 eligible 
+  9/101 SN010 eligible 
+ 10/101 SN011 eligible 
+ 11/101 SN012 eligible 
+ 12/101 SN016 eligible 
+ 13/101 SN017 eligible 
+ 14/101 SN019 eligible 
+ 15/101 SN020 eligible 
+ 16/101 SN022 eligible 
+ 17/101 SN023 eligible 
+ 18/101 SN025 eligible 
+ 19/101 SN028 eligible 
+ 20/101 SN030 eligible 
+ 21/101 SN032 eligible 
+ 22/101 SN033 eligible 
+ 23/101 SN035 eligible 
+ 24/101 SN037 eligible 
+ 25/101 SN038 eligible 
+ 26/101 SN039 eligible 
+ 27/101 SN041 eligible 
+ 28/101 SN043 eligible 
+ 29/101 SN044 eligible 
+ 30/101 SN045 eligible 
+ 31/101 SN046 eligible 
+ 32/101 SN047 eligible 
+ 33/101 SN048 eligible 
+ 34/101 SN049 eligible 
+ 35/101 SN052 eligible 
+ 36/101 SN053 eligible 
+ 37/101 SN054 eligible 
+ 38/101 SN056 eligible 
+ 39/101 SN057 eligible 
+ 40/101 SN058 eligible 
+ 41/101 SN059 eligible 
+ 42/101 SN060 eligible 
+ 43/101 SN061 eligible 
+ 44/101 SN062 eligible 
+ 45/101 SN065 eligible 
+ 46/101 SN066 eligible 
+ 47/101 SN067 eligible 
+ 48/101 SN070 eligible 
+ 49/101 SN072 eligible 
+ 50/101 SN073 eligible 
+ 51/101 SN074 eligible 
+ 52/101 SN075 eligible 
+ 53/101 SN076 eligible 
+ 54/101 SN077 eligible 
+ 55/101 SN080 eligible 
+ 56/101 SN081 eligible 
+ 57/101 SN083 eligible 
+ 58/101 SN084 eligible 
+ 59/101 SN088 eligible 
+ 60/101 SN089 eligible 
+ 61/101 SN090 eligible 
+ 62/101 SN092 eligible 
+ 63/101 SN093 eligible 
+ 64/101 SN094 eligible 
+ 65/101 SN095 eligible 
+ 66/101 SN096 eligible 
+ 67/101 SN098 eligible 
+ 68/101 SN099 eligible 
+ 69/101 SN100 eligible 
+ 70/101 SN101 eligible 
+ 71/101 SN104 eligible 
+ 72/101 SN106 eligible 
+ 73/101 SN107 eligible 
+ 74/101 SN108 eligible 
+ 75/101 SN109 eligible 
+ 76/101 SN114 eligible 
+ 77/101 SN115 eligible 
+ 78/101 SN116 eligible 
+ 79/101 SN117 eligible 
+ 80/101 SN118 eligible 
+ 81/101 SN123 eligible 
+ 82/101 SN124 eligible 
+ 83/101 SN125 eligible 
+ 84/101 SN126 eligible 
+ 85/101 SN127 eligible 
+ 86/101 SN129 eligible 
+ 87/101 SN130 eligible 
+ 88/101 SN132 eligible 
+ 89/101 SN133 eligible 
+ 90/101 SN134 eligible 
+ 91/101 SN136 eligible 
+ 92/101 SN137 eligible 
+ 93/101 SN138 eligible 
+ 94/101 SN139 eligible 
+ 95/101 SN142 eligible 
+ 96/101 SN143 eligible 
+ 97/101 SN146 eligible 
+ 98/101 SN147 eligible 
+ 99/101 SN150 eligible 
+100/101 SN153 eligible 
+101/101 SN154 eligible 
+{
+ "audited": 101,
+ "eligible": 101,
+ "excluded": 0,
+ "exclusion_reasons": {},
+ "eligible_scored_all": 91366,
+ "eligible_scored_window": 91053,
+ "eligible_stage_counts_window": {
+  "W": 15628,
+  "N1": 10486,
+  "N2": 33357,
+  "N3": 17647,
+  "REM": 13935
+ },
+ "eligible_duration_h_median": 7.543055555555555,
+ "eligible_with_C4M1": 101,
+ "eligible_any_saturation_gt_0_1pct": 29,
+ "script_sha256": "5b515e290f664d42a37a0d70eef723cd644ed2dd727be96870b5d234810534f6"
+}
+DONE

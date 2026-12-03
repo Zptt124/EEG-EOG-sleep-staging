@@ -1,0 +1,11 @@
+{
+  "cohort": "HMC Sleep Staging v1.1 (PhysioNet, CC BY 4.0), records outside C's original 50 (seed 2026113011)",
+  "eeg": "EEG F4-M1",
+  "eog": "EOG E1-M2 minus EOG E2-M2 (horizontal EOG)",
+  "sampling": "256 Hz in file; same downstream path as C's 2026-11-30 HMC confirmation (confirm.py hmc_night: resample_poly(25,64) to 100 Hz, then the shared extractor with checkpoint 21c8514e\u2026)",
+  "units": "microvolts in file (EDF physical dimension uV), physical range -800..800 uV for all three channels in all 101 records",
+  "epoch_grid": "epoch k = [30k, 30k+30) s from EDF start; stage annotations all on the 30 s grid",
+  "scoring_mask": "half-open [start_epoch, stop_epoch): first full epoch at/after Lights off to last full epoch before Lights on; every epoch in the window is scored (0 unscored); 313 scored epochs outside windows are not scored",
+  "difference_from_sleep_edf": "Sleep-EDF uses Fpz-Cz EEG; HMC has no Fpz-Cz, so F4-M1 is used as in C's earlier HMC confirmation",
+  "truth": "stage labels are NOT included in this handoff; D keeps truth for post-freeze scoring"
+}
