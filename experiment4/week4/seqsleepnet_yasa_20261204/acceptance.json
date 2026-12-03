@@ -1,0 +1,117 @@
+{
+  "source": {
+    "manifest_sha256": "8bdd84c060272c21f458f6b9ac214d2dbdd4a43a4c96d6875297d987c5b0c5b2",
+    "index_sha256": "1ac6de0ae3dd13ab8ce2344f45aceac7049a9571ebfd27db3776b52ce7fac19b",
+    "split_subjects": [
+      46,
+      16,
+      16
+    ],
+    "train_nights": 90,
+    "train_labels": 112626,
+    "dev_nights": 32,
+    "dev_labels": 41498,
+    "smoke_nights": 2
+  },
+  "smoke": {
+    "train_seconds": 1.8924095560000183,
+    "validation_seconds": 0.09916776299996855,
+    "labels": 841,
+    "sequences": 43,
+    "peak_gpu_mib": 328.0
+  },
+  "hmc": {
+    "nights": 50,
+    "full_signal_epochs": 45878,
+    "common_protocol_window_epochs": 45723,
+    "checked_physical_channels": 3,
+    "sampling_hz": 256,
+    "source_unit": "\u00b5V"
+  },
+  "dod_blind_inputs": {
+    "dodo": {
+      "hdf5_units": [
+        "mV",
+        "mV",
+        "mV",
+        "mV"
+      ],
+      "sampling_hz": 250,
+      "complete_epochs": 861,
+      "valid_epochs": 861,
+      "mne_v_p01_p99": [
+        [
+          -3.237525697708129e-05,
+          4.206750678539274e-05
+        ],
+        [
+          -4.5999304034113875e-05,
+          6.016792280197139e-05
+        ]
+      ],
+      "mne_uv_p01_p99": [
+        [
+          -32.37525697708129,
+          42.067506785392744
+        ],
+        [
+          -45.99930403411388,
+          60.16792280197139
+        ]
+      ]
+    },
+    "dodh": {
+      "hdf5_units": [
+        "mV",
+        "mV",
+        "mV"
+      ],
+      "sampling_hz": 250,
+      "complete_epochs": 1192,
+      "valid_epochs": 1192,
+      "mne_v_p01_p99": [
+        [
+          -3.1063886318206786e-05,
+          2.9858605060577356e-05
+        ],
+        [
+          -6.483398045539856e-05,
+          6.823611635208129e-05
+        ]
+      ],
+      "mne_uv_p01_p99": [
+        [
+          -31.063886318206787,
+          29.858605060577357
+        ],
+        [
+          -64.83398045539856,
+          68.2361163520813
+        ]
+      ]
+    }
+  },
+  "replay_sha256": "1932233dd16fcf3068f88885587c3f911d240828410f9eab539f9fa9d1e081ba",
+  "gpu": "NVIDIA GeForce RTX 4060 Laptop GPU",
+  "k1_checkpoints": {
+    "0": "c3aa1b417d7e8354d0c055a2d7a1c125d065ef7ec262093451044ba7eb628a45",
+    "1": "d4a2af0ea2af41f771db82efc0479692a7536efeb485054b2be83a9db3de0ead",
+    "2": "e617a90b5ce0df8e5cd8ac2577b609860bafa1e2bd1b2885be331b9ffdaa05e5",
+    "3": "f723636fcbe9657457eca2bf7283e51550662aaf8406627d16bb9215580a289f",
+    "4": "b90e40c16a5436b7b7ea480e2aea77f5fa4e701be9470887334dad2ace20dc1a"
+  },
+  "runtime": {
+    "numpy": "2.4.6",
+    "pandas": "3.1.2",
+    "scipy": "1.17.1",
+    "h5py": "3.16.0",
+    "mne": "1.13.2",
+    "yasa": "0.8.1",
+    "lightgbm": "4.7.0",
+    "torch": "2.7.1+cu126"
+  },
+  "yasa": {
+    "filename": "clf_eeg+eog_lgb_0.5.0.joblib",
+    "sha256": "86d726a3e6aa6195197ffbc9765f5e194c74358295ef331998c21f8badcebcc3"
+  }
+}
