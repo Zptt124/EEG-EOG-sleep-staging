@@ -1,0 +1,135 @@
+{
+  "seed": 20261201,
+  "population": {
+    "subjects_with_features": 62,
+    "excluded_dev16": [
+      "SC402",
+      "SC406",
+      "SC409",
+      "SC417",
+      "SC418",
+      "SC427",
+      "SC429",
+      "SC430",
+      "SC442",
+      "SC448",
+      "SC456",
+      "SC462",
+      "SC465",
+      "SC471",
+      "SC475",
+      "SC480"
+    ],
+    "excluded_sealed_test": [
+      "SC404",
+      "SC405",
+      "SC407",
+      "SC413",
+      "SC420",
+      "SC424",
+      "SC426",
+      "SC437",
+      "SC438",
+      "SC445",
+      "SC446",
+      "SC447",
+      "SC454",
+      "SC458",
+      "SC460",
+      "SC464"
+    ],
+    "candidate_subjects": 46,
+    "candidate_nights": 90,
+    "eligible_nights": 84,
+    "ineligible_nights": [
+      {
+        "record_id": "SC4112",
+        "reason": "qc_zone_feature_gap"
+      },
+      {
+        "record_id": "SC4142",
+        "reason": "qc_zone_feature_gap"
+      },
+      {
+        "record_id": "SC4212",
+        "reason": "qc_zone_feature_gap"
+      },
+      {
+        "record_id": "SC4352",
+        "reason": "qc_zone_feature_gap"
+      },
+      {
+        "record_id": "SC4431",
+        "reason": "qc_zone_feature_gap"
+      },
+      {
+        "record_id": "SC4432",
+        "reason": "qc_zone_feature_gap"
+      }
+    ],
+    "subjects_without_eligible_night": [
+      "SC443"
+    ],
+    "subjects_in_pool": 45
+  },
+  "rosters": {
+    "n": 26,
+    "per_roster": 8,
+    "subject_usage_min_max": [
+      4,
+      5
+    ],
+    "subjects_used": 45,
+    "usage_counts": {
+      "4": 17,
+      "5": 28
+    }
+  },
+  "selected_nights": {
+    "n": 45,
+    "legal_candidates_per_night": {
+      "count": 45.0,
+      "mean": 67.4,
+      "std": 4.2,
+      "min": 55.0,
+      "25%": 64.0,
+      "50%": 70.0,
+      "75%": 70.0,
+      "max": 70.0
+    },
+    "legal_candidates": 3035,
+    "candidates": 4622,
+    "legal_gap_ge_30min": 1717,
+    "qc_nominal": 5400,
+    "qc_actual": 5397,
+    "qc_unscorable_truth": 3,
+    "zones_with_missing_centres": 2,
+    "whole_zone_missing": 0
+  },
+  "evaluator_recheck": {
+    "nights": 32,
+    "geometry_matches_b": true,
+    "nominal": 3840,
+    "w6_centre_rule_scorable": 3572,
+    "union_physical_k1_scorable": 3598,
+    "nights_missing_whole_late_zone_w6_rule": [
+      "SC4061",
+      "SC4182",
+      "SC4301",
+      "SC4302",
+      "SC4421",
+      "SC4422"
+    ],
+    "nights_missing_whole_late_zone_union_rule": [
+      "SC4061",
+      "SC4182",
+      "SC4302",
+      "SC4421",
+      "SC4422"
+    ]
+  },
+  "inputs": {
+    "A_v03_night_masks_sha256": "5fdca8893ac05da7b07c2ca603a50bedb00af075d0f7c6ff3ad9ad9b7aa959dc",
+    "anchor_blocks_sha256": "98741003f1284789adde10f336e52aa0aa23df20c865706359ee66d849308f9f"
+  }
+}

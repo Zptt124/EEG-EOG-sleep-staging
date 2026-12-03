@@ -1,0 +1,68 @@
+{
+  "tau": 0.9,
+  "confidence": "max softmax probability of the individually calibrated model (B v02 single-block calibration on the arm's selected block)",
+  "class_floor_precision": 0.7,
+  "accepted_classes": [
+    "W",
+    "N2",
+    "N3",
+    "REM"
+  ],
+  "accepted_class_index": [
+    0,
+    2,
+    3,
+    4
+  ],
+  "weight_by_class": {
+    "W": 0.92,
+    "N1": 0.0,
+    "N2": 0.91,
+    "N3": 0.78,
+    "REM": 0.75
+  },
+  "weight_by_class_index": [
+    0.92,
+    0.0,
+    0.91,
+    0.78,
+    0.75
+  ],
+  "truth_weight": 1.0,
+  "reduction": "per mini-batch weighted mean sum(w_i*CE_i)/sum(w_i) over anchors (w=1), truth-block centres (w=1) and accepted pseudo-labelled centres (w=class weight); hard labels; no label smoothing on pseudo labels; segments sampled uniformly from the union",
+  "permitted_range": "same night, nominal 9-h window, centres with full physical K1 feature support, outside the 60-epoch calibration block; QC zones included; truth never read",
+  "individual_calibration": "B v02: last Linear(128,5), Adam 3e-3, 200 steps, eps 0.1, alpha 1, lambda 0.1, round-one replay index; same for B, D, E",
+  "derivation": {
+    "pool": "full legal pool; groups random+coverage+entropy pooled with equal weight",
+    "precision_at_tau": {
+      "W": 0.922,
+      "N1": 0.3448,
+      "N2": 0.9111,
+      "N3": 0.783,
+      "REM": 0.7499
+    },
+    "n1_max_precision_tau_le_0.95": 0.3644,
+    "qc_accepted_at_tau": {
+      "N1": 1345.3,
+      "N2": 10480.4,
+      "N3": 2462.8,
+      "REM": 5325.6,
+      "W": 8879.2
+    }
+  },
+  "quantity_match_trigger_proposal": "run the quantity-matched control when the mean accepted-segment count per (roster, subject) of arm D differs from arm B (averaged over its random repeats) by more than 10% relative; C/D lock the final trigger with the statistics config",
+  "expected_quantity_dev": {
+    "mean_accepted_per_pair": {
+      "B_random_expectation": 402.8427040974922,
+      "D_coverage": 367.09615384615387,
+      "E_entropy": 451.5048076923077
+    },
+    "D_vs_B_relative": -0.08873575191444272
+  },
+  "hashes": {
+    "qc_pseudo_curves.csv.gz": "b2c197362ff2ec0aade80cb1efede1dd8e590fa5752148b771a7ddb6c3d023c0",
+    "selection_keys.csv": "d48f55ac38700fd971d635ee0ac025cfd3f854e924f16cf1e57569f533b7292d",
+    "candidates.csv": "851557b916cadcd2ad08cdf05c455e8d757f7168151d0f6221f3a3d1d7f08beb",
+    "pseudo_block_counts.csv.gz": "7704fc99c6dcddeb35fa4c6bc85902adaf0f04933b68e2b76f98e8f7a5b07d26"
+  }
+}
