@@ -151,6 +151,9 @@ def evaluate(y, predicted, scheme, old, check=False):
         stats = scores(cm)[0]
         for field in ("total", "empty", "retained_hist", "truth_support"):
             assert stats["mask"][field] == old[historical_key][field]
+        # JSON null preserves an absent class without inventing an F1 value.
+        class_f1 = np.asarray(stats["class_f1"], dtype=float)
+        stats["class_f1"] = np.where(np.isfinite(class_f1), class_f1, None).tolist()
         result[historical_key] = stats
         if check:
             for pos in (0, len(pairs[0]) // 2):
@@ -344,7 +347,8 @@ def aggregate(cohort):
             summary["zero_full"] = summarize_zero(zeros(lambda r: r["whole_zero"]), names, strata)
         for model, shards, key in (("K1", archived, "joint_30" if cohort == "hmc" else "30"),
                                     ("SeqSleepNet", locked, "joint_30")):
-            a = np.asarray([[[q[records[j]][key]["class_f1"][:4] for q in rr] for j in ids] for rr in shards])
+            a = np.asarray([[[q[records[j]][key]["class_f1"][:4] for q in rr]
+                             for j in ids] for rr in shards], dtype=float)
             class_scores = np.nanmean(np.nanmean(a, axis=0), axis=(0, 1))
             summary[f"{model}_class_f1"] = np.where(np.isfinite(class_scores), class_scores, None).tolist()
         out["groups"][scope] = summary
