@@ -1,0 +1,26 @@
+{
+  "configuration": {
+    "lr": 0.003,
+    "l2sp": 0.1,
+    "steps": 200,
+    "replay_weight": 1,
+    "label_smoothing": 0.1,
+    "logit_atol": 1e-05,
+    "logit_rtol": 1e-05
+  },
+  "decision": "Original K1 calibration parameters retained after the HMC-only checks",
+  "hmc_participants": 50,
+  "hmc_shards": 40,
+  "head_parameters": 645,
+  "minimum_shard_median_weight_change": 0.8100839853286743,
+  "pilot_timing": {
+    "replay": 8.959331070000005,
+    "fit": 5.955980438999994,
+    "score": 1.097897782000004,
+    "write": 0.016999751000000174
+  },
+  "hmc_summary_sha256": "b36feff77513a7c27e77da4dfd07b298a5684557ca17f338aebac9860d3b71a7",
+  "script_sha256": "5e9641e55a51a6659f99930215c77386cea2d1d3dea8b4b6930cedbf3f601835",
+  "selected_sha256": "1718ec582bce86c03058306bdcea190593791c299e25cbb2886db886565e6363",
+  "config_sha256": "58bfa7409f3e1cfd5804a969195680b461c0a23d6988b7415eddbc841b97d0cd"
+}
