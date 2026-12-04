@@ -332,9 +332,10 @@ def aggregate(cohort):
             effects["SeqSleepNet-K1"] = estimate(point["SeqSleepNet"] - point["K1"],
                                                  samples["SeqSleepNet"] - samples["K1"])
             pairs[f"{scope}_{analysis}_pp"] = grids["SeqSleepNet"].mean(1) - grids["K1"].mean(1)
-            mask_stats = [rr[0][records[j]][key] for j in ids for rr in locked]
-            numerator = sum(sum(i*v for i,v in enumerate(x["mask"]["retained_hist"])) for x in mask_stats)
-            denominator = sum(x["eligible"] * x["mask"]["total"] for x in mask_stats)
+            mask_rows = [rr[0][records[j]] for j in ids for rr in locked]
+            numerator = sum(sum(i * v for i, v in enumerate(row[key]["mask"]["retained_hist"]))
+                            for row in mask_rows)
+            denominator = sum(row["eligible"] * row[key]["mask"]["total"] for row in mask_rows)
             summary[analysis] = dict(effects=effects, retained=numerator/denominator,
                                      below_zero_paired=(pairs[f"{scope}_{analysis}_pp"] < 0).sum(0).tolist())
         if cohort == "dod":
