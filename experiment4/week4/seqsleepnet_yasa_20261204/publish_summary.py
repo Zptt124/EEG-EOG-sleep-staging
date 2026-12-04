@@ -74,7 +74,7 @@ def public_calibration(out, cohort):
                          for key in ("zero_delta15", "zero_full")]
                 md.append("| " + " | ".join([name, *cells]) + " |")
             md.append("")
-    (out / f"{cohort}_calibration.md").write_text("\n".join(md) + "\n", encoding="utf8")
+    (out / f"{cohort}_calibration.md").write_text("\n".join(md).rstrip() + "\n", encoding="utf8")
 
 
 if __name__ == "__main__":
