@@ -1,0 +1,11 @@
+{
+  "source_commit": "99af929c4ce4e7e130c31fb8e9ee03275e1faba5",
+  "selftest_passed": true,
+  "hmc_pilot_nights": 2,
+  "shards_per_cohort": {
+    "hmc": 40,
+    "dod": 40
+  },
+  "mask_retention_matches_archive": true,
+  "paired_mae_matches_difference_of_arm_estimates": true
+}

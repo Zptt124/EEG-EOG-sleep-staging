@@ -34,6 +34,7 @@ def tables(cohort):
     lines.append("## 各期占比绝对误差（pp，主口径 Δ=15 分钟）\n")
     for group in groups:
         entry = summary["groups"][group][MAIN_DELTA]
+        lines.append(f"### {group}（n={summary['groups'][group]['participants']}）\n")
         header = "| 模型 | 臂 | " + " | ".join(STAGES) + " |"
         lines += [header, "|---:|---:|" + "---:|" * len(STAGES)]
         for model in MODELS:
@@ -50,7 +51,7 @@ def tables(cohort):
         header = "| 模型 | 指标 | " + " | ".join(STAGES) + " |"
         lines += [header, "|---:|---:|" + "---:|" * len(STAGES)]
         for model in ("K1", "SeqSleepNet"):
-            for metric, label in (("mae", "占比 MAE 差值"), ("f1", "逐期 F1 差值"),
+            for metric, label in (("mae", "占比 MAE 差值"), ("f1", "逐期 F1 差值（全部有效配对）"),
                                   ("signed", "有符号占比差值")):
                 row = entry[model]["d_minus_a"][metric]
                 lines.append(f"| {model} | {label} | " + " | ".join(estimate_text(row)) + " |")
@@ -81,14 +82,14 @@ def tables(cohort):
                 row = entry[model]["arms"][arm]["mae"]
                 lines.append(f"| {model} | {arm} | " + " | ".join(estimate_text(row)) + " |")
         lines.append(f"\n保留率 {entry['retained'] * 100:.2f}%，空掩码配对 {entry['empty_pairs']}\n")
-    (OUT / f"{cohort}_proportion_tables.md").write_text("\n".join(lines) + "\n",
+    (OUT / f"{cohort}_proportion_tables.md").write_text("\n".join(lines).rstrip() + "\n",
                                                          encoding="utf8")
     # ---- long-format CSV ----
     path = OUT / f"{cohort}_proportion.csv"
     with path.open("w", newline="", encoding="utf8") as stream:
-        writer = csv.writer(stream)
+        writer = csv.writer(stream, lineterminator="\n")
         writer.writerow(["cohort", "group", "delta", "model", "arm", "stage", "metric",
-                         "estimate", "ci_lo", "ci_hi"])
+                         "estimate", "ci_lo", "ci_hi", "present_pairs"])
         for group in groups:
             for delta in ("0", "15"):
                 entry = summary["groups"][group][delta]
@@ -99,19 +100,19 @@ def tables(cohort):
                             for stage, (e, lo, hi) in enumerate(
                                     zip(est["estimate"], est["ci95"][0], est["ci95"][1])):
                                 writer.writerow([cohort, group, delta, model, arm,
-                                                 STAGES[stage], metric, e, lo, hi])
+                                                 STAGES[stage], metric, e, lo, hi, ""])
                         for stage, (value, support) in enumerate(zip(
                                 entry[model]["f1_support"][arm],
                                 entry[model]["present_pairs"][arm])):
                             writer.writerow([cohort, group, delta, model, arm,
-                                             STAGES[stage], "f1_support", value, "", support])
+                                             STAGES[stage], "f1_support", value, "", "", support])
                 for model in ("K1", "SeqSleepNet"):
                     for metric in ("mae", "signed", "f1"):
                         est = entry[model]["d_minus_a"][metric]
                         for stage, (e, lo, hi) in enumerate(
                                 zip(est["estimate"], est["ci95"][0], est["ci95"][1])):
                             writer.writerow([cohort, group, delta, model, "D-A",
-                                             STAGES[stage], metric, e, lo, hi])
+                                                 STAGES[stage], metric, e, lo, hi, ""])
     print(f"wrote {path.name} and {cohort}_proportion_tables.md", flush=True)
 
 
@@ -133,10 +134,9 @@ def interpret(cohort):
             else:
                 unclear.append(STAGES[stage])
         agree = []
-        for stage, (m, f, flo, fhi) in enumerate(zip(
-                k1_da["estimate"], k1_f1["estimate"],
-                k1_f1["ci95"][0], k1_f1["ci95"][1])):
-            if m < 0 and f > 0 and flo > 0:
+        for stage, (mae_hi, f1_lo) in enumerate(zip(
+                k1_da["ci95"][1], k1_f1["ci95"][0])):
+            if mae_hi < 0 and f1_lo > 0:
                 agree.append(STAGES[stage])
         lines.append(
             f"- K1 覆盖三块减随机单块（D−A）的占比 MAE：区间明确为负（占比误差下降）的阶段 "
@@ -148,7 +148,7 @@ def interpret(cohort):
         k1d = entry["K1"]["arms"]["D"]["mae"]
         lower = [STAGES[s] for s in range(5)
                  if yasa["estimate"][s] < k1d["estimate"][s]]
-        lines.append(f"- 零样本 YASA 在覆盖三块掩码上的占比 MAE 低于 K1 D 臂的阶段 "
+        lines.append(f"- 在四臂共同掩码上，零样本 YASA 的占比 MAE 低于 K1 D 臂的阶段 "
                      f"{'、'.join(lower) or '无'}（绝对值对照，YASA 为固定模型）。")
         lines.append("")
     lines.append("（本段由脚本按区间与方向自动生成，供面谈前人工补充机制性解读。）")
