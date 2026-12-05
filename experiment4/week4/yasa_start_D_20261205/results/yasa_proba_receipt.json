@@ -1,0 +1,12 @@
+{
+ "runtime": {
+  "numpy": "2.4.6",
+  "pandas": "3.1.2",
+  "mne": "1.13.2",
+  "yasa": "0.8.1",
+  "lightgbm": "4.7.0"
+ },
+ "yasa_model_sha256": "86d726a3e6aa6195197ffbc9765f5e194c74358295ef331998c21f8badcebcc3",
+ "hmc": 50,
+ "sleepedf": 33
+}
