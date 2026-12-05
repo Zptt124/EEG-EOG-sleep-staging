@@ -59,12 +59,14 @@
 
 - 审稿人问"为什么不用 BayesSleepNet"时，我们的回答要改成：散点选样在模拟里分数更高，但主要原因是"分散"，不是"不确定性"；而三块方案的意义在于阅片片段少。
 - 建议补一条**"分散程度–分数"曲线**：同样 30 分钟，比较 1、2、3、6、12……块直到完全打散，用片段数作为阅片成本的代理，量化"多分散一点，能多得多少分"。
+  - **已完成**，见 [dispersion_curve/README.md](dispersion_curve/README.md)。
+  - 分数随块数单调上升：三块比一块高 1.5，比完全打散低 5.7；要分到约 30 块，才和完全打散相差在 1 pp 以内。
 - 以上都只是 HMC-50 开发集的结果，没有外部确认。
 
 ## 文件
 
 - `scripts/`：01 重训起点，03 正式对照，`bsn_common.py` 存放路径和冻结输入的 SHA，`run_formal_after_train.sh`。
-- `results/`：`summary.json`（所有估计和区间）、`gate.json`、`pairs.csv`（逐 seed × 名单 × 晚）、`perclass_primary_d1.csv`、`absolute_own_mask_d1.csv`、`label_counts.csv.gz`、`selections_scatter.csv.gz`（S_U、S_top、S_R 的逐段位置）。
+- `results/`：`summary.json`（所有估计和区间）、`gate.json`、`pairs.csv`（逐 seed × 名单 × 晚）、`perclass_primary_d1.csv`、`absolute_own_mask_d1.csv`、`label_counts.csv`、`selections_scatter.csv`（S_U、S_top、S_R 的逐段位置）。
 - `logs/`：162 训练，163/164 小试，165 正式运行。
 
 运行环境：eegdm 环境（torch 2.7.1+cu126），RTX 4060 Laptop。正式运行 40 组（5 个 seed × 8 套名单），共 166,000 次末层校准，约 20 分钟。
