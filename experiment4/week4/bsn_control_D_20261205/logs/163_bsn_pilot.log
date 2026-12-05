@@ -1,0 +1,3 @@
+seed 0 roster 01: 166 calibrations, night max |D3-D2 err| 0.0000 pp, 9s
+GATE {"zero_by_seed": {"0": {"now": 49.2591, "c": 57.0083, "ok": false}}, "d3_d2_by_seed": {"0": {"now": 3.1904, "c": 1.4353, "ok": false}}, "night_max_err_pp": 0.0, "night_share_over_0.02": 0.0, "passed": false}
+ERROR: reproduction gate failed; new-arm results are not written

@@ -1,0 +1,6 @@
+YASA roster 01: 162 calibrations, 3s
+K1 seed 0 roster 01: 162 calibrations, 4s
+GATE {"yasa_zero_full_pilot_mean": 69.8748, "k1_zero_night_max_err_pp": 0.0, "k_d3_d2_night_max_err_pp": 0.0, "passed": true}
+PILOT (feasibility only): gate checked, scores not summarised
+{"pair_rows": 22, "elapsed_s": 4, "logits_finite": true}
+DONE

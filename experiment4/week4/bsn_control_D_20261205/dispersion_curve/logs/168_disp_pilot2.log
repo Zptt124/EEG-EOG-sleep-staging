@@ -1,0 +1,6 @@
+selections frozen: 440 random schemes
+seed 0 roster 01: 522 calibrations, night max |D3-D2 err| 0.0000 pp, 4s
+GATE {"zero_night_max_err_pp": 0.0, "night_max_err_pp": 0.0, "passed": true}
+PILOT (feasibility only): gate checked, scores not summarised
+{"elapsed_s": 4, "runs_mean": {"D2": 3.0, "D3": 3.0, "R1": 1.0, "R10": 10.0, "R12": 12.0, "R2": 2.0, "R20": 20.0, "R3": 3.0, "R30": 29.95, "R4": 4.0, "R6": 6.0, "R60": 59.68, "S_free": 55.98}}
+DONE
