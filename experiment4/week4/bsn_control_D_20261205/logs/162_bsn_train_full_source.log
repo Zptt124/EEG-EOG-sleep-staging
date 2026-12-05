@@ -1,0 +1,42 @@
+46 people, 112626 scored centres (C: 46 people, 112,626)
+seed 0 epoch 1/30 loss 0.509855
+seed 0 epoch 5/30 loss 0.359696
+seed 0 epoch 10/30 loss 0.323435
+seed 0 epoch 15/30 loss 0.299286
+seed 0 epoch 20/30 loss 0.281673
+seed 0 epoch 25/30 loss 0.265654
+seed 0 epoch 30/30 loss 0.254220
+seed 0: sha c3aa1b417d7e… identical_to_C=True
+seed 1 epoch 1/30 loss 0.509775
+seed 1 epoch 5/30 loss 0.360200
+seed 1 epoch 10/30 loss 0.324282
+seed 1 epoch 15/30 loss 0.300189
+seed 1 epoch 20/30 loss 0.281883
+seed 1 epoch 25/30 loss 0.268175
+seed 1 epoch 30/30 loss 0.257619
+seed 1: sha d4a2af0ea2af… identical_to_C=True
+seed 2 epoch 1/30 loss 0.507490
+seed 2 epoch 5/30 loss 0.358836
+seed 2 epoch 10/30 loss 0.322446
+seed 2 epoch 15/30 loss 0.296911
+seed 2 epoch 20/30 loss 0.279678
+seed 2 epoch 25/30 loss 0.266517
+seed 2 epoch 30/30 loss 0.252796
+seed 2: sha e617a90b5ce0… identical_to_C=True
+seed 3 epoch 1/30 loss 0.506025
+seed 3 epoch 5/30 loss 0.359485
+seed 3 epoch 10/30 loss 0.322788
+seed 3 epoch 15/30 loss 0.298995
+seed 3 epoch 20/30 loss 0.283138
+seed 3 epoch 25/30 loss 0.267494
+seed 3 epoch 30/30 loss 0.256104
+seed 3: sha f723636fcbe9… identical_to_C=True
+seed 4 epoch 1/30 loss 0.508499
+seed 4 epoch 5/30 loss 0.362281
+seed 4 epoch 10/30 loss 0.322295
+seed 4 epoch 15/30 loss 0.299981
+seed 4 epoch 20/30 loss 0.282666
+seed 4 epoch 25/30 loss 0.266888
+seed 4 epoch 30/30 loss 0.254511
+seed 4: sha b90e40c16a54… identical_to_C=True
+DONE

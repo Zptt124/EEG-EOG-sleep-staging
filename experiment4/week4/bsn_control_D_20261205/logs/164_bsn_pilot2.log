@@ -1,0 +1,5 @@
+seed 0 roster 01: 166 calibrations, night max |D3-D2 err| 0.0000 pp, 9s
+GATE {"zero_by_seed": {}, "d3_d2_by_seed": {}, "zero_night_max_err_pp": 0.0, "night_max_err_pp": 0.0, "night_share_over_0.02": 0.0, "passed": true}
+PILOT (feasibility only): gate checked, scores not summarised
+{"calibration_rows": 30, "elapsed_s": 10, "seeds": [0], "rosters": [1]}
+DONE
