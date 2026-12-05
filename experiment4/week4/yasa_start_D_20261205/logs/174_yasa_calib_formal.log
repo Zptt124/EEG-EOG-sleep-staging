@@ -47,7 +47,7 @@ K1 seed 4 roster 21: 4050 calibrations, 148s
 K1 seed 4 roster 26: 4050 calibrations, 151s
 K1 seed 4 roster 30: 4050 calibrations, 154s
 GATE {"yasa_zero_full": {"now": 68.2801, "c": 68.2801, "ok": true}, "k1_zero_night_max_err_pp": 0.0, "k_d3_d2_night_max_err_pp": 0.0088, "seed0": {"k1_zero": [57.0083, 57.0083], "d3_d2": [1.4353, 1.4353], "d3_sr_vs_bsn": [-3.717, -3.717]}, "seed1": {"k1_zero": [54.5012, 54.5012], "d3_d2": [1.5887, 1.5887], "d3_sr_vs_bsn": [-3.921, -3.921]}, "seed2": {"k1_zero": [55.9703, 55.9703], "d3_d2": [1.5947, 1.5947], "d3_sr_vs_bsn": [-3.936, -3.936]}, "seed3": {"k1_zero": [57.7996, 57.7996], "d3_d2": [1.2796, 1.2796], "d3_sr_vs_bsn": [-3.969, -3.969]}, "seed4": {"k1_zero": [54.0784, 54.0784], "d3_d2": [1.8016, 1.8016], "d3_sr_vs_bsn": [-3.758, -3.758]}, "d3_d2_overall": [1.54, 1.54], "passed": true}
-/home/langt/sleep_project/week6/yasa_start/02_yasa_calib.py:393: RuntimeWarning: Mean of empty slice
+<local>/02_yasa_calib.py:393: RuntimeWarning: Mean of empty slice
   subj = np.nanmean(Mx, 0)
 {
  "stage": "development, HMC-50; YASA 0.8.1 eeg+eog (no EMG/demographics) and full-source K1 seeds 0-4; 8 fixed replay rosters",
