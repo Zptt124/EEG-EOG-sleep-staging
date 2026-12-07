@@ -1,0 +1,108 @@
+roster 01: 16000 calibrations, 13s
+roster 05: 16000 calibrations, 36s
+roster 09: 16000 calibrations, 62s
+roster 13: 16000 calibrations, 83s
+roster 17: 16000 calibrations, 108s
+roster 21: 16000 calibrations, 129s
+roster 26: 16000 calibrations, 150s
+roster 30: 16000 calibrations, 176s
+GATE {"checks": {"unique_60": true, "blocks_disjoint": true, "eqw_same_positions": true}, "yasa_zero_full": {"now": 68.2801, "ok": true}, "Ylin_SR_abs_night_max_err": 0.0, "passed": true}
+{
+ "gate": {
+  "checks": {
+   "unique_60": true,
+   "blocks_disjoint": true,
+   "eqw_same_positions": true
+  },
+  "yasa_zero_full": {
+   "now": 68.2801,
+   "ok": true
+  },
+  "Ylin_SR_abs_night_max_err": 0.0,
+  "passed": true
+ },
+ "S1": {
+  "comparison": "remainder STR_eq_w - SR",
+  "all": {
+   "mean": -0.046,
+   "ci95": [
+    -0.126,
+    0.026
+   ],
+   "positive": "25/50"
+  },
+  "H": {
+   "mean": -0.176,
+   "ci95": [
+    -0.385,
+    0.003
+   ],
+   "positive": "5/13"
+  },
+  "E": {
+   "mean": -0.0,
+   "ci95": [
+    -0.075,
+    0.071
+   ],
+   "positive": "20/37"
+  },
+  "H-E": {
+   "mean": -0.176,
+   "ci95": [
+    -0.398,
+    0.018
+   ]
+  },
+  "verdict_H": "equivalent",
+  "verdict_all": "equivalent"
+ },
+ "S2": {
+  "comparison": "remainder B12x5 - SR",
+  "all": {
+   "mean": -1.173,
+   "ci95": [
+    -1.325,
+    -1.032
+   ],
+   "positive": "0/50"
+  },
+  "H": {
+   "mean": -1.278,
+   "ci95": [
+    -1.473,
+    -1.078
+   ],
+   "positive": "0/13"
+  },
+  "E": {
+   "mean": -1.136,
+   "ci95": [
+    -1.333,
+    -0.962
+   ],
+   "positive": "0/37"
+  },
+  "H-E": {
+   "mean": -0.142,
+   "ci95": [
+    -0.407,
+    0.134
+   ]
+  },
+  "verdict_all": "worse",
+  "verdict_H": "worse"
+ },
+ "absolute_own_mask": {
+  "SR": 73.21,
+  "B12x5": 72.04,
+  "B6x10": 71.18,
+  "B3x20": 70.26,
+  "STR_prop": 73.29,
+  "STR_eq": 72.33,
+  "STR_eq_w": 71.97,
+  "STR_ney": 73.43
+ }
+}
+elapsed 236s
+DONE

@@ -1,0 +1,160 @@
+roster 01: calibrations done, 7s
+roster 05: calibrations done, 14s
+roster 09: calibrations done, 20s
+roster 13: calibrations done, 27s
+roster 17: calibrations done, 35s
+roster 21: calibrations done, 42s
+roster 26: calibrations done, 50s
+roster 30: calibrations done, 56s
+GATE {"yasa_zero_full": {"now": 68.2801, "ok": true}, "Ylin_D3_minus_Y0_night_max_err": 0.0, "Ybias_D3_minus_Y0_night_max_err": 0.0, "Ylin_SR_abs_night_max_err": 0.0, "Ybias_SR_abs_night_max_err": 0.0, "passed": true}
+{
+ "gate": {
+  "yasa_zero_full": {
+   "now": 68.2801,
+   "ok": true
+  },
+  "Ylin_D3_minus_Y0_night_max_err": 0.0,
+  "Ybias_D3_minus_Y0_night_max_err": 0.0,
+  "Ylin_SR_abs_night_max_err": 0.0,
+  "Ybias_SR_abs_night_max_err": 0.0,
+  "passed": true
+ },
+ "groups": {
+  "H": [
+   "SN018",
+   "SN027",
+   "SN029",
+   "SN031",
+   "SN068",
+   "SN078",
+   "SN079",
+   "SN085",
+   "SN102",
+   "SN113",
+   "SN119",
+   "SN120",
+   "SN121"
+  ],
+  "Hnt": [
+   "SN018",
+   "SN027",
+   "SN029",
+   "SN031",
+   "SN071",
+   "SN078",
+   "SN079",
+   "SN085",
+   "SN102",
+   "SN113",
+   "SN119",
+   "SN120",
+   "SN121"
+  ],
+  "overlap": 12
+ },
+ "check_conf_vs_Y0_f1_spearman": 0.437,
+ "best_label_free_all50_SR": {
+  "arm": "L_SRC",
+  "means": {
+   "L_SRC": 0.961,
+   "BEM": -15.833,
+   "BBSE": -17.39
+  }
+ },
+ "P1": {
+  "comparison": "remainder Ylin_SR - L_SRC",
+  "H": {
+   "mean": 5.579,
+   "ci95": [
+    4.088,
+    6.933
+   ],
+   "positive": "12/13"
+  },
+  "verdict_H": "go",
+  "all": {
+   "mean": 3.995,
+   "ci95": [
+    3.131,
+    4.894
+   ],
+   "positive": "46/50"
+  },
+  "verdict_all": "go",
+  "E": {
+   "mean": 3.438,
+   "ci95": [
+    2.442,
+    4.51
+   ],
+   "positive": "34/37"
+  },
+  "H_minus_E": {
+   "mean": 2.141,
+   "ci95": [
+    0.368,
+    3.83
+   ]
+  },
+  "Hnt": {
+   "mean": 6.174,
+   "ci95": [
+    5.159,
+    7.189
+   ],
+   "positive": "13/13"
+  },
+  "verdict_Hnt": "go"
+ },
+ "P2": {
+  "all": {
+   "mean": 1.793,
+   "ci95": [
+    0.676,
+    2.93
+   ],
+   "positive": "31/50",
+   "verdict": "helps_below_tau"
+  },
+  "H": {
+   "mean": 3.787,
+   "ci95": [
+    1.528,
+    5.958
+   ],
+   "positive": "11/13",
+   "verdict": "go"
+  },
+  "E": {
+   "mean": 1.092,
+   "ci95": [
+    -0.107,
+    2.359
+   ],
+   "positive": "20/37",
+   "verdict": "unresolved"
+  },
+  "Hnt": {
+   "mean": 4.545,
+   "ci95": [
+    2.61,
+    6.46
+   ],
+   "positive": "12/13",
+   "verdict": "go"
+  },
+  "H-E": {
+   "mean": 2.695,
+   "ci95": [
+    0.098,
+    5.179
+   ]
+  }
+ },
+ "spearman_conf_vs_gain": {
+  "Ylin_SR_minus_Y0": -0.251,
+  "Ylin_SR_minus_best_free": -0.368
+ }
+}
+elapsed 207s
+DONE

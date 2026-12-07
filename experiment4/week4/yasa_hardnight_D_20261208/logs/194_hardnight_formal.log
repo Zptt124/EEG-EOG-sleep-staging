@@ -1,0 +1,25 @@
+roster 01: calibrations done, 6s
+roster 05: calibrations done, 13s
+roster 09: calibrations done, 21s
+roster 13: calibrations done, 28s
+roster 17: calibrations done, 34s
+roster 21: calibrations done, 41s
+roster 26: calibrations done, 48s
+roster 30: calibrations done, 55s
+~/sleep_project/week6/yasa_start/hardnight/01_hardnight.py:399: PerformanceWarning: indexing past lexsort depth may impact performance.
+  gate[f"{col}_abs_night_max_err"] = round(float(max(abs(sr.loc[k, f"{col}|f1"] - ab.loc[k]) for k in sr.index)), 5)
+Traceback (most recent call last):
+  File "~/sleep_project/week6/yasa_start/hardnight/01_hardnight.py", line 524, in <module>
+    main()
+  File "~/sleep_project/week6/yasa_start/hardnight/01_hardnight.py", line 399, in main
+    gate[f"{col}_abs_night_max_err"] = round(float(max(abs(sr.loc[k, f"{col}|f1"] - ab.loc[k]) for k in sr.index)), 5)
+                                                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "~/miniforge3/envs/eegdm/lib/python3.11/site-packages/pandas/core/ops/common.py", line 72, in new_method
+    return method(self, other)
+           ^^^^^^^^^^^^^^^^^^^
+  File "~/miniforge3/envs/eegdm/lib/python3.11/site-packages/pandas/core/arraylike.py", line 58, in __gt__
+    return self._cmp_method(other, operator.gt)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "~/miniforge3/envs/eegdm/lib/python3.11/site-packages/pandas/core/series.py", line 6237, in _cmp_method
+    raise ValueError("Can only compare identically-labeled Series objects")
+ValueError: Can only compare identically-labeled Series objects

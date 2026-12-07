@@ -1,0 +1,16 @@
+roster 01: calibrations done, 5s
+GATE {"yasa_zero_full": {"now": 68.2801, "ok": true}, "Ylin_D3_minus_Y0_night_max_err": 0.0, "Ybias_D3_minus_Y0_night_max_err": 0.0, "passed": true}
+{"rem_rows": 6, "whole_rows": 2, "elapsed_s": 5.2, "finite": false}
+PILOT (feasibility only): scores not summarised
+DONE
+roster 01: calibrations done, 4s
+GATE {"yasa_zero_full": {"now": 68.2801, "ok": true}, "Ylin_D3_minus_Y0_night_max_err": 0.0, "Ybias_D3_minus_Y0_night_max_err": 0.0, "passed": true}
+{"rem_rows": 6, "whole_rows": 2, "elapsed_s": 4.7, "finite": false}
+PILOT (feasibility only): scores not summarised
+DONE
+roster 01: calibrations done, 5s
+GATE {"yasa_zero_full": {"now": 68.2801, "ok": true}, "Ylin_D3_minus_Y0_night_max_err": 0.0, "Ybias_D3_minus_Y0_night_max_err": 0.0, "passed": true}
+NONFINITE_F1_COLUMNS {"D3": ["Ylin_SR|f1", "Ybias_SR|f1", "LP_SR|f1", "Ylin_U|f1", "Ybias_U|f1"], "SR": ["Ylin_D3|f1", "Ybias_D3|f1", "Ylin_U|f1", "Ybias_U|f1"], "U": ["Ylin_SR|f1", "Ybias_SR|f1", "LP_SR|f1", "Ylin_D3|f1", "Ybias_D3|f1"], "whole": []}
+{"rem_rows": 6, "whole_rows": 2, "elapsed_s": 5.1, "finite": false}
+PILOT (feasibility only): scores not summarised
+DONE

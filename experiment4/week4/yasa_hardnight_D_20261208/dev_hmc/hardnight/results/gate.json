@@ -1,0 +1,11 @@
+{
+ "yasa_zero_full": {
+  "now": 68.2801,
+  "ok": true
+ },
+ "Ylin_D3_minus_Y0_night_max_err": 0.0,
+ "Ybias_D3_minus_Y0_night_max_err": 0.0,
+ "Ylin_SR_abs_night_max_err": 0.0,
+ "Ybias_SR_abs_night_max_err": 0.0,
+ "passed": true
+}

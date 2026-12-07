@@ -1,0 +1,101 @@
+roster 01: calibrations done, 13s
+roster 05: calibrations done, 27s
+roster 09: calibrations done, 42s
+roster 13: calibrations done, 53s
+roster 17: calibrations done, 65s
+roster 21: calibrations done, 78s
+roster 26: calibrations done, 92s
+roster 30: calibrations done, 105s
+GATE {"yasa_zero_mean": 68.2801, "yasa_zero_expected": 68.2801, "n_nights": 50, "n_hard": 13, "passed": true}
+{
+ "gate": {
+  "yasa_zero_mean": 68.2801,
+  "yasa_zero_expected": 68.2801,
+  "n_nights": 50,
+  "n_hard": 13,
+  "passed": true
+ },
+ "groups": {
+  "all": 50,
+  "H": 13,
+  "E": 37
+ },
+ "C1": {
+  "comparison": "remainder Ylin_SR - L_SRC on H",
+  "n": 13,
+  "mean": 5.579,
+  "ci95": [
+   4.072,
+   6.969
+  ],
+  "positive": "12/13",
+  "verdict": "confirmed",
+  "all": {
+   "n": 50,
+   "mean": 3.995,
+   "ci95": [
+    3.119,
+    4.887
+   ],
+   "positive": "46/50"
+  },
+  "E": {
+   "n": 37,
+   "mean": 3.438,
+   "ci95": [
+    2.447,
+    4.487
+   ],
+   "positive": "34/37"
+  },
+  "H_minus_E": {
+   "mean": 2.141,
+   "ci95": [
+    0.333,
+    3.865
+   ]
+  }
+ },
+ "C2": {
+  "comparison": "whole-night AC_SR_lin - Def_U on H",
+  "n": 13,
+  "mean": 3.787,
+  "ci95": [
+   1.496,
+   5.99
+  ],
+  "positive": "11/13",
+  "verdict": "confirmed",
+  "all": {
+   "n": 50,
+   "mean": 1.793,
+   "ci95": [
+    0.657,
+    2.939
+   ],
+   "positive": "31/50"
+  },
+  "E": {
+   "n": 37,
+   "mean": 1.092,
+   "ci95": [
+    -0.118,
+    2.354
+   ],
+   "positive": "20/37"
+  },
+  "H_minus_E": {
+   "mean": 2.695,
+   "ci95": [
+    0.122,
+    5.225
+   ]
+  }
+ },
+ "spearman": {
+  "conf_vs_Y0_f1": 0.437,
+  "conf_vs_Ylin_SR_minus_L_SRC": -0.368
+ }
+}
+elapsed 131s
+DONE

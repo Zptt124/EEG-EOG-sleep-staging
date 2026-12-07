@@ -1,0 +1,22 @@
+{
+ "yasa_zero_full": {
+  "now": 68.2801,
+  "c": 68.2801,
+  "ok": true
+ },
+ "d3_d1_kept_max_err": 0,
+ "ylin_minus_y0_reproduced": {
+  "now": [
+   2.137,
+   1.032,
+   3.247
+  ],
+  "ref": [
+   2.137,
+   1.032,
+   3.247
+  ],
+  "ok": true
+ },
+ "passed": true
+}

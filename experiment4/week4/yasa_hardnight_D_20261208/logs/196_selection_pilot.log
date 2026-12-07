@@ -1,0 +1,5 @@
+roster 01: 640 calibrations, 3s
+GATE {"checks": {"unique_60": true, "blocks_disjoint": true, "eqw_same_positions": true}, "yasa_zero_full": {"now": 68.2801, "ok": true}, "passed": true}
+{"rows": 2, "elapsed_s": 3.5, "finite": true}
+PILOT (feasibility only): scores not summarised
+DONE
