@@ -1,0 +1,6 @@
+YASA roster 01: 162 calibrations, 8s
+seed 0 roster 01: 324 calibrations, 10s
+GATE {"k1_zero_night_max_err_pp": 0.0, "passed": true}
+PILOT (feasibility only): gate checked, scores not summarised
+{"pair_rows": 18, "elapsed_s": 10, "finite": true}
+DONE

@@ -1,0 +1,610 @@
+YASA roster 01: 4050 calibrations, 8s
+YASA roster 05: 4050 calibrations, 11s
+YASA roster 09: 4050 calibrations, 13s
+YASA roster 13: 4050 calibrations, 16s
+YASA roster 17: 4050 calibrations, 19s
+YASA roster 21: 4050 calibrations, 21s
+YASA roster 26: 4050 calibrations, 24s
+YASA roster 30: 4050 calibrations, 27s
+K1 seed 0 roster 01: 4050 calibrations, 31s
+K1 seed 0 roster 05: 4050 calibrations, 34s
+K1 seed 0 roster 09: 4050 calibrations, 40s
+K1 seed 0 roster 13: 4050 calibrations, 43s
+K1 seed 0 roster 17: 4050 calibrations, 46s
+K1 seed 0 roster 21: 4050 calibrations, 49s
+K1 seed 0 roster 26: 4050 calibrations, 52s
+K1 seed 0 roster 30: 4050 calibrations, 55s
+K1 seed 1 roster 01: 4050 calibrations, 61s
+K1 seed 1 roster 05: 4050 calibrations, 64s
+K1 seed 1 roster 09: 4050 calibrations, 67s
+K1 seed 1 roster 13: 4050 calibrations, 70s
+K1 seed 1 roster 17: 4050 calibrations, 76s
+K1 seed 1 roster 21: 4050 calibrations, 78s
+K1 seed 1 roster 26: 4050 calibrations, 83s
+K1 seed 1 roster 30: 4050 calibrations, 86s
+K1 seed 2 roster 01: 4050 calibrations, 91s
+K1 seed 2 roster 05: 4050 calibrations, 98s
+K1 seed 2 roster 09: 4050 calibrations, 106s
+K1 seed 2 roster 13: 4050 calibrations, 113s
+K1 seed 2 roster 17: 4050 calibrations, 116s
+K1 seed 2 roster 21: 4050 calibrations, 119s
+K1 seed 2 roster 26: 4050 calibrations, 124s
+K1 seed 2 roster 30: 4050 calibrations, 130s
+K1 seed 3 roster 01: 4050 calibrations, 135s
+K1 seed 3 roster 05: 4050 calibrations, 142s
+K1 seed 3 roster 09: 4050 calibrations, 148s
+K1 seed 3 roster 13: 4050 calibrations, 151s
+K1 seed 3 roster 17: 4050 calibrations, 158s
+K1 seed 3 roster 21: 4050 calibrations, 165s
+K1 seed 3 roster 26: 4050 calibrations, 169s
+K1 seed 3 roster 30: 4050 calibrations, 175s
+K1 seed 4 roster 01: 4050 calibrations, 183s
+K1 seed 4 roster 05: 4050 calibrations, 188s
+K1 seed 4 roster 09: 4050 calibrations, 192s
+K1 seed 4 roster 13: 4050 calibrations, 196s
+K1 seed 4 roster 17: 4050 calibrations, 200s
+K1 seed 4 roster 21: 4050 calibrations, 211s
+K1 seed 4 roster 26: 4050 calibrations, 215s
+K1 seed 4 roster 30: 4050 calibrations, 218s
+GATE {"yasa_zero_full": {"now": 68.2801, "c": 68.2801, "ok": true}, "k1_zero_night_max_err_pp": 0.0, "k_d3_d2_night_max_err_pp": 0.0088, "seed0": {"k1_zero": [57.0083, 57.0083], "d3_d2": [1.4353, 1.4353], "d3_sr_vs_bsn": [-3.717, -3.717]}, "seed1": {"k1_zero": [54.5012, 54.5012], "d3_d2": [1.5887, 1.5887], "d3_sr_vs_bsn": [-3.921, -3.921]}, "seed2": {"k1_zero": [55.9703, 55.9703], "d3_d2": [1.5947, 1.5947], "d3_sr_vs_bsn": [-3.936, -3.936]}, "seed3": {"k1_zero": [57.7996, 57.7996], "d3_d2": [1.2796, 1.2796], "d3_sr_vs_bsn": [-3.969, -3.969]}, "seed4": {"k1_zero": [54.0784, 54.0784], "d3_d2": [1.8016, 1.8016], "d3_sr_vs_bsn": [-3.758, -3.758]}, "d3_d2_overall": [1.54, 1.54], "passed": true}
+~/sleep_project/week6/yasa_start/02_yasa_calib.py:393: RuntimeWarning: Mean of empty slice
+  subj = np.nanmean(Mx, 0)
+{
+ "stage": "development, HMC-50; YASA 0.8.1 eeg+eog (no EMG/demographics) and full-source K1 seeds 0-4; 8 fixed replay rosters",
+ "gate": {
+  "yasa_zero_full": {
+   "now": 68.2801,
+   "c": 68.2801,
+   "ok": true
+  },
+  "k1_zero_night_max_err_pp": 0.0,
+  "k_d3_d2_night_max_err_pp": 0.0088,
+  "seed0": {
+   "k1_zero": [
+    57.0083,
+    57.0083
+   ],
+   "d3_d2": [
+    1.4353,
+    1.4353
+   ],
+   "d3_sr_vs_bsn": [
+    -3.717,
+    -3.717
+   ]
+  },
+  "seed1": {
+   "k1_zero": [
+    54.5012,
+    54.5012
+   ],
+   "d3_d2": [
+    1.5887,
+    1.5887
+   ],
+   "d3_sr_vs_bsn": [
+    -3.921,
+    -3.921
+   ]
+  },
+  "seed2": {
+   "k1_zero": [
+    55.9703,
+    55.9703
+   ],
+   "d3_d2": [
+    1.5947,
+    1.5947
+   ],
+   "d3_sr_vs_bsn": [
+    -3.936,
+    -3.936
+   ]
+  },
+  "seed3": {
+   "k1_zero": [
+    57.7996,
+    57.7996
+   ],
+   "d3_d2": [
+    1.2796,
+    1.2796
+   ],
+   "d3_sr_vs_bsn": [
+    -3.969,
+    -3.969
+   ]
+  },
+  "seed4": {
+   "k1_zero": [
+    54.0784,
+    54.0784
+   ],
+   "d3_d2": [
+    1.8016,
+    1.8016
+   ],
+   "d3_sr_vs_bsn": [
+    -3.758,
+    -3.758
+   ]
+  },
+  "d3_d2_overall": [
+   1.54,
+   1.54
+  ],
+  "passed": true
+ },
+ "primary": "Y_D3-Y0 at mask d1",
+ "pairs": {
+  "K_D3-K_D2": {
+   "d15min": {
+    "mean": 1.54,
+    "ci95": [
+     0.795,
+     2.251
+    ],
+    "by_seed": [
+     1.435,
+     1.589,
+     1.595,
+     1.28,
+     1.802
+    ],
+    "subjects_positive": "39/50",
+    "kept_share": 0.548
+   }
+  },
+  "K_D3-K_SR": {
+   "d1": {
+    "mean": -3.86,
+    "ci95": [
+     -4.926,
+     -2.867
+    ],
+    "by_seed": [
+     -3.717,
+     -3.921,
+     -3.936,
+     -3.969,
+     -3.758
+    ],
+    "subjects_positive": "4/50",
+    "kept_share": 0.753
+   }
+  },
+  "Y_D3-K_D3": {
+   "d1": {
+    "mean": 5.9,
+    "ci95": [
+     4.131,
+     7.642
+    ],
+    "by_seed": [
+     4.936,
+     6.208,
+     5.853,
+     5.862,
+     6.64
+    ],
+    "subjects_positive": "41/50",
+    "kept_share": 0.927
+   }
+  },
+  "Y_D3-Y0": {
+   "d0": {
+    "mean": 2.064,
+    "ci95": [
+     1.501,
+     2.67
+    ],
+    "by_seed": [
+     2.064
+    ],
+    "subjects_positive": "46/50",
+    "kept_share": 0.933
+   },
+   "d1": {
+    "mean": 2.052,
+    "ci95": [
+     1.492,
+     2.654
+    ],
+    "by_seed": [
+     2.052
+    ],
+    "subjects_positive": "46/50",
+    "kept_share": 0.927
+   }
+  },
+  "Y_D3-Y_D2": {
+   "d1": {
+    "mean": 0.135,
+    "ci95": [
+     -0.026,
+     0.305
+    ],
+    "by_seed": [
+     0.135
+    ],
+    "subjects_positive": "28/50",
+    "kept_share": 0.859
+   },
+   "d15min": {
+    "mean": 0.162,
+    "ci95": [
+     -0.007,
+     0.337
+    ],
+    "by_seed": [
+     0.162
+    ],
+    "subjects_positive": "32/50",
+    "kept_share": 0.548
+   }
+  },
+  "Y_SR-K_SR": {
+   "d1": {
+    "mean": 2.151,
+    "ci95": [
+     0.763,
+     3.532
+    ],
+    "by_seed": [
+     1.358,
+     2.405,
+     2.069,
+     1.969,
+     2.953
+    ],
+    "subjects_positive": "38/50",
+    "kept_share": 0.813
+   }
+  },
+  "Y_SR-Y_D2": {
+   "d0": {
+    "mean": 0.379,
+    "ci95": [
+     0.312,
+     0.453
+    ],
+    "by_seed": [
+     0.379
+    ],
+    "subjects_positive": "49/50",
+    "kept_share": 0.871
+   },
+   "d1": {
+    "mean": 0.365,
+    "ci95": [
+     0.296,
+     0.439
+    ],
+    "by_seed": [
+     0.365
+    ],
+    "subjects_positive": "49/50",
+    "kept_share": 0.753
+   }
+  },
+  "Y_SR-Y_D3": {
+   "d1": {
+    "mean": 0.229,
+    "ci95": [
+     0.055,
+     0.399
+    ],
+    "by_seed": [
+     0.229
+    ],
+    "subjects_positive": "34/50",
+    "kept_share": 0.753
+   }
+  },
+  "K0z-K0": {
+   "full_window": {
+    "mean": 2.012,
+    "ci95": [
+     -0.847,
+     4.864
+    ],
+    "by_seed": [
+     -0.175,
+     2.74,
+     2.616,
+     0.559,
+     4.32
+    ],
+    "subjects_positive": "30/50"
+   }
+  },
+  "Y0-K0": {
+   "full_window": {
+    "mean": 12.409,
+    "ci95": [
+     9.944,
+     14.949
+    ],
+    "by_seed": [
+     11.272,
+     13.779,
+     12.31,
+     10.481,
+     14.202
+    ],
+    "subjects_positive": "49/50"
+   }
+  }
+ },
+ "kappa": {
+  "K_D3-K_D2": {
+   "d15min": {
+    "mean": 0.019,
+    "ci95": [
+     0.008,
+     0.029
+    ],
+    "by_seed": [
+     0.017,
+     0.017,
+     0.018,
+     0.017,
+     0.022
+    ],
+    "subjects_positive": "39/50"
+   }
+  },
+  "K_D3-K_SR": {
+   "d1": {
+    "mean": -0.055,
+    "ci95": [
+     -0.068,
+     -0.044
+    ],
+    "by_seed": [
+     -0.053,
+     -0.057,
+     -0.057,
+     -0.056,
+     -0.054
+    ],
+    "subjects_positive": "0/50"
+   }
+  },
+  "Y_D3-K_D3": {
+   "d1": {
+    "mean": 0.067,
+    "ci95": [
+     0.047,
+     0.087
+    ],
+    "by_seed": [
+     0.057,
+     0.072,
+     0.065,
+     0.069,
+     0.072
+    ],
+    "subjects_positive": "43/50"
+   }
+  },
+  "Y_D3-Y0": {
+   "d0": {
+    "mean": 0.007,
+    "ci95": [
+     0.001,
+     0.013
+    ],
+    "by_seed": [
+     0.007
+    ],
+    "subjects_positive": "27/50"
+   },
+   "d1": {
+    "mean": 0.007,
+    "ci95": [
+     0.001,
+     0.013
+    ],
+    "by_seed": [
+     0.007
+    ],
+    "subjects_positive": "27/50"
+   }
+  },
+  "Y_D3-Y_D2": {
+   "d1": {
+    "mean": -0.001,
+    "ci95": [
+     -0.004,
+     0.002
+    ],
+    "by_seed": [
+     -0.001
+    ],
+    "subjects_positive": "30/50"
+   },
+   "d15min": {
+    "mean": -0.0,
+    "ci95": [
+     -0.004,
+     0.003
+    ],
+    "by_seed": [
+     -0.0
+    ],
+    "subjects_positive": "27/50"
+   }
+  },
+  "Y_SR-K_SR": {
+   "d1": {
+    "mean": 0.017,
+    "ci95": [
+     0.001,
+     0.034
+    ],
+    "by_seed": [
+     0.009,
+     0.021,
+     0.014,
+     0.018,
+     0.024
+    ],
+    "subjects_positive": "35/50"
+   }
+  },
+  "Y_SR-Y_D2": {
+   "d0": {
+    "mean": 0.005,
+    "ci95": [
+     0.004,
+     0.006
+    ],
+    "by_seed": [
+     0.005
+    ],
+    "subjects_positive": "50/50"
+   },
+   "d1": {
+    "mean": 0.005,
+    "ci95": [
+     0.004,
+     0.006
+    ],
+    "by_seed": [
+     0.005
+    ],
+    "subjects_positive": "50/50"
+   }
+  },
+  "Y_SR-Y_D3": {
+   "d1": {
+    "mean": 0.006,
+    "ci95": [
+     0.002,
+     0.01
+    ],
+    "by_seed": [
+     0.006
+    ],
+    "subjects_positive": "31/50"
+   }
+  },
+  "K0z-K0": {
+   "full_window": {
+    "mean": 0.015,
+    "ci95": [
+     -0.021,
+     0.051
+    ],
+    "by_seed": [
+     -0.004,
+     0.009,
+     0.022,
+     0.002,
+     0.047
+    ],
+    "subjects_positive": "31/50"
+   }
+  },
+  "Y0-K0": {
+   "full_window": {
+    "mean": 0.164,
+    "ci95": [
+     0.132,
+     0.199
+    ],
+    "by_seed": [
+     0.154,
+     0.164,
+     0.166,
+     0.145,
+     0.193
+    ],
+    "subjects_positive": "49/50"
+   }
+  }
+ },
+ "primary_verdict": {
+  "verdict": "calibration_helps",
+  "lead_exceeds_tau": true
+ },
+ "primary_verdict_sensitivity_d0": {
+  "verdict": "calibration_helps",
+  "lead_exceeds_tau": true
+ },
+ "zero_shot_full_window": {
+  "Y0": 68.28,
+  "K0": 55.87,
+  "K0z": 57.88,
+  "Y0_kappa": 0.68,
+  "K0_kappa": 0.51,
+  "K0z_kappa": 0.53
+ },
+ "absolute_own_mask_d1": {
+  "Y_D3": 70.54,
+  "Y_D2": 70.2,
+  "Y_SR": 70.58,
+  "K_D3": 64.64,
+  "K_D2": 63.2,
+  "K_SR": 68.43
+ },
+ "perclass_primary_d1": {
+  "W": {
+   "mean": 2.698,
+   "ci95": [
+    1.584,
+    3.856
+   ],
+   "by_seed": [
+    2.698
+   ],
+   "subjects_positive": "41/50"
+  },
+  "N1": {
+   "mean": 5.53,
+   "ci95": [
+    3.979,
+    7.218
+   ],
+   "by_seed": [
+    5.53
+   ],
+   "subjects_positive": "43/50"
+  },
+  "N2": {
+   "mean": -0.906,
+   "ci95": [
+    -1.475,
+    -0.351
+   ],
+   "by_seed": [
+    -0.906
+   ],
+   "subjects_positive": "14/50"
+  },
+  "N3": {
+   "mean": 2.328,
+   "ci95": [
+    1.415,
+    3.315
+   ],
+   "by_seed": [
+    2.328
+   ],
+   "subjects_positive": "36/50"
+  },
+  "REM": {
+   "mean": 0.625,
+   "ci95": [
+    0.017,
+    1.362
+   ],
+   "by_seed": [
+    0.625
+   ],
+   "subjects_positive": "32/49"
+  }
+ }
+}
+DONE

@@ -1,4 +1,4 @@
-# YASA 困难夜晚：固定标注预算下的逐晚校准与选片（D，2026-12-07 至 12-08）
+# YASA 新主线：固定标注预算下的逐晚校准与选片（D，2026-12-05 至 12-08）
 
 课题问题：**每晚只标 60 段（约 30 分钟）的固定预算下，怎样选片、怎样用这些标签，才能改善强模型（YASA）在困难夜晚上的分期？**
 
@@ -12,18 +12,31 @@
 
 | 路径 | 内容 |
 |---|---|
-| `dev_hmc/01_yasa_proba.py` | 生成 YASA 逐段概率（HMC dev + Sleep-EDF 回放夜） |
+| `dev_hmc/01_yasa_proba.py` | 生成 YASA 逐段概率（HMC dev + Sleep-EDF 回放夜，12-05） |
+| `dev_hmc/calib/` | 第 0 轮：YASA 强起点上的 60 段校准，线性 + 只调偏置，并与 K1 对比（12-05） |
+| `dev_hmc/fusion/` | 第 0b 轮：YASA + K1 融合校准（12-05，探索） |
 | `dev_hmc/labelfree/` | 第 1 轮：免标签对照（12-07） |
 | `dev_hmc/hardnight/` | 第 2 轮：困难夜晚筛查（12-08） |
 | `dev_hmc/selection/` | 第 3 轮：选片方式（分层、块长，12-08） |
 | `external/` | 外部确认包：`run_external.py` + `yasa_ext_common.py` + DOD 预锁定 + HMC 复现检查 |
-| `logs/191–198` | 各轮日志（本地路径已替换成 `~`） |
+| `logs/170–178、191–198` | 各轮日志（本地路径已替换成 `~`） |
 
 每轮目录：`prelock_*.md`（方案）、脚本、`results_*.md`（中文结果）、`results/`（gate.json、summary.json 等小文件）。逐（名单, 晚）明细表在 Release 里。
 
-> `dev_hmc/` 下的三个脚本依赖 D 本机的模块和数据路径，**只作记录，不能直接在别的电脑上跑**。要在新数据上复现，请用 `external/`（不依赖本机模块）。
+> `dev_hmc/` 下的脚本依赖 D 本机的模块（如 `bsn_control/bsn_common.py`、K1 特征）和数据路径，入库时为保持 sha256 与预锁定一致没有改动，目录位置也和本机不同（本机 `02/03` 在 `yasa_start/` 根目录、`04_fusion.py` 在其子目录），**只作记录，不能直接在别的电脑上跑**。要在新数据上复现，请用 `external/`（不依赖本机模块）。
 
 ## 结果摘要（HMC-50 dev，8 套名单；Δ 为 Macro-F1 百分点，括号为按人 bootstrap 95% CI，10,000 次）
+
+### 第 0 轮：YASA 强起点 + 60 段校准（详见 `dev_hmc/calib/results_calib_20261205.md`）
+
+- 零样本整窗：YASA 68.28 vs K1 55.87（Y0 − K0 +12.41 [9.94, 14.95]，K1 seed 0–4）。
+- 主比较 Y_D3 − Y0（三块覆盖 + 校准）：线性 +2.14 [1.03, 3.25]，只调偏置 +2.05 [1.49, 2.65]，均 `calibration_helps`。
+- 线性校准下随机散点比三块高 +2.81 [2.06, 3.59]；只调偏置时只差 +0.23。K1 上"覆盖三块优于随机三块"在 YASA 上没有复现（+0.12 [−0.47, 0.69]）。
+
+### 第 0b 轮：YASA + K1 融合（探索，详见 `dev_hmc/fusion/results_fusion_20261205.md`）
+
+- 主比较 F_D3 − Y_D3（加 K1 输出概率）+0.04 [−0.63, 0.71]，`no_meaningful_increment`。
+- 次要：FH（加 K1 隐层 128 维）FH_D3 − Y_D3 +1.22 [0.69, 1.75]，FH_SR − Y_SR +2.06 [1.54, 2.62]；只是提示，要成为结论需另做预锁定和外部确认。
 
 ### 第 1–2 轮：标签的作用与困难夜晚
 
@@ -67,6 +80,7 @@
 |---|---|---|
 | `yasa_sleepedf_replay_proba_v01.zip`（33 晚回放夜 YASA 概率，`--replay-dir`） | Release `d-yasa-hardnight-v01-20261208` | `e26d756fd6ca96151518726c1f1297007e20190da20da15ff5443ae222f875c1` |
 | `yasa_hmc_dev_tables_v01.zip`（dev 三轮逐行明细 + HMC 检查） | Release `d-yasa-hardnight-v01-20261208` | `9e7b28ad9353e5f877e65901b0923dce951b98b1f7ce983210c9b95eb7a9489b` |
+| `yasa_hmc_dev_tables_early_v01.zip`（第 0 / 0b 轮 calib、bias、fusion 的逐行明细） | Release `d-yasa-hardnight-v01-20261208` | `fdda85c39baa09d2c8ffa900cf78e98c0fc1b2df857b9c9538048ffb07692490` |
 | `replay_index.csv.gz`（`--replay-index`） | B 的 Release `b-anchor-calib-v02-20261201` | `1932233dd16fcf3068f88885587c3f911d240828410f9eab539f9fa9d1e081ba` |
 
 两个 D 的 zip 也登记在 `../registry/artifact_index_D.csv`。
