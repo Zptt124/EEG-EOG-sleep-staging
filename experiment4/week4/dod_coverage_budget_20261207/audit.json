@@ -1,0 +1,208 @@
+{
+  "scorer_anchor": "Individual hypnograms are absent from the available DOD release files.",
+  "release_hdf5_groups": [
+    [
+      "events",
+      "hypnogram",
+      "signals"
+    ]
+  ],
+  "common0": {
+    "dodo": {
+      "median_retention": 0.8857278678320908,
+      "min_retention": 0.8154506437768241,
+      "empty": 0,
+      "instances": 440,
+      "class_counts": [
+        68992,
+        19781,
+        190977,
+        40556,
+        56703
+      ],
+      "whole_record_class_counts": [
+        83296,
+        22880,
+        210168,
+        44000,
+        64824
+      ],
+      "class_under_5_fraction": [
+        0.0,
+        0.0,
+        0.0,
+        0.07272727272727272,
+        0.03636363636363636
+      ],
+      "thirds_mean_retention": [
+        0.8850885006857628,
+        0.8861781512782143,
+        0.8850311768198837
+      ]
+    },
+    "dodh": {
+      "median_retention": 0.8861341610834512,
+      "min_retention": 0.7758064516129032,
+      "empty": 0,
+      "instances": 200,
+      "class_counts": [
+        20589,
+        9999,
+        85813,
+        25762,
+        32923
+      ],
+      "whole_record_class_counts": [
+        24288,
+        12040,
+        95032,
+        28112,
+        37816
+      ],
+      "class_under_5_fraction": [
+        0.0,
+        0.0,
+        0.0,
+        0.04,
+        0.0
+      ],
+      "thirds_mean_retention": [
+        0.8911298449030006,
+        0.8813898023261398,
+        0.8846045530740778
+      ]
+    }
+  },
+  "common15": {
+    "dodo": {
+      "median_retention": 0.47818030627841923,
+      "min_retention": 0.23646408839779007,
+      "empty": 0,
+      "instances": 440,
+      "class_counts": [
+        36072,
+        10331,
+        108651,
+        22410,
+        28222
+      ],
+      "whole_record_class_counts": [
+        83296,
+        22880,
+        210168,
+        44000,
+        64824
+      ],
+      "class_under_5_fraction": [
+        0.004545454545454545,
+        0.00909090909090909,
+        0.0,
+        0.17954545454545454,
+        0.1409090909090909
+      ],
+      "thirds_mean_retention": [
+        0.4735588475073211,
+        0.4947004597709622,
+        0.47100678401105367
+      ]
+    },
+    "dodh": {
+      "median_retention": 0.48192207149922284,
+      "min_retention": 0.1693548387096774,
+      "empty": 0,
+      "instances": 200,
+      "class_counts": [
+        13108,
+        5444,
+        45721,
+        14576,
+        15895
+      ],
+      "whole_record_class_counts": [
+        24288,
+        12040,
+        95032,
+        28112,
+        37816
+      ],
+      "class_under_5_fraction": [
+        0.02,
+        0.015,
+        0.0,
+        0.1,
+        0.0
+      ],
+      "thirds_mean_retention": [
+        0.509477968128165,
+        0.4511168562456408,
+        0.4621621705156949
+      ]
+    }
+  },
+  "pair15": {
+    "dodo": {
+      "median_retention": 0.5226178398147618,
+      "min_retention": 0.2857142857142857,
+      "empty": 0,
+      "instances": 440,
+      "class_counts": [
+        39930,
+        11290,
+        117625,
+        24440,
+        31815
+      ],
+      "whole_record_class_counts": [
+        83296,
+        22880,
+        210168,
+        44000,
+        64824
+      ],
+      "class_under_5_fraction": [
+        0.0,
+        0.006818181818181818,
+        0.0,
+        0.1431818181818182,
+        0.10909090909090909
+      ],
+      "thirds_mean_retention": [
+        0.5204253833171509,
+        0.5356848493815154,
+        0.5201731962586541
+      ]
+    },
+    "dodh": {
+      "median_retention": 0.5286166851979316,
+      "min_retention": 0.23548387096774193,
+      "empty": 0,
+      "instances": 200,
+      "class_counts": [
+        14191,
+        6040,
+        49925,
+        15756,
+        17824
+      ],
+      "whole_record_class_counts": [
+        24288,
+        12040,
+        95032,
+        28112,
+        37816
+      ],
+      "class_under_5_fraction": [
+        0.02,
+        0.015,
+        0.0,
+        0.07,
+        0.0
+      ],
+      "thirds_mean_retention": [
+        0.5486076953208282,
+        0.4916072902994609,
+        0.5203246930764611
+      ]
+    }
+  }
+}
