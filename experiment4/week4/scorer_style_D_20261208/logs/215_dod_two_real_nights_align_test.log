@@ -1,0 +1,2 @@
+dodo 02fb158a-a658-51ee-89cf-1e1dc2ebfde1 (861, 861) 861 epochs, invalid 0, scorer window (150, 1011), offset 0, match 1.0000 (second 0.0000), pad 0, excluded scorer 3 | Y (5, 861) y==consensus True
+dodh 3e842aa8-bcd9-521e-93a2-72124233fe2c (620, 620) 620 epochs, invalid 0, scorer window (0, 745), offset 0, match 1.0000 (second 0.8694), pad 0, excluded scorer 2 | Y (5, 620) y==consensus True

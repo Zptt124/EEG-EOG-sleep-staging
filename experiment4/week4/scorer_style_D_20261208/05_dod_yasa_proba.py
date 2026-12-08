@@ -9,7 +9,8 @@
   D 取同一晚核对，h5 共识 = 专家标注第 150–1010 段的官方共识，100% 一致）。对齐分两步：
   (1) 官方共识：照搬 evaluation.py::ResultsEvaluation，在“所有专家都 >= 0”的窗口内，本晚按 soft agreement 排名，
       取前 4 位（去掉最不一致的一位）多数票，平票取排名第一者；
-  (2) 在窗口内滑动，找官方共识与 h5 hypnogram 最一致的偏移，再按作者的居中补齐规则对齐到信号段数（与 C 的 README 相同）。
+  (2) 在窗口内滑动；每个候选偏移都在截取段上重新排名、建共识（官方对 3 晚 DOD-H 另按关灯/开灯裁剪，排名在裁剪后的段上做），
+      找与 h5 hypnogram 最一致的偏移，再按作者的居中补齐规则对齐到信号段数（与 C 的 README 相同）。
 - 门槛（不过就 exit 1）：每晚 5 位专家长度相同；每晚最佳偏移的一致率 >= 0.99 且比次佳高 >= 0.02；
   全部晚合计一致率 >= 99%。
 输出：<out>/<cohort>_<record>.npz，含 proba、pred、valid、Y [5,n]、consensus [n]、y [n]（= h5 共识，供 run_external.py 的
@@ -99,19 +100,22 @@ def align(Ysc, cons, n, rec):
     找与 h5 共识最一致的偏移；要求最佳一致率 >= 0.99，且比次佳高 >= 0.02。之后再按作者的居中补齐规则对齐到信号段数 n。"""
     lo, hi = dreem_window(Ysc)
     Yw = Ysc[:, lo:hi]
-    oc, rank = official_consensus(Yw)
     L = len(cons)
     if L > Yw.shape[1]:
         raise RuntimeError(f"{rec}: h5 hypnogram {L} longer than scorer window {Yw.shape[1]}")
-    scores = []
+    # 官方在最终裁剪段上排名（README 里有 3 晚 DOD-H 另按关灯/开灯裁剪），所以每个候选偏移都在该段上重新排名、建共识
+    scores, cands = [], []
     for o in range(Yw.shape[1] - L + 1):
-        m = (cons >= 0) & (oc[o:o + L] >= 0)
-        scores.append(float((oc[o:o + L][m] == cons[m]).mean()) if m.any() else 0.0)
+        oc, rank = official_consensus(Yw[:, o:o + L])
+        m = (cons >= 0) & (oc >= 0)
+        scores.append(float((oc[m] == cons[m]).mean()) if m.any() else 0.0)
+        cands.append((oc, rank, int(m.sum()), int((oc[m] == cons[m]).sum())))
     order = np.argsort(scores)[::-1]
     best, o = scores[order[0]], int(order[0])
     second = scores[order[1]] if len(order) > 1 else 0.0
     if best < 0.99 or best - second < 0.02:
         raise RuntimeError(f"{rec}: label offset not identifiable (best {best:.4f} at {o}, second {second:.4f})")
+    oc, rank, n_m, n_ok = cands[o]
     Yc = Yw[:, o:o + L]
     d = n - L
     if d < 0 or d % 2:
@@ -120,8 +124,7 @@ def align(Ysc, cons, n, rec):
     Y[:, d // 2: d // 2 + L] = Yc
     C = np.full(n, -1, dtype=np.int8)
     C[d // 2: d // 2 + L] = cons
-    m = (cons >= 0) & (oc[o:o + L] >= 0)
-    agree = (int((oc[o:o + L][m] == cons[m]).sum()), int(m.sum()))
+    agree = (n_ok, n_m)
     info = dict(window=(lo, hi), offset=o, best=best, second=second, pad=d, excluded_scorer=rank[-1] + 1)
     return Y, C, agree, info
 
