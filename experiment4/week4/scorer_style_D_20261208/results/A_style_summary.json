@@ -1,0 +1,561 @@
+{
+ "dodh": {
+  "dataset": "dodh",
+  "nights": 25,
+  "cells": [
+   {
+    "scorer": 1,
+    "stage": "W",
+    "mean": -1.197,
+    "lo": -2.02,
+    "hi": -0.449,
+    "same_sign_frac": 0.72,
+    "meets": false
+   },
+   {
+    "scorer": 1,
+    "stage": "N1",
+    "mean": 3.445,
+    "lo": 1.037,
+    "hi": 7.139,
+    "same_sign_frac": 0.72,
+    "meets": true
+   },
+   {
+    "scorer": 1,
+    "stage": "N2",
+    "mean": 0.494,
+    "lo": -2.504,
+    "hi": 2.984,
+    "same_sign_frac": 0.6,
+    "meets": false
+   },
+   {
+    "scorer": 1,
+    "stage": "N3",
+    "mean": 0.99,
+    "lo": -0.987,
+    "hi": 2.818,
+    "same_sign_frac": 0.6,
+    "meets": false
+   },
+   {
+    "scorer": 1,
+    "stage": "REM",
+    "mean": -3.732,
+    "lo": -5.036,
+    "hi": -2.488,
+    "same_sign_frac": 0.88,
+    "meets": true
+   },
+   {
+    "scorer": 2,
+    "stage": "W",
+    "mean": -1.688,
+    "lo": -2.38,
+    "hi": -1.04,
+    "same_sign_frac": 0.8,
+    "meets": false
+   },
+   {
+    "scorer": 2,
+    "stage": "N1",
+    "mean": 1.979,
+    "lo": 1.304,
+    "hi": 2.651,
+    "same_sign_frac": 0.8,
+    "meets": false
+   },
+   {
+    "scorer": 2,
+    "stage": "N2",
+    "mean": -1.174,
+    "lo": -3.592,
+    "hi": 1.13,
+    "same_sign_frac": 0.52,
+    "meets": false
+   },
+   {
+    "scorer": 2,
+    "stage": "N3",
+    "mean": 2.736,
+    "lo": 0.645,
+    "hi": 4.955,
+    "same_sign_frac": 0.64,
+    "meets": true
+   },
+   {
+    "scorer": 2,
+    "stage": "REM",
+    "mean": -1.853,
+    "lo": -2.532,
+    "hi": -1.219,
+    "same_sign_frac": 0.88,
+    "meets": false
+   },
+   {
+    "scorer": 3,
+    "stage": "W",
+    "mean": 1.329,
+    "lo": 0.543,
+    "hi": 2.166,
+    "same_sign_frac": 0.72,
+    "meets": false
+   },
+   {
+    "scorer": 3,
+    "stage": "N1",
+    "mean": 1.34,
+    "lo": 0.437,
+    "hi": 2.328,
+    "same_sign_frac": 0.64,
+    "meets": false
+   },
+   {
+    "scorer": 3,
+    "stage": "N2",
+    "mean": 0.735,
+    "lo": -1.425,
+    "hi": 3.208,
+    "same_sign_frac": 0.48,
+    "meets": false
+   },
+   {
+    "scorer": 3,
+    "stage": "N3",
+    "mean": -3.364,
+    "lo": -5.165,
+    "hi": -1.777,
+    "same_sign_frac": 0.76,
+    "meets": true
+   },
+   {
+    "scorer": 3,
+    "stage": "REM",
+    "mean": -0.039,
+    "lo": -0.82,
+    "hi": 0.731,
+    "same_sign_frac": 0.44,
+    "meets": false
+   },
+   {
+    "scorer": 4,
+    "stage": "W",
+    "mean": 3.465,
+    "lo": -0.774,
+    "hi": 8.092,
+    "same_sign_frac": 0.44,
+    "meets": false
+   },
+   {
+    "scorer": 4,
+    "stage": "N1",
+    "mean": -0.125,
+    "lo": -1.37,
+    "hi": 1.253,
+    "same_sign_frac": 0.64,
+    "meets": false
+   },
+   {
+    "scorer": 4,
+    "stage": "N2",
+    "mean": -8.273,
+    "lo": -11.726,
+    "hi": -5.213,
+    "same_sign_frac": 0.84,
+    "meets": true
+   },
+   {
+    "scorer": 4,
+    "stage": "N3",
+    "mean": 5.438,
+    "lo": 2.779,
+    "hi": 8.583,
+    "same_sign_frac": 0.76,
+    "meets": true
+   },
+   {
+    "scorer": 4,
+    "stage": "REM",
+    "mean": -0.504,
+    "lo": -2.175,
+    "hi": 0.927,
+    "same_sign_frac": 0.52,
+    "meets": false
+   },
+   {
+    "scorer": 5,
+    "stage": "W",
+    "mean": -0.985,
+    "lo": -2.378,
+    "hi": 0.164,
+    "same_sign_frac": 0.64,
+    "meets": false
+   },
+   {
+    "scorer": 5,
+    "stage": "N1",
+    "mean": -0.041,
+    "lo": -0.988,
+    "hi": 0.894,
+    "same_sign_frac": 0.52,
+    "meets": false
+   },
+   {
+    "scorer": 5,
+    "stage": "N2",
+    "mean": -0.762,
+    "lo": -2.7,
+    "hi": 1.339,
+    "same_sign_frac": 0.6,
+    "meets": false
+   },
+   {
+    "scorer": 5,
+    "stage": "N3",
+    "mean": 0.346,
+    "lo": -1.144,
+    "hi": 1.722,
+    "same_sign_frac": 0.56,
+    "meets": false
+   },
+   {
+    "scorer": 5,
+    "stage": "REM",
+    "mean": 1.441,
+    "lo": 0.599,
+    "hi": 2.384,
+    "same_sign_frac": 0.72,
+    "meets": false
+   }
+  ],
+  "n_cells_meeting": 6,
+  "split_half_r": {
+   "median": 0.79,
+   "p2_5": 0.538,
+   "p97_5": 0.918
+  },
+  "verdict": "style_present",
+  "soft_agreement_rank": {
+   "1": 0.874,
+   "2": 0.908,
+   "3": 0.9161,
+   "4": 0.8361,
+   "5": 0.9161
+  },
+  "accuracy_vs_others_consensus": {
+   "1": 0.8311,
+   "2": 0.8494,
+   "3": 0.8664,
+   "4": 0.784,
+   "5": 0.8667
+  }
+ },
+ "dodo": {
+  "dataset": "dodo",
+  "nights": 55,
+  "cells": [
+   {
+    "scorer": 1,
+    "stage": "W",
+    "mean": 2.53,
+    "lo": 0.812,
+    "hi": 4.569,
+    "same_sign_frac": 0.8,
+    "meets": true
+   },
+   {
+    "scorer": 1,
+    "stage": "N1",
+    "mean": -4.012,
+    "lo": -4.831,
+    "hi": -3.285,
+    "same_sign_frac": 1.0,
+    "meets": true
+   },
+   {
+    "scorer": 1,
+    "stage": "N2",
+    "mean": -0.869,
+    "lo": -4.136,
+    "hi": 2.117,
+    "same_sign_frac": 0.418,
+    "meets": false
+   },
+   {
+    "scorer": 1,
+    "stage": "N3",
+    "mean": 3.699,
+    "lo": 1.094,
+    "hi": 6.588,
+    "same_sign_frac": 0.545,
+    "meets": true
+   },
+   {
+    "scorer": 1,
+    "stage": "REM",
+    "mean": -1.348,
+    "lo": -2.403,
+    "hi": -0.391,
+    "same_sign_frac": 0.6,
+    "meets": false
+   },
+   {
+    "scorer": 2,
+    "stage": "W",
+    "mean": -2.331,
+    "lo": -3.512,
+    "hi": -1.275,
+    "same_sign_frac": 0.727,
+    "meets": true
+   },
+   {
+    "scorer": 2,
+    "stage": "N1",
+    "mean": 1.349,
+    "lo": 0.369,
+    "hi": 2.404,
+    "same_sign_frac": 0.582,
+    "meets": false
+   },
+   {
+    "scorer": 2,
+    "stage": "N2",
+    "mean": -7.992,
+    "lo": -10.075,
+    "hi": -6.061,
+    "same_sign_frac": 0.927,
+    "meets": true
+   },
+   {
+    "scorer": 2,
+    "stage": "N3",
+    "mean": 8.269,
+    "lo": 6.346,
+    "hi": 10.432,
+    "same_sign_frac": 0.945,
+    "meets": true
+   },
+   {
+    "scorer": 2,
+    "stage": "REM",
+    "mean": 0.706,
+    "lo": 0.114,
+    "hi": 1.31,
+    "same_sign_frac": 0.636,
+    "meets": false
+   },
+   {
+    "scorer": 3,
+    "stage": "W",
+    "mean": 2.571,
+    "lo": 0.834,
+    "hi": 4.719,
+    "same_sign_frac": 0.782,
+    "meets": true
+   },
+   {
+    "scorer": 3,
+    "stage": "N1",
+    "mean": -3.441,
+    "lo": -4.218,
+    "hi": -2.737,
+    "same_sign_frac": 0.982,
+    "meets": true
+   },
+   {
+    "scorer": 3,
+    "stage": "N2",
+    "mean": 2.694,
+    "lo": 0.004,
+    "hi": 5.21,
+    "same_sign_frac": 0.727,
+    "meets": true
+   },
+   {
+    "scorer": 3,
+    "stage": "N3",
+    "mean": -1.559,
+    "lo": -3.55,
+    "hi": 0.531,
+    "same_sign_frac": 0.527,
+    "meets": false
+   },
+   {
+    "scorer": 3,
+    "stage": "REM",
+    "mean": -0.265,
+    "lo": -1.014,
+    "hi": 0.545,
+    "same_sign_frac": 0.564,
+    "meets": false
+   },
+   {
+    "scorer": 4,
+    "stage": "W",
+    "mean": -1.801,
+    "lo": -2.897,
+    "hi": -0.802,
+    "same_sign_frac": 0.691,
+    "meets": false
+   },
+   {
+    "scorer": 4,
+    "stage": "N1",
+    "mean": 5.039,
+    "lo": 4.008,
+    "hi": 6.093,
+    "same_sign_frac": 0.982,
+    "meets": true
+   },
+   {
+    "scorer": 4,
+    "stage": "N2",
+    "mean": -2.0,
+    "lo": -3.862,
+    "hi": -0.152,
+    "same_sign_frac": 0.6,
+    "meets": false
+   },
+   {
+    "scorer": 4,
+    "stage": "N3",
+    "mean": -0.203,
+    "lo": -1.921,
+    "hi": 1.54,
+    "same_sign_frac": 0.545,
+    "meets": false
+   },
+   {
+    "scorer": 4,
+    "stage": "REM",
+    "mean": -1.035,
+    "lo": -1.711,
+    "hi": -0.399,
+    "same_sign_frac": 0.691,
+    "meets": false
+   },
+   {
+    "scorer": 5,
+    "stage": "W",
+    "mean": -0.651,
+    "lo": -1.969,
+    "hi": 0.477,
+    "same_sign_frac": 0.509,
+    "meets": false
+   },
+   {
+    "scorer": 5,
+    "stage": "N1",
+    "mean": 2.775,
+    "lo": 1.874,
+    "hi": 3.746,
+    "same_sign_frac": 0.891,
+    "meets": true
+   },
+   {
+    "scorer": 5,
+    "stage": "N2",
+    "mean": 2.651,
+    "lo": 0.728,
+    "hi": 4.569,
+    "same_sign_frac": 0.709,
+    "meets": true
+   },
+   {
+    "scorer": 5,
+    "stage": "N3",
+    "mean": -5.199,
+    "lo": -7.153,
+    "hi": -3.423,
+    "same_sign_frac": 0.818,
+    "meets": true
+   },
+   {
+    "scorer": 5,
+    "stage": "REM",
+    "mean": 0.424,
+    "lo": -0.274,
+    "hi": 1.16,
+    "same_sign_frac": 0.509,
+    "meets": false
+   }
+  ],
+  "n_cells_meeting": 13,
+  "split_half_r": {
+   "median": 0.904,
+   "p2_5": 0.754,
+   "p97_5": 0.967
+  },
+  "verdict": "style_present",
+  "soft_agreement_rank": {
+   "1": 0.8584,
+   "2": 0.8773,
+   "3": 0.8681,
+   "4": 0.8515,
+   "5": 0.8773
+  },
+  "accuracy_vs_others_consensus": {
+   "1": 0.8,
+   "2": 0.8041,
+   "3": 0.8148,
+   "4": 0.8241,
+   "5": 0.8284
+  }
+ },
+ "isruc_I": {
+  "dataset": "isruc_I",
+  "nights": 82,
+  "cells": [
+   {
+    "scorer": 1,
+    "stage": "W",
+    "mean": -1.586,
+    "lo": -2.36,
+    "hi": -0.853,
+    "same_sign_frac": 0.634,
+    "meets": false
+   },
+   {
+    "scorer": 1,
+    "stage": "N1",
+    "mean": 2.303,
+    "lo": 1.416,
+    "hi": 3.194,
+    "same_sign_frac": 0.707,
+    "meets": true
+   },
+   {
+    "scorer": 1,
+    "stage": "N2",
+    "mean": -2.419,
+    "lo": -3.989,
+    "hi": -0.806,
+    "same_sign_frac": 0.61,
+    "meets": true
+   },
+   {
+    "scorer": 1,
+    "stage": "N3",
+    "mean": 2.173,
+    "lo": 1.004,
+    "hi": 3.315,
+    "same_sign_frac": 0.683,
+    "meets": true
+   },
+   {
+    "scorer": 1,
+    "stage": "REM",
+    "mean": -0.471,
+    "lo": -0.944,
+    "hi": -0.01,
+    "same_sign_frac": 0.561,
+    "meets": false
+   }
+  ],
+  "n_cells_meeting": 3,
+  "verdict": "style_present",
+  "note": "scorer 1 minus scorer 2; scorer 2 deviations are the exact negatives",
+  "pairwise_accuracy_mean": 0.8145
+ }
+}

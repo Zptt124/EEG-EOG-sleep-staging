@@ -1,0 +1,4 @@
+dodh: 25 nights, cells meeting 6, split-half r {'median': 0.79, 'p2_5': 0.538, 'p97_5': 0.918}, verdict style_present
+dodo: 55 nights, cells meeting 13, split-half r {'median': 0.904, 'p2_5': 0.754, 'p97_5': 0.967}, verdict style_present
+isruc_I: 82 nights, stages meeting 3, verdict style_present
+wrote ~/sleep_project/week4/big/scorer_style/A/style_summary.json

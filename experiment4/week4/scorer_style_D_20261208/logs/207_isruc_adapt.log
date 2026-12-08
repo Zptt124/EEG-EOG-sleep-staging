@@ -1,0 +1,11 @@
+82 nights loaded
+roster 1 done
+roster 5 done
+roster 9 done
+roster 13 done
+roster 17 done
+roster 21 done
+roster 26 done
+roster 30 done
+LEVELS f1 {"Y0": 66.987, "Lin_s": 73.335, "Lin_o": 71.987, "Bias_s": 70.063, "Bias_o": 69.704, "Human": 78.231}
+B2 {"mean": 1.348, "lo": 1.088, "hi": 1.637, "n_nights": 82, "frac_nights_positive": 0.976} -> promising
