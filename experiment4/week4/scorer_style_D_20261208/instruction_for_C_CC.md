@@ -26,7 +26,7 @@
    应得到：
    - run_external.py      1a44024fe2772b5d8b880824a2f86f427c0e8d4951f1f492f401601662c5ba0d
    - yasa_ext_common.py   bca8571d53db023f2b68b9a10d5f8377d9ea4797ace613b5d8c4448ea1c761f5（两个目录各一份，必须相同）
-   - 05_dod_yasa_proba.py 43c46a4537cf2f05c6200b679f5d605a5cf3dab79215c751e8322b613360b4e6
+   - 05_dod_yasa_proba.py 78b7524f6e3837c68ff3bc32019b760b512a85a1cbe347a96d805c7c1938fdbb
    - 06_adapt_k.py        151733f05e637ad3e3fed43a76756487b9ae6837cc93b57573a5aa17ada63397
 
 ======================================================================

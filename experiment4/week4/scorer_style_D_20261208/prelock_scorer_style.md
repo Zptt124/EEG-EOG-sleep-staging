@@ -56,7 +56,7 @@
 - 运行三次：全部 80 晚（主）、DOD-H 25 晚、DOD-O 55 晚（分组只报告）。
 - **主判读**：全部 80 晚的 B2（Lin_s − Lin_o，Macro-F1），规则同上（均值 ≥ 1 且下限 > 0 → `promising`；下限 > 0 → `weak`；否则 `not_supported`）。另报 B1、B3、κ、N1 与每位专家的值。
 - 门槛：`05_dod_yasa_proba.py` 的自检（argmax = predict、长度可居中对齐、重建共识与 h5 共识一致率 ≥ 99%）；`06_adapt_k.py` 在 ISRUC 上与 `03_isruc_adapt.py` 的全部汇总数值逐项相同（D 已核对，日志 210、211）。
-- 代码 sha256：`05_dod_yasa_proba.py` `43c46a45…`；`06_adapt_k.py` 见执行记录；`yasa_ext_common.py` `bca8571d…`（与困难夜晚各轮相同）。
+- 代码 sha256：`05_dod_yasa_proba.py` `78b7524f…`；`06_adapt_k.py` 见执行记录；`yasa_ext_common.py` `bca8571d…`（与困难夜晚各轮相同）。
 
 ## 执行记录
 
@@ -65,3 +65,4 @@
 - B：`02_isruc_yasa_proba.py` sha256 `a3153288…`（日志 205，82 晚，argmax 自检通过）；`03_isruc_adapt.py` sha256 `e838e167…`。小试（日志 206）只用 2 晚、名单 1 看耗时，分数行被过滤，没有读。正式运行（日志 207）：B2 = +1.35 [1.09, 1.64] → `promising`。
 - 没有在 DOD 上跑任何模型，也没有读任何 DOD 校准分数。
 - DOD-B 准备（12-08）：`06_adapt_k.py` sha256 `151733f0…`。在 ISRUC 上与 03 的全部汇总数值逐项相同（日志 210；加入同目录导入后重跑，日志 211，仍相同）。`05_dod_yasa_proba.py` 只做过语法检查，本机没有 DOD 信号，未实际运行；DOD 下载已按用户要求停止并删除残留。
+- 12-09 修正（C 在开跑前的输入核对中发现，未运行任何实验、未读任何分数）：C 本地 h5 文件名已带 `dodo_`/`dodh_` 前缀，原 `05_dod_yasa_proba.py` 又加一次前缀，导致输出文件名与 `dod_subgroups.csv` 不匹配。改为先去掉已有前缀（只改第 82 行，计算逻辑不变），新 sha256 `78b7524f6e3837c68ff3bc32019b760b512a85a1cbe347a96d805c7c1938fdbb`。D 用 80 晚合成 DOD 格式文件（带前缀、含居中补齐）测试：输出 80 个、分组表 80/80 匹配、重建共识门槛正常（日志 212）；`06_adapt_k.py` K = 5 流程在合成数据上跑通（日志 213）。

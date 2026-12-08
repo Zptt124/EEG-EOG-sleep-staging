@@ -79,7 +79,7 @@ def soft_agreement(h, others):
 
 def job(args):
     path, cohort, Ysc, rank, out = args
-    rec = path.stem
+    rec = path.stem.removeprefix(cohort + "_")          # 本地文件名可能已带 dodo_/dodh_ 前缀（C 的 local_h5）
     target = out / f"{cohort}_{rec}.npz"
     with h5py.File(path, "r") as record:
         paths, samples = inspect(record, cohort)

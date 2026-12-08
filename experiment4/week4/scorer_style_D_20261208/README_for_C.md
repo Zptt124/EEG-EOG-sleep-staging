@@ -55,7 +55,7 @@ python -u 06_adapt_k.py --proba-dir <work>/dod_yasa --pattern "dodo_*.npz" --exp
 ## 交回给 D
 
 - 三个 `adapt_summary.json`（只有汇总数字），以及第 2、3 步的日志。逐晚的 `scores.npz` 和 `dod_yasa/` 留在本地，不进 git。
-- 运行前后脚本的 sha256：`05_dod_yasa_proba.py` `43c46a4537cf2f05c6200b679f5d605a5cf3dab79215c751e8322b613360b4e6`，`06_adapt_k.py` `151733f05e637ad3e3fed43a76756487b9ae6837cc93b57573a5aa17ada63397`，`yasa_ext_common.py` `bca8571d53db023f2b68b9a10d5f8377d9ea4797ace613b5d8c4448ea1c761f5`。
+- 运行前后脚本的 sha256：`05_dod_yasa_proba.py` `78b7524f6e3837c68ff3bc32019b760b512a85a1cbe347a96d805c7c1938fdbb`，`06_adapt_k.py` `151733f05e637ad3e3fed43a76756487b9ae6837cc93b57573a5aa17ada63397`，`yasa_ext_common.py` `bca8571d53db023f2b68b9a10d5f8377d9ea4797ace613b5d8c4448ea1c761f5`。
 - 与说明不同的地方，都写进 `prelock_scorer_style.md` 末尾的执行记录。
 
 ## 判读（已锁定）
