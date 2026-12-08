@@ -1,0 +1,8 @@
+truth from B npz == fit_input eval_truth: True
+subjects 58, main 41, small 17, centers 51578
+fits read 780; embedded counts match 780/780
+D rebuilt counts == C three-arm counts: True
+V_minus_R: mean +0.771 pp, D CI [+0.005, +1.518], C-code CI on D counts [+0.024, +1.545]
+V_minus_kcenter: mean +0.520 pp, D CI [-0.260, +1.311], C-code CI on D counts [-0.255, +1.312]
+gate (D CI): {'V_minus_R': 'pass', 'V_minus_kcenter': 'does_not_pass'}
+DONE

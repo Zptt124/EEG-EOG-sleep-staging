@@ -1,0 +1,55 @@
+{
+  "stage": "ISRUC-I round 4 main table: D independent recompute and signoff",
+  "signed_by": "D",
+  "signed_at": "2026-12-01T00:40:00+08:00",
+  "inputs": {
+    "c_release": "c-isruc-V-kcenter-fits-v01-20261129",
+    "c_main_table_commit": "78be2be",
+    "c_branch_head": "f63157d",
+    "d_r_release": "d-isruc-R-fits-v01-20261129",
+    "b_truth": "b-isruc-I-prep-v01-20261129 (expert 1 labels)",
+    "evaluation_index_sha256": "8994b1c77fc49d100a5206ad37249f2f61808014350cff8df86367cdb2a093f5",
+    "fit_input_sha256": "7c7d854ecb3754333231aca4ffc0507c083ba5a67b6a5b96ac543daf6cf246d0",
+    "c_counts_sha256": "70220ac1c4a28da39d51dc023fe7ec1e663b05f4e7f926ce4b840c138cf06868"
+  },
+  "checks": {
+    "truth_from_B_npz_equals_fit_input": true,
+    "fits_read": 780,
+    "embedded_counts_match": 780,
+    "rebuilt_counts_equal_C_three_arm_counts": true,
+    "point_estimates_match_published": true,
+    "C_code_on_D_counts_reproduces_published_ci": true,
+    "multi_membership_ci_match": true
+  },
+  "contrasts_41_pp": {
+    "V_minus_R": {
+      "mean": 0.7706774902047822,
+      "published_ci95": [
+        0.023717751321222218,
+        1.5453610317623185
+      ],
+      "D_own_implementation_ci95": [
+        0.005080769464126041,
+        1.5182625472402114
+      ]
+    },
+    "V_minus_kcenter": {
+      "mean": 0.5202782957453789,
+      "published_ci95": [
+        -0.25545548598776935,
+        1.3121274133927165
+      ],
+      "D_own_implementation_ci95": [
+        -0.2597219462079592,
+        1.3109305389377597
+      ]
+    }
+  },
+  "gate_D": {
+    "V_minus_R": "pass",
+    "V_minus_kcenter": "does_not_pass"
+  },
+  "gate_matches_published": true,
+  "note": "D's own bootstrap uses the same sampling scheme with a different RNG call sequence; endpoints differ by <=0.03 pp. V-R lower bound is +0.005 (D) / +0.024 (published): pass, but close to 0.",
+  "recompute_json_sha256": "901b538b3c91d0a4c5d6ab988ef2b0e4f24dbfb52b6616893b5706702db91008"
+}

@@ -1,0 +1,230 @@
+{
+  "inputs": {
+    "c_summary_sha256": "21ae4992ff1584179e03a0334b100268670fb614ff094f32714f143e9ac1f2bd",
+    "a_night_masks_sha256": "5fdca8893ac05da7b07c2ca603a50bedb00af075d0f7c6ff3ad9ad9b7aa959dc",
+    "a_candidates_sha256": "42984898be80beb46c0b5344ba96452c2c8e44c60a4333e0da3d5e0cdf6d4660",
+    "script_sha256": "b7561fd83c029ab0884402d869947a0955e67dcf0de2ca23a7a00eac224aa977"
+  },
+  "candidate_pool": {
+    "A_v03_legal": 2240,
+    "C_unique": 2240,
+    "identical": true,
+    "same_pool_every_roster": true
+  },
+  "spotcheck": {
+    "rosters": "1,30",
+    "nights": 64,
+    "candidates": 4480,
+    "masks_match_A": 64,
+    "reserve_nominal_per_roster": 3840,
+    "reserve_scored_per_roster": 3572,
+    "nights_with_fewer_scored_reserve": 12,
+    "candidates_with_count_mismatch": 0,
+    "first_mismatch": null,
+    "entropy_max_abs_diff_checked": 6.496906280517578e-06,
+    "entropy_blocks_checked": 50570,
+    "entropy_blocks_not_checkable": 7670
+  },
+  "random_expectation": {
+    "roster_subject_rows": 832,
+    "selected_blocks_identical": true,
+    "coverage_gain_max_abs_diff": 2.708944180085382e-14,
+    "random_mc_replay_max_abs_diff": 7.851497230149107e-13,
+    "exact_minus_mc_max_abs": 0.23644804248402806,
+    "bootstrap_resamples_subjects_only": true,
+    "overall": {
+      "reserved": {
+        "C_published": {
+          "mean_pp": 1.5148528993852204,
+          "ci95_pp": [
+            0.16067694574098954,
+            2.875984240527557
+          ]
+        },
+        "D_replay_mc": {
+          "mean_pp": 1.514852899385223,
+          "ci95_pp": [
+            0.16067694574099342,
+            2.8759842405275524
+          ]
+        },
+        "D_exact_expectation": {
+          "mean_pp": 1.5095565707941987,
+          "ci95_pp": [
+            0.15746527823812367,
+            2.869381079562818
+          ]
+        }
+      },
+      "all_outside": {
+        "C_published": {
+          "mean_pp": 0.9934194401236544,
+          "ci95_pp": [
+            0.1336484092737926,
+            1.9014486320938853
+          ]
+        },
+        "D_replay_mc": {
+          "mean_pp": 0.9934194401236602,
+          "ci95_pp": [
+            0.1336484092737961,
+            1.9014486320938966
+          ]
+        },
+        "D_exact_expectation": {
+          "mean_pp": 0.9890219772432327,
+          "ci95_pp": [
+            0.13126505374502148,
+            1.8939532841879265
+          ]
+        }
+      }
+    }
+  },
+  "within_night_spearman": {
+    "all_outside/coverage": {
+      "roster_nights": 832,
+      "estimable": 832,
+      "not_estimable": 0,
+      "median_rho": 0.25693290175837635,
+      "mean_rho": 0.24165601703041514,
+      "frac_rho_gt0": 0.8112980769230769,
+      "nights_mean_rho_gt0": "30/32",
+      "subject_mean_rho": 0.24165601703041517,
+      "subject_mean_rho_ci95": [
+        0.18055194478490447,
+        0.2962257330402491
+      ]
+    },
+    "all_outside/entropy": {
+      "roster_nights": 832,
+      "estimable": 832,
+      "not_estimable": 0,
+      "median_rho": 0.26348641163274933,
+      "mean_rho": 0.2235095973980307,
+      "frac_rho_gt0": 0.7379807692307693,
+      "nights_mean_rho_gt0": "29/32",
+      "subject_mean_rho": 0.2235095973980307,
+      "subject_mean_rho_ci95": [
+        0.15860136110741244,
+        0.2834486597787409
+      ]
+    },
+    "reserved/coverage": {
+      "roster_nights": 832,
+      "estimable": 832,
+      "not_estimable": 0,
+      "median_rho": 0.20720185338368313,
+      "mean_rho": 0.1960434462140644,
+      "frac_rho_gt0": 0.7524038461538461,
+      "nights_mean_rho_gt0": "29/32",
+      "subject_mean_rho": 0.1960434462140644,
+      "subject_mean_rho_ci95": [
+        0.15072096685375533,
+        0.24214702035454425
+      ]
+    },
+    "reserved/entropy": {
+      "roster_nights": 832,
+      "estimable": 832,
+      "not_estimable": 0,
+      "median_rho": 0.17145126530993443,
+      "mean_rho": 0.1538465212110403,
+      "frac_rho_gt0": 0.6826923076923077,
+      "nights_mean_rho_gt0": "30/32",
+      "subject_mean_rho": 0.1538465212110403,
+      "subject_mean_rho_ci95": [
+        0.10286942405651242,
+        0.20552557727095006
+      ]
+    }
+  },
+  "entropy_arm": {
+    "reserved": {
+      "entropy_gain_pp": 6.908905786025238,
+      "coverage_gain_pp": 7.023908103003466,
+      "random_exact_gain_pp": 5.514351532209269,
+      "entropy_minus_random": {
+        "mean_pp": 1.3945542538159694,
+        "ci95_pp": [
+          0.44308905628747586,
+          2.3842805801695595
+        ],
+        "n_subjects": 16
+      },
+      "entropy_minus_coverage": {
+        "mean_pp": -0.11500231697822946,
+        "ci95_pp": [
+          -1.7916326077782518,
+          1.4780150573297683
+        ],
+        "n_subjects": 16
+      }
+    },
+    "all_outside": {
+      "entropy_gain_pp": 6.347980893228644,
+      "coverage_gain_pp": 7.140630476042944,
+      "random_exact_gain_pp": 6.151608498799712,
+      "entropy_minus_random": {
+        "mean_pp": 0.1963723944289319,
+        "ci95_pp": [
+          -0.463656542663803,
+          0.8070123936131696
+        ],
+        "n_subjects": 16
+      },
+      "entropy_minus_coverage": {
+        "mean_pp": -0.792649582814301,
+        "ci95_pp": [
+          -1.8955759264428944,
+          0.28756183410772923
+        ],
+        "n_subjects": 16
+      }
+    }
+  },
+  "distance": {
+    "selected": {
+      "coverage": {
+        "mean_min": 32.40384615384615,
+        "median_min": 35.0,
+        "frac_lt30": 0.44350961538461536
+      },
+      "entropy": {
+        "mean_min": 30.87860576923077,
+        "median_min": 30.0,
+        "frac_lt30": 0.4879807692307692
+      },
+      "random_expected_mean": 38.95982142857143,
+      "random_frac_lt30": 0.40089285714285705
+    },
+    "filtered_recompute": {
+      "reserved": {
+        "mean_pp": 0.8403256318523094,
+        "ci95_pp": [
+          -0.2518983498284138,
+          1.9885132809741277
+        ],
+        "n_subjects": 16
+      },
+      "all_outside": {
+        "mean_pp": 0.8048805839291686,
+        "ci95_pp": [
+          0.03095596690420344,
+          1.5825917696614125
+        ],
+        "n_subjects": 16
+      },
+      "retained": {
+        "threshold_min": 30.0,
+        "candidates_kept": 1342,
+        "candidates_total": 2240,
+        "nights_kept": 32,
+        "nights_total": 32,
+        "people_kept": 16,
+        "people_total": 16,
+        "candidates_per_night_min": 40
+      }
+    }
+  }
+}
