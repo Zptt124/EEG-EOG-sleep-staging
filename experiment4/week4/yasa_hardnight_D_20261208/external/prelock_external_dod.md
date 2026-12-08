@@ -64,6 +64,19 @@ H = YASA 平均把握度（窗口内最大类概率的均值）最低的 ceil(25
 5. 代码：`run_external.py` sha256 `175fef61030c4034bae06d7da20230ed571f3c9155dbd55458ab230cc49b790c`，`yasa_ext_common.py` sha256 `bca8571d53db023f2b68b9a10d5f8377d9ea4797ace613b5d8c4448ea1c761f5`。在 HMC 上重跑，原有 1,024 个结果数值与修订前完全相同。
 6. 正式命令改为：`run_external.py --cohort-dir … --replay-dir <v02 解压>/sleepedf --replay-index replay_index.csv.gz --out … --subgroups subgroups.csv --expect-zero 71.4274226154342 --lstar L_SRC`。
 
+## 修订二（2026-12-08，第二次代码审计后、任何 DOD 校准分数读出之前）
+
+依据 `prelock_audit_fix2.md` 与 `results_audit_fix2_20261208.md`（HMC 开发集）。以下几条**替换**"修订"一节里的对应内容，其余不变：
+
+1. **C1（主）**：读 `summary.json → audit_v3 → C1_v3`。Hnt 上 Ylin_SR − L_SRC **和** Ylin_SR − Y0 的下限都 ≥ +1，才判 confirmed（防止 L_SRC 在 DOD 上比零样本还差时夸大结果）。
+2. **C2（主）**：不变（`audit_v3 → C2_v3`，Hnt 上整晚 AC_SR_lin − Def_U 下限 ≥ +1）。
+3. **C6（次要）**：改用 ALT4 四等分交替远隔检验（`audit_v3 → C6_alt4`）：全部 80 晚，Ylin_alt4 − L_SRC 和 Ylin_alt4 − Y0 的下限都 > 0 → 复现。HALF 照常报告。
+4. **C7（次要）**：改在 Hnt 上（`audit_v3 → C7_v3`）：整晚 AC_B12x5_lin − Def_U 下限 ≥ +1 → confirmed；全部 80 晚照常报告。
+5. **C8（次要，新增）**：整晚 AC_U_lin − AC_SR_lin 的 Hnt − Ent，95% CI 上限 < 0 → 复现"困难夜晚分散更好、简单夜晚挑不确定段更好"（`audit_v3 → C8_interaction`）。
+6. 新增只报告的免标签行：EM_raw、MAPEM_raw（A = 120 为主行，300/600 为敏感性）。
+7. 代码：`run_external.py` sha256 `1a44024fe2772b5d8b880824a2f86f427c0e8d4951f1f492f401601662c5ba0d`，`yasa_ext_common.py` 不变。命令与"修订"第 6 条相同。HMC 上重跑，原有 1,024 个结果和第一轮修订的 4,209 个结果完全不变。
+8. **论文表述约定**不变：只有 C1、C2 都 confirmed，才写"外部数据确认"。C3–C8 是次要项，过了也只写"次要结果在外部数据上得到复现"。
+
 ## 执行记录（C 填写）
 
 - 

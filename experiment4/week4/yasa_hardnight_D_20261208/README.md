@@ -19,7 +19,7 @@
 | `dev_hmc/hardnight/` | 第 2 轮：困难夜晚筛查（12-08） |
 | `dev_hmc/selection/` | 第 3 轮：选片方式（分层、块长，12-08） |
 | `external/` | 外部确认包：`run_external.py` + `yasa_ext_common.py` + DOD 预锁定 + HMC 复现检查 |
-| `logs/170–178、191–201` | 各轮日志（本地路径已替换成 `~`） |
+| `logs/170–178、191–203` | 各轮日志（本地路径已替换成 `~`） |
 
 每轮目录：`prelock_*.md`（方案）、脚本、`results_*.md`（中文结果）、`results/`（gate.json、summary.json 等小文件）。逐（名单, 晚）明细表在 Release 里。
 
@@ -77,11 +77,19 @@
 - **困难夜晚改用 Hnt**（去转换期把握度）：C1 +6.17 [5.13, 7.23] 13/13，C2 +4.55 [2.59, 6.47]，都比 H 版更强。DOD 主定义已改为 Hnt。
 - **块状标注整晚**：AC_B12x5_lin − Def_U，全部 +0.57 [−0.51, 1.66]（不确定），Hnt +3.13 [1.18, 5.11]；各期分钟总误差 74 分钟（Def_U 102，散点 62）。
 
+### 代码审计第二轮（12-08，详见 `external/results_audit_fix2_20261208.md`）
+
+- **C1 加 Y0 下界**：Hnt 上 Ylin_SR − L_SRC +6.17 [5.13, 7.23]、Ylin_SR − Y0 +7.01 [5.47, 8.59]，两个都过，仍是 confirmed。
+- **不跨源的免标签先验校正**（YASA 原始概率 + 队列留一先验）：EM −5.88，阻尼 EM（A=120）−3.09，A=600 −1.06，全部不如零样本。**更正**：第一轮里 −15 分的量级主要来自 Sleep-EDF 与 YASA 训练源（NSRR）不匹配。
+- **C7 改到 Hnt**：AC_B12x5_lin − Def_U +3.13 [1.18, 5.11]，过线。**C8 交互**：AC_U_lin − AC_SR_lin 的 Hnt − Ent −2.69 [−4.30, −0.94]（困难夜晚分散更好、简单夜晚挑不确定段更好），成立。
+- **ALT4 四等分交替远隔检验**：Ylin_alt4 − Y0 +3.47 [2.60, 4.35]，保住近邻效应的 70%（HALF 为 60%）；相对 L_SRC 保住 58%（HALF 为 45%）。
+
 ## 外部确认包（`external/`）
 
 - `run_external.py`：通用队列运行器。输入每晚一个 npz（`proba` [N,5] 列序 W..REM、`pred`、`y`，不可评分 −1，可选 `valid`），输出 C1–C5 判读、临床指标、分组结果。方法、随机数（SR 种子 `SeedSequence([20261205, 11, roster, rec_index])`，选片 `SeedSequence([20261208, id, roster, rec_index])`）、超参与 dev 三轮完全相同；`calibrate` 与 `f1_batch` 和 dev 版本逐字相同（AST 核对）。
 - `make_hmc_inputs.py` + `hmc_check/`：D 用这份包在 HMC-50 上重跑，**所有 dev 均值与正式结果的最大差为 0，H 组完全相同**（日志 198）。
-- `prelock_external_dod.md`：DOD 80 晚（DOD-O 55 + DOD-H 25）确认方案，**已锁定**，由 C 执行、D 复算。L\* 固定为 L_SRC；复现门槛 `--expect-zero 71.4274226154342`（C 的 `dod_calibration.json` → groups/all/zero_full/YASA）。**12-08 审计后修订**（文末"修订"一节）：困难夜晚主定义改为 Hnt（20 晚），回放改用 v02，命令加 `--lstar L_SRC`。
+- `prelock_external_dod.md`：DOD 80 晚（DOD-O 55 + DOD-H 25）确认方案，**已锁定**，由 C 执行、D 复算。L\* 固定为 L_SRC；复现门槛 `--expect-zero 71.4274226154342`（C 的 `dod_calibration.json` → groups/all/zero_full/YASA）。**12-08 审计后两次修订**（文末"修订""修订二"两节）：困难夜晚主定义改为 Hnt（20 晚），回放改用 v02，命令加 `--lstar L_SRC`；C1 加 Y0 双下界，C6 改用 ALT4，C7 改到 Hnt，新增 C8。
+- 审计第二轮：`prelock_audit_fix2.md`、`results_audit_fix2_20261208.md`、`audit2_hmc/`（HMC 上的 gate、summary、night_groups）。
 - 审计修订轮：`prelock_audit_fix.md`、`results_audit_fix_20261208.md`、`make_replay_v02.py`（生成回放 v02，依赖 D 本机 K1 index）、`check_v1_keys.py`（核对原有结果不变）、`audit_hmc/`（HMC 上的 gate、summary、night_groups）。
 
 ### 需要的外部文件

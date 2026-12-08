@@ -25,6 +25,11 @@
   HALF：60 个散点只在半夜内，评分在另半夜且离分界 >= 30 段；Ylin_half、Ybias_half。
   Hnt：只用非转换期段（预测与前后两段相同）的平均把握度，最低 ceil(25%) 晚；Ent 为其余。
   整晚加 AC_B12x5_lin、AC_B6x10_lin、AC_B3x20_lin。--lstar 指定主比较的免标签基线（DOD 由 HMC 选定）。
+
+12-08 审计第二轮（prelock_audit_fix2.md；只新增，写进 audit_v3）
+  C1 双下界（对 L* 和 Y0 都要 >= +1）；EM_raw / MAPEM_raw（YASA 原始概率 + 队列留一先验，A=120 主行，300/600 敏感性）；
+  C7 改在 Hnt；C8 = AC_U_lin - AC_SR_lin 的 Hnt - Ent 上限 < 0；
+  ALT4：四等分交替，标注 Q1∪Q3（或 Q2∪Q4），评分在另两段内部、离边界 >= 30 段；C6 改用 ALT4。
 """
 import argparse
 import hashlib
@@ -53,6 +58,8 @@ M_HALF, HALF_GAP, MAP_A = 20, 30, 120                          # 12-08 审计修
 FREE_NEW = ["L_SRC_lin", "BEM_nat", "BBSE_nat", "MAPEM_nat"]
 LSTAR_CHOICES = ["L_SRC"] + FREE_NEW
 AC_BLOCKS = ["B12x5", "B6x10", "B3x20"]
+M_ALT4, RAW_A = 20, (120, 300, 600)                          # 12-08 审计第二轮
+FREE_RAW = ["EM_raw", "MAPEM_raw", "MAPEM_raw_A300", "MAPEM_raw_A600"]
 
 
 def sha(p):
@@ -240,6 +247,24 @@ def main():
                     half.append(np.sort(l0 + rngh.choice(l1 - l0, BUDGET, replace=False)))
                     hmask.append(m)
             labs[rec]["HALF"], labs[rec]["HALF_mask"] = half, np.stack(hmask)
+            # ALT4（审计第二轮）：四等分交替，标注在 Q1∪Q3（或 Q2∪Q4），评分在另外两段内部、离边界 >= HALF_GAP
+            q4 = N // 4
+            b1, b2, b3 = q4, 2 * q4, 3 * q4
+            alt, amask = [], []
+            folds = (((0, b1), (b2, b3), [(b1 + HALF_GAP, b2 - HALF_GAP), (b3 + HALF_GAP, N)]),
+                     ((b1, b2), (b3, N), [(0, b1 - HALF_GAP), (b2 + HALF_GAP, b3 - HALF_GAP)]))
+            for fold, (ra, rb, score) in enumerate(folds):
+                rnga = np.random.default_rng(np.random.SeedSequence([20261209, 41, roster, rec_index[rec], fold]))
+                pool = np.concatenate([np.arange(*ra), np.arange(*rb)])
+                m = np.zeros(N, bool)
+                for s0, s1 in score:
+                    m[s0:s1] = True
+                if not m.any():
+                    fail(f"{rec}: empty ALT4 scoring mask")
+                for _ in range(M_ALT4):
+                    alt.append(np.sort(rnga.choice(pool, BUDGET, replace=False)))
+                    amask.append(m)
+            labs[rec]["ALT4"], labs[rec]["ALT4_mask"] = alt, np.stack(amask)
 
         cal = {}
         jobs = [("lin", lay) for lay in LIN_LAYOUTS] + [("bias", "SR")]
@@ -257,18 +282,19 @@ def main():
             for rec, lay, first, n in where:
                 with torch.no_grad():
                     cal[(ename, lay, rec)] = torch.einsum("nd,bkd->bnk", nights[rec]["Hy"], Pall[first:first + n]).argmax(-1).numpy()
-        # HALF 单独成批，不改变原有各批的组成
-        for ename in ("lin", "bias"):
-            Hs, Ys, where = [], [], []
-            for rec in recs:
-                where.append((rec, len(Hs), len(labs[rec]["HALF"])))
-                for li in labs[rec]["HALF"]:
-                    Hs.append(nights[rec]["Hy"][li])
-                    Ys.append(torch.tensor(nights[rec]["y"][li]))
-            Pall = run(calibrate if ename == "lin" else bias_only, Hs, Ys, rep_h, rep_y)
-            for rec, first, n in where:
-                with torch.no_grad():
-                    cal[(ename, "HALF", rec)] = torch.einsum("nd,bkd->bnk", nights[rec]["Hy"], Pall[first:first + n]).argmax(-1).numpy()
+        # HALF、ALT4 各自单独成批，不改变原有各批的组成
+        for far in ("HALF", "ALT4"):
+            for ename in ("lin", "bias"):
+                Hs, Ys, where = [], [], []
+                for rec in recs:
+                    where.append((rec, len(Hs), len(labs[rec][far])))
+                    for li in labs[rec][far]:
+                        Hs.append(nights[rec]["Hy"][li])
+                        Ys.append(torch.tensor(nights[rec]["y"][li]))
+                Pall = run(calibrate if ename == "lin" else bias_only, Hs, Ys, rep_h, rep_y)
+                for rec, first, n in where:
+                    with torch.no_grad():
+                        cal[(ename, far, rec)] = torch.einsum("nd,bkd->bnk", nights[rec]["Hy"], Pall[first:first + n]).argmax(-1).numpy()
         print(f"roster {roster:02d}: calibrations done, {time.time() - t0:.0f}s", flush=True)
 
         for rec in recs:
@@ -293,13 +319,20 @@ def main():
                 return np.stack([(q * (((np.bincount(y[li], minlength=5) + 5 * pis) / (BUDGET + 5)) / pis)).argmax(1)
                                  for li in labs[rec]["SR"]])
             lpsr = {"LP_SR": lp_sr(q_b, pi_s), "LP_SR_nat": lp_sr(nt["q_n"], pi_n)}
+            # 审计第二轮：不经 Sleep-EDF BCTS，YASA 原始概率 + 队列留一先验 pi_c
+            fraw = {"EM_raw": em_prior(nt["p"], pi_c).argmax(1)}
+            for A_, name in zip(RAW_A, ["MAPEM_raw", "MAPEM_raw_A300", "MAPEM_raw_A600"]):
+                fraw[name] = em_prior_map(nt["p"], pi_c, A_).argmax(1)
 
             # 剩余片段：SR 掩码上比较免费方法与 SR 标签校准；U 掩码上比较 U 标签校准；HALF 为远隔检验
-            for lay, arms in (("SR", {**free, "Ylin_SR": preds["lin_SR"], "Ybias_SR": preds["bias_SR"], **fnew, **lpsr}),
+            for lay, arms in (("SR", {**free, "Ylin_SR": preds["lin_SR"], "Ybias_SR": preds["bias_SR"], **fnew, **lpsr,
+                                      **fraw}),
                               ("U", {**free, "Ylin_U": preds["lin_U"]}),
                               ("HALF", {**free, **fnew, "Ylin_half": cal[("lin", "HALF", rec)],
-                                        "Ybias_half": cal[("bias", "HALF", rec)]})):
-                M = labs[rec]["HALF_mask"] if lay == "HALF" else masks[lay]
+                                        "Ybias_half": cal[("bias", "HALF", rec)]}),
+                              ("ALT4", {**free, **fnew, "Ylin_alt4": cal[("lin", "ALT4", rec)],
+                                        "Ybias_alt4": cal[("bias", "ALT4", rec)]})):
+                M = labs[rec][f"{lay}_mask"] if lay in ("HALF", "ALT4") else masks[lay]
                 K = len(M)
                 row = dict(roster=roster, record=rec, layout=lay)
                 for arm, pa in arms.items():
@@ -331,6 +364,7 @@ def main():
                      "AC_U_lin": replaced(preds["lin_U"], labs[rec]["U"])}
             whole.update({f"AC_{lay}_lin": replaced(preds[f"lin_{lay}"], labs[rec][lay]) for lay in AC_BLOCKS})
             whole["L_SRC_lin"] = fnew["L_SRC_lin"]
+            whole.update(fraw)
             wrow, crow = dict(roster=roster, record=rec), dict(roster=roster, record=rec)
             for arm, pa in whole.items():
                 P = np.atleast_2d(pa)
@@ -468,10 +502,46 @@ def main():
     c7 = A["whole"]["AC_B12x5_lin-Def_U"]["f1"]["all"]
     A["C7_B12x5_whole"] = dict(comparison="whole-night AC_B12x5_lin - Def_U, all nights", **c7, verdict=verdict(c7["ci95"]))
     S["audit_v2"] = A
+    # ---- 12-08 审计第二轮（prelock_audit_fix2.md），只新增 ----
+    ra = rem[rem.layout == "ALT4"]
+    V = dict(note="C1/C2 primary (Hnt); C3-C8 secondary")
+    V["remainder_SR_raw_vs_Y0"] = {f"{x}-Y0": {m: d(rs, x, "Y0", m) for m in ("f1", "kappa")} for x in FREE_RAW}
+    V["whole_raw_vs_Y0"] = {f"{x}-Y0": {m: d(whole, x, "Y0", m) for m in ("f1", "kappa")} for x in FREE_RAW}
+    V["alt4"] = {f"{x}-{b_}": {m: d(ra, x, b_, m) for m in ("f1", "kappa", "n1")}
+                 for x, b_ in [("Ylin_alt4", z) for z in ["Y0", "L_SRC", "OR", "Ybias_alt4"] + FREE_NEW] + [("Ybias_alt4", "Y0")]}
+    near_y0 = S["remainder_SR"]["Ylin_SR-Y0"]["f1"]["all"]["mean"]
+    V["alt4_retention"] = dict(
+        vs_Y0=round(V["alt4"]["Ylin_alt4-Y0"]["f1"]["all"]["mean"] / near_y0, 3) if near_y0 else None,
+        vs_L_SRC=round(V["alt4"]["Ylin_alt4-L_SRC"]["f1"]["all"]["mean"] / near, 3) if near else None,
+        half_vs_Y0=round(A["half"]["Ylin_half-Y0"]["f1"]["all"]["mean"] / near_y0, 3) if near_y0 else None,
+        half_vs_L_SRC=A["half_far_over_near_ratio_vs_L_SRC"])
+
+    def c1_double(g):
+        r = {}
+        for b_ in (a.lstar, "Y0"):
+            x = d(rs, "Ylin_SR", b_, "f1")[g]
+            r[f"Ylin_SR-{b_}"] = dict(**x, verdict=verdict(x["ci95"]))
+        r["verdict"] = "confirmed" if all(v["ci95"][0] >= TAU for v in r.values()) else "not_confirmed"
+        return r
+    V["C1_v3"] = dict(comparison=f"Hnt: remainder Ylin_SR - {a.lstar} AND Ylin_SR - Y0, both lower >= +1", **c1_double("Hnt"))
+    V["C1_v3_H"] = c1_double("H")
+    V["C2_v3"] = A["C2_v2"]
+    c6a = V["alt4"][f"Ylin_alt4-{a.lstar}"]["f1"]["all"]
+    c6b = V["alt4"]["Ylin_alt4-Y0"]["f1"]["all"]
+    V["C6_alt4"] = dict(comparison=f"far-from-label ALT4: Ylin_alt4 - {a.lstar} and - Y0, all nights, both lower > 0",
+                        vs_lstar=c6a, vs_Y0=c6b, replicated=bool(c6a["ci95"][0] > 0 and c6b["ci95"][0] > 0))
+    c7 = A["whole"]["AC_B12x5_lin-Def_U"]["f1"]
+    V["C7_v3"] = dict(comparison="whole-night AC_B12x5_lin - Def_U on Hnt", **c7["Hnt"], verdict=verdict(c7["Hnt"]["ci95"]),
+                      all=c7["all"])
+    c8 = S["whole"]["AC_U_lin-AC_SR_lin"]["f1"]
+    V["C8_interaction"] = dict(comparison="whole-night AC_U_lin - AC_SR_lin, Hnt - Ent, upper < 0", **c8["Hnt-Ent"],
+                               replicated=bool(c8["Hnt-Ent"]["ci95"][1] < 0), Hnt=c8["Hnt"], Ent=c8["Ent"], H_minus_E=c8["H-E"])
+    S["audit_v3"] = V
     (out / "summary.json").write_text(json.dumps(S, indent=1) + "\n")
     print(json.dumps({k: S[k] for k in ("gate", "groups", "C1", "C2", "spearman")}, indent=1), flush=True)
     print(json.dumps({k: A[k] for k in ("natural_source", "lstar_rule_all50_f1_vs_Y0", "C1_v2", "C2_v2", "C6_half",
                                         "half_far_over_near_ratio_vs_L_SRC", "C7_B12x5_whole")}, indent=1), flush=True)
+    print(json.dumps({k: V[k] for k in ("C1_v3", "C6_alt4", "alt4_retention", "C7_v3", "C8_interaction")}, indent=1), flush=True)
     print(f"elapsed {time.time() - t0:.0f}s", flush=True)
     print("DONE", flush=True)
 
