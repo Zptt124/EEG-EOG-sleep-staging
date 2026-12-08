@@ -48,7 +48,7 @@
    gh release download d-yasa-hardnight-v01-20261208 --repo Zptt124/EEG-EOG-sleep-staging -p yasa_sleepedf_replay_proba_v02.zip -D <work>
    python -m zipfile -e <work>/yasa_sleepedf_replay_proba_v02.zip <work>/replay_v02
 
-   zip 的 sha256 必须是 01e8443ea733561760f144e32d6456ee18a1847b65117b874dfb989eb3c8c0a6。解压后 <work>/replay_v02/sleepedf/ 下应有 34 个文件。下文记作 <replay> = <work>/replay_v02/sleepedf。
+   zip 的 sha256 必须是 01e8443ea733561760f144e32d6456ee18a1847b65117b874dfb989eb3c8c0a6。解压后 <work>/replay_v02/sleepedf/ 下应有 33 个 .npz 和 1 个 receipt_v02.json。下文记作 <replay> = <work>/replay_v02/sleepedf。
 
 4. 回放索引（B 的 Release）：
 
