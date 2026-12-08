@@ -49,6 +49,21 @@ H = YASA 平均把握度（窗口内最大类概率的均值）最低的 ceil(25
 2. 每晚 proba 的 argmax 与 YASA `predict()` 逐段一致（脚本自动检查）。
 3. 小试：`--records` 取 2 晚、`--rosters 1`，只看门槛与耗时。
 
+## 修订（2026-12-08，代码审计后、任何 DOD 校准分数读出之前）
+
+依据 `prelock_audit_fix.md` 与 `results_audit_fix_20261208.md`（HMC 开发集）。以下几条**替换**上文对应内容，其余不变：
+
+1. **回放输入**：`--replay-dir` 改用 Release 里的 `yasa_sleepedf_replay_proba_v02.zip`（每晚多一个 `y`，用于自然源分布拟合）；v01 不再可用（脚本会报错退出）。
+2. **困难夜晚主定义改为 Hnt**：只用非转换期段（YASA 预测与前后两段相同）的平均把握度，最低 ceil(25% × 80) = 20 晚；原 H 降为次要，照常报告。理由见审计结果第 3 节（开发集上 H 漏掉最差夜、收进假阳性）。
+3. **主比较**（读 `summary.json → audit_v2`）：
+   - C1 = `C1_v2`：Hnt 上剩余 Ylin_SR − L\*，下限 ≥ +1 → confirmed；
+   - C2 = `C2_v2`：Hnt 上整晚 AC_SR_lin − Def_U，下限 ≥ +1 → confirmed；
+   - **L\* = L_SRC**（HMC 上按规则重选，结果不变），运行时加 `--lstar L_SRC`。
+   - 原 `C1` / `C2`（H 版）作为次要比较报告。
+4. **新增次要比较**：C6 = `C6_half`（远隔检验 Ylin_half − L\*，全部 80 晚，下限 > 0 → 复现）；C7 = `C7_B12x5_whole`（整晚 AC_B12x5_lin − Def_U，全部，下限 ≥ +1）。新增的免标签方法（L_SRC_lin、BEM_nat、BBSE_nat、MAPEM_nat、LP_SR_nat）只报告。
+5. 代码：`run_external.py` sha256 `175fef61030c4034bae06d7da20230ed571f3c9155dbd55458ab230cc49b790c`，`yasa_ext_common.py` sha256 `bca8571d53db023f2b68b9a10d5f8377d9ea4797ace613b5d8c4448ea1c761f5`。在 HMC 上重跑，原有 1,024 个结果数值与修订前完全相同。
+6. 正式命令改为：`run_external.py --cohort-dir … --replay-dir <v02 解压>/sleepedf --replay-index replay_index.csv.gz --out … --subgroups subgroups.csv --expect-zero 71.4274226154342 --lstar L_SRC`。
+
 ## 执行记录（C 填写）
 
 - 

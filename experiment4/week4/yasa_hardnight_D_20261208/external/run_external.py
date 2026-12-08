@@ -17,6 +17,14 @@
             B12x5 / B6x10 / B3x20（随机不重叠块 40 组）；SR 另做只调偏置
   整晚：Def_U（纯替换）、AC_SR_lin、AC_U_lin、AC_SR_bias（标注段换成真值）
   困难夜晚 H：YASA 平均把握度最低的 ceil(25% × 夜数) 晚，其余为 E。
+
+12-08 审计修订（prelock_audit_fix.md；原有输出不变，只新增）
+  --replay-dir 改用 v02（每个 npz 多一个 y）。33 晚回放夜自然窗口合并拟合一次 BCTS / C / pi_s：
+  BEM_nat、BBSE_nat、MAPEM_nat（阻尼 EM，A=120）、LP_SR_nat；另有 LP_SR（v1 拟合，对照）。
+  L_SRC_lin：同一 Linear(5,6) + v02 引擎 + 同名单回放，目标标签数为 0。
+  HALF：60 个散点只在半夜内，评分在另半夜且离分界 >= 30 段；Ylin_half、Ybias_half。
+  Hnt：只用非转换期段（预测与前后两段相同）的平均把握度，最低 ceil(25%) 晚；Ent 为其余。
+  整晚加 AC_B12x5_lin、AC_B6x10_lin、AC_B3x20_lin。--lstar 指定主比较的免标签基线（DOD 由 HMC 选定）。
 """
 import argparse
 import hashlib
@@ -32,7 +40,7 @@ from scipy.stats import spearmanr
 
 from yasa_ext_common import (CALIB, BUDGET, STAGES, fail, calibrate, bias_only, f1_batch, far_mask, kappa_batch,
                              n1_batch, clinical, clin_err, em_prior, src_bias, fit_bcts, softmax, blocks, allocate,
-                             stratified)
+                             stratified, em_prior_map)
 
 ROSTERS = (1, 5, 9, 13, 17, 21, 26, 30)
 M_RAND = 40
@@ -41,6 +49,10 @@ SEL_ID = {"B12x5": 1, "B6x10": 2, "B3x20": 3, "STR_eq": 5}      # 与 HMC select
 LIN_LAYOUTS = ["SR", "U", "STR_eq", "B12x5", "B6x10", "B3x20"]
 TAU, GATE_TOL = 1.0, 0.02
 BOOT_SEED, NBOOT = 20261210, 10000
+M_HALF, HALF_GAP, MAP_A = 20, 30, 120                          # 12-08 审计修订
+FREE_NEW = ["L_SRC_lin", "BEM_nat", "BBSE_nat", "MAPEM_nat"]
+LSTAR_CHOICES = ["L_SRC"] + FREE_NEW
+AC_BLOCKS = ["B12x5", "B6x10", "B3x20"]
 
 
 def sha(p):
@@ -58,6 +70,7 @@ def main():
     ap.add_argument("--records", default="", help="pilot: comma list; gate + timing only")
     ap.add_argument("--rosters", default=",".join(map(str, ROSTERS)))
     ap.add_argument("--device", default="cuda" if torch.cuda.is_available() else "cpu")
+    ap.add_argument("--lstar", default="L_SRC", choices=LSTAR_CHOICES, help="label-free baseline for C1 (fixed on HMC)")
     a = ap.parse_args()
     out = Path(a.out)
     out.mkdir(parents=True, exist_ok=True)
@@ -96,7 +109,10 @@ def main():
         p /= p.sum(1, keepdims=True)
         N = len(y)
         conf = p.max(1)
+        nt_mask = np.zeros(N, bool)
+        nt_mask[1:-1] = (pred[1:-1] == pred[:-2]) & (pred[1:-1] == pred[2:])
         nights[f.stem] = dict(p=p, lp=lp, y=y, ypred=pred, N=N, conf=conf, mconf=float(conf.mean()),
+                              mconf_nt=float(conf[nt_mask].mean()) if nt_mask.any() else float(conf.mean()),
                               Y1=np.eye(5, dtype=np.float32)[y],
                               Hy=torch.cat([torch.tensor(lp, dtype=torch.float32), torch.ones(N, 1)], 1),
                               U=np.sort(np.argsort(conf, kind="stable")[:BUDGET]), truth=clinical(y[None]))
@@ -111,13 +127,50 @@ def main():
             members = set(d.record) & set(all_recs)
             group_of[str(g)] = members
             group_of[f"{g}_H"] = members & H
-    pd.DataFrame([dict(record=r, mean_conf=nights[r]["mconf"], H=r in H, scorable_epochs=nights[r]["N"]) for r in all_recs]
+    # Hnt 分组放在最后，保证原有分组的 bootstrap 抽样与 v1 完全相同
+    order_nt = sorted(all_recs, key=lambda r: (nights[r]["mconf_nt"], r))
+    Hnt = set(order_nt[:n_hard])
+    group_of["Hnt"], group_of["Ent"] = Hnt, set(all_recs) - Hnt
+    if a.subgroups:
+        for g, d in sg.groupby("subgroup"):
+            group_of[f"{g}_Hnt"] = set(d.record) & set(all_recs) & Hnt
+    pd.DataFrame([dict(record=r, mean_conf=nights[r]["mconf"], H=r in H, scorable_epochs=nights[r]["N"],
+                       mean_conf_nt=nights[r]["mconf_nt"], Hnt=r in Hnt) for r in all_recs]
                  ).to_csv(out / "night_groups.csv", index=False)
 
-    sedf = {}
+    sedf, nat_lp, nat_y = {}, [], []
     for f in sorted(Path(a.replay_dir).glob("*.npz")):
         with np.load(f) as q:
             sedf[f.stem] = (int(q["lo"]), np.log(np.maximum(q["proba"], 1e-6)), q["valid"].copy())
+            if "y" not in q.files:
+                fail(f"{f.name}: no y; use replay proba v02 (audit revision)")
+            keep = q["valid"] & (q["y"] >= 0)
+            nat_lp.append(sedf[f.stem][1][keep])
+            nat_y.append(q["y"][keep].astype(np.int64))
+    # 自然源分布：33 晚回放夜窗口全部有标签有效段，拟合一次，所有名单共用
+    nat_lp, nat_y = np.concatenate(nat_lp), np.concatenate(nat_y)
+    T_n, b_n = fit_bcts(nat_lp, nat_y)
+    pi_n = np.bincount(nat_y, minlength=5) / len(nat_y)
+    C_n = np.zeros((5, 5))
+    np.add.at(C_n, (softmax(nat_lp / T_n + b_n).argmax(1), nat_y), 1)
+    C_n /= C_n.sum()
+    natural_source = dict(epochs=int(len(nat_y)), T=round(T_n, 4), b=np.round(b_n, 4).tolist(), pi_s=np.round(pi_n, 4).tolist())
+    print("NATURAL SOURCE " + json.dumps(natural_source), flush=True)
+
+    def bbse(q, C, pi_s, N):
+        mu = np.bincount(q.argmax(1), minlength=5) / N
+        w = np.maximum(np.linalg.lstsq(C, mu, rcond=None)[0], 0)
+        pt = w * pi_s
+        pt = pt / pt.sum() if pt.sum() > 0 else pi_s
+        return (q * (pt / pi_s)).argmax(1)
+
+    free_nat = {}
+    for rec in all_recs:
+        nt = nights[rec]
+        q_n = softmax(nt["lp"] / T_n + b_n)
+        nt["q_n"] = q_n
+        free_nat[rec] = {"BEM_nat": em_prior(q_n, pi_n).argmax(1), "BBSE_nat": bbse(q_n, C_n, pi_n, nt["N"]),
+                         "MAPEM_nat": em_prior_map(q_n, pi_n, MAP_A).argmax(1)}
     rep_all = pd.read_csv(a.replay_index)
     W0y = torch.cat([torch.eye(5), torch.zeros(5, 1)], 1)
 
@@ -153,6 +206,10 @@ def main():
         C = np.zeros((5, 5))
         np.add.at(C, (q_rep.argmax(1), rep_y_np), 1)
         C /= C.sum()
+        # L_SRC_lin：与 Ylin 相同的 Linear(5,6) 和引擎，目标标签数为 0（只用本名单回放 + L2-SP）
+        P_src = calibrate(W0y.to(dev), torch.zeros(1, 1, 6, device=dev), torch.zeros(1, 1, dtype=torch.long, device=dev),
+                          torch.zeros(1, 1, dtype=torch.bool, device=dev), rep_h, rep_y, CALIB["lr"], CALIB["alpha"],
+                          CALIB["lam"], CALIB["eps"], [CALIB["steps"]])[CALIB["steps"]][0].cpu()
 
         labs = {}
         for rec in recs:
@@ -172,6 +229,17 @@ def main():
                 if any(len(li) != BUDGET or len(np.unique(li)) != BUDGET for li in ll):
                     fail(f"{rec}/{arm}: label positions are not 60 unique epochs")
             labs[rec] = L
+            # HALF：每折 20 组，60 个散点只在一个半夜里；评分在另半夜、离分界 >= HALF_GAP 段
+            mid = N // 2
+            half, hmask = [], []
+            for fold, (l0, l1, s0, s1) in enumerate(((0, mid, mid + HALF_GAP, N), (mid, N, 0, mid - HALF_GAP))):
+                rngh = np.random.default_rng(np.random.SeedSequence([20261209, 31, roster, rec_index[rec], fold]))
+                m = np.zeros(N, bool)
+                m[s0:s1] = True
+                for _ in range(M_HALF):
+                    half.append(np.sort(l0 + rngh.choice(l1 - l0, BUDGET, replace=False)))
+                    hmask.append(m)
+            labs[rec]["HALF"], labs[rec]["HALF_mask"] = half, np.stack(hmask)
 
         cal = {}
         jobs = [("lin", lay) for lay in LIN_LAYOUTS] + [("bias", "SR")]
@@ -189,6 +257,18 @@ def main():
             for rec, lay, first, n in where:
                 with torch.no_grad():
                     cal[(ename, lay, rec)] = torch.einsum("nd,bkd->bnk", nights[rec]["Hy"], Pall[first:first + n]).argmax(-1).numpy()
+        # HALF 单独成批，不改变原有各批的组成
+        for ename in ("lin", "bias"):
+            Hs, Ys, where = [], [], []
+            for rec in recs:
+                where.append((rec, len(Hs), len(labs[rec]["HALF"])))
+                for li in labs[rec]["HALF"]:
+                    Hs.append(nights[rec]["Hy"][li])
+                    Ys.append(torch.tensor(nights[rec]["y"][li]))
+            Pall = run(calibrate if ename == "lin" else bias_only, Hs, Ys, rep_h, rep_y)
+            for rec, first, n in where:
+                with torch.no_grad():
+                    cal[(ename, "HALF", rec)] = torch.einsum("nd,bkd->bnk", nights[rec]["Hy"], Pall[first:first + n]).argmax(-1).numpy()
         print(f"roster {roster:02d}: calibrations done, {time.time() - t0:.0f}s", flush=True)
 
         for rec in recs:
@@ -206,11 +286,20 @@ def main():
             preds = {f"lin_{lay}": cal[("lin", lay, rec)] for lay in LIN_LAYOUTS}
             preds["bias_SR"] = cal[("bias", "SR", rec)]
             masks = {lay: np.stack([far_mask(li, N) for li in labs[rec][lay]]) for lay in LIN_LAYOUTS}
+            # 审计修订新增的免标签臂与先验校正臂
+            fnew = {"L_SRC_lin": (nt["Hy"] @ P_src.T).argmax(1).numpy(), **free_nat[rec]}
 
-            # 剩余片段：SR 掩码上比较免费方法与 SR 标签校准；U 掩码上比较 U 标签校准
-            for lay, arms in (("SR", {**free, "Ylin_SR": preds["lin_SR"], "Ybias_SR": preds["bias_SR"]}),
-                              ("U", {**free, "Ylin_U": preds["lin_U"]})):
-                M = masks[lay]
+            def lp_sr(q, pis):
+                return np.stack([(q * (((np.bincount(y[li], minlength=5) + 5 * pis) / (BUDGET + 5)) / pis)).argmax(1)
+                                 for li in labs[rec]["SR"]])
+            lpsr = {"LP_SR": lp_sr(q_b, pi_s), "LP_SR_nat": lp_sr(nt["q_n"], pi_n)}
+
+            # 剩余片段：SR 掩码上比较免费方法与 SR 标签校准；U 掩码上比较 U 标签校准；HALF 为远隔检验
+            for lay, arms in (("SR", {**free, "Ylin_SR": preds["lin_SR"], "Ybias_SR": preds["bias_SR"], **fnew, **lpsr}),
+                              ("U", {**free, "Ylin_U": preds["lin_U"]}),
+                              ("HALF", {**free, **fnew, "Ylin_half": cal[("lin", "HALF", rec)],
+                                        "Ybias_half": cal[("bias", "HALF", rec)]})):
+                M = labs[rec]["HALF_mask"] if lay == "HALF" else masks[lay]
                 K = len(M)
                 row = dict(roster=roster, record=rec, layout=lay)
                 for arm, pa in arms.items():
@@ -240,6 +329,8 @@ def main():
                      "AC_SR_lin": replaced(preds["lin_SR"], labs[rec]["SR"]),
                      "AC_SR_bias": replaced(preds["bias_SR"], labs[rec]["SR"]),
                      "AC_U_lin": replaced(preds["lin_U"], labs[rec]["U"])}
+            whole.update({f"AC_{lay}_lin": replaced(preds[f"lin_{lay}"], labs[rec][lay]) for lay in AC_BLOCKS})
+            whole["L_SRC_lin"] = fnew["L_SRC_lin"]
             wrow, crow = dict(roster=roster, record=rec), dict(roster=roster, record=rec)
             for arm, pa in whole.items():
                 P = np.atleast_2d(pa)
@@ -292,6 +383,9 @@ def main():
                           positive=f"{int((v > 0).sum())}/{int(np.isfinite(v).sum())}")
         res["H-E"] = dict(mean=round(res["H"]["mean"] - res["E"]["mean"], 3),
                           ci95=[round(float(x), 3) for x in np.percentile(bs["H"] - bs["E"], [2.5, 97.5])])
+        if "Hnt" in res and "Ent" in res:
+            res["Hnt-Ent"] = dict(mean=round(res["Hnt"]["mean"] - res["Ent"]["mean"], 3),
+                                  ci95=[round(float(x), 3) for x in np.percentile(bs["Hnt"] - bs["Ent"], [2.5, 97.5])])
         return res
 
     def d(df, a_, b_, m):
@@ -342,8 +436,42 @@ def main():
                    all=c1["all"], E=c1["E"], H_minus_E=c1["H-E"])
     S["C2"] = dict(comparison="whole-night AC_SR_lin - Def_U on H", **c2["H"], verdict=verdict(c2["H"]["ci95"]),
                    all=c2["all"], E=c2["E"], H_minus_E=c2["H-E"])
+    # ---- 12-08 审计修订新增（原有键保持不变）----
+    rh = rem[rem.layout == "HALF"]
+    A = dict(natural_source=natural_source, lstar=a.lstar, hard_nights_nt=sorted(Hnt), H_Hnt_overlap=len(H & Hnt))
+    A["remainder_SR_free_vs_Y0"] = {f"{x}-Y0": {m: d(rs, x, "Y0", m) for m in ("f1", "kappa", "n1")}
+                                    for x in ["L_SRC"] + FREE_NEW + ["LP_SR", "LP_SR_nat", "Ylin_SR"]}
+    A["lstar_rule_all50_f1_vs_Y0"] = {x: A["remainder_SR_free_vs_Y0"][f"{x}-Y0"]["f1"]["all"]["mean"] for x in LSTAR_CHOICES}
+    A["remainder_SR_vs_labelfree"] = {f"Ylin_SR-{x}": {m: d(rs, "Ylin_SR", x, m) for m in ("f1", "kappa", "n1")}
+                                      for x in FREE_NEW + ["LP_SR", "LP_SR_nat"]}
+    A["half"] = {f"{x}-{b_}": {m: d(rh, x, b_, m) for m in ("f1", "kappa", "n1")}
+                 for x, b_ in [("Ylin_half", z) for z in ["Y0", "L_SRC", "OR", "Ybias_half"] + FREE_NEW] + [("Ybias_half", "Y0")]}
+    near = S["remainder_SR"]["Ylin_SR-L_SRC"]["f1"]["all"]["mean"]
+    far = A["half"]["Ylin_half-L_SRC"]["f1"]["all"]["mean"]
+    A["half_far_over_near_ratio_vs_L_SRC"] = round(far / near, 3) if near else None
+    A["whole"] = {f"{x}-{b_}": {m: d(whole, x, b_, m) for m in ("f1", "kappa")}
+                  for x in [f"AC_{l}_lin" for l in AC_BLOCKS] for b_ in ("Def_U", "AC_SR_lin", "Y0")}
+    A["whole"]["L_SRC_lin-Y0"] = {m: d(whole, "L_SRC_lin", "Y0", m) for m in ("f1", "kappa")}
+    acx = [f"AC_{l}_lin" for l in AC_BLOCKS]
+    A["clinical_abs_err_minutes"] = {
+        "absolute": {x: {k: round(float(clin.groupby("record")[f"{x}|{k}"].mean().mean()), 2) for k in ck} for x in acx},
+        **{f"{x}-Def_U": {k: d(clin, x, "Def_U", k) for k in ck} for x in acx}}
+    sel = "C1/C2 primary group Hnt; C1 baseline = --lstar"
+    c1n = d(rs, "Ylin_SR", a.lstar, "f1")
+    A["C1_v2"] = dict(comparison=f"remainder Ylin_SR - {a.lstar} on Hnt", note=sel, **c1n["Hnt"], verdict=verdict(c1n["Hnt"]["ci95"]),
+                      all=c1n["all"], Ent=c1n["Ent"], Hnt_minus_Ent=c1n["Hnt-Ent"], H=c1n["H"])
+    A["C2_v2"] = dict(comparison="whole-night AC_SR_lin - Def_U on Hnt", note=sel, **c2["Hnt"], verdict=verdict(c2["Hnt"]["ci95"]),
+                      all=c2["all"], Ent=c2["Ent"], Hnt_minus_Ent=c2["Hnt-Ent"], H=c2["H"])
+    c6 = A["half"][f"Ylin_half-{a.lstar}"]["f1"]["all"]
+    A["C6_half"] = dict(comparison=f"far-from-label Ylin_half - {a.lstar}, all nights", **c6,
+                        replicated=bool(c6["ci95"][0] > 0))
+    c7 = A["whole"]["AC_B12x5_lin-Def_U"]["f1"]["all"]
+    A["C7_B12x5_whole"] = dict(comparison="whole-night AC_B12x5_lin - Def_U, all nights", **c7, verdict=verdict(c7["ci95"]))
+    S["audit_v2"] = A
     (out / "summary.json").write_text(json.dumps(S, indent=1) + "\n")
     print(json.dumps({k: S[k] for k in ("gate", "groups", "C1", "C2", "spearman")}, indent=1), flush=True)
+    print(json.dumps({k: A[k] for k in ("natural_source", "lstar_rule_all50_f1_vs_Y0", "C1_v2", "C2_v2", "C6_half",
+                                        "half_far_over_near_ratio_vs_L_SRC", "C7_B12x5_whole")}, indent=1), flush=True)
     print(f"elapsed {time.time() - t0:.0f}s", flush=True)
     print("DONE", flush=True)
 

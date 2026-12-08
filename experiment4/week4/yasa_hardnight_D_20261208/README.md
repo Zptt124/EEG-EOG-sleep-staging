@@ -19,7 +19,7 @@
 | `dev_hmc/hardnight/` | 第 2 轮：困难夜晚筛查（12-08） |
 | `dev_hmc/selection/` | 第 3 轮：选片方式（分层、块长，12-08） |
 | `external/` | 外部确认包：`run_external.py` + `yasa_ext_common.py` + DOD 预锁定 + HMC 复现检查 |
-| `logs/170–178、191–198` | 各轮日志（本地路径已替换成 `~`） |
+| `logs/170–178、191–201` | 各轮日志（本地路径已替换成 `~`） |
 
 每轮目录：`prelock_*.md`（方案）、脚本、`results_*.md`（中文结果）、`results/`（gate.json、summary.json 等小文件）。逐（名单, 晚）明细表在 Release 里。
 
@@ -68,17 +68,29 @@
 
 局限：单一开发集、单一强模型、没有实测标注耗时。
 
+### 代码审计修订轮（12-08，详见 `external/results_audit_fix_20261208.md`）
+
+外部代码审计指出 4 处问题（跨模型那一点本轮不做），核对后都属实，已修复或补做检验。原有结果 1,024 个数值不变。
+
+- **免标签基线**：改用 33 晚回放夜的自然分布重新拟合后，BEM / BBSE 仍是 −14.8 / −17.6，阻尼 EM −10.7；容量对等的 L_SRC_lin −3.1（相对 Y0）。L\* 仍是 L_SRC。Ylin_SR − L_SRC_lin = +8.07 [6.99, 9.21]，说明收益来自目标标签，不是参数多。
+- **远隔外推**：标签只在半夜里、评分离标签 ≥ 15 分钟时，Ylin_half − L_SRC = +1.81 [0.87, 2.76]，约为近邻口径的 45%；剩下的一半是近邻信息还是半夜之间分期比例的差异，本轮分不开。
+- **困难夜晚改用 Hnt**（去转换期把握度）：C1 +6.17 [5.13, 7.23] 13/13，C2 +4.55 [2.59, 6.47]，都比 H 版更强。DOD 主定义已改为 Hnt。
+- **块状标注整晚**：AC_B12x5_lin − Def_U，全部 +0.57 [−0.51, 1.66]（不确定），Hnt +3.13 [1.18, 5.11]；各期分钟总误差 74 分钟（Def_U 102，散点 62）。
+
 ## 外部确认包（`external/`）
 
 - `run_external.py`：通用队列运行器。输入每晚一个 npz（`proba` [N,5] 列序 W..REM、`pred`、`y`，不可评分 −1，可选 `valid`），输出 C1–C5 判读、临床指标、分组结果。方法、随机数（SR 种子 `SeedSequence([20261205, 11, roster, rec_index])`，选片 `SeedSequence([20261208, id, roster, rec_index])`）、超参与 dev 三轮完全相同；`calibrate` 与 `f1_batch` 和 dev 版本逐字相同（AST 核对）。
 - `make_hmc_inputs.py` + `hmc_check/`：D 用这份包在 HMC-50 上重跑，**所有 dev 均值与正式结果的最大差为 0，H 组完全相同**（日志 198）。
-- `prelock_external_dod.md`：DOD 80 晚（DOD-O 55 + DOD-H 25）确认方案，**已锁定**，由 C 执行、D 复算。L\* 固定为 L_SRC；H = 20 晚；复现门槛 `--expect-zero 71.4274226154342`（C 的 `dod_calibration.json` → groups/all/zero_full/YASA）。
+- `prelock_external_dod.md`：DOD 80 晚（DOD-O 55 + DOD-H 25）确认方案，**已锁定**，由 C 执行、D 复算。L\* 固定为 L_SRC；复现门槛 `--expect-zero 71.4274226154342`（C 的 `dod_calibration.json` → groups/all/zero_full/YASA）。**12-08 审计后修订**（文末"修订"一节）：困难夜晚主定义改为 Hnt（20 晚），回放改用 v02，命令加 `--lstar L_SRC`。
+- 审计修订轮：`prelock_audit_fix.md`、`results_audit_fix_20261208.md`、`make_replay_v02.py`（生成回放 v02，依赖 D 本机 K1 index）、`check_v1_keys.py`（核对原有结果不变）、`audit_hmc/`（HMC 上的 gate、summary、night_groups）。
 
 ### 需要的外部文件
 
 | 文件 | 来源 | sha256 |
 |---|---|---|
-| `yasa_sleepedf_replay_proba_v01.zip`（33 晚回放夜 YASA 概率，`--replay-dir`） | Release `d-yasa-hardnight-v01-20261208` | `e26d756fd6ca96151518726c1f1297007e20190da20da15ff5443ae222f875c1` |
+| **`yasa_sleepedf_replay_proba_v02.zip`**（v01 + 每晚 `y`；审计修订后 `--replay-dir` 必须用它） | Release `d-yasa-hardnight-v01-20261208` | `01e8443ea733561760f144e32d6456ee18a1847b65117b874dfb989eb3c8c0a6` |
+| `yasa_hmc_audit_tables_v01.zip`（审计修订轮 HMC 逐行明细） | Release `d-yasa-hardnight-v01-20261208` | `3f2704f210baae884b77fa0fef6f412cd5a58b78aa9daf688a76c6d3c4d2f29b` |
+| `yasa_sleepedf_replay_proba_v01.zip`（33 晚回放夜 YASA 概率；修订后已不能直接用于 `run_external.py`） | Release `d-yasa-hardnight-v01-20261208` | `e26d756fd6ca96151518726c1f1297007e20190da20da15ff5443ae222f875c1` |
 | `yasa_hmc_dev_tables_v01.zip`（dev 三轮逐行明细 + HMC 检查） | Release `d-yasa-hardnight-v01-20261208` | `9e7b28ad9353e5f877e65901b0923dce951b98b1f7ce983210c9b95eb7a9489b` |
 | `yasa_hmc_dev_tables_early_v01.zip`（第 0 / 0b 轮 calib、bias、fusion 的逐行明细） | Release `d-yasa-hardnight-v01-20261208` | `fdda85c39baa09d2c8ffa900cf78e98c0fc1b2df857b9c9538048ffb07692490` |
 | `replay_index.csv.gz`（`--replay-index`） | B 的 Release `b-anchor-calib-v02-20261201` | `1932233dd16fcf3068f88885587c3f911d240828410f9eab539f9fa9d1e081ba` |

@@ -1,0 +1,6 @@
+NATURAL SOURCE {"epochs": 47072, "T": 1.0887, "b": [0.2289, 0.6734, 0.0775, -1.5058, 0.526], "pi_s": [0.4051, 0.1027, 0.3022, 0.0568, 0.1332]}
+roster 01: calibrations done, 9s
+GATE {"yasa_zero_mean": 68.2801, "yasa_zero_expected": 68.2801, "n_nights": 50, "n_hard": 13, "passed": true}
+{"rows": 6, "elapsed_s": 9.5}
+PILOT (feasibility only): scores not summarised
+DONE

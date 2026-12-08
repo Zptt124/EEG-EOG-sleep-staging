@@ -160,6 +160,22 @@ def em_prior(q, pi_s, tol=1e-8, it=1000):
     return r / r.sum(1, keepdims=True)
 
 
+def em_prior_map(q, pi_s, A, tol=1e-8, it=1000):
+    """阻尼（MAP）EM：先验更新为 (Σr + A·pi_s) / (N + A)，A 为伪计数（12-08 审计修订）。"""
+    pi_t = pi_s.copy()
+    N = len(q)
+    for _ in range(it):
+        r = q * (pi_t / pi_s)
+        r /= r.sum(1, keepdims=True)
+        new = (r.sum(0) + A * pi_s) / (N + A)
+        done = np.abs(new - pi_t).max() < tol
+        pi_t = new
+        if done:
+            break
+    r = q * (pi_t / pi_s)
+    return r / r.sum(1, keepdims=True)
+
+
 def src_bias(rep_lp, rep_y):
     """L_SRC：只用回放段学全局偏置（目标标签项为 0）。"""
     b = torch.zeros(5, requires_grad=True)
