@@ -1,0 +1,5172 @@
+{
+  "DOD-80": {
+    "global_entropy/0.01/block_0": {
+      "ci95": [
+        68.13639877275158,
+        73.19948668090419
+      ],
+      "estimate": 70.73278191103279,
+      "participants": 80
+    },
+    "global_entropy/0.01/block_0/gain": {
+      "ci95": [
+        -3.5564666060550656,
+        -1.0608450346489509
+      ],
+      "estimate": -2.287210382581461,
+      "participants": 80
+    },
+    "global_entropy/0.01/block_0/harm": {
+      "ci95": [
+        0.43062500000000004,
+        0.635
+      ],
+      "estimate": 0.5321875,
+      "participants": 80
+    },
+    "global_entropy/0.01/block_0/stage_0": {
+      "ci95": [
+        81.36845199565434,
+        86.3966065098838
+      ],
+      "estimate": 83.98640506650625,
+      "participants": 80
+    },
+    "global_entropy/0.01/block_0/stage_1": {
+      "ci95": [
+        28.55326425899566,
+        36.75346152169178
+      ],
+      "estimate": 32.59820089851952,
+      "participants": 80
+    },
+    "global_entropy/0.01/block_0/stage_2": {
+      "ci95": [
+        83.46890234145881,
+        88.1436287472668
+      ],
+      "estimate": 86.12634442397454,
+      "participants": 80
+    },
+    "global_entropy/0.01/block_0/stage_3": {
+      "ci95": [
+        59.61265134982483,
+        72.86695386213768
+      ],
+      "estimate": 66.47283298070741,
+      "participants": 80
+    },
+    "global_entropy/0.01/block_0/stage_4": {
+      "ci95": [
+        80.3556485856548,
+        88.08644099843652
+      ],
+      "estimate": 84.48012618545629,
+      "participants": 80
+    },
+    "global_entropy/0.01/block_30": {
+      "ci95": [
+        66.03081110887697,
+        71.25556481723561
+      ],
+      "estimate": 68.71215842686563,
+      "participants": 80
+    },
+    "global_entropy/0.01/block_30/gain": {
+      "ci95": [
+        -4.601533046940753,
+        -2.0107587560527684
+      ],
+      "estimate": -3.254773640530695,
+      "participants": 80
+    },
+    "global_entropy/0.01/block_30/harm": {
+      "ci95": [
+        0.49499218749999996,
+        0.6703125
+      ],
+      "estimate": 0.5809374999999999,
+      "participants": 80
+    },
+    "global_entropy/0.01/block_30/stage_0": {
+      "ci95": [
+        79.48671476846305,
+        85.02172089714956
+      ],
+      "estimate": 82.3463217632207,
+      "participants": 80
+    },
+    "global_entropy/0.01/block_30/stage_1": {
+      "ci95": [
+        26.881612281844248,
+        35.570797633736085
+      ],
+      "estimate": 31.169103791687398,
+      "participants": 80
+    },
+    "global_entropy/0.01/block_30/stage_2": {
+      "ci95": [
+        82.84553710372451,
+        87.71332214544965
+      ],
+      "estimate": 85.59212788687303,
+      "participants": 80
+    },
+    "global_entropy/0.01/block_30/stage_3": {
+      "ci95": [
+        57.44795991184726,
+        70.90428083344922
+      ],
+      "estimate": 64.36884289751325,
+      "participants": 80
+    },
+    "global_entropy/0.01/block_30/stage_4": {
+      "ci95": [
+        75.09284423303885,
+        84.6299244777408
+      ],
+      "estimate": 80.08439579503377,
+      "participants": 80
+    },
+    "global_entropy/0.01/hybrid": {
+      "ci95": [
+        70.83642528136508,
+        75.96285901960385
+      ],
+      "estimate": 73.47802386127407,
+      "participants": 80
+    },
+    "global_entropy/0.01/hybrid-deferral": {
+      "ci95": [
+        -2.9735909748783493,
+        -0.5565557408865823
+      ],
+      "estimate": -1.741938412258968,
+      "participants": 80
+    },
+    "global_entropy/0.125/block_0": {
+      "ci95": [
+        71.17309940889761,
+        75.6248406606945
+      ],
+      "estimate": 73.49818551187458,
+      "participants": 80
+    },
+    "global_entropy/0.125/block_0/gain": {
+      "ci95": [
+        -0.07021043711402024,
+        1.0583263088659347
+      ],
+      "estimate": 0.4781932182603253,
+      "participants": 80
+    },
+    "global_entropy/0.125/block_0/harm": {
+      "ci95": [
+        0.1478125,
+        0.315625
+      ],
+      "estimate": 0.22906250000000003,
+      "participants": 80
+    },
+    "global_entropy/0.125/block_0/stage_0": {
+      "ci95": [
+        83.3894318470762,
+        87.97056795918434
+      ],
+      "estimate": 85.8288312687512,
+      "participants": 80
+    },
+    "global_entropy/0.125/block_0/stage_1": {
+      "ci95": [
+        36.64646527265381,
+        43.452552594282984
+      ],
+      "estimate": 40.02039653979254,
+      "participants": 80
+    },
+    "global_entropy/0.125/block_0/stage_2": {
+      "ci95": [
+        85.02389264263931,
+        88.12450997037968
+      ],
+      "estimate": 86.69794602581928,
+      "participants": 80
+    },
+    "global_entropy/0.125/block_0/stage_3": {
+      "ci95": [
+        61.64993879478149,
+        73.69165579224266
+      ],
+      "estimate": 67.87797708443274,
+      "participants": 80
+    },
+    "global_entropy/0.125/block_0/stage_4": {
+      "ci95": [
+        83.14945981817367,
+        90.34260386388601
+      ],
+      "estimate": 87.06577664057718,
+      "participants": 80
+    },
+    "global_entropy/0.125/block_30": {
+      "ci95": [
+        69.53069511208766,
+        74.15139230908343
+      ],
+      "estimate": 71.95950478736852,
+      "participants": 80
+    },
+    "global_entropy/0.125/block_30/gain": {
+      "ci95": [
+        -0.5407515184885407,
+        0.5029352333410984
+      ],
+      "estimate": -0.007427280027802375,
+      "participants": 80
+    },
+    "global_entropy/0.125/block_30/harm": {
+      "ci95": [
+        0.22749999999999998,
+        0.3809453124999999
+      ],
+      "estimate": 0.30281250000000004,
+      "participants": 80
+    },
+    "global_entropy/0.125/block_30/stage_0": {
+      "ci95": [
+        82.2695304000008,
+        87.073451569276
+      ],
+      "estimate": 84.82372837109783,
+      "participants": 80
+    },
+    "global_entropy/0.125/block_30/stage_1": {
+      "ci95": [
+        35.42634091223954,
+        42.99911322257067
+      ],
+      "estimate": 39.191984381034615,
+      "participants": 80
+    },
+    "global_entropy/0.125/block_30/stage_2": {
+      "ci95": [
+        84.64848412051836,
+        87.88194403927953
+      ],
+      "estimate": 86.37893887852988,
+      "participants": 80
+    },
+    "global_entropy/0.125/block_30/stage_3": {
+      "ci95": [
+        59.57732820111294,
+        72.15192235317342
+      ],
+      "estimate": 66.08160320952557,
+      "participants": 80
+    },
+    "global_entropy/0.125/block_30/stage_4": {
+      "ci95": [
+        78.59523445594145,
+        87.55091575579443
+      ],
+      "estimate": 83.32126909665472,
+      "participants": 80
+    },
+    "global_entropy/0.125/hybrid": {
+      "ci95": [
+        73.49031786151664,
+        77.96654868097673
+      ],
+      "estimate": 75.83104488243711,
+      "participants": 80
+    },
+    "global_entropy/0.125/hybrid-deferral": {
+      "ci95": [
+        0.11808886131254014,
+        1.1340328312996166
+      ],
+      "estimate": 0.6110826089040691,
+      "participants": 80
+    },
+    "global_entropy/deferral": {
+      "ci95": [
+        72.89282305944997,
+        77.37282202345885
+      ],
+      "estimate": 75.21996227353303,
+      "participants": 80
+    },
+    "global_entropy/light-heavy/block_0": {
+      "ci95": [
+        -3.857386289142119,
+        -1.7295749120278054
+      ],
+      "estimate": -2.765403600841787,
+      "participants": 80
+    },
+    "global_entropy/light-heavy/block_0/harm": {
+      "ci95": [
+        0.20750000000000002,
+        0.4025
+      ],
+      "estimate": 0.303125,
+      "participants": 80
+    },
+    "global_entropy/light-heavy/block_30": {
+      "ci95": [
+        -4.340726381676544,
+        -2.2342243494698755
+      ],
+      "estimate": -3.247346360502892,
+      "participants": 80
+    },
+    "global_entropy/light-heavy/block_30/harm": {
+      "ci95": [
+        0.19812500000000002,
+        0.36125
+      ],
+      "estimate": 0.278125,
+      "participants": 80
+    },
+    "global_entropy/light-heavy/hybrid": {
+      "ci95": [
+        -3.384708393880676,
+        -1.3575086017738693
+      ],
+      "estimate": -2.353021021163037,
+      "participants": 80
+    },
+    "global_entropy/missing": {
+      "ci95": [
+        0.8875,
+        0.9875
+      ],
+      "estimate": 0.9375,
+      "participants": 80
+    },
+    "random_spread/0.01/block_0": {
+      "ci95": [
+        69.85398103591737,
+        74.24116135911474
+      ],
+      "estimate": 72.13302433418683,
+      "participants": 80
+    },
+    "random_spread/0.01/block_0/gain": {
+      "ci95": [
+        -1.4926897507460697,
+        -0.2856088328962799
+      ],
+      "estimate": -0.886967959427453,
+      "participants": 80
+    },
+    "random_spread/0.01/block_0/harm": {
+      "ci95": [
+        0.3796796875,
+        0.49625
+      ],
+      "estimate": 0.436875,
+      "participants": 80
+    },
+    "random_spread/0.01/block_0/stage_0": {
+      "ci95": [
+        82.9448752118399,
+        87.09425403833092
+      ],
+      "estimate": 85.103672890406,
+      "participants": 80
+    },
+    "random_spread/0.01/block_0/stage_1": {
+      "ci95": [
+        32.39158598480837,
+        38.47528204253643
+      ],
+      "estimate": 35.43133132370112,
+      "participants": 80
+    },
+    "random_spread/0.01/block_0/stage_2": {
+      "ci95": [
+        86.16476300358565,
+        88.7419243056127
+      ],
+      "estimate": 87.53873537165984,
+      "participants": 80
+    },
+    "random_spread/0.01/block_0/stage_3": {
+      "ci95": [
+        61.23157862353251,
+        73.60649866507946
+      ],
+      "estimate": 67.61837718701638,
+      "participants": 80
+    },
+    "random_spread/0.01/block_0/stage_4": {
+      "ci95": [
+        80.81003609313159,
+        88.63488988063412
+      ],
+      "estimate": 84.97300489815066,
+      "participants": 80
+    },
+    "random_spread/0.01/block_30": {
+      "ci95": [
+        68.19971634994826,
+        72.67994303338752
+      ],
+      "estimate": 70.5149764923281,
+      "participants": 80
+    },
+    "random_spread/0.01/block_30/gain": {
+      "ci95": [
+        -2.147546879904806,
+        -0.8055209399489391
+      ],
+      "estimate": -1.451955575068214,
+      "participants": 80
+    },
+    "random_spread/0.01/block_30/harm": {
+      "ci95": [
+        0.4203125,
+        0.5278125
+      ],
+      "estimate": 0.47375000000000006,
+      "participants": 80
+    },
+    "random_spread/0.01/block_30/stage_0": {
+      "ci95": [
+        81.47376985511261,
+        85.9800985258532
+      ],
+      "estimate": 83.80039267505771,
+      "participants": 80
+    },
+    "random_spread/0.01/block_30/stage_1": {
+      "ci95": [
+        31.25160571797405,
+        38.11117263476634
+      ],
+      "estimate": 34.67152971760035,
+      "participants": 80
+    },
+    "random_spread/0.01/block_30/stage_2": {
+      "ci95": [
+        85.73921848246889,
+        88.45183907441377
+      ],
+      "estimate": 87.18211428535551,
+      "participants": 80
+    },
+    "random_spread/0.01/block_30/stage_3": {
+      "ci95": [
+        58.9955927291992,
+        71.78072335781728
+      ],
+      "estimate": 65.52353465325535,
+      "participants": 80
+    },
+    "random_spread/0.01/block_30/stage_4": {
+      "ci95": [
+        76.59634922594732,
+        85.75677373832887
+      ],
+      "estimate": 81.3973111303716,
+      "participants": 80
+    },
+    "random_spread/0.01/hybrid": {
+      "ci95": [
+        70.60274174573384,
+        74.80440922879659
+      ],
+      "estimate": 72.78277592317158,
+      "participants": 80
+    },
+    "random_spread/0.01/hybrid-deferral": {
+      "ci95": [
+        -0.8090243649362776,
+        0.3891183976628982
+      ],
+      "estimate": -0.2304131496128429,
+      "participants": 80
+    },
+    "random_spread/0.125/block_0": {
+      "ci95": [
+        71.37570238068594,
+        75.7079923355878
+      ],
+      "estimate": 73.62024200837739,
+      "participants": 80
+    },
+    "random_spread/0.125/block_0/gain": {
+      "ci95": [
+        0.32612152222769636,
+        0.8735669924222121
+      ],
+      "estimate": 0.6002497147631213,
+      "participants": 80
+    },
+    "random_spread/0.125/block_0/harm": {
+      "ci95": [
+        0.08781249999999999,
+        0.16125000000000003
+      ],
+      "estimate": 0.12281249999999999,
+      "participants": 80
+    },
+    "random_spread/0.125/block_0/stage_0": {
+      "ci95": [
+        82.78812658718145,
+        87.3368703182832
+      ],
+      "estimate": 85.174770122258,
+      "participants": 80
+    },
+    "random_spread/0.125/block_0/stage_1": {
+      "ci95": [
+        37.500143196914756,
+        43.62014336318126
+      ],
+      "estimate": 40.585807647517846,
+      "participants": 80
+    },
+    "random_spread/0.125/block_0/stage_2": {
+      "ci95": [
+        85.47435285619703,
+        88.24100602043117
+      ],
+      "estimate": 86.98481663241225,
+      "participants": 80
+    },
+    "random_spread/0.125/block_0/stage_3": {
+      "ci95": [
+        62.744148434455916,
+        74.64288589922597
+      ],
+      "estimate": 68.88950882174635,
+      "participants": 80
+    },
+    "random_spread/0.125/block_0/stage_4": {
+      "ci95": [
+        82.5545006393015,
+        89.82079071048048
+      ],
+      "estimate": 86.46630681795249,
+      "participants": 80
+    },
+    "random_spread/0.125/block_30": {
+      "ci95": [
+        70.03337258369805,
+        74.45263222847234
+      ],
+      "estimate": 72.34400964148426,
+      "participants": 80
+    },
+    "random_spread/0.125/block_30/gain": {
+      "ci95": [
+        0.08787426624000166,
+        0.6650706358740283
+      ],
+      "estimate": 0.37707757408793396,
+      "participants": 80
+    },
+    "random_spread/0.125/block_30/harm": {
+      "ci95": [
+        0.13405468750000002,
+        0.22188281249999994
+      ],
+      "estimate": 0.17531250000000004,
+      "participants": 80
+    },
+    "random_spread/0.125/block_30/stage_0": {
+      "ci95": [
+        81.89734010142443,
+        86.61629024724385
+      ],
+      "estimate": 84.36912427335903,
+      "participants": 80
+    },
+    "random_spread/0.125/block_30/stage_1": {
+      "ci95": [
+        36.781455078998505,
+        43.44821554647232
+      ],
+      "estimate": 40.118253056612836,
+      "participants": 80
+    },
+    "random_spread/0.125/block_30/stage_2": {
+      "ci95": [
+        85.14307380080707,
+        88.12693680189517
+      ],
+      "estimate": 86.75528170713069,
+      "participants": 80
+    },
+    "random_spread/0.125/block_30/stage_3": {
+      "ci95": [
+        60.506234303014786,
+        73.04460349360973
+      ],
+      "estimate": 66.99741907713482,
+      "participants": 80
+    },
+    "random_spread/0.125/block_30/stage_4": {
+      "ci95": [
+        78.99140925253133,
+        87.5165124039964
+      ],
+      "estimate": 83.47997009318394,
+      "participants": 80
+    },
+    "random_spread/0.125/hybrid": {
+      "ci95": [
+        71.67916482324213,
+        75.88737091826312
+      ],
+      "estimate": 73.85551738511327,
+      "participants": 80
+    },
+    "random_spread/0.125/hybrid-deferral": {
+      "ci95": [
+        0.5914611406276826,
+        1.11252657479537
+      ],
+      "estimate": 0.8423283123288463,
+      "participants": 80
+    },
+    "random_spread/deferral": {
+      "ci95": [
+        70.75907072674359,
+        75.10929106698165
+      ],
+      "estimate": 73.01318907278443,
+      "participants": 80
+    },
+    "random_spread/light-heavy/block_0": {
+      "ci95": [
+        -1.9164763484108676,
+        -1.0532244647217142
+      ],
+      "estimate": -1.4872176741905743,
+      "participants": 80
+    },
+    "random_spread/light-heavy/block_0/harm": {
+      "ci95": [
+        0.275,
+        0.35406249999999995
+      ],
+      "estimate": 0.3140625,
+      "participants": 80
+    },
+    "random_spread/light-heavy/block_30": {
+      "ci95": [
+        -2.3591885914449704,
+        -1.3395228266673107
+      ],
+      "estimate": -1.8290331491561482,
+      "participants": 80
+    },
+    "random_spread/light-heavy/block_30/harm": {
+      "ci95": [
+        0.25625,
+        0.34156250000000005
+      ],
+      "estimate": 0.2984375,
+      "participants": 80
+    },
+    "random_spread/light-heavy/hybrid": {
+      "ci95": [
+        -1.4844102552122862,
+        -0.6393004619214584
+      ],
+      "estimate": -1.0727414619416895,
+      "participants": 80
+    },
+    "random_spread/missing": {
+      "ci95": [
+        0.8049999999999999,
+        0.8553124999999999
+      ],
+      "estimate": 0.8309374999999999,
+      "participants": 80
+    },
+    "spread_entropy/0.01/block_0": {
+      "ci95": [
+        69.09659486822427,
+        73.8846282990877
+      ],
+      "estimate": 71.56514102837346,
+      "participants": 80
+    },
+    "spread_entropy/0.01/block_0/gain": {
+      "ci95": [
+        -2.5184306783524892,
+        -0.422978623496564
+      ],
+      "estimate": -1.4548512652408185,
+      "participants": 80
+    },
+    "spread_entropy/0.01/block_0/harm": {
+      "ci95": [
+        0.375,
+        0.5778125000000001
+      ],
+      "estimate": 0.4771875,
+      "participants": 80
+    },
+    "spread_entropy/0.01/block_0/stage_0": {
+      "ci95": [
+        82.66006551168765,
+        86.92305811037699
+      ],
+      "estimate": 84.83798992650446,
+      "participants": 80
+    },
+    "spread_entropy/0.01/block_0/stage_1": {
+      "ci95": [
+        29.90223651238132,
+        37.927441318455756
+      ],
+      "estimate": 33.891555917791756,
+      "participants": 80
+    },
+    "spread_entropy/0.01/block_0/stage_2": {
+      "ci95": [
+        85.8100209236756,
+        88.82099927036342
+      ],
+      "estimate": 87.43240389886178,
+      "participants": 80
+    },
+    "spread_entropy/0.01/block_0/stage_3": {
+      "ci95": [
+        59.60269438213345,
+        73.3811289386905
+      ],
+      "estimate": 66.73688674106373,
+      "participants": 80
+    },
+    "spread_entropy/0.01/block_0/stage_4": {
+      "ci95": [
+        80.64559837607032,
+        88.63411927506733
+      ],
+      "estimate": 84.92686865764549,
+      "participants": 80
+    },
+    "spread_entropy/0.01/block_30": {
+      "ci95": [
+        67.26556377217508,
+        72.14753224634742
+      ],
+      "estimate": 69.76011728260336,
+      "participants": 80
+    },
+    "spread_entropy/0.01/block_30/gain": {
+      "ci95": [
+        -3.2777590963015513,
+        -1.194474426846361
+      ],
+      "estimate": -2.206814784792966,
+      "participants": 80
+    },
+    "spread_entropy/0.01/block_30/harm": {
+      "ci95": [
+        0.43561718749999995,
+        0.6084375000000002
+      ],
+      "estimate": 0.5218749999999999,
+      "participants": 80
+    },
+    "spread_entropy/0.01/block_30/stage_0": {
+      "ci95": [
+        80.94433815323879,
+        85.79755332775295
+      ],
+      "estimate": 83.42502028047997,
+      "participants": 80
+    },
+    "spread_entropy/0.01/block_30/stage_1": {
+      "ci95": [
+        28.35472951864454,
+        37.033408667882505
+      ],
+      "estimate": 32.644514922359534,
+      "participants": 80
+    },
+    "spread_entropy/0.01/block_30/stage_2": {
+      "ci95": [
+        85.29302531870488,
+        88.55472760967713
+      ],
+      "estimate": 87.04183566437737,
+      "participants": 80
+    },
+    "spread_entropy/0.01/block_30/stage_3": {
+      "ci95": [
+        57.864165711348406,
+        71.69525392067294
+      ],
+      "estimate": 64.9581978360657,
+      "participants": 80
+    },
+    "spread_entropy/0.01/block_30/stage_4": {
+      "ci95": [
+        76.01539104871307,
+        85.04070433084412
+      ],
+      "estimate": 80.73101770973423,
+      "participants": 80
+    },
+    "spread_entropy/0.01/hybrid": {
+      "ci95": [
+        71.69076195223138,
+        76.35959041427006
+      ],
+      "estimate": 74.08728845439153,
+      "participants": 80
+    },
+    "spread_entropy/0.01/hybrid-deferral": {
+      "ci95": [
+        -1.8203251534441207,
+        0.15903345206806851
+      ],
+      "estimate": -0.8266626670039905,
+      "participants": 80
+    },
+    "spread_entropy/0.125/block_0": {
+      "ci95": [
+        71.24244548951673,
+        75.6266178103687
+      ],
+      "estimate": 73.52661946075094,
+      "participants": 80
+    },
+    "spread_entropy/0.125/block_0/gain": {
+      "ci95": [
+        0.02180891849079736,
+        0.987327792855903
+      ],
+      "estimate": 0.5066271671366723,
+      "participants": 80
+    },
+    "spread_entropy/0.125/block_0/harm": {
+      "ci95": [
+        0.10906250000000002,
+        0.25656249999999997
+      ],
+      "estimate": 0.179375,
+      "participants": 80
+    },
+    "spread_entropy/0.125/block_0/stage_0": {
+      "ci95": [
+        83.2185643833206,
+        87.74947394429786
+      ],
+      "estimate": 85.60412847985717,
+      "participants": 80
+    },
+    "spread_entropy/0.125/block_0/stage_1": {
+      "ci95": [
+        36.53761765592537,
+        43.29587875246974
+      ],
+      "estimate": 39.90114834784332,
+      "participants": 80
+    },
+    "spread_entropy/0.125/block_0/stage_2": {
+      "ci95": [
+        85.34312766123672,
+        88.34052524225767
+      ],
+      "estimate": 86.97939159002189,
+      "participants": 80
+    },
+    "spread_entropy/0.125/block_0/stage_3": {
+      "ci95": [
+        61.733168487902205,
+        73.9880822574558
+      ],
+      "estimate": 68.08830349935513,
+      "participants": 80
+    },
+    "spread_entropy/0.125/block_0/stage_4": {
+      "ci95": [
+        83.13603855623205,
+        90.37005968210396
+      ],
+      "estimate": 87.06012538667714,
+      "participants": 80
+    },
+    "spread_entropy/0.125/block_30": {
+      "ci95": [
+        69.75114508098808,
+        74.33173813109177
+      ],
+      "estimate": 72.13978034572871,
+      "participants": 80
+    },
+    "spread_entropy/0.125/block_30/gain": {
+      "ci95": [
+        -0.32766996012420396,
+        0.6629714602524159
+      ],
+      "estimate": 0.17284827833237826,
+      "participants": 80
+    },
+    "spread_entropy/0.125/block_30/harm": {
+      "ci95": [
+        0.195625,
+        0.33812499999999995
+      ],
+      "estimate": 0.2640625,
+      "participants": 80
+    },
+    "spread_entropy/0.125/block_30/stage_0": {
+      "ci95": [
+        82.29848946193442,
+        87.13850019210395
+      ],
+      "estimate": 84.8438338617734,
+      "participants": 80
+    },
+    "spread_entropy/0.125/block_30/stage_1": {
+      "ci95": [
+        35.60473124909814,
+        43.235327069834135
+      ],
+      "estimate": 39.395639384597374,
+      "participants": 80
+    },
+    "spread_entropy/0.125/block_30/stage_2": {
+      "ci95": [
+        85.00445352739062,
+        88.1372352752071
+      ],
+      "estimate": 86.7043434790218,
+      "participants": 80
+    },
+    "spread_entropy/0.125/block_30/stage_3": {
+      "ci95": [
+        59.893571562067066,
+        72.50599684373508
+      ],
+      "estimate": 66.41470646887407,
+      "participants": 80
+    },
+    "spread_entropy/0.125/block_30/stage_4": {
+      "ci95": [
+        78.63407936356253,
+        87.55663121737942
+      ],
+      "estimate": 83.34037853437685,
+      "participants": 80
+    },
+    "spread_entropy/0.125/hybrid": {
+      "ci95": [
+        73.44764486366515,
+        77.74956150384853
+      ],
+      "estimate": 75.6732022103716,
+      "participants": 80
+    },
+    "spread_entropy/0.125/hybrid-deferral": {
+      "ci95": [
+        0.31754714991983274,
+        1.219923783950569
+      ],
+      "estimate": 0.7592510889760745,
+      "participants": 80
+    },
+    "spread_entropy/deferral": {
+      "ci95": [
+        72.66079021468396,
+        77.03353226572189
+      ],
+      "estimate": 74.91395112139551,
+      "participants": 80
+    },
+    "spread_entropy/light-heavy/block_0": {
+      "ci95": [
+        -2.774905887675537,
+        -1.1773028818071987
+      ],
+      "estimate": -1.9614784323774905,
+      "participants": 80
+    },
+    "spread_entropy/light-heavy/block_0/harm": {
+      "ci95": [
+        0.21125000000000002,
+        0.38907031249999996
+      ],
+      "estimate": 0.29781250000000004,
+      "participants": 80
+    },
+    "spread_entropy/light-heavy/block_30": {
+      "ci95": [
+        -3.2164409417590485,
+        -1.5921931767720845
+      ],
+      "estimate": -2.3796630631253444,
+      "participants": 80
+    },
+    "spread_entropy/light-heavy/block_30/harm": {
+      "ci95": [
+        0.1846875,
+        0.3340625
+      ],
+      "estimate": 0.2578125,
+      "participants": 80
+    },
+    "spread_entropy/light-heavy/hybrid": {
+      "ci95": [
+        -2.344960831023766,
+        -0.8487599066420138
+      ],
+      "estimate": -1.585913755980065,
+      "participants": 80
+    },
+    "spread_entropy/missing": {
+      "ci95": [
+        0.8,
+        0.9375
+      ],
+      "estimate": 0.875,
+      "participants": 80
+    }
+  },
+  "DOD-H": {
+    "global_entropy/0.01/block_0": {
+      "ci95": [
+        73.1613271392013,
+        79.57624424996352
+      ],
+      "estimate": 76.51646269623149,
+      "participants": 25
+    },
+    "global_entropy/0.01/block_0/gain": {
+      "ci95": [
+        -3.95410921768274,
+        -0.28891257342811233
+      ],
+      "estimate": -2.065662096642259,
+      "participants": 25
+    },
+    "global_entropy/0.01/block_0/harm": {
+      "ci95": [
+        0.334975,
+        0.7030249999999997
+      ],
+      "estimate": 0.519,
+      "participants": 25
+    },
+    "global_entropy/0.01/block_0/stage_0": {
+      "ci95": [
+        76.1676575980731,
+        86.6893254185592
+      ],
+      "estimate": 81.9339787133351,
+      "participants": 25
+    },
+    "global_entropy/0.01/block_0/stage_1": {
+      "ci95": [
+        35.315179282802475,
+        49.67769400434608
+      ],
+      "estimate": 42.44170361933877,
+      "participants": 25
+    },
+    "global_entropy/0.01/block_0/stage_2": {
+      "ci95": [
+        86.17128058026594,
+        90.10672171564265
+      ],
+      "estimate": 88.23807282230779,
+      "participants": 25
+    },
+    "global_entropy/0.01/block_0/stage_3": {
+      "ci95": [
+        69.95936881221573,
+        85.86135607770467
+      ],
+      "estimate": 79.10723291320807,
+      "participants": 25
+    },
+    "global_entropy/0.01/block_0/stage_4": {
+      "ci95": [
+        87.95799977988703,
+        93.47054015902201
+      ],
+      "estimate": 90.86132541296776,
+      "participants": 25
+    },
+    "global_entropy/0.01/block_30": {
+      "ci95": [
+        71.75127129686166,
+        78.44360414866615
+      ],
+      "estimate": 75.17904119751176,
+      "participants": 25
+    },
+    "global_entropy/0.01/block_30/gain": {
+      "ci95": [
+        -4.640188386526949,
+        -0.4820853627367414
+      ],
+      "estimate": -2.4487055178751014,
+      "participants": 25
+    },
+    "global_entropy/0.01/block_30/harm": {
+      "ci95": [
+        0.33899999999999997,
+        0.6719999999999999
+      ],
+      "estimate": 0.506,
+      "participants": 25
+    },
+    "global_entropy/0.01/block_30/stage_0": {
+      "ci95": [
+        74.89533787196602,
+        85.48125120344523
+      ],
+      "estimate": 80.59457019904197,
+      "participants": 25
+    },
+    "global_entropy/0.01/block_30/stage_1": {
+      "ci95": [
+        33.78566151871435,
+        49.27008522906991
+      ],
+      "estimate": 41.497073248662346,
+      "participants": 25
+    },
+    "global_entropy/0.01/block_30/stage_2": {
+      "ci95": [
+        86.25820840305504,
+        90.07704630225847
+      ],
+      "estimate": 88.22897844786831,
+      "participants": 25
+    },
+    "global_entropy/0.01/block_30/stage_3": {
+      "ci95": [
+        67.90834576007497,
+        84.21300592244863
+      ],
+      "estimate": 77.14786486911551,
+      "participants": 25
+    },
+    "global_entropy/0.01/block_30/stage_4": {
+      "ci95": [
+        84.1846040052314,
+        92.18410562321458
+      ],
+      "estimate": 88.42671922287069,
+      "participants": 25
+    },
+    "global_entropy/0.01/hybrid": {
+      "ci95": [
+        75.57641204917752,
+        81.67536904726398
+      ],
+      "estimate": 78.75921656124366,
+      "participants": 25
+    },
+    "global_entropy/0.01/hybrid-deferral": {
+      "ci95": [
+        -3.4939244773163085,
+        0.1127727986428843
+      ],
+      "estimate": -1.6307092057805033,
+      "participants": 25
+    },
+    "global_entropy/0.125/block_0": {
+      "ci95": [
+        76.03714675921508,
+        81.34231187556327
+      ],
+      "estimate": 78.84115329662721,
+      "participants": 25
+    },
+    "global_entropy/0.125/block_0/gain": {
+      "ci95": [
+        -0.43114676951355735,
+        0.9799930008703059
+      ],
+      "estimate": 0.2590285037534568,
+      "participants": 25
+    },
+    "global_entropy/0.125/block_0/harm": {
+      "ci95": [
+        0.05,
+        0.3
+      ],
+      "estimate": 0.162,
+      "participants": 25
+    },
+    "global_entropy/0.125/block_0/stage_0": {
+      "ci95": [
+        81.75856778778223,
+        88.59398560857375
+      ],
+      "estimate": 85.36653065360834,
+      "participants": 25
+    },
+    "global_entropy/0.125/block_0/stage_1": {
+      "ci95": [
+        43.481777773276214,
+        53.66862040445049
+      ],
+      "estimate": 48.581969907873884,
+      "participants": 25
+    },
+    "global_entropy/0.125/block_0/stage_2": {
+      "ci95": [
+        86.82898212081886,
+        90.16617318323385
+      ],
+      "estimate": 88.54583292988282,
+      "participants": 25
+    },
+    "global_entropy/0.125/block_0/stage_3": {
+      "ci95": [
+        68.94789555500816,
+        86.02380631462022
+      ],
+      "estimate": 78.68782205321956,
+      "participants": 25
+    },
+    "global_entropy/0.125/block_0/stage_4": {
+      "ci95": [
+        90.86341471856231,
+        94.95443482728035
+      ],
+      "estimate": 93.02361093855147,
+      "participants": 25
+    },
+    "global_entropy/0.125/block_30": {
+      "ci95": [
+        75.15959264212005,
+        80.47383986486662
+      ],
+      "estimate": 77.9147223508392,
+      "participants": 25
+    },
+    "global_entropy/0.125/block_30/gain": {
+      "ci95": [
+        -0.6702960780185337,
+        1.2480929534150258
+      ],
+      "estimate": 0.2869756354523303,
+      "participants": 25
+    },
+    "global_entropy/0.125/block_30/harm": {
+      "ci95": [
+        0.098,
+        0.365
+      ],
+      "estimate": 0.225,
+      "participants": 25
+    },
+    "global_entropy/0.125/block_30/stage_0": {
+      "ci95": [
+        81.5191731134078,
+        87.8075859311437
+      ],
+      "estimate": 84.68841639741399,
+      "participants": 25
+    },
+    "global_entropy/0.125/block_30/stage_1": {
+      "ci95": [
+        42.35071374286153,
+        53.81036778661852
+      ],
+      "estimate": 48.107350898515286,
+      "participants": 25
+    },
+    "global_entropy/0.125/block_30/stage_2": {
+      "ci95": [
+        86.56799627749287,
+        90.28009568488852
+      ],
+      "estimate": 88.45803299009125,
+      "participants": 25
+    },
+    "global_entropy/0.125/block_30/stage_3": {
+      "ci95": [
+        67.39356809803543,
+        84.58450676763293
+      ],
+      "estimate": 77.15354822886104,
+      "participants": 25
+    },
+    "global_entropy/0.125/block_30/stage_4": {
+      "ci95": [
+        87.95234050912991,
+        93.95905353113314
+      ],
+      "estimate": 91.16626323931445,
+      "participants": 25
+    },
+    "global_entropy/0.125/hybrid": {
+      "ci95": [
+        77.94755506476487,
+        83.0746662173977
+      ],
+      "estimate": 80.6837710182843,
+      "participants": 25
+    },
+    "global_entropy/0.125/hybrid-deferral": {
+      "ci95": [
+        -0.3132281442787571,
+        0.9687867577147675
+      ],
+      "estimate": 0.2938452512601353,
+      "participants": 25
+    },
+    "global_entropy/deferral": {
+      "ci95": [
+        77.62108471967473,
+        82.80819445424473
+      ],
+      "estimate": 80.38992576702417,
+      "participants": 25
+    },
+    "global_entropy/light-heavy/block_0": {
+      "ci95": [
+        -3.84972334817334,
+        -0.9284390250055039
+      ],
+      "estimate": -2.3246906003957166,
+      "participants": 25
+    },
+    "global_entropy/light-heavy/block_0/harm": {
+      "ci95": [
+        0.198,
+        0.525
+      ],
+      "estimate": 0.35700000000000004,
+      "participants": 25
+    },
+    "global_entropy/light-heavy/block_30": {
+      "ci95": [
+        -4.28341369541795,
+        -1.2965019311657864
+      ],
+      "estimate": -2.7356811533274317,
+      "participants": 25
+    },
+    "global_entropy/light-heavy/block_30/harm": {
+      "ci95": [
+        0.172,
+        0.4010249999999997
+      ],
+      "estimate": 0.281,
+      "participants": 25
+    },
+    "global_entropy/light-heavy/hybrid": {
+      "ci95": [
+        -3.424967294645318,
+        -0.5603700824261315
+      ],
+      "estimate": -1.9245544570406385,
+      "participants": 25
+    },
+    "global_entropy/missing": {
+      "ci95": [
+        0.68,
+        0.96
+      ],
+      "estimate": 0.84,
+      "participants": 25
+    },
+    "random_spread/0.01/block_0": {
+      "ci95": [
+        74.28856840583855,
+        79.87875711217552
+      ],
+      "estimate": 77.27677488522822,
+      "participants": 25
+    },
+    "random_spread/0.01/block_0/gain": {
+      "ci95": [
+        -2.284280614345253,
+        -0.3239361433150288
+      ],
+      "estimate": -1.305349907645529,
+      "participants": 25
+    },
+    "random_spread/0.01/block_0/harm": {
+      "ci95": [
+        0.35700000000000004,
+        0.5770000000000001
+      ],
+      "estimate": 0.46699999999999997,
+      "participants": 25
+    },
+    "random_spread/0.01/block_0/stage_0": {
+      "ci95": [
+        78.79539342854461,
+        87.11731780485648
+      ],
+      "estimate": 83.20563245320356,
+      "participants": 25
+    },
+    "random_spread/0.01/block_0/stage_1": {
+      "ci95": [
+        38.45230498382199,
+        48.717144245795694
+      ],
+      "estimate": 43.64137419705583,
+      "participants": 25
+    },
+    "random_spread/0.01/block_0/stage_2": {
+      "ci95": [
+        87.96831685464441,
+        90.51699315313896
+      ],
+      "estimate": 89.23726900141575,
+      "participants": 25
+    },
+    "random_spread/0.01/block_0/stage_3": {
+      "ci95": [
+        69.99164585688312,
+        86.04795962238089
+      ],
+      "estimate": 79.13508470846932,
+      "participants": 25
+    },
+    "random_spread/0.01/block_0/stage_4": {
+      "ci95": [
+        88.33691907392549,
+        93.67287243996479
+      ],
+      "estimate": 91.16451406599667,
+      "participants": 25
+    },
+    "random_spread/0.01/block_30": {
+      "ci95": [
+        73.04189124304312,
+        78.78983435745981
+      ],
+      "estimate": 76.03304001536094,
+      "participants": 25
+    },
+    "random_spread/0.01/block_30/gain": {
+      "ci95": [
+        -2.820530476581086,
+        -0.4214793367894838
+      ],
+      "estimate": -1.5947067000259265,
+      "participants": 25
+    },
+    "random_spread/0.01/block_30/harm": {
+      "ci95": [
+        0.378975,
+        0.596
+      ],
+      "estimate": 0.48700000000000004,
+      "participants": 25
+    },
+    "random_spread/0.01/block_30/stage_0": {
+      "ci95": [
+        77.68660695334644,
+        85.57309457914141
+      ],
+      "estimate": 81.71591490796567,
+      "participants": 25
+    },
+    "random_spread/0.01/block_30/stage_1": {
+      "ci95": [
+        37.413981744138,
+        49.23641302938654
+      ],
+      "estimate": 43.34777349120164,
+      "participants": 25
+    },
+    "random_spread/0.01/block_30/stage_2": {
+      "ci95": [
+        87.52294920803482,
+        90.58406752813677
+      ],
+      "estimate": 89.10593880846238,
+      "participants": 25
+    },
+    "random_spread/0.01/block_30/stage_3": {
+      "ci95": [
+        67.36374195990818,
+        84.61304577979794
+      ],
+      "estimate": 76.98386753676841,
+      "participants": 25
+    },
+    "random_spread/0.01/block_30/stage_4": {
+      "ci95": [
+        85.0921279471223,
+        92.44621701765303
+      ],
+      "estimate": 89.01170533240658,
+      "participants": 25
+    },
+    "random_spread/0.01/hybrid": {
+      "ci95": [
+        74.47144905045087,
+        79.8886812865009
+      ],
+      "estimate": 77.3761510412137,
+      "participants": 25
+    },
+    "random_spread/0.01/hybrid-deferral": {
+      "ci95": [
+        -1.8629217999136873,
+        -0.03049574425220176
+      ],
+      "estimate": -0.975589769821076,
+      "participants": 25
+    },
+    "random_spread/0.125/block_0": {
+      "ci95": [
+        75.95785354936758,
+        81.30630155177306
+      ],
+      "estimate": 78.80151584095634,
+      "participants": 25
+    },
+    "random_spread/0.125/block_0/gain": {
+      "ci95": [
+        -0.1595367029573955,
+        0.6083158876711456
+      ],
+      "estimate": 0.21939104808259885,
+      "participants": 25
+    },
+    "random_spread/0.125/block_0/harm": {
+      "ci95": [
+        0.063,
+        0.195
+      ],
+      "estimate": 0.125,
+      "participants": 25
+    },
+    "random_spread/0.125/block_0/stage_0": {
+      "ci95": [
+        80.42412980653523,
+        88.16471854475022
+      ],
+      "estimate": 84.49633061040413,
+      "participants": 25
+    },
+    "random_spread/0.125/block_0/stage_1": {
+      "ci95": [
+        44.13444641081361,
+        53.48107501239561
+      ],
+      "estimate": 48.81061182590316,
+      "participants": 25
+    },
+    "random_spread/0.125/block_0/stage_2": {
+      "ci95": [
+        87.48353125366265,
+        90.35620347426338
+      ],
+      "estimate": 88.987625427571,
+      "participants": 25
+    },
+    "random_spread/0.125/block_0/stage_3": {
+      "ci95": [
+        69.13845533464365,
+        86.29802985698652
+      ],
+      "estimate": 78.87608519041184,
+      "participants": 25
+    },
+    "random_spread/0.125/block_0/stage_4": {
+      "ci95": [
+        90.45302003850179,
+        94.87248178831695
+      ],
+      "estimate": 92.83692615049164,
+      "participants": 25
+    },
+    "random_spread/0.125/block_30": {
+      "ci95": [
+        74.89856826032852,
+        80.34582059408154
+      ],
+      "estimate": 77.76745399902602,
+      "participants": 25
+    },
+    "random_spread/0.125/block_30/gain": {
+      "ci95": [
+        -0.3779015404015758,
+        0.6305346229825667
+      ],
+      "estimate": 0.13970728363915724,
+      "participants": 25
+    },
+    "random_spread/0.125/block_30/harm": {
+      "ci95": [
+        0.091,
+        0.253
+      ],
+      "estimate": 0.166,
+      "participants": 25
+    },
+    "random_spread/0.125/block_30/stage_0": {
+      "ci95": [
+        79.81548230055213,
+        87.07501029017375
+      ],
+      "estimate": 83.48146240162998,
+      "participants": 25
+    },
+    "random_spread/0.125/block_30/stage_1": {
+      "ci95": [
+        43.631347402266385,
+        53.68863437349514
+      ],
+      "estimate": 48.65615879714275,
+      "participants": 25
+    },
+    "random_spread/0.125/block_30/stage_2": {
+      "ci95": [
+        87.1103320911751,
+        90.44726072623033
+      ],
+      "estimate": 88.85126248957197,
+      "participants": 25
+    },
+    "random_spread/0.125/block_30/stage_3": {
+      "ci95": [
+        66.9674449282786,
+        84.68070336136456
+      ],
+      "estimate": 76.90531135403371,
+      "participants": 25
+    },
+    "random_spread/0.125/block_30/stage_4": {
+      "ci95": [
+        87.59366270985407,
+        93.79717392301004
+      ],
+      "estimate": 90.9430749527517,
+      "participants": 25
+    },
+    "random_spread/0.125/hybrid": {
+      "ci95": [
+        75.97705841118896,
+        81.16963035113662
+      ],
+      "estimate": 78.7580711418388,
+      "participants": 25
+    },
+    "random_spread/0.125/hybrid-deferral": {
+      "ci95": [
+        0.08404264382741977,
+        0.7872286818829847
+      ],
+      "estimate": 0.4063303308040186,
+      "participants": 25
+    },
+    "random_spread/deferral": {
+      "ci95": [
+        75.5808842601298,
+        80.81020741367955
+      ],
+      "estimate": 78.35174081103479,
+      "participants": 25
+    },
+    "random_spread/light-heavy/block_0": {
+      "ci95": [
+        -2.2398184557916423,
+        -0.8335155370490427
+      ],
+      "estimate": -1.524740955728128,
+      "participants": 25
+    },
+    "random_spread/light-heavy/block_0/harm": {
+      "ci95": [
+        0.267,
+        0.41900000000000004
+      ],
+      "estimate": 0.34199999999999997,
+      "participants": 25
+    },
+    "random_spread/light-heavy/block_30": {
+      "ci95": [
+        -2.5633764113888073,
+        -0.9477549516465611
+      ],
+      "estimate": -1.7344139836650834,
+      "participants": 25
+    },
+    "random_spread/light-heavy/block_30/harm": {
+      "ci95": [
+        0.247,
+        0.398
+      ],
+      "estimate": 0.321,
+      "participants": 25
+    },
+    "random_spread/light-heavy/hybrid": {
+      "ci95": [
+        -2.0481073391382636,
+        -0.7216754874172654
+      ],
+      "estimate": -1.3819201006250947,
+      "participants": 25
+    },
+    "random_spread/missing": {
+      "ci95": [
+        0.7609999999999999,
+        0.8429999999999999
+      ],
+      "estimate": 0.8019999999999999,
+      "participants": 25
+    },
+    "spread_entropy/0.01/block_0": {
+      "ci95": [
+        74.82320061207159,
+        79.9119108628897
+      ],
+      "estimate": 77.45900057168646,
+      "participants": 25
+    },
+    "spread_entropy/0.01/block_0/gain": {
+      "ci95": [
+        -2.276822636604958,
+        0.06881473991354058
+      ],
+      "estimate": -1.1231242211872918,
+      "participants": 25
+    },
+    "spread_entropy/0.01/block_0/harm": {
+      "ci95": [
+        0.29700000000000004,
+        0.6410000000000001
+      ],
+      "estimate": 0.47100000000000003,
+      "participants": 25
+    },
+    "spread_entropy/0.01/block_0/stage_0": {
+      "ci95": [
+        78.04357078207697,
+        86.62164824161617
+      ],
+      "estimate": 82.61050390810422,
+      "participants": 25
+    },
+    "spread_entropy/0.01/block_0/stage_1": {
+      "ci95": [
+        38.09826445333232,
+        50.67189435260514
+      ],
+      "estimate": 44.47539574250843,
+      "participants": 25
+    },
+    "spread_entropy/0.01/block_0/stage_2": {
+      "ci95": [
+        87.36005598575656,
+        90.71042450596111
+      ],
+      "estimate": 89.1410299817458,
+      "participants": 25
+    },
+    "spread_entropy/0.01/block_0/stage_3": {
+      "ci95": [
+        70.17946077942995,
+        86.39651132123764
+      ],
+      "estimate": 79.43315379961825,
+      "participants": 25
+    },
+    "spread_entropy/0.01/block_0/stage_4": {
+      "ci95": [
+        88.9931998544529,
+        94.04127242390155
+      ],
+      "estimate": 91.6349194264556,
+      "participants": 25
+    },
+    "spread_entropy/0.01/block_30": {
+      "ci95": [
+        73.65374649333894,
+        78.98710053704139
+      ],
+      "estimate": 76.3397329437484,
+      "participants": 25
+    },
+    "spread_entropy/0.01/block_30/gain": {
+      "ci95": [
+        -2.7711329012731913,
+        0.07863670878402557
+      ],
+      "estimate": -1.2880137716384708,
+      "participants": 25
+    },
+    "spread_entropy/0.01/block_30/harm": {
+      "ci95": [
+        0.355,
+        0.6679999999999999
+      ],
+      "estimate": 0.513,
+      "participants": 25
+    },
+    "spread_entropy/0.01/block_30/stage_0": {
+      "ci95": [
+        76.77374763084785,
+        85.74941641494071
+      ],
+      "estimate": 81.44985635526831,
+      "participants": 25
+    },
+    "spread_entropy/0.01/block_30/stage_1": {
+      "ci95": [
+        36.86552506182567,
+        51.56886729285907
+      ],
+      "estimate": 44.416038366486994,
+      "participants": 25
+    },
+    "spread_entropy/0.01/block_30/stage_2": {
+      "ci95": [
+        87.39247027206328,
+        90.7339647962449
+      ],
+      "estimate": 89.15815428275644,
+      "participants": 25
+    },
+    "spread_entropy/0.01/block_30/stage_3": {
+      "ci95": [
+        67.7821825352028,
+        84.67715448985292
+      ],
+      "estimate": 77.32717190924441,
+      "participants": 25
+    },
+    "spread_entropy/0.01/block_30/stage_4": {
+      "ci95": [
+        85.69294429015007,
+        92.59139696417847
+      ],
+      "estimate": 89.34744380498582,
+      "participants": 25
+    },
+    "spread_entropy/0.01/hybrid": {
+      "ci95": [
+        76.72013968895438,
+        81.70227773210154
+      ],
+      "estimate": 79.32302174466912,
+      "participants": 25
+    },
+    "spread_entropy/0.01/hybrid-deferral": {
+      "ci95": [
+        -1.578187785432138,
+        0.5285940605161835
+      ],
+      "estimate": -0.5288861865881006,
+      "participants": 25
+    },
+    "spread_entropy/0.125/block_0": {
+      "ci95": [
+        76.35429107511858,
+        81.44460481965791
+      ],
+      "estimate": 79.03758816341148,
+      "participants": 25
+    },
+    "spread_entropy/0.125/block_0/gain": {
+      "ci95": [
+        -0.14959605560937733,
+        1.0751207306714248
+      ],
+      "estimate": 0.45546337053772623,
+      "participants": 25
+    },
+    "spread_entropy/0.125/block_0/harm": {
+      "ci95": [
+        0.012000000000000002,
+        0.223
+      ],
+      "estimate": 0.10399999999999998,
+      "participants": 25
+    },
+    "spread_entropy/0.125/block_0/stage_0": {
+      "ci95": [
+        81.15007099684969,
+        88.36072550629815
+      ],
+      "estimate": 84.97012576989535,
+      "participants": 25
+    },
+    "spread_entropy/0.125/block_0/stage_1": {
+      "ci95": [
+        44.34451905221177,
+        54.253868828656586
+      ],
+      "estimate": 49.34131391932191,
+      "participants": 25
+    },
+    "spread_entropy/0.125/block_0/stage_2": {
+      "ci95": [
+        87.25841685439437,
+        90.52271012123589
+      ],
+      "estimate": 88.97101701389902,
+      "participants": 25
+    },
+    "spread_entropy/0.125/block_0/stage_3": {
+      "ci95": [
+        68.96027546666421,
+        86.4039603162358
+      ],
+      "estimate": 78.89595936318227,
+      "participants": 25
+    },
+    "spread_entropy/0.125/block_0/stage_4": {
+      "ci95": [
+        90.59271404408793,
+        95.07064980615532
+      ],
+      "estimate": 93.00952475075887,
+      "participants": 25
+    },
+    "spread_entropy/0.125/block_30": {
+      "ci95": [
+        75.5947365375799,
+        80.74990948008146
+      ],
+      "estimate": 78.2687134393208,
+      "participants": 25
+    },
+    "spread_entropy/0.125/block_30/gain": {
+      "ci95": [
+        -0.1858779487531317,
+        1.473867994448288
+      ],
+      "estimate": 0.6409667239339458,
+      "participants": 25
+    },
+    "spread_entropy/0.125/block_30/harm": {
+      "ci95": [
+        0.059000000000000004,
+        0.28200000000000003
+      ],
+      "estimate": 0.161,
+      "participants": 25
+    },
+    "spread_entropy/0.125/block_30/stage_0": {
+      "ci95": [
+        80.9534797436578,
+        87.80153186845348
+      ],
+      "estimate": 84.45209172485102,
+      "participants": 25
+    },
+    "spread_entropy/0.125/block_30/stage_1": {
+      "ci95": [
+        44.10716393834776,
+        55.269608369487756
+      ],
+      "estimate": 49.743092109676894,
+      "participants": 25
+    },
+    "spread_entropy/0.125/block_30/stage_2": {
+      "ci95": [
+        86.92939993652595,
+        90.61337753730815
+      ],
+      "estimate": 88.85002846982044,
+      "participants": 25
+    },
+    "spread_entropy/0.125/block_30/stage_3": {
+      "ci95": [
+        67.49269739784405,
+        84.951891581749
+      ],
+      "estimate": 77.40329228615732,
+      "participants": 25
+    },
+    "spread_entropy/0.125/block_30/stage_4": {
+      "ci95": [
+        87.42767792155034,
+        93.8847845111493
+      ],
+      "estimate": 90.89506260609838,
+      "participants": 25
+    },
+    "spread_entropy/0.125/hybrid": {
+      "ci95": [
+        77.85002118110704,
+        82.82127636075073
+      ],
+      "estimate": 80.49051454292294,
+      "participants": 25
+    },
+    "spread_entropy/0.125/hybrid-deferral": {
+      "ci95": [
+        0.14044640336277803,
+        1.1976238891131892
+      ],
+      "estimate": 0.6386066116657338,
+      "participants": 25
+    },
+    "spread_entropy/deferral": {
+      "ci95": [
+        76.99293354443003,
+        82.3746590065718
+      ],
+      "estimate": 79.85190793125722,
+      "participants": 25
+    },
+    "spread_entropy/light-heavy/block_0": {
+      "ci95": [
+        -2.4420558862233817,
+        -0.6695329830518055
+      ],
+      "estimate": -1.5785875917250178,
+      "participants": 25
+    },
+    "spread_entropy/light-heavy/block_0/harm": {
+      "ci95": [
+        0.21,
+        0.532
+      ],
+      "estimate": 0.36700000000000005,
+      "participants": 25
+    },
+    "spread_entropy/light-heavy/block_30": {
+      "ci95": [
+        -2.9305643196541458,
+        -0.945688782622937
+      ],
+      "estimate": -1.9289804955724161,
+      "participants": 25
+    },
+    "spread_entropy/light-heavy/block_30/harm": {
+      "ci95": [
+        0.22299999999999998,
+        0.48900000000000005
+      ],
+      "estimate": 0.35200000000000004,
+      "participants": 25
+    },
+    "spread_entropy/light-heavy/hybrid": {
+      "ci95": [
+        -1.9646843600516157,
+        -0.34753764062487164
+      ],
+      "estimate": -1.1674927982538343,
+      "participants": 25
+    },
+    "spread_entropy/missing": {
+      "ci95": [
+        0.64,
+        0.96
+      ],
+      "estimate": 0.8,
+      "participants": 25
+    }
+  },
+  "DOD-O": {
+    "global_entropy/0.01/block_0": {
+      "ci95": [
+        64.60273359139153,
+        71.29026745879199
+      ],
+      "estimate": 68.10383609957884,
+      "participants": 55
+    },
+    "global_entropy/0.01/block_0/gain": {
+      "ci95": [
+        -4.063986357583567,
+        -0.8002950233420287
+      ],
+      "estimate": -2.3879141489174622,
+      "participants": 55
+    },
+    "global_entropy/0.01/block_0/harm": {
+      "ci95": [
+        0.41363636363636364,
+        0.6636363636363637
+      ],
+      "estimate": 0.5381818181818182,
+      "participants": 55
+    },
+    "global_entropy/0.01/block_0/stage_0": {
+      "ci95": [
+        82.1097837484723,
+        87.46461016146168
+      ],
+      "estimate": 84.9193261361295,
+      "participants": 55
+    },
+    "global_entropy/0.01/block_0/stage_1": {
+      "ci95": [
+        23.21521918649472,
+        33.18144264450152
+      ],
+      "estimate": 28.123881479965313,
+      "participants": 55
+    },
+    "global_entropy/0.01/block_0/stage_2": {
+      "ci95": [
+        81.46951430865788,
+        87.92754252725219
+      ],
+      "estimate": 85.16646787927762,
+      "participants": 55
+    },
+    "global_entropy/0.01/block_0/stage_3": {
+      "ci95": [
+        51.6886251409893,
+        69.28909850875053
+      ],
+      "estimate": 60.72992392047982,
+      "participants": 55
+    },
+    "global_entropy/0.01/block_0/stage_4": {
+      "ci95": [
+        75.42550329078426,
+        86.57253198576926
+      ],
+      "estimate": 81.57958108204198,
+      "participants": 55
+    },
+    "global_entropy/0.01/block_30": {
+      "ci95": [
+        62.17938701886943,
+        69.1263414732884
+      ],
+      "estimate": 65.7726662583901,
+      "participants": 55
+    },
+    "global_entropy/0.01/block_30/gain": {
+      "ci95": [
+        -5.360464179093738,
+        -2.064626372882116
+      ],
+      "estimate": -3.6211682417377826,
+      "participants": 55
+    },
+    "global_entropy/0.01/block_30/harm": {
+      "ci95": [
+        0.5086363636363636,
+        0.7195454545454544
+      ],
+      "estimate": 0.6149999999999999,
+      "participants": 55
+    },
+    "global_entropy/0.01/block_30/stage_0": {
+      "ci95": [
+        79.78562382211281,
+        86.21662146527106
+      ],
+      "estimate": 83.14257247421105,
+      "participants": 55
+    },
+    "global_entropy/0.01/block_30/stage_1": {
+      "ci95": [
+        21.274259222554406,
+        31.839979251303056
+      ],
+      "estimate": 26.47457222033515,
+      "participants": 55
+    },
+    "global_entropy/0.01/block_30/stage_2": {
+      "ci95": [
+        80.59183220756533,
+        87.29958819482114
+      ],
+      "estimate": 84.39355945005698,
+      "participants": 55
+    },
+    "global_entropy/0.01/block_30/stage_3": {
+      "ci95": [
+        49.374929146578616,
+        67.33169604700444
+      ],
+      "estimate": 58.56019654678494,
+      "participants": 55
+    },
+    "global_entropy/0.01/block_30/stage_4": {
+      "ci95": [
+        68.97011630962488,
+        82.53126624261594
+      ],
+      "estimate": 76.29243060056244,
+      "participants": 55
+    },
+    "global_entropy/0.01/hybrid": {
+      "ci95": [
+        67.47113851929717,
+        74.35897708363558
+      ],
+      "estimate": 71.07748172492425,
+      "participants": 55
+    },
+    "global_entropy/0.01/hybrid-deferral": {
+      "ci95": [
+        -3.4051727300788848,
+        -0.3164743355300724
+      ],
+      "estimate": -1.792497142476452,
+      "participants": 55
+    },
+    "global_entropy/0.125/block_0": {
+      "ci95": [
+        67.94049660281512,
+        73.90470893424619
+      ],
+      "estimate": 71.06956379153247,
+      "participants": 55
+    },
+    "global_entropy/0.125/block_0/gain": {
+      "ci95": [
+        -0.16544424719518946,
+        1.3720815047230814
+      ],
+      "estimate": 0.5778135430361746,
+      "participants": 55
+    },
+    "global_entropy/0.125/block_0/harm": {
+      "ci95": [
+        0.15545454545454546,
+        0.37227272727272726
+      ],
+      "estimate": 0.2595454545454546,
+      "participants": 55
+    },
+    "global_entropy/0.125/block_0/stage_0": {
+      "ci95": [
+        82.9326803097551,
+        88.762059119106
+      ],
+      "estimate": 86.03896791199796,
+      "participants": 55
+    },
+    "global_entropy/0.125/block_0/stage_1": {
+      "ci95": [
+        31.786893840600953,
+        40.54333167284636
+      ],
+      "estimate": 36.12877228157376,
+      "participants": 55
+    },
+    "global_entropy/0.125/block_0/stage_2": {
+      "ci95": [
+        83.60655385672563,
+        87.80521695296036
+      ],
+      "estimate": 85.85799743306312,
+      "participants": 55
+    },
+    "global_entropy/0.125/block_0/stage_3": {
+      "ci95": [
+        54.86208019668647,
+        70.5465850209928
+      ],
+      "estimate": 62.96441118952964,
+      "participants": 55
+    },
+    "global_entropy/0.125/block_0/stage_4": {
+      "ci95": [
+        78.60421896161635,
+        88.9635714726319
+      ],
+      "estimate": 84.35767014149798,
+      "participants": 55
+    },
+    "global_entropy/0.125/block_30": {
+      "ci95": [
+        66.04025205947643,
+        72.22259398279127
+      ],
+      "estimate": 69.25258771306368,
+      "participants": 55
+    },
+    "global_entropy/0.125/block_30/gain": {
+      "ci95": [
+        -0.7864732959360464,
+        0.4735920436772682
+      ],
+      "estimate": -0.1412467870642263,
+      "participants": 55
+    },
+    "global_entropy/0.125/block_30/harm": {
+      "ci95": [
+        0.24681818181818183,
+        0.43318181818181817
+      ],
+      "estimate": 0.3381818181818182,
+      "participants": 55
+    },
+    "global_entropy/0.125/block_30/stage_0": {
+      "ci95": [
+        81.52577690151377,
+        87.85874757411112
+      ],
+      "estimate": 84.88523381368141,
+      "participants": 55
+    },
+    "global_entropy/0.125/block_30/stage_1": {
+      "ci95": [
+        30.399305162385506,
+        40.022708785882834
+      ],
+      "estimate": 35.13954505490704,
+      "participants": 55
+    },
+    "global_entropy/0.125/block_30/stage_2": {
+      "ci95": [
+        83.08538291055034,
+        87.46490723365582
+      ],
+      "estimate": 85.43389610054744,
+      "participants": 55
+    },
+    "global_entropy/0.125/block_30/stage_3": {
+      "ci95": [
+        52.53087604530481,
+        69.0602703445778
+      ],
+      "estimate": 61.04890092800943,
+      "participants": 55
+    },
+    "global_entropy/0.125/block_30/stage_4": {
+      "ci95": [
+        72.60437310077377,
+        85.68365276115122
+      ],
+      "estimate": 79.75536266817302,
+      "participants": 55
+    },
+    "global_entropy/0.125/hybrid": {
+      "ci95": [
+        70.43501516043641,
+        76.53635133980217
+      ],
+      "estimate": 73.62526027523384,
+      "participants": 55
+    },
+    "global_entropy/0.125/hybrid-deferral": {
+      "ci95": [
+        0.0857246568118152,
+        1.4558194766267545
+      ],
+      "estimate": 0.7552814078331299,
+      "participants": 55
+    },
+    "global_entropy/deferral": {
+      "ci95": [
+        69.70250142087896,
+        75.74212577578008
+      ],
+      "estimate": 72.8699788674007,
+      "participants": 55
+    },
+    "global_entropy/light-heavy/block_0": {
+      "ci95": [
+        -4.392403995807901,
+        -1.6015544992367639
+      ],
+      "estimate": -2.9657276919536373,
+      "participants": 55
+    },
+    "global_entropy/light-heavy/block_0/harm": {
+      "ci95": [
+        0.1609090909090909,
+        0.4031818181818182
+      ],
+      "estimate": 0.2786363636363636,
+      "participants": 55
+    },
+    "global_entropy/light-heavy/block_30": {
+      "ci95": [
+        -4.950948174363376,
+        -2.1550226471878173
+      ],
+      "estimate": -3.4799214546735557,
+      "participants": 55
+    },
+    "global_entropy/light-heavy/block_30/harm": {
+      "ci95": [
+        0.1704545454545455,
+        0.3868181818181818
+      ],
+      "estimate": 0.2768181818181818,
+      "participants": 55
+    },
+    "global_entropy/light-heavy/hybrid": {
+      "ci95": [
+        -3.9057728250557004,
+        -1.2781667501493088
+      ],
+      "estimate": -2.547778550309582,
+      "participants": 55
+    },
+    "global_entropy/missing": {
+      "ci95": [
+        0.9454545454545454,
+        1.0
+      ],
+      "estimate": 0.9818181818181818,
+      "participants": 55
+    },
+    "random_spread/0.01/block_0": {
+      "ci95": [
+        66.75264661372354,
+        72.55937290594048
+      ],
+      "estimate": 69.79495590189528,
+      "participants": 55
+    },
+    "random_spread/0.01/block_0/gain": {
+      "ci95": [
+        -1.432464252414377,
+        0.07247944055681893
+      ],
+      "estimate": -0.6967943466010547,
+      "participants": 55
+    },
+    "random_spread/0.01/block_0/harm": {
+      "ci95": [
+        0.35589772727272717,
+        0.49318181818181817
+      ],
+      "estimate": 0.4231818181818182,
+      "participants": 55
+    },
+    "random_spread/0.01/block_0/stage_0": {
+      "ci95": [
+        83.51883840827239,
+        88.18739291941684
+      ],
+      "estimate": 85.96641854367985,
+      "participants": 55
+    },
+    "random_spread/0.01/block_0/stage_1": {
+      "ci95": [
+        27.950557984152212,
+        35.47297096646962
+      ],
+      "estimate": 31.69949365399444,
+      "participants": 55
+    },
+    "random_spread/0.01/block_0/stage_2": {
+      "ci95": [
+        84.91921645124914,
+        88.42002312564522
+      ],
+      "estimate": 86.76667463086171,
+      "participants": 55
+    },
+    "random_spread/0.01/block_0/stage_3": {
+      "ci95": [
+        53.94439981085799,
+        70.3416470540331
+      ],
+      "estimate": 62.383510131810496,
+      "participants": 55
+    },
+    "random_spread/0.01/block_0/stage_4": {
+      "ci95": [
+        76.00382133547943,
+        87.21804957093642
+      ],
+      "estimate": 82.15868254912976,
+      "participants": 55
+    },
+    "random_spread/0.01/block_30": {
+      "ci95": [
+        64.92831104083831,
+        70.8556507434635
+      ],
+      "estimate": 68.00676580004045,
+      "participants": 55
+    },
+    "random_spread/0.01/block_30/gain": {
+      "ci95": [
+        -2.208108799988065,
+        -0.5715793729276194
+      ],
+      "estimate": -1.3870687000874355,
+      "participants": 55
+    },
+    "random_spread/0.01/block_30/harm": {
+      "ci95": [
+        0.40636363636363637,
+        0.5286363636363636
+      ],
+      "estimate": 0.46772727272727277,
+      "participants": 55
+    },
+    "random_spread/0.01/block_30/stage_0": {
+      "ci95": [
+        81.90373329674213,
+        87.39045203564923
+      ],
+      "estimate": 84.74788256919045,
+      "participants": 55
+    },
+    "random_spread/0.01/block_30/stage_1": {
+      "ci95": [
+        26.534771805205683,
+        34.88817883485101
+      ],
+      "estimate": 30.72778254778158,
+      "participants": 55
+    },
+    "random_spread/0.01/block_30/stage_2": {
+      "ci95": [
+        84.36793039675668,
+        88.01957132661111
+      ],
+      "estimate": 86.3076485930342,
+      "participants": 55
+    },
+    "random_spread/0.01/block_30/stage_3": {
+      "ci95": [
+        51.64051536851318,
+        68.56294872721944
+      ],
+      "estimate": 60.31429243347668,
+      "participants": 55
+    },
+    "random_spread/0.01/block_30/stage_4": {
+      "ci95": [
+        70.80961176184296,
+        84.02103305867067
+      ],
+      "estimate": 77.93622285671934,
+      "participants": 55
+    },
+    "random_spread/0.01/hybrid": {
+      "ci95": [
+        67.76221723095655,
+        73.36215518100131
+      ],
+      "estimate": 70.69487814224335,
+      "participants": 55
+    },
+    "random_spread/0.01/hybrid-deferral": {
+      "ci95": [
+        -0.6219505630533315,
+        0.8973449349666376
+      ],
+      "estimate": 0.10830349593635405,
+      "participants": 55
+    },
+    "random_spread/0.125/block_0": {
+      "ci95": [
+        68.2102446037177,
+        74.02661898695291
+      ],
+      "estimate": 71.26511753902331,
+      "participants": 55
+    },
+    "random_spread/0.125/block_0/gain": {
+      "ci95": [
+        0.4255360942781137,
+        1.1416292492667275
+      ],
+      "estimate": 0.7733672905269952,
+      "participants": 55
+    },
+    "random_spread/0.125/block_0/harm": {
+      "ci95": [
+        0.08,
+        0.1681931818181817
+      ],
+      "estimate": 0.12181818181818183,
+      "participants": 55
+    },
+    "random_spread/0.125/block_0/stage_0": {
+      "ci95": [
+        82.50856866573791,
+        88.15231276479814
+      ],
+      "estimate": 85.48315171855522,
+      "participants": 55
+    },
+    "random_spread/0.125/block_0/stage_1": {
+      "ci95": [
+        32.96165972654956,
+        40.779563723277505
+      ],
+      "estimate": 36.847260293706334,
+      "participants": 55
+    },
+    "random_spread/0.125/block_0/stage_2": {
+      "ci95": [
+        84.03500595512617,
+        87.8069093227294
+      ],
+      "estimate": 86.07444899824917,
+      "participants": 55
+    },
+    "random_spread/0.125/block_0/stage_3": {
+      "ci95": [
+        56.344582165941105,
+        71.79027672208944
+      ],
+      "estimate": 64.3501559268984,
+      "participants": 55
+    },
+    "random_spread/0.125/block_0/stage_4": {
+      "ci95": [
+        77.72155645687097,
+        88.31360728647205
+      ],
+      "estimate": 83.57057075770742,
+      "participants": 55
+    },
+    "random_spread/0.125/block_30": {
+      "ci95": [
+        66.83777921540678,
+        72.67185697074773
+      ],
+      "estimate": 69.87880766078345,
+      "participants": 55
+    },
+    "random_spread/0.125/block_30/gain": {
+      "ci95": [
+        0.14038634676962433,
+        0.8490829110866518
+      ],
+      "estimate": 0.48497316065555973,
+      "participants": 55
+    },
+    "random_spread/0.125/block_30/harm": {
+      "ci95": [
+        0.1295340909090909,
+        0.23409090909090907
+      ],
+      "estimate": 0.17954545454545462,
+      "participants": 55
+    },
+    "random_spread/0.125/block_30/stage_0": {
+      "ci95": [
+        81.6365739735191,
+        87.65330464109734
+      ],
+      "estimate": 84.77260694232679,
+      "participants": 55
+    },
+    "random_spread/0.125/block_30/stage_1": {
+      "ci95": [
+        31.99683823708962,
+        40.510918440597116
+      ],
+      "estimate": 36.23738681091742,
+      "participants": 55
+    },
+    "random_spread/0.125/block_30/stage_2": {
+      "ci95": [
+        83.63022095484685,
+        87.64170887088834
+      ],
+      "estimate": 85.80256316965738,
+      "participants": 55
+    },
+    "random_spread/0.125/block_30/stage_3": {
+      "ci95": [
+        54.19443717451229,
+        70.36279029956397
+      ],
+      "estimate": 62.49383167854441,
+      "participants": 55
+    },
+    "random_spread/0.125/block_30/stage_4": {
+      "ci95": [
+        73.36571722415712,
+        85.7090069944046
+      ],
+      "estimate": 80.08764970247131,
+      "participants": 55
+    },
+    "random_spread/0.125/hybrid": {
+      "ci95": [
+        68.68470965404425,
+        74.312694563856
+      ],
+      "estimate": 71.62708385932895,
+      "participants": 55
+    },
+    "random_spread/0.125/hybrid-deferral": {
+      "ci95": [
+        0.7085156484472972,
+        1.4006641207637371
+      ],
+      "estimate": 1.04050921302195,
+      "participants": 55
+    },
+    "random_spread/deferral": {
+      "ci95": [
+        67.5434447433325,
+        73.3834870980637
+      ],
+      "estimate": 70.586574646307,
+      "participants": 55
+    },
+    "random_spread/light-heavy/block_0": {
+      "ci95": [
+        -2.022069003510651,
+        -0.9334243018573726
+      ],
+      "estimate": -1.4701616371280501,
+      "participants": 55
+    },
+    "random_spread/light-heavy/block_0/harm": {
+      "ci95": [
+        0.2545454545454546,
+        0.3495454545454545
+      ],
+      "estimate": 0.30136363636363633,
+      "participants": 55
+    },
+    "random_spread/light-heavy/block_30": {
+      "ci95": [
+        -2.5431826108170656,
+        -1.2447081905760788
+      ],
+      "estimate": -1.8720418607429958,
+      "participants": 55
+    },
+    "random_spread/light-heavy/block_30/harm": {
+      "ci95": [
+        0.23681818181818182,
+        0.34136363636363626
+      ],
+      "estimate": 0.2881818181818182,
+      "participants": 55
+    },
+    "random_spread/light-heavy/hybrid": {
+      "ci95": [
+        -1.4730795876743896,
+        -0.3790427789094336
+      ],
+      "estimate": -0.932205717085596,
+      "participants": 55
+    },
+    "random_spread/missing": {
+      "ci95": [
+        0.8122727272727273,
+        0.8745454545454546
+      ],
+      "estimate": 0.844090909090909,
+      "participants": 55
+    },
+    "spread_entropy/0.01/block_0": {
+      "ci95": [
+        65.52863994245976,
+        72.02262562589735
+      ],
+      "estimate": 68.88611396323117,
+      "participants": 55
+    },
+    "spread_entropy/0.01/block_0/gain": {
+      "ci95": [
+        -3.079114378465801,
+        -0.18877685834117972
+      ],
+      "estimate": -1.6056362852651487,
+      "participants": 55
+    },
+    "spread_entropy/0.01/block_0/harm": {
+      "ci95": [
+        0.3572727272727273,
+        0.6036363636363636
+      ],
+      "estimate": 0.48,
+      "participants": 55
+    },
+    "spread_entropy/0.01/block_0/stage_0": {
+      "ci95": [
+        83.43049511298496,
+        88.11526943267273
+      ],
+      "estimate": 85.85048357123185,
+      "participants": 55
+    },
+    "spread_entropy/0.01/block_0/stage_1": {
+      "ci95": [
+        24.15759899963989,
+        34.187247758240176
+      ],
+      "estimate": 29.08071963382963,
+      "participants": 55
+    },
+    "spread_entropy/0.01/block_0/stage_2": {
+      "ci95": [
+        84.50494265105506,
+        88.53401040714019
+      ],
+      "estimate": 86.65575567936904,
+      "participants": 55
+    },
+    "spread_entropy/0.01/block_0/stage_3": {
+      "ci95": [
+        51.65637003531671,
+        69.88123867998242
+      ],
+      "estimate": 60.96585625990257,
+      "participants": 55
+    },
+    "spread_entropy/0.01/block_0/stage_4": {
+      "ci95": [
+        75.48486031429242,
+        86.94218568071439
+      ],
+      "estimate": 81.87775467182271,
+      "participants": 55
+    },
+    "spread_entropy/0.01/block_30": {
+      "ci95": [
+        63.32783215525051,
+        70.04158767485924
+      ],
+      "estimate": 66.76938289117379,
+      "participants": 55
+    },
+    "spread_entropy/0.01/block_30/gain": {
+      "ci95": [
+        -4.065635750948262,
+        -1.2830082837147407
+      ],
+      "estimate": -2.6244516089541006,
+      "participants": 55
+    },
+    "spread_entropy/0.01/block_30/harm": {
+      "ci95": [
+        0.4186363636363637,
+        0.6304545454545455
+      ],
+      "estimate": 0.5259090909090908,
+      "participants": 55
+    },
+    "spread_entropy/0.01/block_30/stage_0": {
+      "ci95": [
+        81.37857055841656,
+        87.12375133285799
+      ],
+      "estimate": 84.32282206466708,
+      "participants": 55
+    },
+    "spread_entropy/0.01/block_30/stage_1": {
+      "ci95": [
+        22.03083539129252,
+        32.68415120108753
+      ],
+      "estimate": 27.29382244775614,
+      "participants": 55
+    },
+    "spread_entropy/0.01/block_30/stage_2": {
+      "ci95": [
+        83.74130083989446,
+        88.13831908380372
+      ],
+      "estimate": 86.07987265602326,
+      "participants": 55
+    },
+    "spread_entropy/0.01/block_30/stage_3": {
+      "ci95": [
+        50.07983492703001,
+        68.29813111505695
+      ],
+      "estimate": 59.33593689371173,
+      "participants": 55
+    },
+    "spread_entropy/0.01/block_30/stage_4": {
+      "ci95": [
+        69.81585303028878,
+        82.76137969949175
+      ],
+      "estimate": 76.81446039371077,
+      "participants": 55
+    },
+    "spread_entropy/0.01/hybrid": {
+      "ci95": [
+        68.46431934631978,
+        74.79622542792261
+      ],
+      "estimate": 71.70740968608354,
+      "participants": 55
+    },
+    "spread_entropy/0.01/hybrid-deferral": {
+      "ci95": [
+        -2.348953838465732,
+        0.3528151564871687
+      ],
+      "estimate": -0.9620156126475766,
+      "participants": 55
+    },
+    "spread_entropy/0.125/block_0": {
+      "ci95": [
+        67.91623986033463,
+        73.82651879658621
+      ],
+      "estimate": 71.02163368681433,
+      "participants": 55
+    },
+    "spread_entropy/0.125/block_0/gain": {
+      "ci95": [
+        -0.11900534672561992,
+        1.1784142410381604
+      ],
+      "estimate": 0.5298834383180114,
+      "participants": 55
+    },
+    "spread_entropy/0.125/block_0/harm": {
+      "ci95": [
+        0.12090909090909091,
+        0.3131931818181817
+      ],
+      "estimate": 0.21363636363636362,
+      "participants": 55
+    },
+    "spread_entropy/0.125/block_0/stage_0": {
+      "ci95": [
+        82.8836772034048,
+        88.56183952283915
+      ],
+      "estimate": 85.89231152983982,
+      "participants": 55
+    },
+    "spread_entropy/0.125/block_0/stage_1": {
+      "ci95": [
+        31.24571237543432,
+        40.05299418977917
+      ],
+      "estimate": 35.61016399717123,
+      "participants": 55
+    },
+    "spread_entropy/0.125/block_0/stage_2": {
+      "ci95": [
+        83.85872971598303,
+        87.93489263760542
+      ],
+      "estimate": 86.07410730644139,
+      "participants": 55
+    },
+    "spread_entropy/0.125/block_0/stage_3": {
+      "ci95": [
+        54.975673100700206,
+        70.92858551326131
+      ],
+      "estimate": 63.17573265216099,
+      "participants": 55
+    },
+    "spread_entropy/0.125/block_0/stage_4": {
+      "ci95": [
+        78.57050740931399,
+        88.97704991027044
+      ],
+      "estimate": 84.35585294845818,
+      "participants": 55
+    },
+    "spread_entropy/0.125/block_30": {
+      "ci95": [
+        66.14105986987768,
+        72.31287874589066
+      ],
+      "estimate": 69.3539016668232,
+      "participants": 55
+    },
+    "spread_entropy/0.125/block_30/gain": {
+      "ci95": [
+        -0.6649948085885271,
+        0.6022826912255674
+      ],
+      "estimate": -0.03993283330469791,
+      "participants": 55
+    },
+    "spread_entropy/0.125/block_30/harm": {
+      "ci95": [
+        0.22272727272727272,
+        0.4013636363636364
+      ],
+      "estimate": 0.31090909090909086,
+      "participants": 55
+    },
+    "spread_entropy/0.125/block_30/stage_0": {
+      "ci95": [
+        81.75472317222,
+        87.97232750604635
+      ],
+      "estimate": 85.0218984694654,
+      "participants": 55
+    },
+    "spread_entropy/0.125/block_30/stage_1": {
+      "ci95": [
+        29.915721354188538,
+        39.60099821238548
+      ],
+      "estimate": 34.6922517822885,
+      "participants": 55
+    },
+    "spread_entropy/0.125/block_30/stage_2": {
+      "ci95": [
+        83.43716242921646,
+        87.63070193919987
+      ],
+      "estimate": 85.72903211956789,
+      "participants": 55
+    },
+    "spread_entropy/0.125/block_30/stage_3": {
+      "ci95": [
+        52.86846626518277,
+        69.48471741952544
+      ],
+      "estimate": 61.41989473374531,
+      "participants": 55
+    },
+    "spread_entropy/0.125/block_30/stage_4": {
+      "ci95": [
+        72.77920399431558,
+        85.74696976992881
+      ],
+      "estimate": 79.90643122904889,
+      "participants": 55
+    },
+    "spread_entropy/0.125/hybrid": {
+      "ci95": [
+        70.48951759234649,
+        76.26245017689862
+      ],
+      "estimate": 73.48351478648462,
+      "participants": 55
+    },
+    "spread_entropy/0.125/hybrid-deferral": {
+      "ci95": [
+        0.21667311013077484,
+        1.42962492954119
+      ],
+      "estimate": 0.8140894877535021,
+      "participants": 55
+    },
+    "spread_entropy/deferral": {
+      "ci95": [
+        69.59080253588827,
+        75.49702404541488
+      ],
+      "estimate": 72.66942529873111,
+      "participants": 55
+    },
+    "spread_entropy/light-heavy/block_0": {
+      "ci95": [
+        -3.256921282700947,
+        -1.05912558092392
+      ],
+      "estimate": -2.1355197235831604,
+      "participants": 55
+    },
+    "spread_entropy/light-heavy/block_0/harm": {
+      "ci95": [
+        0.1609090909090909,
+        0.3759090909090909
+      ],
+      "estimate": 0.26636363636363636,
+      "participants": 55
+    },
+    "spread_entropy/light-heavy/block_30": {
+      "ci95": [
+        -3.721593293655136,
+        -1.5502231897867769
+      ],
+      "estimate": -2.5845187756494026,
+      "participants": 55
+    },
+    "spread_entropy/light-heavy/block_30/harm": {
+      "ci95": [
+        0.12545454545454546,
+        0.3086477272727271
+      ],
+      "estimate": 0.215,
+      "participants": 55
+    },
+    "spread_entropy/light-heavy/hybrid": {
+      "ci95": [
+        -2.816683615563584,
+        -0.7835454741588567
+      ],
+      "estimate": -1.7761051004010788,
+      "participants": 55
+    },
+    "spread_entropy/missing": {
+      "ci95": [
+        0.8363636363636363,
+        0.9818181818181818
+      ],
+      "estimate": 0.9090909090909091,
+      "participants": 55
+    }
+  },
+  "HMC-50": {
+    "global_entropy/0.01/block_0": {
+      "ci95": [
+        64.2223099805392,
+        69.74448856705784
+      ],
+      "estimate": 67.11898302404893,
+      "participants": 50
+    },
+    "global_entropy/0.01/block_0/gain": {
+      "ci95": [
+        -4.23738697763566,
+        -0.5030449118348902
+      ],
+      "estimate": -2.305526999935677,
+      "participants": 50
+    },
+    "global_entropy/0.01/block_0/harm": {
+      "ci95": [
+        0.4165,
+        0.6829999999999999
+      ],
+      "estimate": 0.5505,
+      "participants": 50
+    },
+    "global_entropy/0.01/block_0/stage_0": {
+      "ci95": [
+        77.37770336379174,
+        83.22925122369058
+      ],
+      "estimate": 80.38904951709601,
+      "participants": 50
+    },
+    "global_entropy/0.01/block_0/stage_1": {
+      "ci95": [
+        29.90758793670313,
+        39.7728740180438
+      ],
+      "estimate": 34.93895871655856,
+      "participants": 50
+    },
+    "global_entropy/0.01/block_0/stage_2": {
+      "ci95": [
+        72.06401790823396,
+        79.29212848522958
+      ],
+      "estimate": 75.89393097341492,
+      "participants": 50
+    },
+    "global_entropy/0.01/block_0/stage_3": {
+      "ci95": [
+        58.111801216073644,
+        72.14593972828699
+      ],
+      "estimate": 65.38007534752656,
+      "participants": 50
+    },
+    "global_entropy/0.01/block_0/stage_4": {
+      "ci95": [
+        72.16837871962124,
+        84.82438913339591
+      ],
+      "estimate": 78.9929005656486,
+      "participants": 50
+    },
+    "global_entropy/0.01/block_30": {
+      "ci95": [
+        62.62095034887996,
+        68.41593671318344
+      ],
+      "estimate": 65.60794227742994,
+      "participants": 50
+    },
+    "global_entropy/0.01/block_30/gain": {
+      "ci95": [
+        -5.148027698305493,
+        -1.1218387192197112
+      ],
+      "estimate": -3.055094393510535,
+      "participants": 50
+    },
+    "global_entropy/0.01/block_30/harm": {
+      "ci95": [
+        0.4279875,
+        0.674
+      ],
+      "estimate": 0.552,
+      "participants": 50
+    },
+    "global_entropy/0.01/block_30/stage_0": {
+      "ci95": [
+        76.89841035972907,
+        83.42733949976652
+      ],
+      "estimate": 80.26320042114826,
+      "participants": 50
+    },
+    "global_entropy/0.01/block_30/stage_1": {
+      "ci95": [
+        28.770911478572703,
+        39.055679575811794
+      ],
+      "estimate": 34.00688933039581,
+      "participants": 50
+    },
+    "global_entropy/0.01/block_30/stage_2": {
+      "ci95": [
+        70.18007782142803,
+        78.01170289824121
+      ],
+      "estimate": 74.3114138046075,
+      "participants": 50
+    },
+    "global_entropy/0.01/block_30/stage_3": {
+      "ci95": [
+        56.000901587531814,
+        69.98837567773532
+      ],
+      "estimate": 63.233685308291086,
+      "participants": 50
+    },
+    "global_entropy/0.01/block_30/stage_4": {
+      "ci95": [
+        69.3132416462816,
+        82.04811584773925
+      ],
+      "estimate": 76.22452252270702,
+      "participants": 50
+    },
+    "global_entropy/0.01/hybrid": {
+      "ci95": [
+        66.72049872449165,
+        72.28928224628453
+      ],
+      "estimate": 69.6475739407367,
+      "participants": 50
+    },
+    "global_entropy/0.01/hybrid-deferral": {
+      "ci95": [
+        -4.5465395466922205,
+        -0.7252413309024378
+      ],
+      "estimate": -2.5468539518048434,
+      "participants": 50
+    },
+    "global_entropy/0.125/block_0": {
+      "ci95": [
+        67.60524900493158,
+        71.90445350894026
+      ],
+      "estimate": 69.78547817849045,
+      "participants": 50
+    },
+    "global_entropy/0.125/block_0/gain": {
+      "ci95": [
+        -0.3918775876441977,
+        1.1309566585990882
+      ],
+      "estimate": 0.3609681545058475,
+      "participants": 50
+    },
+    "global_entropy/0.125/block_0/harm": {
+      "ci95": [
+        0.18,
+        0.4125
+      ],
+      "estimate": 0.294,
+      "participants": 50
+    },
+    "global_entropy/0.125/block_0/stage_0": {
+      "ci95": [
+        75.91203584496023,
+        82.65966812089492
+      ],
+      "estimate": 79.35031343250424,
+      "participants": 50
+    },
+    "global_entropy/0.125/block_0/stage_1": {
+      "ci95": [
+        30.167275139416944,
+        39.16601385570281
+      ],
+      "estimate": 34.73557683944533,
+      "participants": 50
+    },
+    "global_entropy/0.125/block_0/stage_2": {
+      "ci95": [
+        77.94518889377618,
+        82.7982068216248
+      ],
+      "estimate": 80.49630124672235,
+      "participants": 50
+    },
+    "global_entropy/0.125/block_0/stage_3": {
+      "ci95": [
+        65.32706461851978,
+        77.76888539739144
+      ],
+      "estimate": 71.87066209595386,
+      "participants": 50
+    },
+    "global_entropy/0.125/block_0/stage_4": {
+      "ci95": [
+        76.96895932865051,
+        86.9548073424363
+      ],
+      "estimate": 82.4745372778265,
+      "participants": 50
+    },
+    "global_entropy/0.125/block_30": {
+      "ci95": [
+        66.55340294056641,
+        70.99612793738203
+      ],
+      "estimate": 68.81701217099676,
+      "participants": 50
+    },
+    "global_entropy/0.125/block_30/gain": {
+      "ci95": [
+        -0.7690573464724056,
+        1.023709127451585
+      ],
+      "estimate": 0.1539755000563014,
+      "participants": 50
+    },
+    "global_entropy/0.125/block_30/harm": {
+      "ci95": [
+        0.19450000000000003,
+        0.4275
+      ],
+      "estimate": 0.30699999999999994,
+      "participants": 50
+    },
+    "global_entropy/0.125/block_30/stage_0": {
+      "ci95": [
+        76.04639770239633,
+        83.16811502144228
+      ],
+      "estimate": 79.73684985205814,
+      "participants": 50
+    },
+    "global_entropy/0.125/block_30/stage_1": {
+      "ci95": [
+        30.044639651096887,
+        39.29737488007543
+      ],
+      "estimate": 34.74654733641129,
+      "participants": 50
+    },
+    "global_entropy/0.125/block_30/stage_2": {
+      "ci95": [
+        76.18104852633891,
+        82.08296399311
+      ],
+      "estimate": 79.31256213398923,
+      "participants": 50
+    },
+    "global_entropy/0.125/block_30/stage_3": {
+      "ci95": [
+        63.3903544704444,
+        75.85356179709908
+      ],
+      "estimate": 69.89948944131017,
+      "participants": 50
+    },
+    "global_entropy/0.125/block_30/stage_4": {
+      "ci95": [
+        74.68672810902375,
+        85.17655396134505
+      ],
+      "estimate": 80.38961209121499,
+      "participants": 50
+    },
+    "global_entropy/0.125/hybrid": {
+      "ci95": [
+        70.3557882535362,
+        74.55508140860053
+      ],
+      "estimate": 72.53363462120214,
+      "participants": 50
+    },
+    "global_entropy/0.125/hybrid-deferral": {
+      "ci95": [
+        -0.32926624688320516,
+        1.0005850211213136
+      ],
+      "estimate": 0.33920672866057333,
+      "participants": 50
+    },
+    "global_entropy/deferral": {
+      "ci95": [
+        69.91552984923213,
+        74.3515293142977
+      ],
+      "estimate": 72.19442789254154,
+      "participants": 50
+    },
+    "global_entropy/light-heavy/block_0": {
+      "ci95": [
+        -4.1440208384655115,
+        -1.2745272218127501
+      ],
+      "estimate": -2.666495154441524,
+      "participants": 50
+    },
+    "global_entropy/light-heavy/block_0/harm": {
+      "ci95": [
+        0.145,
+        0.37151249999999986
+      ],
+      "estimate": 0.2565,
+      "participants": 50
+    },
+    "global_entropy/light-heavy/block_30": {
+      "ci95": [
+        -4.690193081881402,
+        -1.8105540497904202
+      ],
+      "estimate": -3.209069893566836,
+      "participants": 50
+    },
+    "global_entropy/light-heavy/block_30/harm": {
+      "ci95": [
+        0.15200000000000002,
+        0.3440000000000001
+      ],
+      "estimate": 0.24500000000000002,
+      "participants": 50
+    },
+    "global_entropy/light-heavy/hybrid": {
+      "ci95": [
+        -4.564688370819313,
+        -1.416959709477405
+      ],
+      "estimate": -2.8860606804654174,
+      "participants": 50
+    },
+    "global_entropy/missing": {
+      "ci95": [
+        0.78,
+        0.96
+      ],
+      "estimate": 0.88,
+      "participants": 50
+    },
+    "random_spread/0.01/block_0": {
+      "ci95": [
+        67.88822710986813,
+        71.94840368283397
+      ],
+      "estimate": 69.99117547328302,
+      "participants": 50
+    },
+    "random_spread/0.01/block_0/gain": {
+      "ci95": [
+        -0.5033871643366015,
+        1.6572543359346152
+      ],
+      "estimate": 0.5666654492984231,
+      "participants": 50
+    },
+    "random_spread/0.01/block_0/harm": {
+      "ci95": [
+        0.28650000000000003,
+        0.42100000000000004
+      ],
+      "estimate": 0.353,
+      "participants": 50
+    },
+    "random_spread/0.01/block_0/stage_0": {
+      "ci95": [
+        77.73590184134098,
+        83.68771555607177
+      ],
+      "estimate": 80.8213199410768,
+      "participants": 50
+    },
+    "random_spread/0.01/block_0/stage_1": {
+      "ci95": [
+        32.452820097545015,
+        39.69660475918156
+      ],
+      "estimate": 36.13151324499285,
+      "participants": 50
+    },
+    "random_spread/0.01/block_0/stage_2": {
+      "ci95": [
+        75.52480781127171,
+        80.96327946228222
+      ],
+      "estimate": 78.41398325572739,
+      "participants": 50
+    },
+    "random_spread/0.01/block_0/stage_3": {
+      "ci95": [
+        69.05702177570585,
+        79.0215915455284
+      ],
+      "estimate": 74.31120272928354,
+      "participants": 50
+    },
+    "random_spread/0.01/block_0/stage_4": {
+      "ci95": [
+        74.45155917203554,
+        85.12693690228102
+      ],
+      "estimate": 80.27785819533457,
+      "participants": 50
+    },
+    "random_spread/0.01/block_30": {
+      "ci95": [
+        66.78884238357483,
+        71.02243928423493
+      ],
+      "estimate": 68.96522165136028,
+      "participants": 50
+    },
+    "random_spread/0.01/block_30/gain": {
+      "ci95": [
+        -0.9226542846753885,
+        1.504374855587766
+      ],
+      "estimate": 0.30218498041981506,
+      "participants": 50
+    },
+    "random_spread/0.01/block_30/harm": {
+      "ci95": [
+        0.2929875,
+        0.42300000000000004
+      ],
+      "estimate": 0.35650000000000004,
+      "participants": 50
+    },
+    "random_spread/0.01/block_30/stage_0": {
+      "ci95": [
+        77.53853943344402,
+        84.17821218173742
+      ],
+      "estimate": 80.97004777722098,
+      "participants": 50
+    },
+    "random_spread/0.01/block_30/stage_1": {
+      "ci95": [
+        32.35481958739975,
+        39.668556426636016
+      ],
+      "estimate": 36.08089836519955,
+      "participants": 50
+    },
+    "random_spread/0.01/block_30/stage_2": {
+      "ci95": [
+        73.95869601297035,
+        79.97855731830573
+      ],
+      "estimate": 77.10796332434138,
+      "participants": 50
+    },
+    "random_spread/0.01/block_30/stage_3": {
+      "ci95": [
+        67.10941029191201,
+        77.58388031127143
+      ],
+      "estimate": 72.60860558829525,
+      "participants": 50
+    },
+    "random_spread/0.01/block_30/stage_4": {
+      "ci95": [
+        72.10010987255077,
+        83.16285479913158
+      ],
+      "estimate": 78.05859320174423,
+      "participants": 50
+    },
+    "random_spread/0.01/hybrid": {
+      "ci95": [
+        68.8653492653686,
+        72.7567049718542
+      ],
+      "estimate": 70.88797705196262,
+      "participants": 50
+    },
+    "random_spread/0.01/hybrid-deferral": {
+      "ci95": [
+        -0.5682799509141401,
+        1.4792936228214608
+      ],
+      "estimate": 0.456583009600724,
+      "participants": 50
+    },
+    "random_spread/0.125/block_0": {
+      "ci95": [
+        68.42180399986897,
+        72.3831162536043
+      ],
+      "estimate": 70.44155326383628,
+      "participants": 50
+    },
+    "random_spread/0.125/block_0/gain": {
+      "ci95": [
+        0.5030985607228792,
+        1.586817799103137
+      ],
+      "estimate": 1.0170432398516644,
+      "participants": 50
+    },
+    "random_spread/0.125/block_0/harm": {
+      "ci95": [
+        0.08700000000000001,
+        0.17051249999999984
+      ],
+      "estimate": 0.12649999999999997,
+      "participants": 50
+    },
+    "random_spread/0.125/block_0/stage_0": {
+      "ci95": [
+        75.26248645452978,
+        82.21718341302274
+      ],
+      "estimate": 78.80312014643332,
+      "participants": 50
+    },
+    "random_spread/0.125/block_0/stage_1": {
+      "ci95": [
+        31.557973420333816,
+        39.063967363667466
+      ],
+      "estimate": 35.33274131089543,
+      "participants": 50
+    },
+    "random_spread/0.125/block_0/stage_2": {
+      "ci95": [
+        78.3317745849613,
+        82.84524610508767
+      ],
+      "estimate": 80.66692662651359,
+      "participants": 50
+    },
+    "random_spread/0.125/block_0/stage_3": {
+      "ci95": [
+        70.03177298803703,
+        80.59748801965706
+      ],
+      "estimate": 75.6466719456346,
+      "participants": 50
+    },
+    "random_spread/0.125/block_0/stage_4": {
+      "ci95": [
+        76.23767519501168,
+        86.29340068038991
+      ],
+      "estimate": 81.75830628970442,
+      "participants": 50
+    },
+    "random_spread/0.125/block_30": {
+      "ci95": [
+        67.63331567861098,
+        71.60918456872574
+      ],
+      "estimate": 69.66561422217158,
+      "participants": 50
+    },
+    "random_spread/0.125/block_30/gain": {
+      "ci95": [
+        0.4462059323641482,
+        1.5720081043567062
+      ],
+      "estimate": 1.002577551231117,
+      "participants": 50
+    },
+    "random_spread/0.125/block_30/harm": {
+      "ci95": [
+        0.109,
+        0.1975
+      ],
+      "estimate": 0.151,
+      "participants": 50
+    },
+    "random_spread/0.125/block_30/stage_0": {
+      "ci95": [
+        75.31137508748941,
+        82.82305100289877
+      ],
+      "estimate": 79.22139286300882,
+      "participants": 50
+    },
+    "random_spread/0.125/block_30/stage_1": {
+      "ci95": [
+        31.422476554158308,
+        39.29152562887734
+      ],
+      "estimate": 35.33965379326803,
+      "participants": 50
+    },
+    "random_spread/0.125/block_30/stage_2": {
+      "ci95": [
+        76.69391395962904,
+        82.08433394660753
+      ],
+      "estimate": 79.5433485375502,
+      "participants": 50
+    },
+    "random_spread/0.125/block_30/stage_3": {
+      "ci95": [
+        68.14154821120817,
+        79.00722828622511
+      ],
+      "estimate": 73.84247373085596,
+      "participants": 50
+    },
+    "random_spread/0.125/block_30/stage_4": {
+      "ci95": [
+        74.8530757794667,
+        84.96550598171243
+      ],
+      "estimate": 80.3812021861749,
+      "participants": 50
+    },
+    "random_spread/0.125/hybrid": {
+      "ci95": [
+        69.46971163360134,
+        73.27057560790988
+      ],
+      "estimate": 71.40973944435767,
+      "participants": 50
+    },
+    "random_spread/0.125/hybrid-deferral": {
+      "ci95": [
+        0.5628649413073578,
+        1.4433825227736974
+      ],
+      "estimate": 0.9783454019957968,
+      "participants": 50
+    },
+    "random_spread/deferral": {
+      "ci95": [
+        68.29495078659309,
+        72.4974593929773
+      ],
+      "estimate": 70.43139404236189,
+      "participants": 50
+    },
+    "random_spread/light-heavy/block_0": {
+      "ci95": [
+        -1.1442081618390103,
+        0.23280596195141404
+      ],
+      "estimate": -0.4503777905532415,
+      "participants": 50
+    },
+    "random_spread/light-heavy/block_0/harm": {
+      "ci95": [
+        0.17600000000000002,
+        0.27949999999999997
+      ],
+      "estimate": 0.22650000000000003,
+      "participants": 50
+    },
+    "random_spread/light-heavy/block_30": {
+      "ci95": [
+        -1.5162896914311088,
+        0.09375005521270899
+      ],
+      "estimate": -0.700392570811302,
+      "participants": 50
+    },
+    "random_spread/light-heavy/block_30/harm": {
+      "ci95": [
+        0.16149999999999998,
+        0.25199999999999995
+      ],
+      "estimate": 0.20549999999999996,
+      "participants": 50
+    },
+    "random_spread/light-heavy/hybrid": {
+      "ci95": [
+        -1.266910643167435,
+        0.19557558455173962
+      ],
+      "estimate": -0.5217623923950728,
+      "participants": 50
+    },
+    "random_spread/missing": {
+      "ci95": [
+        0.7134999999999999,
+        0.7855
+      ],
+      "estimate": 0.7494999999999998,
+      "participants": 50
+    },
+    "spread_entropy/0.01/block_0": {
+      "ci95": [
+        65.1340016093343,
+        70.45154611580307
+      ],
+      "estimate": 67.90624179217245,
+      "participants": 50
+    },
+    "spread_entropy/0.01/block_0/gain": {
+      "ci95": [
+        -3.3232721147998023,
+        0.19800584978765062
+      ],
+      "estimate": -1.518268231812156,
+      "participants": 50
+    },
+    "spread_entropy/0.01/block_0/harm": {
+      "ci95": [
+        0.344,
+        0.6075124999999999
+      ],
+      "estimate": 0.473,
+      "participants": 50
+    },
+    "spread_entropy/0.01/block_0/stage_0": {
+      "ci95": [
+        78.60643744304643,
+        84.33960183400907
+      ],
+      "estimate": 81.58615500309901,
+      "participants": 50
+    },
+    "spread_entropy/0.01/block_0/stage_1": {
+      "ci95": [
+        31.641630129555132,
+        41.03857214819861
+      ],
+      "estimate": 36.428444669559745,
+      "participants": 50
+    },
+    "spread_entropy/0.01/block_0/stage_2": {
+      "ci95": [
+        73.84265318679024,
+        79.83087754497487
+      ],
+      "estimate": 76.99238678799763,
+      "participants": 50
+    },
+    "spread_entropy/0.01/block_0/stage_3": {
+      "ci95": [
+        56.89757139179159,
+        71.11827923120133
+      ],
+      "estimate": 64.26316073474712,
+      "participants": 50
+    },
+    "spread_entropy/0.01/block_0/stage_4": {
+      "ci95": [
+        74.11010488010307,
+        85.388480828337
+      ],
+      "estimate": 80.26106176545875,
+      "participants": 50
+    },
+    "spread_entropy/0.01/block_30": {
+      "ci95": [
+        63.738006254006024,
+        69.37608432882462
+      ],
+      "estimate": 66.65839140962942,
+      "participants": 50
+    },
+    "spread_entropy/0.01/block_30/gain": {
+      "ci95": [
+        -4.007818630866215,
+        -0.11304854659565022
+      ],
+      "estimate": -2.0046452613110515,
+      "participants": 50
+    },
+    "spread_entropy/0.01/block_30/harm": {
+      "ci95": [
+        0.366,
+        0.61
+      ],
+      "estimate": 0.4865,
+      "participants": 50
+    },
+    "spread_entropy/0.01/block_30/stage_0": {
+      "ci95": [
+        78.58489250689243,
+        84.82647888983227
+      ],
+      "estimate": 81.81790803824214,
+      "participants": 50
+    },
+    "spread_entropy/0.01/block_30/stage_1": {
+      "ci95": [
+        31.66350087260515,
+        41.22873564103049
+      ],
+      "estimate": 36.57208061134774,
+      "participants": 50
+    },
+    "spread_entropy/0.01/block_30/stage_2": {
+      "ci95": [
+        71.86091608665673,
+        78.68941740652836
+      ],
+      "estimate": 75.44759873692554,
+      "participants": 50
+    },
+    "spread_entropy/0.01/block_30/stage_3": {
+      "ci95": [
+        54.556059602373196,
+        68.84023304878554
+      ],
+      "estimate": 61.916707792165234,
+      "participants": 50
+    },
+    "spread_entropy/0.01/block_30/stage_4": {
+      "ci95": [
+        71.41041381419352,
+        82.70281652283045
+      ],
+      "estimate": 77.53766186946642,
+      "participants": 50
+    },
+    "spread_entropy/0.01/hybrid": {
+      "ci95": [
+        67.87788140678987,
+        73.15495389135192
+      ],
+      "estimate": 70.6492807637959,
+      "participants": 50
+    },
+    "spread_entropy/0.01/hybrid-deferral": {
+      "ci95": [
+        -3.0645549863429027,
+        0.35465988581186075
+      ],
+      "estimate": -1.3046667735735877,
+      "participants": 50
+    },
+    "spread_entropy/0.125/block_0": {
+      "ci95": [
+        67.49936299486676,
+        71.83537856020178
+      ],
+      "estimate": 69.70602409784925,
+      "participants": 50
+    },
+    "spread_entropy/0.125/block_0/gain": {
+      "ci95": [
+        -0.5232589572875529,
+        1.0504086706641322
+      ],
+      "estimate": 0.2815140738646373,
+      "participants": 50
+    },
+    "spread_entropy/0.125/block_0/harm": {
+      "ci95": [
+        0.1495,
+        0.384
+      ],
+      "estimate": 0.264,
+      "participants": 50
+    },
+    "spread_entropy/0.125/block_0/stage_0": {
+      "ci95": [
+        76.32298183130725,
+        83.04494977034831
+      ],
+      "estimate": 79.75121915176338,
+      "participants": 50
+    },
+    "spread_entropy/0.125/block_0/stage_1": {
+      "ci95": [
+        30.12537220461853,
+        39.06258850755574
+      ],
+      "estimate": 34.61098797539298,
+      "participants": 50
+    },
+    "spread_entropy/0.125/block_0/stage_2": {
+      "ci95": [
+        78.02947538037878,
+        82.98892706726362
+      ],
+      "estimate": 80.61807111238244,
+      "participants": 50
+    },
+    "spread_entropy/0.125/block_0/stage_3": {
+      "ci95": [
+        64.48250637434288,
+        77.4368779482143
+      ],
+      "estimate": 71.29235626163185,
+      "participants": 50
+    },
+    "spread_entropy/0.125/block_0/stage_4": {
+      "ci95": [
+        76.74221179905268,
+        86.8431939400177
+      ],
+      "estimate": 82.25748598807554,
+      "participants": 50
+    },
+    "spread_entropy/0.125/block_30": {
+      "ci95": [
+        66.45027249803657,
+        70.90816459811278
+      ],
+      "estimate": 68.7335982813549,
+      "participants": 50
+    },
+    "spread_entropy/0.125/block_30/gain": {
+      "ci95": [
+        -0.9267334453150079,
+        0.999102596889461
+      ],
+      "estimate": 0.07056161041444149,
+      "participants": 50
+    },
+    "spread_entropy/0.125/block_30/harm": {
+      "ci95": [
+        0.19149999999999998,
+        0.4215
+      ],
+      "estimate": 0.304,
+      "participants": 50
+    },
+    "spread_entropy/0.125/block_30/stage_0": {
+      "ci95": [
+        76.40325842909675,
+        83.71331734634131
+      ],
+      "estimate": 80.219160609605,
+      "participants": 50
+    },
+    "spread_entropy/0.125/block_30/stage_1": {
+      "ci95": [
+        29.46526989276316,
+        38.53391826730415
+      ],
+      "estimate": 34.06209099610599,
+      "participants": 50
+    },
+    "spread_entropy/0.125/block_30/stage_2": {
+      "ci95": [
+        76.27803691711364,
+        82.24957579801055
+      ],
+      "estimate": 79.45943389003041,
+      "participants": 50
+    },
+    "spread_entropy/0.125/block_30/stage_3": {
+      "ci95": [
+        62.74511947411496,
+        75.58112601077151
+      ],
+      "estimate": 69.39250783092872,
+      "participants": 50
+    },
+    "spread_entropy/0.125/block_30/stage_4": {
+      "ci95": [
+        74.97677210440445,
+        85.22487478484568
+      ],
+      "estimate": 80.53479808010442,
+      "participants": 50
+    },
+    "spread_entropy/0.125/hybrid": {
+      "ci95": [
+        70.195839793294,
+        74.50150128979845
+      ],
+      "estimate": 72.41298192379848,
+      "participants": 50
+    },
+    "spread_entropy/0.125/hybrid-deferral": {
+      "ci95": [
+        -0.2860910765238256,
+        1.1570148178979713
+      ],
+      "estimate": 0.45903438642898775,
+      "participants": 50
+    },
+    "spread_entropy/deferral": {
+      "ci95": [
+        69.69096286850439,
+        74.1240227373356
+      ],
+      "estimate": 71.95394753736949,
+      "participants": 50
+    },
+    "spread_entropy/light-heavy/block_0": {
+      "ci95": [
+        -3.078831080166177,
+        -0.5758157926909956
+      ],
+      "estimate": -1.7997823056767934,
+      "participants": 50
+    },
+    "spread_entropy/light-heavy/block_0/harm": {
+      "ci95": [
+        0.0915,
+        0.3330124999999998
+      ],
+      "estimate": 0.209,
+      "participants": 50
+    },
+    "spread_entropy/light-heavy/block_30": {
+      "ci95": [
+        -3.38745758581583,
+        -0.7827086037448883
+      ],
+      "estimate": -2.0752068717254932,
+      "participants": 50
+    },
+    "spread_entropy/light-heavy/block_30/harm": {
+      "ci95": [
+        0.0875,
+        0.2825
+      ],
+      "estimate": 0.1825,
+      "participants": 50
+    },
+    "spread_entropy/light-heavy/hybrid": {
+      "ci95": [
+        -2.9986982704631266,
+        -0.5747040172944782
+      ],
+      "estimate": -1.7637011600025756,
+      "participants": 50
+    },
+    "spread_entropy/missing": {
+      "ci95": [
+        0.82,
+        0.98
+      ],
+      "estimate": 0.9,
+      "participants": 50
+    }
+  },
+  "ISRUC-41": {
+    "global_entropy/0.01/block_0": {
+      "ci95": [
+        66.50693708397795,
+        73.12281933364397
+      ],
+      "estimate": 69.94051146778652,
+      "participants": 41
+    },
+    "global_entropy/0.01/block_0/gain": {
+      "ci95": [
+        0.7586263192572578,
+        3.749683855378374
+      ],
+      "estimate": 2.2555832043971074,
+      "participants": 41
+    },
+    "global_entropy/0.01/block_0/harm": {
+      "ci95": [
+        0.12560975609756098,
+        0.3701219512195122
+      ],
+      "estimate": 0.24146341463414636,
+      "participants": 41
+    },
+    "global_entropy/0.01/block_0/stage_0": {
+      "ci95": [
+        78.31152076393357,
+        85.45005454812234
+      ],
+      "estimate": 82.01441198286949,
+      "participants": 41
+    },
+    "global_entropy/0.01/block_0/stage_1": {
+      "ci95": [
+        28.509995579927153,
+        39.31530068710153
+      ],
+      "estimate": 33.94560806424457,
+      "participants": 41
+    },
+    "global_entropy/0.01/block_0/stage_2": {
+      "ci95": [
+        73.73161049314584,
+        80.42336938254529
+      ],
+      "estimate": 77.2226621119026,
+      "participants": 41
+    },
+    "global_entropy/0.01/block_0/stage_3": {
+      "ci95": [
+        76.22141827484919,
+        84.61168656473669
+      ],
+      "estimate": 80.68047703324346,
+      "participants": 41
+    },
+    "global_entropy/0.01/block_0/stage_4": {
+      "ci95": [
+        68.32369923952722,
+        82.41688134429589
+      ],
+      "estimate": 75.83939814667255,
+      "participants": 41
+    },
+    "global_entropy/0.01/block_30": {
+      "ci95": [
+        64.06239324333637,
+        71.9209319319954
+      ],
+      "estimate": 68.14821264580392,
+      "participants": 41
+    },
+    "global_entropy/0.01/block_30/gain": {
+      "ci95": [
+        0.32752799607506267,
+        3.5701841610147453
+      ],
+      "estimate": 1.939673201500876,
+      "participants": 41
+    },
+    "global_entropy/0.01/block_30/harm": {
+      "ci95": [
+        0.18841463414634146,
+        0.42012195121951224
+      ],
+      "estimate": 0.30000000000000004,
+      "participants": 41
+    },
+    "global_entropy/0.01/block_30/stage_0": {
+      "ci95": [
+        76.79398464868476,
+        85.32766834327745
+      ],
+      "estimate": 81.16363589434043,
+      "participants": 41
+    },
+    "global_entropy/0.01/block_30/stage_1": {
+      "ci95": [
+        29.057852739840982,
+        40.18057720520782
+      ],
+      "estimate": 34.677110171264964,
+      "participants": 41
+    },
+    "global_entropy/0.01/block_30/stage_2": {
+      "ci95": [
+        71.93684440854,
+        79.84154322624259
+      ],
+      "estimate": 76.10017336003314,
+      "participants": 41
+    },
+    "global_entropy/0.01/block_30/stage_3": {
+      "ci95": [
+        69.14513124046135,
+        82.54095710879002
+      ],
+      "estimate": 76.31572950319514,
+      "participants": 41
+    },
+    "global_entropy/0.01/block_30/stage_4": {
+      "ci95": [
+        64.98869594412925,
+        79.20867924025153
+      ],
+      "estimate": 72.48441430018603,
+      "participants": 41
+    },
+    "global_entropy/0.01/hybrid": {
+      "ci95": [
+        69.60205817436334,
+        75.99940576479283
+      ],
+      "estimate": 72.89845768393378,
+      "participants": 41
+    },
+    "global_entropy/0.01/hybrid-deferral": {
+      "ci95": [
+        -0.0984706056844743,
+        2.2596679510571422
+      ],
+      "estimate": 1.071492479737821,
+      "participants": 41
+    },
+    "global_entropy/0.125/block_0": {
+      "ci95": [
+        66.16977917892798,
+        72.42228100395481
+      ],
+      "estimate": 69.38243561064515,
+      "participants": 41
+    },
+    "global_entropy/0.125/block_0/gain": {
+      "ci95": [
+        0.9930495158210213,
+        2.4242591809915184
+      ],
+      "estimate": 1.6975073472557183,
+      "participants": 41
+    },
+    "global_entropy/0.125/block_0/harm": {
+      "ci95": [
+        0.0012195121951219512,
+        0.1457317073170732
+      ],
+      "estimate": 0.06585365853658537,
+      "participants": 41
+    },
+    "global_entropy/0.125/block_0/stage_0": {
+      "ci95": [
+        77.26593427099506,
+        84.84258736915709
+      ],
+      "estimate": 81.16600471667756,
+      "participants": 41
+    },
+    "global_entropy/0.125/block_0/stage_1": {
+      "ci95": [
+        22.70610274803501,
+        31.815557063923986
+      ],
+      "estimate": 27.181230127621053,
+      "participants": 41
+    },
+    "global_entropy/0.125/block_0/stage_2": {
+      "ci95": [
+        75.667899855847,
+        81.7150191095415
+      ],
+      "estimate": 78.820689567006,
+      "participants": 41
+    },
+    "global_entropy/0.125/block_0/stage_3": {
+      "ci95": [
+        78.70928562677136,
+        87.56964809705937
+      ],
+      "estimate": 83.51248506109188,
+      "participants": 41
+    },
+    "global_entropy/0.125/block_0/stage_4": {
+      "ci95": [
+        68.09865685615225,
+        83.20771670355599
+      ],
+      "estimate": 76.23176858082918,
+      "participants": 41
+    },
+    "global_entropy/0.125/block_30": {
+      "ci95": [
+        64.11496751848449,
+        71.25894334019034
+      ],
+      "estimate": 67.82471530279226,
+      "participants": 41
+    },
+    "global_entropy/0.125/block_30/gain": {
+      "ci95": [
+        0.8724725083738325,
+        2.3834836401246036
+      ],
+      "estimate": 1.6161758584891954,
+      "participants": 41
+    },
+    "global_entropy/0.125/block_30/harm": {
+      "ci95": [
+        0.04085365853658536,
+        0.18841463414634146
+      ],
+      "estimate": 0.10670731707317073,
+      "participants": 41
+    },
+    "global_entropy/0.125/block_30/stage_0": {
+      "ci95": [
+        76.82748917343088,
+        84.92757263403483
+      ],
+      "estimate": 80.97230523833574,
+      "participants": 41
+    },
+    "global_entropy/0.125/block_30/stage_1": {
+      "ci95": [
+        22.08255898515302,
+        31.75654249490018
+      ],
+      "estimate": 26.847716024330754,
+      "participants": 41
+    },
+    "global_entropy/0.125/block_30/stage_2": {
+      "ci95": [
+        74.05082262224589,
+        81.43291618224659
+      ],
+      "estimate": 77.9170739554209,
+      "participants": 41
+    },
+    "global_entropy/0.125/block_30/stage_3": {
+      "ci95": [
+        73.27678885011174,
+        85.93088877088984
+      ],
+      "estimate": 80.0935433766958,
+      "participants": 41
+    },
+    "global_entropy/0.125/block_30/stage_4": {
+      "ci95": [
+        65.07151790375893,
+        80.42789796922203
+      ],
+      "estimate": 73.29293791917813,
+      "participants": 41
+    },
+    "global_entropy/0.125/hybrid": {
+      "ci95": [
+        70.04490767701213,
+        76.00880353020345
+      ],
+      "estimate": 73.08686492828467,
+      "participants": 41
+    },
+    "global_entropy/0.125/hybrid-deferral": {
+      "ci95": [
+        0.7060004689286299,
+        1.8248007902177636
+      ],
+      "estimate": 1.2598997240887062,
+      "participants": 41
+    },
+    "global_entropy/deferral": {
+      "ci95": [
+        68.89464687203646,
+        74.64385980549754
+      ],
+      "estimate": 71.82696520419596,
+      "participants": 41
+    },
+    "global_entropy/light-heavy/block_0": {
+      "ci95": [
+        -0.4181790670333808,
+        1.5543564642636754
+      ],
+      "estimate": 0.5580758571413893,
+      "participants": 41
+    },
+    "global_entropy/light-heavy/block_0/harm": {
+      "ci95": [
+        0.07804878048780489,
+        0.28841463414634144
+      ],
+      "estimate": 0.175609756097561,
+      "participants": 41
+    },
+    "global_entropy/light-heavy/block_30": {
+      "ci95": [
+        -0.7838575819730433,
+        1.4692636776006296
+      ],
+      "estimate": 0.3234973430116806,
+      "participants": 41
+    },
+    "global_entropy/light-heavy/block_30/harm": {
+      "ci95": [
+        0.10059451219512197,
+        0.29574695121951194
+      ],
+      "estimate": 0.19329268292682927,
+      "participants": 41
+    },
+    "global_entropy/light-heavy/hybrid": {
+      "ci95": [
+        -1.0028622988680465,
+        0.6381818881996161
+      ],
+      "estimate": -0.1884072443508852,
+      "participants": 41
+    },
+    "global_entropy/missing": {
+      "ci95": [
+        0.8048780487804879,
+        0.975609756097561
+      ],
+      "estimate": 0.9024390243902439,
+      "participants": 41
+    },
+    "random_spread/0.01/block_0": {
+      "ci95": [
+        66.51053006782001,
+        72.53114788504337
+      ],
+      "estimate": 69.60729272432364,
+      "participants": 41
+    },
+    "random_spread/0.01/block_0/gain": {
+      "ci95": [
+        0.9639095447306006,
+        2.8391873503837726
+      ],
+      "estimate": 1.922364460934225,
+      "participants": 41
+    },
+    "random_spread/0.01/block_0/harm": {
+      "ci95": [
+        0.175609756097561,
+        0.29207317073170735
+      ],
+      "estimate": 0.23048780487804882,
+      "participants": 41
+    },
+    "random_spread/0.01/block_0/stage_0": {
+      "ci95": [
+        78.24560007563207,
+        84.8572384054299
+      ],
+      "estimate": 81.64601326605568,
+      "participants": 41
+    },
+    "random_spread/0.01/block_0/stage_1": {
+      "ci95": [
+        29.044870173527308,
+        37.02637270134383
+      ],
+      "estimate": 32.984460226806846,
+      "participants": 41
+    },
+    "random_spread/0.01/block_0/stage_2": {
+      "ci95": [
+        73.58437621136241,
+        79.81763833292935
+      ],
+      "estimate": 76.85082184615716,
+      "participants": 41
+    },
+    "random_spread/0.01/block_0/stage_3": {
+      "ci95": [
+        75.99312957719982,
+        85.88120849379474
+      ],
+      "estimate": 81.44024362447428,
+      "participants": 41
+    },
+    "random_spread/0.01/block_0/stage_4": {
+      "ci95": [
+        67.38193924165061,
+        81.80106454999122
+      ],
+      "estimate": 75.11492465812427,
+      "participants": 41
+    },
+    "random_spread/0.01/block_30": {
+      "ci95": [
+        64.28740481479475,
+        71.3074066146919
+      ],
+      "estimate": 67.96273321719947,
+      "participants": 41
+    },
+    "random_spread/0.01/block_30/gain": {
+      "ci95": [
+        0.7476358555072599,
+        2.7183101398780622
+      ],
+      "estimate": 1.7541937728964008,
+      "participants": 41
+    },
+    "random_spread/0.01/block_30/harm": {
+      "ci95": [
+        0.20426829268292682,
+        0.33294207317073155
+      ],
+      "estimate": 0.26646341463414625,
+      "participants": 41
+    },
+    "random_spread/0.01/block_30/stage_0": {
+      "ci95": [
+        77.30546663810203,
+        85.00585760169304
+      ],
+      "estimate": 81.24370090662961,
+      "participants": 41
+    },
+    "random_spread/0.01/block_30/stage_1": {
+      "ci95": [
+        28.949139640855776,
+        36.86246214228379
+      ],
+      "estimate": 32.85060403316694,
+      "participants": 41
+    },
+    "random_spread/0.01/block_30/stage_2": {
+      "ci95": [
+        72.14886108068269,
+        79.44087350105242
+      ],
+      "estimate": 75.99825394664111,
+      "participants": 41
+    },
+    "random_spread/0.01/block_30/stage_3": {
+      "ci95": [
+        71.08954326933993,
+        84.2777106340141
+      ],
+      "estimate": 78.18457039288027,
+      "participants": 41
+    },
+    "random_spread/0.01/block_30/stage_4": {
+      "ci95": [
+        63.54808899755803,
+        78.64872067840761
+      ],
+      "estimate": 71.53653680667938,
+      "participants": 41
+    },
+    "random_spread/0.01/hybrid": {
+      "ci95": [
+        67.78988528814895,
+        73.4798568367722
+      ],
+      "estimate": 70.74357112007257,
+      "participants": 41
+    },
+    "random_spread/0.01/hybrid-deferral": {
+      "ci95": [
+        0.38550502505295087,
+        2.1264359088936624
+      ],
+      "estimate": 1.2797345841606784,
+      "participants": 41
+    },
+    "random_spread/0.125/block_0": {
+      "ci95": [
+        65.95963320284035,
+        71.82386517720947
+      ],
+      "estimate": 68.9598588563125,
+      "participants": 41
+    },
+    "random_spread/0.125/block_0/gain": {
+      "ci95": [
+        0.9308297743575995,
+        1.641916576801485
+      ],
+      "estimate": 1.2749305929230634,
+      "participants": 41
+    },
+    "random_spread/0.125/block_0/harm": {
+      "ci95": [
+        0.039634146341463415,
+        0.08233231707317053
+      ],
+      "estimate": 0.06036585365853659,
+      "participants": 41
+    },
+    "random_spread/0.125/block_0/stage_0": {
+      "ci95": [
+        76.37532395383272,
+        84.19502491433786
+      ],
+      "estimate": 80.46168091011134,
+      "participants": 41
+    },
+    "random_spread/0.125/block_0/stage_1": {
+      "ci95": [
+        22.457351327692432,
+        30.244312886369947
+      ],
+      "estimate": 26.296389593964776,
+      "participants": 41
+    },
+    "random_spread/0.125/block_0/stage_2": {
+      "ci95": [
+        75.60217276110274,
+        81.44171431883589
+      ],
+      "estimate": 78.6321391585658,
+      "participants": 41
+    },
+    "random_spread/0.125/block_0/stage_3": {
+      "ci95": [
+        78.0621152263595,
+        87.55031552538927
+      ],
+      "estimate": 83.23214677135076,
+      "participants": 41
+    },
+    "random_spread/0.125/block_0/stage_4": {
+      "ci95": [
+        68.42226064104109,
+        82.8323126069502
+      ],
+      "estimate": 76.17693784756975,
+      "participants": 41
+    },
+    "random_spread/0.125/block_30": {
+      "ci95": [
+        63.83953929054658,
+        70.66212966573724
+      ],
+      "estimate": 67.36953915564644,
+      "participants": 41
+    },
+    "random_spread/0.125/block_30/gain": {
+      "ci95": [
+        0.7674029983898334,
+        1.5639243552847277
+      ],
+      "estimate": 1.160999711343378,
+      "participants": 41
+    },
+    "random_spread/0.125/block_30/harm": {
+      "ci95": [
+        0.07865853658536585,
+        0.1445121951219512
+      ],
+      "estimate": 0.11036585365853657,
+      "participants": 41
+    },
+    "random_spread/0.125/block_30/stage_0": {
+      "ci95": [
+        76.13007172323394,
+        84.31616632228493
+      ],
+      "estimate": 80.31411886174072,
+      "participants": 41
+    },
+    "random_spread/0.125/block_30/stage_1": {
+      "ci95": [
+        21.792091411869862,
+        29.89431492212987
+      ],
+      "estimate": 25.679473391658217,
+      "participants": 41
+    },
+    "random_spread/0.125/block_30/stage_2": {
+      "ci95": [
+        74.19030416309074,
+        81.13841340309756
+      ],
+      "estimate": 77.77618671092311,
+      "participants": 41
+    },
+    "random_spread/0.125/block_30/stage_3": {
+      "ci95": [
+        72.86854072334026,
+        85.93087134836397
+      ],
+      "estimate": 79.95170426924555,
+      "participants": 41
+    },
+    "random_spread/0.125/block_30/stage_4": {
+      "ci95": [
+        65.1521846544734,
+        80.025714183296
+      ],
+      "estimate": 73.1262125446646,
+      "participants": 41
+    },
+    "random_spread/0.125/hybrid": {
+      "ci95": [
+        67.7110500000995,
+        73.21174960263684
+      ],
+      "estimate": 70.51261449917371,
+      "participants": 41
+    },
+    "random_spread/0.125/hybrid-deferral": {
+      "ci95": [
+        0.7356131242840916,
+        1.391864760761706
+      ],
+      "estimate": 1.0487779632618164,
+      "participants": 41
+    },
+    "random_spread/deferral": {
+      "ci95": [
+        66.65327881782194,
+        72.18875732072466
+      ],
+      "estimate": 69.4638365359119,
+      "participants": 41
+    },
+    "random_spread/light-heavy/block_0": {
+      "ci95": [
+        -0.057438079689087325,
+        1.278124807054459
+      ],
+      "estimate": 0.6474338680111619,
+      "participants": 41
+    },
+    "random_spread/light-heavy/block_0/harm": {
+      "ci95": [
+        0.12439024390243904,
+        0.2207317073170732
+      ],
+      "estimate": 0.17012195121951218,
+      "participants": 41
+    },
+    "random_spread/light-heavy/block_30": {
+      "ci95": [
+        -0.13425507194512232,
+        1.2498380897457038
+      ],
+      "estimate": 0.5931940615530227,
+      "participants": 41
+    },
+    "random_spread/light-heavy/block_30/harm": {
+      "ci95": [
+        0.11341463414634145,
+        0.20428353658536566
+      ],
+      "estimate": 0.15609756097560976,
+      "participants": 41
+    },
+    "random_spread/light-heavy/hybrid": {
+      "ci95": [
+        -0.4150078511619185,
+        0.8205148229169625
+      ],
+      "estimate": 0.23095662089886182,
+      "participants": 41
+    },
+    "random_spread/missing": {
+      "ci95": [
+        0.6713414634146341,
+        0.7719512195121951
+      ],
+      "estimate": 0.7219512195121951,
+      "participants": 41
+    },
+    "spread_entropy/0.01/block_0": {
+      "ci95": [
+        66.45436463825645,
+        73.15853728949875
+      ],
+      "estimate": 69.91682254630288,
+      "participants": 41
+    },
+    "spread_entropy/0.01/block_0/gain": {
+      "ci95": [
+        0.39658302505755,
+        4.011468946116325
+      ],
+      "estimate": 2.2318942829134736,
+      "participants": 41
+    },
+    "spread_entropy/0.01/block_0/harm": {
+      "ci95": [
+        0.13902439024390245,
+        0.3945121951219511
+      ],
+      "estimate": 0.26158536585365855,
+      "participants": 41
+    },
+    "spread_entropy/0.01/block_0/stage_0": {
+      "ci95": [
+        78.27993938884663,
+        85.45565416575644
+      ],
+      "estimate": 82.00627668186691,
+      "participants": 41
+    },
+    "spread_entropy/0.01/block_0/stage_1": {
+      "ci95": [
+        27.36182312076519,
+        38.15463303947057
+      ],
+      "estimate": 32.71049367003861,
+      "participants": 41
+    },
+    "spread_entropy/0.01/block_0/stage_2": {
+      "ci95": [
+        74.20430507308555,
+        80.55380452917939
+      ],
+      "estimate": 77.55324141206196,
+      "participants": 41
+    },
+    "spread_entropy/0.01/block_0/stage_3": {
+      "ci95": [
+        76.52069961196045,
+        85.46047878310213
+      ],
+      "estimate": 81.23460129422577,
+      "participants": 41
+    },
+    "spread_entropy/0.01/block_0/stage_4": {
+      "ci95": [
+        68.32648487158896,
+        82.8106270585137
+      ],
+      "estimate": 76.07949967332122,
+      "participants": 41
+    },
+    "spread_entropy/0.01/block_30": {
+      "ci95": [
+        63.877222530882705,
+        71.53643732010343
+      ],
+      "estimate": 67.85903686218973,
+      "participants": 41
+    },
+    "spread_entropy/0.01/block_30/gain": {
+      "ci95": [
+        -0.3143073531402442,
+        3.5700928791711544
+      ],
+      "estimate": 1.6504974178866634,
+      "participants": 41
+    },
+    "spread_entropy/0.01/block_30/harm": {
+      "ci95": [
+        0.21341463414634146,
+        0.4695121951219512
+      ],
+      "estimate": 0.3384146341463415,
+      "participants": 41
+    },
+    "spread_entropy/0.01/block_30/stage_0": {
+      "ci95": [
+        77.10522005016566,
+        84.85330734238158
+      ],
+      "estimate": 81.07601313874119,
+      "participants": 41
+    },
+    "spread_entropy/0.01/block_30/stage_1": {
+      "ci95": [
+        26.609471097400498,
+        38.063595257769286
+      ],
+      "estimate": 32.293036649247455,
+      "participants": 41
+    },
+    "spread_entropy/0.01/block_30/stage_2": {
+      "ci95": [
+        72.54519940507717,
+        79.98321109744909
+      ],
+      "estimate": 76.47914915027975,
+      "participants": 41
+    },
+    "spread_entropy/0.01/block_30/stage_3": {
+      "ci95": [
+        69.68304322367659,
+        83.42120233029044
+      ],
+      "estimate": 77.03161688600441,
+      "participants": 41
+    },
+    "spread_entropy/0.01/block_30/stage_4": {
+      "ci95": [
+        64.62775435825282,
+        79.4461743919943
+      ],
+      "estimate": 72.41536848667582,
+      "participants": 41
+    },
+    "spread_entropy/0.01/hybrid": {
+      "ci95": [
+        69.46738728202047,
+        75.89078318628594
+      ],
+      "estimate": 72.81155902680645,
+      "participants": 41
+    },
+    "spread_entropy/0.01/hybrid-deferral": {
+      "ci95": [
+        -0.39402284309223795,
+        2.5821491133290095
+      ],
+      "estimate": 1.1467555276243186,
+      "participants": 41
+    },
+    "spread_entropy/0.125/block_0": {
+      "ci95": [
+        66.31777404787651,
+        72.4752487447048
+      ],
+      "estimate": 69.45559329496264,
+      "participants": 41
+    },
+    "spread_entropy/0.125/block_0/gain": {
+      "ci95": [
+        1.069176109548693,
+        2.4946306357523698
+      ],
+      "estimate": 1.7706650315732253,
+      "participants": 41
+    },
+    "spread_entropy/0.125/block_0/harm": {
+      "ci95": [
+        0.017667682926829284,
+        0.15977134146341443
+      ],
+      "estimate": 0.08048780487804878,
+      "participants": 41
+    },
+    "spread_entropy/0.125/block_0/stage_0": {
+      "ci95": [
+        77.1038084139647,
+        84.72651731224458
+      ],
+      "estimate": 81.04557108666893,
+      "participants": 41
+    },
+    "spread_entropy/0.125/block_0/stage_1": {
+      "ci95": [
+        23.130099009068154,
+        31.911569072134576
+      ],
+      "estimate": 27.42667228185596,
+      "participants": 41
+    },
+    "spread_entropy/0.125/block_0/stage_2": {
+      "ci95": [
+        75.83510357378968,
+        81.69800553835172
+      ],
+      "estimate": 78.89756798295808,
+      "participants": 41
+    },
+    "spread_entropy/0.125/block_0/stage_3": {
+      "ci95": [
+        78.67207405729722,
+        87.67727690304025
+      ],
+      "estimate": 83.55871494197888,
+      "participants": 41
+    },
+    "spread_entropy/0.125/block_0/stage_4": {
+      "ci95": [
+        68.42608827612172,
+        83.19495481717617
+      ],
+      "estimate": 76.34944018135135,
+      "participants": 41
+    },
+    "spread_entropy/0.125/block_30": {
+      "ci95": [
+        64.13535898730969,
+        71.1859206049167
+      ],
+      "estimate": 67.79735441671224,
+      "participants": 41
+    },
+    "spread_entropy/0.125/block_30/gain": {
+      "ci95": [
+        0.815725810424091,
+        2.3870846279814977
+      ],
+      "estimate": 1.5888149724091687,
+      "participants": 41
+    },
+    "spread_entropy/0.125/block_30/harm": {
+      "ci95": [
+        0.07560975609756099,
+        0.25426829268292683
+      ],
+      "estimate": 0.1597560975609756,
+      "participants": 41
+    },
+    "spread_entropy/0.125/block_30/stage_0": {
+      "ci95": [
+        76.37637338653612,
+        84.62919065195172
+      ],
+      "estimate": 80.58852767062437,
+      "participants": 41
+    },
+    "spread_entropy/0.125/block_30/stage_1": {
+      "ci95": [
+        22.253801006056822,
+        31.44897424657891
+      ],
+      "estimate": 26.72617857792234,
+      "participants": 41
+    },
+    "spread_entropy/0.125/block_30/stage_2": {
+      "ci95": [
+        74.14483810418544,
+        81.3052149111274
+      ],
+      "estimate": 77.87594633492546,
+      "participants": 41
+    },
+    "spread_entropy/0.125/block_30/stage_3": {
+      "ci95": [
+        73.1840843272369,
+        86.07206140035879
+      ],
+      "estimate": 80.19945514243138,
+      "participants": 41
+    },
+    "spread_entropy/0.125/block_30/stage_4": {
+      "ci95": [
+        65.74376131670478,
+        80.55740964345398
+      ],
+      "estimate": 73.5966643576576,
+      "participants": 41
+    },
+    "spread_entropy/0.125/hybrid": {
+      "ci95": [
+        70.12280086673003,
+        75.79607033693847
+      ],
+      "estimate": 73.0246668284886,
+      "participants": 41
+    },
+    "spread_entropy/0.125/hybrid-deferral": {
+      "ci95": [
+        0.7798661433883181,
+        1.934189097211047
+      ],
+      "estimate": 1.359863329306472,
+      "participants": 41
+    },
+    "spread_entropy/deferral": {
+      "ci95": [
+        68.89371576137758,
+        74.36166778493856
+      ],
+      "estimate": 71.66480349918213,
+      "participants": 41
+    },
+    "spread_entropy/light-heavy/block_0": {
+      "ci95": [
+        -0.7927427043451067,
+        1.7025321490187113
+      ],
+      "estimate": 0.46122925134024817,
+      "participants": 41
+    },
+    "spread_entropy/light-heavy/block_0/harm": {
+      "ci95": [
+        0.07439024390243902,
+        0.2994054878048778
+      ],
+      "estimate": 0.18109756097560978,
+      "participants": 41
+    },
+    "spread_entropy/light-heavy/block_30": {
+      "ci95": [
+        -1.3006955598167265,
+        1.3937523719778568
+      ],
+      "estimate": 0.06168244547749453,
+      "participants": 41
+    },
+    "spread_entropy/light-heavy/block_30/harm": {
+      "ci95": [
+        0.0902439024390244,
+        0.2762195121951219
+      ],
+      "estimate": 0.17865853658536585,
+      "participants": 41
+    },
+    "spread_entropy/light-heavy/hybrid": {
+      "ci95": [
+        -1.297128964053057,
+        0.8394681635262942
+      ],
+      "estimate": -0.2131078016821532,
+      "participants": 41
+    },
+    "spread_entropy/missing": {
+      "ci95": [
+        0.7317073170731707,
+        0.9512195121951219
+      ],
+      "estimate": 0.8536585365853658,
+      "participants": 41
+    }
+  }
+}
