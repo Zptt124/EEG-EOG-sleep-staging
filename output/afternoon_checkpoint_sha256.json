@@ -1,0 +1,11 @@
+{
+  "output/seqsleepnet_teacher_check/dual_best.pt": "640d26dfcb8a431f51089f0e5289c93c1a18912c30589ed52f3e3e34072e2cb8",
+  "output/seqsleepnet_teacher_check/multi_best.pt": "444defd305bf14c42573485b1cecc2a8642fd630c17732f48bf0f3c74fcc4f7a",
+  "output/seqsleepnet_n1_distill/A_best.pt": "978e6adab903c8db0f7c2b3c309a673efc49812a7b6b214a93abce86ee2d6350",
+  "output/seqsleepnet_n1_distill/B_best.pt": "0c3e72fcdff93934ad07d95aff4603a28e82be4e1746280a9069bfc7c93871fc",
+  "output/hmc_multilead_distillation/teacher.pt": "93576767df8d6f727dbe82ecda3a39561f7d1a6be08b71c5f26a48e4ee8a8df0",
+  "output/hmc_multilead_distillation/A.pt": "621e9b0272c0bb9af08e1977c7db2c00e90f23e28584a0d763fba7d333b0cbfb",
+  "output/hmc_multilead_distillation/B.pt": "4ca1139ea49c86724f0335368376036647dab16a526ba723372d5c613b5e4cad",
+  "output/hmc_multilead_distillation/C.pt": "30b1cf124b6774fe5e61d95566f6bd52a54c33c958855e8c7fcd4f78ea70413c",
+  "output/hmc_multilead_distillation/D.pt": "92b6f2786f46abca59a46d540abdafbb6cb1dbb10624bb6a76c0780a00763a88"
+}

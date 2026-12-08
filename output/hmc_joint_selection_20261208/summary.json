@@ -1,0 +1,1098 @@
+{
+  "all/0/global_entropy": {
+    "ci95": [
+      67.35867938926589,
+      71.82890006380796
+    ],
+    "estimate": 69.66802772734194,
+    "participants": 50
+  },
+  "all/0/global_entropy/harm": {
+    "ci95": [
+      0.1879875,
+      0.428
+    ],
+    "estimate": 0.3055,
+    "participants": 50
+  },
+  "all/0/random_spread": {
+    "ci95": [
+      68.24653263851879,
+      72.42438580500635
+    ],
+    "estimate": 70.39087381196414,
+    "participants": 50
+  },
+  "all/0/random_spread/harm": {
+    "ci95": [
+      0.08650000000000001,
+      0.17201249999999985
+    ],
+    "estimate": 0.126,
+    "participants": 50
+  },
+  "all/0/retention": {
+    "ci95": [
+      0.7850057199359044,
+      0.8015370344087938
+    ],
+    "estimate": 0.7932720949081077,
+    "participants": 50
+  },
+  "all/0/spread_entropy": {
+    "ci95": [
+      67.26857664538653,
+      71.7647923400906
+    ],
+    "estimate": 69.58078848624528,
+    "participants": 50
+  },
+  "all/0/spread_entropy/harm": {
+    "ci95": [
+      0.155,
+      0.38751249999999987
+    ],
+    "estimate": 0.2685,
+    "participants": 50
+  },
+  "all/0/v1": {
+    "ci95": [
+      68.24447434097765,
+      72.53808690520945
+    ],
+    "estimate": 70.45919363200656,
+    "participants": 50
+  },
+  "all/0/v1/harm": {
+    "ci95": [
+      0.0605,
+      0.2415
+    ],
+    "estimate": 0.14450000000000002,
+    "participants": 50
+  },
+  "all/0/v2": {
+    "ci95": [
+      67.92543118680021,
+      72.57544790669334
+    ],
+    "estimate": 70.30941940308307,
+    "participants": 50
+  },
+  "all/0/v2/harm": {
+    "ci95": [
+      0.11998750000000001,
+      0.34301249999999983
+    ],
+    "estimate": 0.22899999999999998,
+    "participants": 50
+  },
+  "all/30/global_entropy": {
+    "ci95": [
+      65.0503453260918,
+      70.1355289726405
+    ],
+    "estimate": 67.67003142415587,
+    "participants": 50
+  },
+  "all/30/global_entropy/harm": {
+    "ci95": [
+      0.2075,
+      0.4325
+    ],
+    "estimate": 0.317,
+    "participants": 50
+  },
+  "all/30/random_spread": {
+    "ci95": [
+      66.0882255332129,
+      70.73254323864846
+    ],
+    "estimate": 68.45914844940911,
+    "participants": 50
+  },
+  "all/30/random_spread/harm": {
+    "ci95": [
+      0.11100000000000002,
+      0.19799999999999998
+    ],
+    "estimate": 0.152,
+    "participants": 50
+  },
+  "all/30/retention": {
+    "ci95": [
+      0.3725923965833588,
+      0.4123599647347873
+    ],
+    "estimate": 0.39240761482510067,
+    "participants": 50
+  },
+  "all/30/spread_entropy": {
+    "ci95": [
+      65.08429909465598,
+      70.09959170954428
+    ],
+    "estimate": 67.65327063279638,
+    "participants": 50
+  },
+  "all/30/spread_entropy/harm": {
+    "ci95": [
+      0.18748749999999997,
+      0.4025
+    ],
+    "estimate": 0.2925,
+    "participants": 50
+  },
+  "all/30/v1": {
+    "ci95": [
+      65.99316142021924,
+      70.81577949239191
+    ],
+    "estimate": 68.48037817451163,
+    "participants": 50
+  },
+  "all/30/v1/harm": {
+    "ci95": [
+      0.10250000000000002,
+      0.27801249999999983
+    ],
+    "estimate": 0.1855,
+    "participants": 50
+  },
+  "all/30/v2": {
+    "ci95": [
+      65.54521373424815,
+      70.77131610310127
+    ],
+    "estimate": 68.24548175431785,
+    "participants": 50
+  },
+  "all/30/v2/harm": {
+    "ci95": [
+      0.139,
+      0.337
+    ],
+    "estimate": 0.2345,
+    "participants": 50
+  },
+  "cap_histogram": [
+    36,
+    13,
+    1,
+    0,
+    0,
+    0
+  ],
+  "global_entropy/delivery": {
+    "ci95": [
+      70.3512160929337,
+      74.54607723443779
+    ],
+    "estimate": 72.53363462120213,
+    "participants": 50
+  },
+  "global_entropy/direct": {
+    "ci95": [
+      69.89213857330529,
+      74.33689001808911
+    ],
+    "estimate": 72.19442789254154,
+    "participants": 50
+  },
+  "global_entropy/errors_corrected": {
+    "ci95": [
+      25.78,
+      29.58
+    ],
+    "estimate": 27.68,
+    "participants": 50
+  },
+  "global_entropy/missed_stage_0": {
+    "ci95": [
+      0.14,
+      0.38
+    ],
+    "estimate": 0.26,
+    "participants": 50
+  },
+  "global_entropy/missed_stage_1": {
+    "ci95": [
+      0.0,
+      0.14
+    ],
+    "estimate": 0.06,
+    "participants": 50
+  },
+  "global_entropy/missed_stage_2": {
+    "ci95": [
+      0.0,
+      0.14
+    ],
+    "estimate": 0.06,
+    "participants": 50
+  },
+  "global_entropy/missed_stage_3": {
+    "ci95": [
+      0.6,
+      0.84
+    ],
+    "estimate": 0.72,
+    "participants": 50
+  },
+  "global_entropy/missed_stage_4": {
+    "ci95": [
+      0.22448979591836735,
+      0.4897959183673469
+    ],
+    "estimate": 0.3469387755102041,
+    "participants": 49
+  },
+  "global_entropy/missing_present": {
+    "ci95": [
+      0.76,
+      0.94
+    ],
+    "estimate": 0.86,
+    "participants": 50
+  },
+  "historical/0/global_entropy": {
+    "ci95": [
+      67.57069555503314,
+      71.86612033898726
+    ],
+    "estimate": 69.78547817849045,
+    "participants": 50
+  },
+  "historical/0/global_entropy/harm": {
+    "ci95": [
+      0.1805,
+      0.41301249999999984
+    ],
+    "estimate": 0.294,
+    "participants": 50
+  },
+  "historical/0/random_spread": {
+    "ci95": [
+      68.38281130699183,
+      72.38221874629674
+    ],
+    "estimate": 70.44155326383627,
+    "participants": 50
+  },
+  "historical/0/random_spread/harm": {
+    "ci95": [
+      0.08899999999999998,
+      0.17149999999999999
+    ],
+    "estimate": 0.12649999999999997,
+    "participants": 50
+  },
+  "historical/0/retention": {
+    "ci95": [
+      0.8436805240701382,
+      0.8554870140096398
+    ],
+    "estimate": 0.8495388193255655,
+    "participants": 50
+  },
+  "historical/0/spread_entropy": {
+    "ci95": [
+      67.47947304873253,
+      71.81503921387036
+    ],
+    "estimate": 69.70602409784924,
+    "participants": 50
+  },
+  "historical/0/spread_entropy/harm": {
+    "ci95": [
+      0.1515,
+      0.3820124999999998
+    ],
+    "estimate": 0.264,
+    "participants": 50
+  },
+  "historical/30/global_entropy": {
+    "ci95": [
+      66.54374689920111,
+      70.96651686413757
+    ],
+    "estimate": 68.81701217099676,
+    "participants": 50
+  },
+  "historical/30/global_entropy/harm": {
+    "ci95": [
+      0.19649999999999998,
+      0.4235
+    ],
+    "estimate": 0.30700000000000005,
+    "participants": 50
+  },
+  "historical/30/random_spread": {
+    "ci95": [
+      67.61456518539725,
+      71.64366764064053
+    ],
+    "estimate": 69.66561422217158,
+    "participants": 50
+  },
+  "historical/30/random_spread/harm": {
+    "ci95": [
+      0.11000000000000001,
+      0.1965
+    ],
+    "estimate": 0.151,
+    "participants": 50
+  },
+  "historical/30/retention": {
+    "ci95": [
+      0.4825761974177908,
+      0.5161625077688156
+    ],
+    "estimate": 0.4990406472231922,
+    "participants": 50
+  },
+  "historical/30/spread_entropy": {
+    "ci95": [
+      66.46537147113305,
+      70.88483767784844
+    ],
+    "estimate": 68.7335982813549,
+    "participants": 50
+  },
+  "historical/30/spread_entropy/harm": {
+    "ci95": [
+      0.19450000000000003,
+      0.4175
+    ],
+    "estimate": 0.304,
+    "participants": 50
+  },
+  "random_spread/delivery": {
+    "ci95": [
+      69.45570906279642,
+      73.26186831557725
+    ],
+    "estimate": 71.40973944435768,
+    "participants": 50
+  },
+  "random_spread/direct": {
+    "ci95": [
+      68.25954226657237,
+      72.49194508537934
+    ],
+    "estimate": 70.43139404236189,
+    "participants": 50
+  },
+  "random_spread/errors_corrected": {
+    "ci95": [
+      12.6219875,
+      15.1775625
+    ],
+    "estimate": 13.841500000000003,
+    "participants": 50
+  },
+  "random_spread/missed_stage_0": {
+    "ci95": [
+      0.2139875,
+      0.32449999999999996
+    ],
+    "estimate": 0.26700000000000007,
+    "participants": 50
+  },
+  "random_spread/missed_stage_1": {
+    "ci95": [
+      0.0855,
+      0.148
+    ],
+    "estimate": 0.11449999999999999,
+    "participants": 50
+  },
+  "random_spread/missed_stage_2": {
+    "ci95": [
+      0.025500000000000002,
+      0.05399999999999999
+    ],
+    "estimate": 0.0385,
+    "participants": 50
+  },
+  "random_spread/missed_stage_3": {
+    "ci95": [
+      0.2195,
+      0.32299999999999995
+    ],
+    "estimate": 0.2685,
+    "participants": 50
+  },
+  "random_spread/missed_stage_4": {
+    "ci95": [
+      0.3372448979591837,
+      0.4387755102040816
+    ],
+    "estimate": 0.3857142857142857,
+    "participants": 49
+  },
+  "random_spread/missing_present": {
+    "ci95": [
+      0.7070000000000001,
+      0.7775
+    ],
+    "estimate": 0.7425,
+    "participants": 50
+  },
+  "spread_entropy/delivery": {
+    "ci95": [
+      70.21292546154976,
+      74.44136274496034
+    ],
+    "estimate": 72.41298192379848,
+    "participants": 50
+  },
+  "spread_entropy/direct": {
+    "ci95": [
+      69.67417717070964,
+      74.07863566214374
+    ],
+    "estimate": 71.9539475373695,
+    "participants": 50
+  },
+  "spread_entropy/errors_corrected": {
+    "ci95": [
+      23.7195,
+      27.36
+    ],
+    "estimate": 25.56,
+    "participants": 50
+  },
+  "spread_entropy/missed_stage_0": {
+    "ci95": [
+      0.12,
+      0.34
+    ],
+    "estimate": 0.22,
+    "participants": 50
+  },
+  "spread_entropy/missed_stage_1": {
+    "ci95": [
+      0.0,
+      0.06
+    ],
+    "estimate": 0.02,
+    "participants": 50
+  },
+  "spread_entropy/missed_stage_2": {
+    "ci95": [
+      0.0,
+      0.0
+    ],
+    "estimate": 0.0,
+    "participants": 50
+  },
+  "spread_entropy/missed_stage_3": {
+    "ci95": [
+      0.52,
+      0.78
+    ],
+    "estimate": 0.66,
+    "participants": 50
+  },
+  "spread_entropy/missed_stage_4": {
+    "ci95": [
+      0.22448979591836735,
+      0.4897959183673469
+    ],
+    "estimate": 0.3469387755102041,
+    "participants": 49
+  },
+  "spread_entropy/missing_present": {
+    "ci95": [
+      0.78,
+      0.96
+    ],
+    "estimate": 0.88,
+    "participants": 50
+  },
+  "v1/b_overlap": {
+    "ci95": [
+      0.508,
+      0.614
+    ],
+    "estimate": 0.5606666666666666,
+    "participants": 50
+  },
+  "v1/delivery": {
+    "ci95": [
+      70.96040002633775,
+      74.966940436894
+    ],
+    "estimate": 73.03686333961758,
+    "participants": 50
+  },
+  "v1/direct": {
+    "ci95": [
+      69.7101495740959,
+      74.1155323762676
+    ],
+    "estimate": 71.97947934973222,
+    "participants": 50
+  },
+  "v1/errors_corrected": {
+    "ci95": [
+      23.2,
+      26.56
+    ],
+    "estimate": 24.86,
+    "participants": 50
+  },
+  "v1/missed_stage_0": {
+    "ci95": [
+      0.08,
+      0.3
+    ],
+    "estimate": 0.18,
+    "participants": 50
+  },
+  "v1/missed_stage_1": {
+    "ci95": [
+      0.0,
+      0.1
+    ],
+    "estimate": 0.04,
+    "participants": 50
+  },
+  "v1/missed_stage_2": {
+    "ci95": [
+      0.0,
+      0.0
+    ],
+    "estimate": 0.0,
+    "participants": 50
+  },
+  "v1/missed_stage_3": {
+    "ci95": [
+      0.04,
+      0.22
+    ],
+    "estimate": 0.12,
+    "participants": 50
+  },
+  "v1/missed_stage_4": {
+    "ci95": [
+      0.1836734693877551,
+      0.42857142857142855
+    ],
+    "estimate": 0.30612244897959184,
+    "participants": 49
+  },
+  "v1/missing_present": {
+    "ci95": [
+      0.36,
+      0.64
+    ],
+    "estimate": 0.5,
+    "participants": 50
+  },
+  "v2/b_overlap": {
+    "ci95": [
+      0.322,
+      0.45266666666666666
+    ],
+    "estimate": 0.387,
+    "participants": 50
+  },
+  "v2/capped_classes": {
+    "ci95": [
+      0.16,
+      0.44
+    ],
+    "estimate": 0.3,
+    "participants": 50
+  },
+  "v2/delivery": {
+    "ci95": [
+      70.58554020762215,
+      74.8502690713038
+    ],
+    "estimate": 72.77768804473759,
+    "participants": 50
+  },
+  "v2/direct": {
+    "ci95": [
+      69.57233648077492,
+      73.94182619041219
+    ],
+    "estimate": 71.81645069309023,
+    "participants": 50
+  },
+  "v2/errors_corrected": {
+    "ci95": [
+      20.7,
+      25.0
+    ],
+    "estimate": 22.82,
+    "participants": 50
+  },
+  "v2/missed_stage_0": {
+    "ci95": [
+      0.06,
+      0.26
+    ],
+    "estimate": 0.16,
+    "participants": 50
+  },
+  "v2/missed_stage_1": {
+    "ci95": [
+      0.0,
+      0.14
+    ],
+    "estimate": 0.06,
+    "participants": 50
+  },
+  "v2/missed_stage_2": {
+    "ci95": [
+      0.0,
+      0.06
+    ],
+    "estimate": 0.02,
+    "participants": 50
+  },
+  "v2/missed_stage_3": {
+    "ci95": [
+      0.48,
+      0.76
+    ],
+    "estimate": 0.62,
+    "participants": 50
+  },
+  "v2/missed_stage_4": {
+    "ci95": [
+      0.08163265306122448,
+      0.30612244897959184
+    ],
+    "estimate": 0.1836734693877551,
+    "participants": 49
+  },
+  "v2/missing_present": {
+    "ci95": [
+      0.66,
+      0.9
+    ],
+    "estimate": 0.78,
+    "participants": 50
+  },
+  "v2_a/0/random_spread": {
+    "ci95": [
+      67.91914262084936,
+      71.9930620662535
+    ],
+    "estimate": 70.02482011282004,
+    "participants": 50
+  },
+  "v2_a/0/random_spread/harm": {
+    "ci95": [
+      0.079,
+      0.14350000000000002
+    ],
+    "estimate": 0.11,
+    "participants": 50
+  },
+  "v2_a/0/retention": {
+    "ci95": [
+      0.8666972025995215,
+      0.8756100687860895
+    ],
+    "estimate": 0.871117800448892,
+    "participants": 50
+  },
+  "v2_a/0/v2": {
+    "ci95": [
+      67.72566612580108,
+      72.21322735879635
+    ],
+    "estimate": 70.03805412838896,
+    "participants": 50
+  },
+  "v2_a/0/v2/harm": {
+    "ci95": [
+      0.1035,
+      0.307
+    ],
+    "estimate": 0.20199999999999999,
+    "participants": 50
+  },
+  "v2_a/30/random_spread": {
+    "ci95": [
+      66.88708164378103,
+      71.06545268283233
+    ],
+    "estimate": 69.02746986196419,
+    "participants": 50
+  },
+  "v2_a/30/random_spread/harm": {
+    "ci95": [
+      0.11199999999999999,
+      0.1965
+    ],
+    "estimate": 0.1515,
+    "participants": 50
+  },
+  "v2_a/30/retention": {
+    "ci95": [
+      0.5465366820536676,
+      0.5749055021721227
+    ],
+    "estimate": 0.5608116816849706,
+    "participants": 50
+  },
+  "v2_a/30/v2": {
+    "ci95": [
+      66.46075221605564,
+      71.11701190080932
+    ],
+    "estimate": 68.84818820256831,
+    "participants": 50
+  },
+  "v2_a/30/v2/harm": {
+    "ci95": [
+      0.1545,
+      0.35450000000000004
+    ],
+    "estimate": 0.251,
+    "participants": 50
+  },
+  "v2_b/0/global_entropy": {
+    "ci95": [
+      67.67880054693778,
+      72.05098081601223
+    ],
+    "estimate": 69.96172607018377,
+    "participants": 50
+  },
+  "v2_b/0/global_entropy/harm": {
+    "ci95": [
+      0.18,
+      0.42
+    ],
+    "estimate": 0.3,
+    "participants": 50
+  },
+  "v2_b/0/retention": {
+    "ci95": [
+      0.8865908670103676,
+      0.8981346482667749
+    ],
+    "estimate": 0.892384055378516,
+    "participants": 50
+  },
+  "v2_b/0/v2": {
+    "ci95": [
+      68.16439601624909,
+      72.75960159807366
+    ],
+    "estimate": 70.53649902252286,
+    "participants": 50
+  },
+  "v2_b/0/v2/harm": {
+    "ci95": [
+      0.12,
+      0.36
+    ],
+    "estimate": 0.24,
+    "participants": 50
+  },
+  "v2_b/30/global_entropy": {
+    "ci95": [
+      67.14517262229106,
+      71.79990931797285
+    ],
+    "estimate": 69.52696505610216,
+    "participants": 50
+  },
+  "v2_b/30/global_entropy/harm": {
+    "ci95": [
+      0.22,
+      0.48
+    ],
+    "estimate": 0.34,
+    "participants": 50
+  },
+  "v2_b/30/retention": {
+    "ci95": [
+      0.6260583998237562,
+      0.66988470268118
+    ],
+    "estimate": 0.6482063395492513,
+    "participants": 50
+  },
+  "v2_b/30/v2": {
+    "ci95": [
+      67.70442521746479,
+      72.50849835153493
+    ],
+    "estimate": 70.17338019773211,
+    "participants": 50
+  },
+  "v2_b/30/v2/harm": {
+    "ci95": [
+      0.1,
+      0.32
+    ],
+    "estimate": 0.2,
+    "participants": 50
+  },
+  "v2_minus_global_entropy/all/0": {
+    "ci95": [
+      0.06735028279294669,
+      1.237294080388622
+    ],
+    "estimate": 0.6413916757411221,
+    "participants": 50
+  },
+  "v2_minus_global_entropy/all/0/harm": {
+    "ci95": [
+      -0.1765,
+      0.014499999999999999
+    ],
+    "estimate": -0.0765,
+    "participants": 50
+  },
+  "v2_minus_global_entropy/all/30": {
+    "ci95": [
+      -0.16606372631732383,
+      1.2702836574106344
+    ],
+    "estimate": 0.5754503301619843,
+    "participants": 50
+  },
+  "v2_minus_global_entropy/all/30/harm": {
+    "ci95": [
+      -0.161,
+      -0.005500000000000005
+    ],
+    "estimate": -0.0825,
+    "participants": 50
+  },
+  "v2_minus_global_entropy/delivery": {
+    "ci95": [
+      -0.41574693177609184,
+      0.9518943158454601
+    ],
+    "estimate": 0.24405342353546403,
+    "participants": 50
+  },
+  "v2_minus_global_entropy/direct": {
+    "ci95": [
+      -0.7216912315997609,
+      -0.03242902083625218
+    ],
+    "estimate": -0.3779771994513234,
+    "participants": 50
+  },
+  "v2_minus_global_entropy/errors_corrected": {
+    "ci95": [
+      -6.62,
+      -3.14
+    ],
+    "estimate": -4.86,
+    "participants": 50
+  },
+  "v2_minus_global_entropy/missing_present": {
+    "ci95": [
+      -0.2,
+      0.04
+    ],
+    "estimate": -0.08,
+    "participants": 50
+  },
+  "v2_minus_random_spread/all/0": {
+    "ci95": [
+      -0.6535592883298067,
+      0.44513769959081706
+    ],
+    "estimate": -0.08145440888107132,
+    "participants": 50
+  },
+  "v2_minus_random_spread/all/0/harm": {
+    "ci95": [
+      0.019000000000000003,
+      0.1930124999999998
+    ],
+    "estimate": 0.10300000000000002,
+    "participants": 50
+  },
+  "v2_minus_random_spread/all/30": {
+    "ci95": [
+      -0.9097910183505842,
+      0.4457898801819077
+    ],
+    "estimate": -0.21366669509126054,
+    "participants": 50
+  },
+  "v2_minus_random_spread/all/30/harm": {
+    "ci95": [
+      0.011500000000000003,
+      0.15750000000000003
+    ],
+    "estimate": 0.08249999999999998,
+    "participants": 50
+  },
+  "v2_minus_random_spread/delivery": {
+    "ci95": [
+      0.7440394546619574,
+      1.956182309849095
+    ],
+    "estimate": 1.3679486003799093,
+    "participants": 50
+  },
+  "v2_minus_random_spread/direct": {
+    "ci95": [
+      1.0389413592128367,
+      1.7344702802822083
+    ],
+    "estimate": 1.3850566507283437,
+    "participants": 50
+  },
+  "v2_minus_random_spread/errors_corrected": {
+    "ci95": [
+      6.977500000000001,
+      10.914599999999997
+    ],
+    "estimate": 8.9785,
+    "participants": 50
+  },
+  "v2_minus_random_spread/missing_present": {
+    "ci95": [
+      -0.083,
+      0.15199999999999997
+    ],
+    "estimate": 0.0375,
+    "participants": 50
+  },
+  "v2_minus_spread_entropy/all/0": {
+    "ci95": [
+      0.15625284099580083,
+      1.3298234706113035
+    ],
+    "estimate": 0.7286309168377707,
+    "participants": 50
+  },
+  "v2_minus_spread_entropy/all/0/harm": {
+    "ci95": [
+      -0.12300000000000001,
+      0.04000000000000001
+    ],
+    "estimate": -0.03949999999999999,
+    "participants": 50
+  },
+  "v2_minus_spread_entropy/all/30": {
+    "ci95": [
+      -0.1541505265867976,
+      1.3093478070046014
+    ],
+    "estimate": 0.5922111215214793,
+    "participants": 50
+  },
+  "v2_minus_spread_entropy/all/30/harm": {
+    "ci95": [
+      -0.1325125,
+      0.013999999999999999
+    ],
+    "estimate": -0.057999999999999996,
+    "participants": 50
+  },
+  "v2_minus_spread_entropy/delivery": {
+    "ci95": [
+      -0.397567933484517,
+      1.1588695574172112
+    ],
+    "estimate": 0.3647061209391083,
+    "participants": 50
+  },
+  "v2_minus_spread_entropy/direct": {
+    "ci95": [
+      -0.5029383379552897,
+      0.24509428059913385
+    ],
+    "estimate": -0.1374968442792648,
+    "participants": 50
+  },
+  "v2_minus_spread_entropy/errors_corrected": {
+    "ci95": [
+      -4.82,
+      -0.6
+    ],
+    "estimate": -2.74,
+    "participants": 50
+  },
+  "v2_minus_spread_entropy/missing_present": {
+    "ci95": [
+      -0.22,
+      0.02
+    ],
+    "estimate": -0.1,
+    "participants": 50
+  },
+  "v2_minus_v1/all/0": {
+    "ci95": [
+      -0.6456392698821831,
+      0.3415384390587849
+    ],
+    "estimate": -0.14977422892349465,
+    "participants": 50
+  },
+  "v2_minus_v1/all/0/harm": {
+    "ci95": [
+      -0.016,
+      0.18350000000000002
+    ],
+    "estimate": 0.08449999999999999,
+    "participants": 50
+  },
+  "v2_minus_v1/all/30": {
+    "ci95": [
+      -0.9452564599453697,
+      0.459897703637235
+    ],
+    "estimate": -0.23489642019378137,
+    "participants": 50
+  },
+  "v2_minus_v1/all/30/harm": {
+    "ci95": [
+      -0.033499999999999995,
+      0.1335
+    ],
+    "estimate": 0.049,
+    "participants": 50
+  },
+  "v2_minus_v1/delivery": {
+    "ci95": [
+      -0.8236246845444831,
+      0.2830303386931539
+    ],
+    "estimate": -0.2591752948800047,
+    "participants": 50
+  },
+  "v2_minus_v1/direct": {
+    "ci95": [
+      -0.4388691335722635,
+      0.11882475795867006
+    ],
+    "estimate": -0.16302865664197738,
+    "participants": 50
+  },
+  "v2_minus_v1/errors_corrected": {
+    "ci95": [
+      -3.92,
+      -0.14
+    ],
+    "estimate": -2.04,
+    "participants": 50
+  },
+  "v2_minus_v1/missing_present": {
+    "ci95": [
+      0.14,
+      0.42
+    ],
+    "estimate": 0.28,
+    "participants": 50
+  }
+}

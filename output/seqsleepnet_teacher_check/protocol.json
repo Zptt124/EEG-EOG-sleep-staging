@@ -1,0 +1,141 @@
+{
+  "train": [
+    "SN026",
+    "SN021",
+    "SN152",
+    "SN002",
+    "SN078",
+    "SN103",
+    "SN087",
+    "SN121",
+    "SN111",
+    "SN140",
+    "SN149",
+    "SN105",
+    "SN128",
+    "SN151",
+    "SN018",
+    "SN119",
+    "SN113",
+    "SN050",
+    "SN145",
+    "SN013",
+    "SN102",
+    "SN122",
+    "SN036",
+    "SN086",
+    "SN091",
+    "SN051",
+    "SN042",
+    "SN085",
+    "SN071",
+    "SN110",
+    "SN069",
+    "SN148",
+    "SN027",
+    "SN082",
+    "SN144",
+    "SN040",
+    "SN120",
+    "SN131",
+    "SN024",
+    "SN029"
+  ],
+  "development": [
+    "SN079",
+    "SN068",
+    "SN141",
+    "SN055",
+    "SN031",
+    "SN112",
+    "SN097",
+    "SN034",
+    "SN063",
+    "SN015"
+  ],
+  "seed": 20261208,
+  "config": {
+    "physioex_commit": "28501013d01b31392cb5b8211a87a54a9666a855",
+    "yasa": "0.8.1",
+    "source_commit": "edc69b5",
+    "hmc_commit": "271b871",
+    "dod_commit": "582e3b3",
+    "class_order": [
+      "W",
+      "N1",
+      "N2",
+      "N3",
+      "REM"
+    ],
+    "model": {
+      "in_chan": 2,
+      "n_classes": 5,
+      "F": 129,
+      "D": 32,
+      "nfft": 256,
+      "lowfreq": 0,
+      "highfreq": 50,
+      "fs": 100,
+      "seqnhidden1": 64,
+      "seqnlayer1": 4,
+      "attentionsize": 32,
+      "seqnhidden2": 64,
+      "seqnlayer2": 4
+    },
+    "preprocessing": "PhysioEx seqsleepnet, continuous finite non-flat runs in microvolts, no z-score",
+    "sequence_epochs": 20,
+    "sequence_stride_epochs": 20,
+    "batch_size": 32,
+    "microbatch": 8,
+    "seeds": [
+      0,
+      1,
+      2,
+      3,
+      4
+    ],
+    "epochs": 30,
+    "optimizer": "AdamW",
+    "lr": 0.001,
+    "weight_decay": 0.0001,
+    "precision": "cuda float16 autocast with GradScaler",
+    "calibration": {
+      "lr": 0.003,
+      "l2sp": 0.1,
+      "steps": 200,
+      "replay_weight": 1,
+      "label_smoothing": 0.1,
+      "logit_atol": 1e-05,
+      "logit_rtol": 1e-05
+    },
+    "bootstrap": {
+      "draws": 10000,
+      "seed": 20261204,
+      "gate_lower_pp": 0
+    },
+    "rosters": [
+      1,
+      5,
+      9,
+      13,
+      17,
+      21,
+      26,
+      30
+    ]
+  },
+  "channels": {
+    "dual": [
+      "EEG F4-M1",
+      "EOG E1-M2 minus E2-M2"
+    ],
+    "additional": [
+      "EEG C4-M1",
+      "EEG O2-M1",
+      "EEG C3-M2",
+      "EMG chin",
+      "ECG"
+    ]
+  },
+  "primary": "multilead minus dual development macro-F1"
+}
