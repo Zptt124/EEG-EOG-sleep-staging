@@ -1,0 +1,7 @@
+{
+ "yasa_zero_mean": 71.4274,
+ "yasa_zero_expected": 71.4274226154342,
+ "n_nights": 80,
+ "n_hard": 20,
+ "passed": true
+}

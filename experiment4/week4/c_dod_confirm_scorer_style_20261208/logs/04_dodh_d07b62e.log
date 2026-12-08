@@ -1,0 +1,15 @@
+25 nights loaded, K = 5 scorers
+roster 1 done
+roster 5 done
+roster 9 done
+roster 13 done
+roster 17 done
+roster 21 done
+roster 26 done
+roster 30 done
+LEVELS f1 {"Y0": 71.96, "Lin_s": 74.308, "Lin_o": 71.638, "Bias_s": 72.802, "Bias_o": 72.32, "Human": 71.601}
+B2 {"mean": 2.67, "lo": 2.019, "hi": 3.452, "n_nights": 25, "frac_nights_positive": 1.0} -> promising
+
+real	1m40.290s
+user	1m31.009s
+sys	0m7.721s

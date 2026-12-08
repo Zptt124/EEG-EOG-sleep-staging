@@ -1,0 +1,326 @@
+<environment>:525: InconsistentVersionWarning: Trying to unpickle estimator LabelEncoder from version 0.24.2 when using version 1.9.1. This might lead to breaking code or invalid results. Use at your own risk. For more info please refer to:
+https://scikit-learn.org/stable/model_persistence.html#security-maintainability-limitations
+  warnings.warn(
+<environment>:525: InconsistentVersionWarning: Trying to unpickle estimator LabelEncoder from version 0.24.2 when using version 1.9.1. This might lead to breaking code or invalid results. Use at your own risk. For more info please refer to:
+https://scikit-learn.org/stable/model_persistence.html#security-maintainability-limitations
+  warnings.warn(
+<environment>:525: InconsistentVersionWarning: Trying to unpickle estimator LabelEncoder from version 0.24.2 when using version 1.9.1. This might lead to breaking code or invalid results. Use at your own risk. For more info please refer to:
+https://scikit-learn.org/stable/model_persistence.html#security-maintainability-limitations
+  warnings.warn(
+<environment>:525: InconsistentVersionWarning: Trying to unpickle estimator LabelEncoder from version 0.24.2 when using version 1.9.1. This might lead to breaking code or invalid results. Use at your own risk. For more info please refer to:
+https://scikit-learn.org/stable/model_persistence.html#security-maintainability-limitations
+  warnings.warn(
+dodo_02fb158a-a658-51ee-89cf-1e1dc2ebfde1: 861 epochs, invalid 0, scorer window (150, 1011), offset 0, match 1.0000 (second 0.0000), pad 0, excluded scorer 3; rebuilt-consensus agreement 861/861
+<environment>:525: InconsistentVersionWarning: Trying to unpickle estimator LabelEncoder from version 0.24.2 when using version 1.9.1. This might lead to breaking code or invalid results. Use at your own risk. For more info please refer to:
+https://scikit-learn.org/stable/model_persistence.html#security-maintainability-limitations
+  warnings.warn(
+<environment>:525: InconsistentVersionWarning: Trying to unpickle estimator LabelEncoder from version 0.24.2 when using version 1.9.1. This might lead to breaking code or invalid results. Use at your own risk. For more info please refer to:
+https://scikit-learn.org/stable/model_persistence.html#security-maintainability-limitations
+  warnings.warn(
+dodo_03341d0d-5927-5838-8a5f-1b8ef39d8f57: 1063 epochs, invalid 1, scorer window (89, 1152), offset 0, match 1.0000 (second 0.0000), pad 0, excluded scorer 1; rebuilt-consensus agreement 1063/1063
+dodo_039ce8ad-a7fa-5272-a3e3-1f4bfebdd087: 915 epochs, invalid 0, scorer window (112, 1027), offset 0, match 1.0000 (second 0.0000), pad 0, excluded scorer 4; rebuilt-consensus agreement 915/915
+dodo_0416d51f-5d69-5326-b74a-a2e31a96a1ef: 822 epochs, invalid 0, scorer window (153, 975), offset 0, match 1.0000 (second 0.0000), pad 0, excluded scorer 1; rebuilt-consensus agreement 822/822
+dodo_100df108-eb57-5eaa-a413-f7e4436a7895: 952 epochs, invalid 0, scorer window (225, 1177), offset 0, match 1.0000 (second 0.0000), pad 0, excluded scorer 1; rebuilt-consensus agreement 952/952
+dodo_130f3f52-7d0a-551e-af61-2ee75455e5c9: 989 epochs, invalid 32, scorer window (42, 1031), offset 0, match 1.0000 (second 0.0000), pad 0, excluded scorer 4; rebuilt-consensus agreement 989/989
+<environment>:525: InconsistentVersionWarning: Trying to unpickle estimator LabelEncoder from version 0.24.2 when using version 1.9.1. This might lead to breaking code or invalid results. Use at your own risk. For more info please refer to:
+https://scikit-learn.org/stable/model_persistence.html#security-maintainability-limitations
+  warnings.warn(
+<environment>:525: InconsistentVersionWarning: Trying to unpickle estimator LabelEncoder from version 0.24.2 when using version 1.9.1. This might lead to breaking code or invalid results. Use at your own risk. For more info please refer to:
+https://scikit-learn.org/stable/model_persistence.html#security-maintainability-limitations
+  warnings.warn(
+<environment>:525: InconsistentVersionWarning: Trying to unpickle estimator LabelEncoder from version 0.24.2 when using version 1.9.1. This might lead to breaking code or invalid results. Use at your own risk. For more info please refer to:
+https://scikit-learn.org/stable/model_persistence.html#security-maintainability-limitations
+  warnings.warn(
+dodo_16450f5a-9b65-5536-85e1-93816c8b89eb: 816 epochs, invalid 0, scorer window (335, 1151), offset 0, match 1.0000 (second 0.0000), pad 0, excluded scorer 2; rebuilt-consensus agreement 816/816
+dodo_18482adf-1144-54ca-9e35-27f65c43a105: 824 epochs, invalid 0, scorer window (121, 945), offset 0, match 1.0000 (second 0.0000), pad 0, excluded scorer 3; rebuilt-consensus agreement 824/824
+dodo_2159377e-ebf3-5565-9014-1e2ae69dc1d2: 907 epochs, invalid 0, scorer window (24, 931), offset 0, match 1.0000 (second 0.0000), pad 0, excluded scorer 3; rebuilt-consensus agreement 907/907
+<environment>:525: InconsistentVersionWarning: Trying to unpickle estimator LabelEncoder from version 0.24.2 when using version 1.9.1. This might lead to breaking code or invalid results. Use at your own risk. For more info please refer to:
+https://scikit-learn.org/stable/model_persistence.html#security-maintainability-limitations
+  warnings.warn(
+<environment>:525: InconsistentVersionWarning: Trying to unpickle estimator LabelEncoder from version 0.24.2 when using version 1.9.1. This might lead to breaking code or invalid results. Use at your own risk. For more info please refer to:
+https://scikit-learn.org/stable/model_persistence.html#security-maintainability-limitations
+  warnings.warn(
+<environment>:525: InconsistentVersionWarning: Trying to unpickle estimator LabelEncoder from version 0.24.2 when using version 1.9.1. This might lead to breaking code or invalid results. Use at your own risk. For more info please refer to:
+https://scikit-learn.org/stable/model_persistence.html#security-maintainability-limitations
+  warnings.warn(
+dodo_22bea84c-5d23-5e49-bc2d-9764f883955b: 1048 epochs, invalid 0, scorer window (0, 1048), offset 0, match 1.0000 (second 0.0000), pad 0, excluded scorer 1; rebuilt-consensus agreement 1048/1048
+dodo_2d01dc34-f36c-562e-b24a-d20dc798fdfc: 837 epochs, invalid 2, scorer window (276, 1113), offset 0, match 1.0000 (second 0.0000), pad 0, excluded scorer 3; rebuilt-consensus agreement 837/837
+dodo_2e865ca9-e20f-5a6f-bd25-45d28cc9eab9: 950 epochs, invalid 0, scorer window (157, 1107), offset 0, match 1.0000 (second 0.0000), pad 0, excluded scorer 3; rebuilt-consensus agreement 950/950
+<environment>:525: InconsistentVersionWarning: Trying to unpickle estimator LabelEncoder from version 0.24.2 when using version 1.9.1. This might lead to breaking code or invalid results. Use at your own risk. For more info please refer to:
+https://scikit-learn.org/stable/model_persistence.html#security-maintainability-limitations
+  warnings.warn(
+dodo_30e8a05b-4cf1-5aa8-9ef7-28d6e2949ad5: 699 epochs, invalid 0, scorer window (128, 827), offset 0, match 1.0000 (second 0.0000), pad 0, excluded scorer 4; rebuilt-consensus agreement 699/699
+<environment>:525: InconsistentVersionWarning: Trying to unpickle estimator LabelEncoder from version 0.24.2 when using version 1.9.1. This might lead to breaking code or invalid results. Use at your own risk. For more info please refer to:
+https://scikit-learn.org/stable/model_persistence.html#security-maintainability-limitations
+  warnings.warn(
+<environment>:525: InconsistentVersionWarning: Trying to unpickle estimator LabelEncoder from version 0.24.2 when using version 1.9.1. This might lead to breaking code or invalid results. Use at your own risk. For more info please refer to:
+https://scikit-learn.org/stable/model_persistence.html#security-maintainability-limitations
+  warnings.warn(
+dodo_32556393-bb57-560a-99e8-e09885219647: 1106 epochs, invalid 0, scorer window (24, 1130), offset 0, match 1.0000 (second 0.0000), pad 0, excluded scorer 2; rebuilt-consensus agreement 1106/1106
+<environment>:525: InconsistentVersionWarning: Trying to unpickle estimator LabelEncoder from version 0.24.2 when using version 1.9.1. This might lead to breaking code or invalid results. Use at your own risk. For more info please refer to:
+https://scikit-learn.org/stable/model_persistence.html#security-maintainability-limitations
+  warnings.warn(
+dodo_3dd35e7b-d7e2-516d-8a85-e0d58a59569f: 1093 epochs, invalid 0, scorer window (175, 1268), offset 0, match 1.0000 (second 0.0000), pad 0, excluded scorer 2; rebuilt-consensus agreement 1093/1093
+dodo_40e25dd4-6087-5747-b9c2-4838ada86b15: 1076 epochs, invalid 0, scorer window (180, 1256), offset 0, match 1.0000 (second 0.0000), pad 0, excluded scorer 3; rebuilt-consensus agreement 1076/1076
+<environment>:525: InconsistentVersionWarning: Trying to unpickle estimator LabelEncoder from version 0.24.2 when using version 1.9.1. This might lead to breaking code or invalid results. Use at your own risk. For more info please refer to:
+https://scikit-learn.org/stable/model_persistence.html#security-maintainability-limitations
+  warnings.warn(
+<environment>:525: InconsistentVersionWarning: Trying to unpickle estimator LabelEncoder from version 0.24.2 when using version 1.9.1. This might lead to breaking code or invalid results. Use at your own risk. For more info please refer to:
+https://scikit-learn.org/stable/model_persistence.html#security-maintainability-limitations
+  warnings.warn(
+dodo_47f45aa2-31c4-595b-bdb6-f1348bba062b: 1032 epochs, invalid 0, scorer window (278, 1310), offset 0, match 1.0000 (second 0.0000), pad 0, excluded scorer 1; rebuilt-consensus agreement 1032/1032
+dodo_4b72b905-5521-5c57-b666-e20ff9bb195f: 868 epochs, invalid 0, scorer window (406, 1274), offset 0, match 1.0000 (second 0.0000), pad 0, excluded scorer 3; rebuilt-consensus agreement 868/868
+<environment>:525: InconsistentVersionWarning: Trying to unpickle estimator LabelEncoder from version 0.24.2 when using version 1.9.1. This might lead to breaking code or invalid results. Use at your own risk. For more info please refer to:
+https://scikit-learn.org/stable/model_persistence.html#security-maintainability-limitations
+  warnings.warn(
+dodo_4e3c4ac4-69e2-5347-a3b0-662c204d259d: 926 epochs, invalid 0, scorer window (201, 1127), offset 0, match 1.0000 (second 0.0000), pad 0, excluded scorer 2; rebuilt-consensus agreement 926/926
+<environment>:525: InconsistentVersionWarning: Trying to unpickle estimator LabelEncoder from version 0.24.2 when using version 1.9.1. This might lead to breaking code or invalid results. Use at your own risk. For more info please refer to:
+https://scikit-learn.org/stable/model_persistence.html#security-maintainability-limitations
+  warnings.warn(
+dodo_52fbe46b-206c-584a-9f4f-1eb308e07bac: 1064 epochs, invalid 0, scorer window (106, 1170), offset 0, match 1.0000 (second 0.0000), pad 0, excluded scorer 3; rebuilt-consensus agreement 1064/1064
+<environment>:525: InconsistentVersionWarning: Trying to unpickle estimator LabelEncoder from version 0.24.2 when using version 1.9.1. This might lead to breaking code or invalid results. Use at your own risk. For more info please refer to:
+https://scikit-learn.org/stable/model_persistence.html#security-maintainability-limitations
+  warnings.warn(
+dodo_5b94ec8a-c34d-5e45-84d1-bec2ea965609: 1090 epochs, invalid 15, scorer window (10, 1100), offset 0, match 1.0000 (second 0.0000), pad 0, excluded scorer 1; rebuilt-consensus agreement 1090/1090
+<environment>:525: InconsistentVersionWarning: Trying to unpickle estimator LabelEncoder from version 0.24.2 when using version 1.9.1. This might lead to breaking code or invalid results. Use at your own risk. For more info please refer to:
+https://scikit-learn.org/stable/model_persistence.html#security-maintainability-limitations
+  warnings.warn(
+dodo_5ddbc68c-1283-5c27-952b-d7f102291bc2: 1097 epochs, invalid 0, scorer window (92, 1189), offset 0, match 1.0000 (second 0.0000), pad 0, excluded scorer 1; rebuilt-consensus agreement 1097/1097
+<environment>:525: InconsistentVersionWarning: Trying to unpickle estimator LabelEncoder from version 0.24.2 when using version 1.9.1. This might lead to breaking code or invalid results. Use at your own risk. For more info please refer to:
+https://scikit-learn.org/stable/model_persistence.html#security-maintainability-limitations
+  warnings.warn(
+<environment>:525: InconsistentVersionWarning: Trying to unpickle estimator LabelEncoder from version 0.24.2 when using version 1.9.1. This might lead to breaking code or invalid results. Use at your own risk. For more info please refer to:
+https://scikit-learn.org/stable/model_persistence.html#security-maintainability-limitations
+  warnings.warn(
+dodo_6a7503ac-ab3a-5d5b-b474-4b0fe37748dd: 1213 epochs, invalid 0, scorer window (0, 1213), offset 0, match 1.0000 (second 0.0000), pad 0, excluded scorer 2; rebuilt-consensus agreement 1213/1213
+dodo_6e2aa933-c51c-5a31-8c7b-83da8d076a12: 905 epochs, invalid 0, scorer window (64, 969), offset 0, match 1.0000 (second 0.0000), pad 0, excluded scorer 2; rebuilt-consensus agreement 905/905
+<environment>:525: InconsistentVersionWarning: Trying to unpickle estimator LabelEncoder from version 0.24.2 when using version 1.9.1. This might lead to breaking code or invalid results. Use at your own risk. For more info please refer to:
+https://scikit-learn.org/stable/model_persistence.html#security-maintainability-limitations
+  warnings.warn(
+dodo_730aba3b-e310-5be0-9eed-7c3123466834: 1120 epochs, invalid 0, scorer window (30, 1150), offset 0, match 1.0000 (second 0.0000), pad 0, excluded scorer 2; rebuilt-consensus agreement 1120/1120
+<environment>:525: InconsistentVersionWarning: Trying to unpickle estimator LabelEncoder from version 0.24.2 when using version 1.9.1. This might lead to breaking code or invalid results. Use at your own risk. For more info please refer to:
+https://scikit-learn.org/stable/model_persistence.html#security-maintainability-limitations
+  warnings.warn(
+<environment>:525: InconsistentVersionWarning: Trying to unpickle estimator LabelEncoder from version 0.24.2 when using version 1.9.1. This might lead to breaking code or invalid results. Use at your own risk. For more info please refer to:
+https://scikit-learn.org/stable/model_persistence.html#security-maintainability-limitations
+  warnings.warn(
+dodo_742f1592-627c-54eb-bbb5-ccd55ffae33a: 975 epochs, invalid 0, scorer window (133, 1108), offset 0, match 1.0000 (second 0.0000), pad 0, excluded scorer 2; rebuilt-consensus agreement 975/975
+dodo_79e8a04e-0fdd-53ae-bedc-d49d08e29103: 918 epochs, invalid 0, scorer window (25, 943), offset 0, match 1.0000 (second 0.0000), pad 0, excluded scorer 4; rebuilt-consensus agreement 918/918
+<environment>:525: InconsistentVersionWarning: Trying to unpickle estimator LabelEncoder from version 0.24.2 when using version 1.9.1. This might lead to breaking code or invalid results. Use at your own risk. For more info please refer to:
+https://scikit-learn.org/stable/model_persistence.html#security-maintainability-limitations
+  warnings.warn(
+dodo_7f5237b1-2196-5c8a-9543-a5aa70210ef4: 931 epochs, invalid 18, scorer window (267, 1198), offset 0, match 1.0000 (second 0.0000), pad 0, excluded scorer 4; rebuilt-consensus agreement 931/931
+<environment>:525: InconsistentVersionWarning: Trying to unpickle estimator LabelEncoder from version 0.24.2 when using version 1.9.1. This might lead to breaking code or invalid results. Use at your own risk. For more info please refer to:
+https://scikit-learn.org/stable/model_persistence.html#security-maintainability-limitations
+  warnings.warn(
+dodo_83c1394e-9c69-5c11-9102-9ff8d59b1cfd: 1011 epochs, invalid 0, scorer window (277, 1288), offset 0, match 1.0000 (second 0.0000), pad 0, excluded scorer 4; rebuilt-consensus agreement 1011/1011
+<environment>:525: InconsistentVersionWarning: Trying to unpickle estimator LabelEncoder from version 0.24.2 when using version 1.9.1. This might lead to breaking code or invalid results. Use at your own risk. For more info please refer to:
+https://scikit-learn.org/stable/model_persistence.html#security-maintainability-limitations
+  warnings.warn(
+dodo_90aef91a-252f-5ccc-a82e-78ea7ee9ca1f: 1089 epochs, invalid 0, scorer window (9, 1098), offset 0, match 1.0000 (second 0.0000), pad 0, excluded scorer 1; rebuilt-consensus agreement 1089/1089
+<environment>:525: InconsistentVersionWarning: Trying to unpickle estimator LabelEncoder from version 0.24.2 when using version 1.9.1. This might lead to breaking code or invalid results. Use at your own risk. For more info please refer to:
+https://scikit-learn.org/stable/model_persistence.html#security-maintainability-limitations
+  warnings.warn(
+dodo_a0c91989-530f-5117-80c1-2488dbed683c: 1017 epochs, invalid 1, scorer window (0, 1017), offset 0, match 1.0000 (second 0.0000), pad 0, excluded scorer 3; rebuilt-consensus agreement 1017/1017
+<environment>:525: InconsistentVersionWarning: Trying to unpickle estimator LabelEncoder from version 0.24.2 when using version 1.9.1. This might lead to breaking code or invalid results. Use at your own risk. For more info please refer to:
+https://scikit-learn.org/stable/model_persistence.html#security-maintainability-limitations
+  warnings.warn(
+dodo_a35a118e-e65e-5928-92a9-4354a6a0f4ce: 813 epochs, invalid 0, scorer window (457, 1270), offset 0, match 1.0000 (second 0.0000), pad 0, excluded scorer 5; rebuilt-consensus agreement 813/813
+<environment>:525: InconsistentVersionWarning: Trying to unpickle estimator LabelEncoder from version 0.24.2 when using version 1.9.1. This might lead to breaking code or invalid results. Use at your own risk. For more info please refer to:
+https://scikit-learn.org/stable/model_persistence.html#security-maintainability-limitations
+  warnings.warn(
+dodo_a6254c8a-f1b2-5736-b601-18245dd5e0a5: 1084 epochs, invalid 0, scorer window (210, 1294), offset 0, match 1.0000 (second 0.0000), pad 0, excluded scorer 2; rebuilt-consensus agreement 1084/1084
+<environment>:525: InconsistentVersionWarning: Trying to unpickle estimator LabelEncoder from version 0.24.2 when using version 1.9.1. This might lead to breaking code or invalid results. Use at your own risk. For more info please refer to:
+https://scikit-learn.org/stable/model_persistence.html#security-maintainability-limitations
+  warnings.warn(
+dodo_a65a9e69-cddf-5711-9a97-de8bfdeb08cc: 961 epochs, invalid 0, scorer window (250, 1211), offset 0, match 1.0000 (second 0.0000), pad 0, excluded scorer 4; rebuilt-consensus agreement 961/961
+<environment>:525: InconsistentVersionWarning: Trying to unpickle estimator LabelEncoder from version 0.24.2 when using version 1.9.1. This might lead to breaking code or invalid results. Use at your own risk. For more info please refer to:
+https://scikit-learn.org/stable/model_persistence.html#security-maintainability-limitations
+  warnings.warn(
+dodo_a79d1f0e-c133-5aa0-8268-cdcc05825f0f: 1046 epochs, invalid 0, scorer window (45, 1091), offset 0, match 1.0000 (second 0.0000), pad 0, excluded scorer 2; rebuilt-consensus agreement 1046/1046
+<environment>:525: InconsistentVersionWarning: Trying to unpickle estimator LabelEncoder from version 0.24.2 when using version 1.9.1. This might lead to breaking code or invalid results. Use at your own risk. For more info please refer to:
+https://scikit-learn.org/stable/model_persistence.html#security-maintainability-limitations
+  warnings.warn(
+dodo_aadc9e0c-b7c3-5a47-851d-f21971d10935: 969 epochs, invalid 0, scorer window (61, 1030), offset 0, match 1.0000 (second 0.0000), pad 0, excluded scorer 3; rebuilt-consensus agreement 969/969
+<environment>:525: InconsistentVersionWarning: Trying to unpickle estimator LabelEncoder from version 0.24.2 when using version 1.9.1. This might lead to breaking code or invalid results. Use at your own risk. For more info please refer to:
+https://scikit-learn.org/stable/model_persistence.html#security-maintainability-limitations
+  warnings.warn(
+dodo_ad47bc12-199c-5294-9cb8-4351bbbf7b5e: 893 epochs, invalid 0, scorer window (8, 901), offset 0, match 1.0000 (second 0.0000), pad 0, excluded scorer 1; rebuilt-consensus agreement 893/893
+<environment>:525: InconsistentVersionWarning: Trying to unpickle estimator LabelEncoder from version 0.24.2 when using version 1.9.1. This might lead to breaking code or invalid results. Use at your own risk. For more info please refer to:
+https://scikit-learn.org/stable/model_persistence.html#security-maintainability-limitations
+  warnings.warn(
+dodo_b2d3ccdd-395c-5dd2-81d9-252bcfc0c337: 902 epochs, invalid 0, scorer window (15, 917), offset 0, match 1.0000 (second 0.0000), pad 0, excluded scorer 3; rebuilt-consensus agreement 902/902
+<environment>:525: InconsistentVersionWarning: Trying to unpickle estimator LabelEncoder from version 0.24.2 when using version 1.9.1. This might lead to breaking code or invalid results. Use at your own risk. For more info please refer to:
+https://scikit-learn.org/stable/model_persistence.html#security-maintainability-limitations
+  warnings.warn(
+dodo_b3534fa3-7676-50dc-8412-07f0eff4f7a9: 757 epochs, invalid 0, scorer window (130, 887), offset 0, match 1.0000 (second 0.0000), pad 0, excluded scorer 4; rebuilt-consensus agreement 757/757
+<environment>:525: InconsistentVersionWarning: Trying to unpickle estimator LabelEncoder from version 0.24.2 when using version 1.9.1. This might lead to breaking code or invalid results. Use at your own risk. For more info please refer to:
+https://scikit-learn.org/stable/model_persistence.html#security-maintainability-limitations
+  warnings.warn(
+dodo_b3706da5-748b-5dd1-a552-f57e4456cdf6: 1041 epochs, invalid 0, scorer window (180, 1221), offset 0, match 1.0000 (second 0.0000), pad 0, excluded scorer 2; rebuilt-consensus agreement 1041/1041
+<environment>:525: InconsistentVersionWarning: Trying to unpickle estimator LabelEncoder from version 0.24.2 when using version 1.9.1. This might lead to breaking code or invalid results. Use at your own risk. For more info please refer to:
+https://scikit-learn.org/stable/model_persistence.html#security-maintainability-limitations
+  warnings.warn(
+<environment>:525: InconsistentVersionWarning: Trying to unpickle estimator LabelEncoder from version 0.24.2 when using version 1.9.1. This might lead to breaking code or invalid results. Use at your own risk. For more info please refer to:
+https://scikit-learn.org/stable/model_persistence.html#security-maintainability-limitations
+  warnings.warn(
+<environment>:525: InconsistentVersionWarning: Trying to unpickle estimator LabelEncoder from version 0.24.2 when using version 1.9.1. This might lead to breaking code or invalid results. Use at your own risk. For more info please refer to:
+https://scikit-learn.org/stable/model_persistence.html#security-maintainability-limitations
+  warnings.warn(
+dodo_c03e27b0-4cb5-584f-aaea-8f1e1ed6513c: 1121 epochs, invalid 0, scorer window (73, 1194), offset 0, match 1.0000 (second 0.0000), pad 0, excluded scorer 4; rebuilt-consensus agreement 1121/1121
+dodo_c11c730f-0b6b-580b-af31-d8f0ebbbdfce: 917 epochs, invalid 0, scorer window (16, 933), offset 0, match 1.0000 (second 0.0000), pad 0, excluded scorer 1; rebuilt-consensus agreement 917/917
+dodo_c31a47f9-e400-5841-a22b-521c81042603: 986 epochs, invalid 0, scorer window (63, 1049), offset 0, match 1.0000 (second 0.0000), pad 0, excluded scorer 4; rebuilt-consensus agreement 986/986
+<environment>:525: InconsistentVersionWarning: Trying to unpickle estimator LabelEncoder from version 0.24.2 when using version 1.9.1. This might lead to breaking code or invalid results. Use at your own risk. For more info please refer to:
+https://scikit-learn.org/stable/model_persistence.html#security-maintainability-limitations
+  warnings.warn(
+dodo_c8110476-594c-533d-95bd-86147fccc987: 995 epochs, invalid 0, scorer window (59, 1054), offset 0, match 1.0000 (second 0.0000), pad 0, excluded scorer 1; rebuilt-consensus agreement 995/995
+<environment>:525: InconsistentVersionWarning: Trying to unpickle estimator LabelEncoder from version 0.24.2 when using version 1.9.1. This might lead to breaking code or invalid results. Use at your own risk. For more info please refer to:
+https://scikit-learn.org/stable/model_persistence.html#security-maintainability-limitations
+  warnings.warn(
+dodo_c985916d-46a5-5c3e-9d50-a5a91f460bac: 1024 epochs, invalid 0, scorer window (0, 1024), offset 0, match 1.0000 (second 0.0000), pad 0, excluded scorer 2; rebuilt-consensus agreement 1024/1024
+<environment>:525: InconsistentVersionWarning: Trying to unpickle estimator LabelEncoder from version 0.24.2 when using version 1.9.1. This might lead to breaking code or invalid results. Use at your own risk. For more info please refer to:
+https://scikit-learn.org/stable/model_persistence.html#security-maintainability-limitations
+  warnings.warn(
+dodo_cc3b4b63-4a6f-5f28-ac7e-62f83c271449: 1076 epochs, invalid 0, scorer window (82, 1158), offset 0, match 1.0000 (second 0.0000), pad 0, excluded scorer 5; rebuilt-consensus agreement 1076/1076
+<environment>:525: InconsistentVersionWarning: Trying to unpickle estimator LabelEncoder from version 0.24.2 when using version 1.9.1. This might lead to breaking code or invalid results. Use at your own risk. For more info please refer to:
+https://scikit-learn.org/stable/model_persistence.html#security-maintainability-limitations
+  warnings.warn(
+dodo_cebd3520-4e77-5222-a614-d2888e6afc2b: 1109 epochs, invalid 0, scorer window (76, 1185), offset 0, match 1.0000 (second 0.0000), pad 0, excluded scorer 2; rebuilt-consensus agreement 1109/1109
+<environment>:525: InconsistentVersionWarning: Trying to unpickle estimator LabelEncoder from version 0.24.2 when using version 1.9.1. This might lead to breaking code or invalid results. Use at your own risk. For more info please refer to:
+https://scikit-learn.org/stable/model_persistence.html#security-maintainability-limitations
+  warnings.warn(
+<environment>:525: InconsistentVersionWarning: Trying to unpickle estimator LabelEncoder from version 0.24.2 when using version 1.9.1. This might lead to breaking code or invalid results. Use at your own risk. For more info please refer to:
+https://scikit-learn.org/stable/model_persistence.html#security-maintainability-limitations
+  warnings.warn(
+dodo_d5181c33-a43b-5dfe-8ad7-0337facb092a: 977 epochs, invalid 21, scorer window (132, 1109), offset 0, match 1.0000 (second 0.0000), pad 0, excluded scorer 2; rebuilt-consensus agreement 977/977
+dodo_e59c45e0-0c0c-565f-84a9-6cf0ec5ef6c1: 844 epochs, invalid 0, scorer window (394, 1238), offset 0, match 1.0000 (second 0.0000), pad 0, excluded scorer 3; rebuilt-consensus agreement 844/844
+<environment>:525: InconsistentVersionWarning: Trying to unpickle estimator LabelEncoder from version 0.24.2 when using version 1.9.1. This might lead to breaking code or invalid results. Use at your own risk. For more info please refer to:
+https://scikit-learn.org/stable/model_persistence.html#security-maintainability-limitations
+  warnings.warn(
+dodo_e6b7cbef-4c9d-5541-82e8-04810de0fb60: 819 epochs, invalid 0, scorer window (141, 960), offset 0, match 1.0000 (second 0.0000), pad 0, excluded scorer 4; rebuilt-consensus agreement 819/819
+<environment>:525: InconsistentVersionWarning: Trying to unpickle estimator LabelEncoder from version 0.24.2 when using version 1.9.1. This might lead to breaking code or invalid results. Use at your own risk. For more info please refer to:
+https://scikit-learn.org/stable/model_persistence.html#security-maintainability-limitations
+  warnings.warn(
+dodo_e72505f1-21be-5d66-b620-cfcfa2d754bc: 973 epochs, invalid 0, scorer window (143, 1116), offset 0, match 1.0000 (second 0.0000), pad 0, excluded scorer 2; rebuilt-consensus agreement 973/973
+<environment>:525: InconsistentVersionWarning: Trying to unpickle estimator LabelEncoder from version 0.24.2 when using version 1.9.1. This might lead to breaking code or invalid results. Use at your own risk. For more info please refer to:
+https://scikit-learn.org/stable/model_persistence.html#security-maintainability-limitations
+  warnings.warn(
+dodo_e8ec8ec4-dc48-50ce-985a-a06d87861030: 975 epochs, invalid 0, scorer window (56, 1031), offset 0, match 1.0000 (second 0.0000), pad 0, excluded scorer 1; rebuilt-consensus agreement 975/975
+<environment>:525: InconsistentVersionWarning: Trying to unpickle estimator LabelEncoder from version 0.24.2 when using version 1.9.1. This might lead to breaking code or invalid results. Use at your own risk. For more info please refer to:
+https://scikit-learn.org/stable/model_persistence.html#security-maintainability-limitations
+  warnings.warn(
+dodo_eb95076c-c470-56a4-b788-ace310f061c6: 965 epochs, invalid 0, scorer window (110, 1075), offset 0, match 1.0000 (second 0.0000), pad 0, excluded scorer 4; rebuilt-consensus agreement 965/965
+<environment>:525: InconsistentVersionWarning: Trying to unpickle estimator LabelEncoder from version 0.24.2 when using version 1.9.1. This might lead to breaking code or invalid results. Use at your own risk. For more info please refer to:
+https://scikit-learn.org/stable/model_persistence.html#security-maintainability-limitations
+  warnings.warn(
+<environment>:525: InconsistentVersionWarning: Trying to unpickle estimator LabelEncoder from version 0.24.2 when using version 1.9.1. This might lead to breaking code or invalid results. Use at your own risk. For more info please refer to:
+https://scikit-learn.org/stable/model_persistence.html#security-maintainability-limitations
+  warnings.warn(
+dodo_f66bc75e-778b-5037-af86-b5275cd4c79f: 865 epochs, invalid 0, scorer window (71, 936), offset 0, match 1.0000 (second 0.0000), pad 0, excluded scorer 5; rebuilt-consensus agreement 865/865
+dodo_fc10ee0b-b863-511b-bce8-4dfa7af8ac3a: 910 epochs, invalid 0, scorer window (41, 951), offset 0, match 1.0000 (second 0.0000), pad 0, excluded scorer 3; rebuilt-consensus agreement 910/910
+<environment>:525: InconsistentVersionWarning: Trying to unpickle estimator LabelEncoder from version 0.24.2 when using version 1.9.1. This might lead to breaking code or invalid results. Use at your own risk. For more info please refer to:
+https://scikit-learn.org/stable/model_persistence.html#security-maintainability-limitations
+  warnings.warn(
+<environment>:525: InconsistentVersionWarning: Trying to unpickle estimator LabelEncoder from version 0.24.2 when using version 1.9.1. This might lead to breaking code or invalid results. Use at your own risk. For more info please refer to:
+https://scikit-learn.org/stable/model_persistence.html#security-maintainability-limitations
+  warnings.warn(
+<environment>:525: InconsistentVersionWarning: Trying to unpickle estimator LabelEncoder from version 0.24.2 when using version 1.9.1. This might lead to breaking code or invalid results. Use at your own risk. For more info please refer to:
+https://scikit-learn.org/stable/model_persistence.html#security-maintainability-limitations
+  warnings.warn(
+<environment>:525: InconsistentVersionWarning: Trying to unpickle estimator LabelEncoder from version 0.24.2 when using version 1.9.1. This might lead to breaking code or invalid results. Use at your own risk. For more info please refer to:
+https://scikit-learn.org/stable/model_persistence.html#security-maintainability-limitations
+  warnings.warn(
+<environment>:525: InconsistentVersionWarning: Trying to unpickle estimator LabelEncoder from version 0.24.2 when using version 1.9.1. This might lead to breaking code or invalid results. Use at your own risk. For more info please refer to:
+https://scikit-learn.org/stable/model_persistence.html#security-maintainability-limitations
+  warnings.warn(
+<environment>:525: InconsistentVersionWarning: Trying to unpickle estimator LabelEncoder from version 0.24.2 when using version 1.9.1. This might lead to breaking code or invalid results. Use at your own risk. For more info please refer to:
+https://scikit-learn.org/stable/model_persistence.html#security-maintainability-limitations
+  warnings.warn(
+dodh_095d6e40-5f19-55b6-a0ec-6e0ad3793da0: 1192 epochs, invalid 0, scorer window (0, 1192), offset 0, match 1.0000 (second 0.0000), pad 0, excluded scorer 1; rebuilt-consensus agreement 1192/1192
+dodh_0d79f4b1-e74f-5e87-8e42-f9dd7112ada5: 968 epochs, invalid 3, scorer window (0, 968), offset 0, match 1.0000 (second 0.0000), pad 0, excluded scorer 4; rebuilt-consensus agreement 965/965
+dodh_119f9726-eb4c-5a0e-a7bb-9e15256149a1: 932 epochs, invalid 0, scorer window (0, 932), offset 0, match 1.0000 (second 0.0000), pad 0, excluded scorer 4; rebuilt-consensus agreement 932/932
+dodh_14c012bd-65b0-56f5-bc74-2dffcea69837: 969 epochs, invalid 0, scorer window (0, 969), offset 0, match 1.0000 (second 0.0000), pad 0, excluded scorer 1; rebuilt-consensus agreement 969/969
+dodh_18ede714-aba3-5ad8-bb1a-18fc9b1c4192: 995 epochs, invalid 0, scorer window (0, 995), offset 0, match 1.0000 (second 0.0000), pad 0, excluded scorer 4; rebuilt-consensus agreement 995/995
+dodh_1da3544e-dc5c-5795-adc3-f5068959211f: 955 epochs, invalid 0, scorer window (0, 955), offset 0, match 1.0000 (second 0.0000), pad 0, excluded scorer 4; rebuilt-consensus agreement 955/955
+<environment>:525: InconsistentVersionWarning: Trying to unpickle estimator LabelEncoder from version 0.24.2 when using version 1.9.1. This might lead to breaking code or invalid results. Use at your own risk. For more info please refer to:
+https://scikit-learn.org/stable/model_persistence.html#security-maintainability-limitations
+  warnings.warn(
+<environment>:525: InconsistentVersionWarning: Trying to unpickle estimator LabelEncoder from version 0.24.2 when using version 1.9.1. This might lead to breaking code or invalid results. Use at your own risk. For more info please refer to:
+https://scikit-learn.org/stable/model_persistence.html#security-maintainability-limitations
+  warnings.warn(
+dodh_1fa6c401-d819-50f5-8146-a0bb9e2b2516: 986 epochs, invalid 0, scorer window (0, 986), offset 0, match 1.0000 (second 0.0000), pad 0, excluded scorer 4; rebuilt-consensus agreement 986/986
+<environment>:525: InconsistentVersionWarning: Trying to unpickle estimator LabelEncoder from version 0.24.2 when using version 1.9.1. This might lead to breaking code or invalid results. Use at your own risk. For more info please refer to:
+https://scikit-learn.org/stable/model_persistence.html#security-maintainability-limitations
+  warnings.warn(
+<environment>:525: InconsistentVersionWarning: Trying to unpickle estimator LabelEncoder from version 0.24.2 when using version 1.9.1. This might lead to breaking code or invalid results. Use at your own risk. For more info please refer to:
+https://scikit-learn.org/stable/model_persistence.html#security-maintainability-limitations
+  warnings.warn(
+<environment>:525: InconsistentVersionWarning: Trying to unpickle estimator LabelEncoder from version 0.24.2 when using version 1.9.1. This might lead to breaking code or invalid results. Use at your own risk. For more info please refer to:
+https://scikit-learn.org/stable/model_persistence.html#security-maintainability-limitations
+  warnings.warn(
+<environment>:525: InconsistentVersionWarning: Trying to unpickle estimator LabelEncoder from version 0.24.2 when using version 1.9.1. This might lead to breaking code or invalid results. Use at your own risk. For more info please refer to:
+https://scikit-learn.org/stable/model_persistence.html#security-maintainability-limitations
+  warnings.warn(
+dodh_25a6b2b0-4d09-561b-82c6-f09bb271d3be: 1063 epochs, invalid 0, scorer window (0, 1063), offset 0, match 1.0000 (second 0.0000), pad 0, excluded scorer 4; rebuilt-consensus agreement 1063/1063
+dodh_37d0da97-9ae8-5413-b889-4e843ff35488: 1011 epochs, invalid 0, scorer window (0, 1011), offset 0, match 1.0000 (second 0.0000), pad 0, excluded scorer 4; rebuilt-consensus agreement 1011/1011
+dodh_3e842aa8-bcd9-521e-93a2-72124233fe2c: 620 epochs, invalid 0, scorer window (0, 745), offset 0, match 1.0000 (second 0.8694), pad 0, excluded scorer 2; rebuilt-consensus agreement 620/620
+dodh_5bf0f969-304c-581e-949c-50c108f62846: 947 epochs, invalid 0, scorer window (0, 1007), offset 60, match 1.0000 (second 0.8912), pad 0, excluded scorer 4; rebuilt-consensus agreement 947/947
+dodh_64959ac4-53b5-5868-a845-c7476e9fdf7b: 990 epochs, invalid 0, scorer window (0, 990), offset 0, match 1.0000 (second 0.0000), pad 0, excluded scorer 1; rebuilt-consensus agreement 990/990
+<environment>:525: InconsistentVersionWarning: Trying to unpickle estimator LabelEncoder from version 0.24.2 when using version 1.9.1. This might lead to breaking code or invalid results. Use at your own risk. For more info please refer to:
+https://scikit-learn.org/stable/model_persistence.html#security-maintainability-limitations
+  warnings.warn(
+dodh_67fa8e29-6f4d-530e-9422-bbc3aca86ed0: 1046 epochs, invalid 0, scorer window (0, 1046), offset 0, match 1.0000 (second 0.0000), pad 0, excluded scorer 4; rebuilt-consensus agreement 1046/1046
+<environment>:525: InconsistentVersionWarning: Trying to unpickle estimator LabelEncoder from version 0.24.2 when using version 1.9.1. This might lead to breaking code or invalid results. Use at your own risk. For more info please refer to:
+https://scikit-learn.org/stable/model_persistence.html#security-maintainability-limitations
+  warnings.warn(
+dodh_769df255-2284-50b3-8917-2155c759fbbd: 929 epochs, invalid 0, scorer window (0, 929), offset 0, match 1.0000 (second 0.0000), pad 0, excluded scorer 4; rebuilt-consensus agreement 929/929
+<environment>:525: InconsistentVersionWarning: Trying to unpickle estimator LabelEncoder from version 0.24.2 when using version 1.9.1. This might lead to breaking code or invalid results. Use at your own risk. For more info please refer to:
+https://scikit-learn.org/stable/model_persistence.html#security-maintainability-limitations
+  warnings.warn(
+dodh_7ab8ff5f-a77f-567d-9882-f8bee0c3c9bf: 989 epochs, invalid 0, scorer window (0, 989), offset 0, match 1.0000 (second 0.0000), pad 0, excluded scorer 2; rebuilt-consensus agreement 989/989
+<environment>:525: InconsistentVersionWarning: Trying to unpickle estimator LabelEncoder from version 0.24.2 when using version 1.9.1. This might lead to breaking code or invalid results. Use at your own risk. For more info please refer to:
+https://scikit-learn.org/stable/model_persistence.html#security-maintainability-limitations
+  warnings.warn(
+dodh_7d778801-88e7-5086-ad1d-70f31a371876: 999 epochs, invalid 0, scorer window (0, 999), offset 0, match 1.0000 (second 0.0000), pad 0, excluded scorer 1; rebuilt-consensus agreement 999/999
+<environment>:525: InconsistentVersionWarning: Trying to unpickle estimator LabelEncoder from version 0.24.2 when using version 1.9.1. This might lead to breaking code or invalid results. Use at your own risk. For more info please refer to:
+https://scikit-learn.org/stable/model_persistence.html#security-maintainability-limitations
+  warnings.warn(
+<environment>:525: InconsistentVersionWarning: Trying to unpickle estimator LabelEncoder from version 0.24.2 when using version 1.9.1. This might lead to breaking code or invalid results. Use at your own risk. For more info please refer to:
+https://scikit-learn.org/stable/model_persistence.html#security-maintainability-limitations
+  warnings.warn(
+dodh_844f68ba-265e-53e6-bf47-6c85d1804a7b: 957 epochs, invalid 0, scorer window (0, 957), offset 0, match 1.0000 (second 0.0000), pad 0, excluded scorer 4; rebuilt-consensus agreement 957/957
+dodh_a25b2296-343b-53f6-8792-ada2669d466e: 1008 epochs, invalid 0, scorer window (0, 1008), offset 0, match 1.0000 (second 0.0000), pad 0, excluded scorer 4; rebuilt-consensus agreement 1008/1008
+<environment>:525: InconsistentVersionWarning: Trying to unpickle estimator LabelEncoder from version 0.24.2 when using version 1.9.1. This might lead to breaking code or invalid results. Use at your own risk. For more info please refer to:
+https://scikit-learn.org/stable/model_persistence.html#security-maintainability-limitations
+  warnings.warn(
+<environment>:525: InconsistentVersionWarning: Trying to unpickle estimator LabelEncoder from version 0.24.2 when using version 1.9.1. This might lead to breaking code or invalid results. Use at your own risk. For more info please refer to:
+https://scikit-learn.org/stable/model_persistence.html#security-maintainability-limitations
+  warnings.warn(
+<environment>:525: InconsistentVersionWarning: Trying to unpickle estimator LabelEncoder from version 0.24.2 when using version 1.9.1. This might lead to breaking code or invalid results. Use at your own risk. For more info please refer to:
+https://scikit-learn.org/stable/model_persistence.html#security-maintainability-limitations
+  warnings.warn(
+dodh_a30245e3-4a71-565f-9636-92e7d2e825fc: 1122 epochs, invalid 0, scorer window (0, 1122), offset 0, match 1.0000 (second 0.0000), pad 0, excluded scorer 3; rebuilt-consensus agreement 1122/1122
+dodh_a4568951-bf87-5bbc-bc4f-28e93c360be6: 975 epochs, invalid 0, scorer window (0, 975), offset 0, match 1.0000 (second 0.0000), pad 0, excluded scorer 4; rebuilt-consensus agreement 975/975
+dodh_aa160c78-6da3-5e05-8fc9-d6c13e9f97e0: 1010 epochs, invalid 0, scorer window (0, 1010), offset 0, match 1.0000 (second 0.0000), pad 0, excluded scorer 4; rebuilt-consensus agreement 1010/1010
+<environment>:525: InconsistentVersionWarning: Trying to unpickle estimator LabelEncoder from version 0.24.2 when using version 1.9.1. This might lead to breaking code or invalid results. Use at your own risk. For more info please refer to:
+https://scikit-learn.org/stable/model_persistence.html#security-maintainability-limitations
+  warnings.warn(
+dodh_b5d5785d-87ee-5078-b9b9-aac6abd4d8de: 918 epochs, invalid 0, scorer window (0, 978), offset 60, match 1.0000 (second 0.9118), pad 0, excluded scorer 1; rebuilt-consensus agreement 918/918
+<environment>:525: InconsistentVersionWarning: Trying to unpickle estimator LabelEncoder from version 0.24.2 when using version 1.9.1. This might lead to breaking code or invalid results. Use at your own risk. For more info please refer to:
+https://scikit-learn.org/stable/model_persistence.html#security-maintainability-limitations
+  warnings.warn(
+<environment>:525: InconsistentVersionWarning: Trying to unpickle estimator LabelEncoder from version 0.24.2 when using version 1.9.1. This might lead to breaking code or invalid results. Use at your own risk. For more info please refer to:
+https://scikit-learn.org/stable/model_persistence.html#security-maintainability-limitations
+  warnings.warn(
+<environment>:525: InconsistentVersionWarning: Trying to unpickle estimator LabelEncoder from version 0.24.2 when using version 1.9.1. This might lead to breaking code or invalid results. Use at your own risk. For more info please refer to:
+https://scikit-learn.org/stable/model_persistence.html#security-maintainability-limitations
+  warnings.warn(
+dodh_bb474ab0-c2ce-573b-8acd-ef86b0fa26a2: 1142 epochs, invalid 0, scorer window (0, 1142), offset 0, match 1.0000 (second 0.0000), pad 0, excluded scorer 4; rebuilt-consensus agreement 1142/1142
+dodh_d3cadb78-cb8c-5a6e-885c-392e457c68b1: 982 epochs, invalid 0, scorer window (0, 982), offset 0, match 1.0000 (second 0.0000), pad 0, excluded scorer 3; rebuilt-consensus agreement 982/982
+dodh_f2a69bdc-ed51-5e3f-b102-6b3f7d392be0: 960 epochs, invalid 0, scorer window (0, 960), offset 0, match 1.0000 (second 0.0000), pad 0, excluded scorer 2; rebuilt-consensus agreement 960/960
+rebuilt consensus vs h5 consensus: 1.00000 (77898/77898)
+DONE
+
+real	2m50.435s
+user	9m4.627s
+sys	3m29.485s
