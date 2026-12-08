@@ -1,0 +1,5 @@
+https://scikit-learn.org/stable/model_persistence.html#security-maintainability-limitations
+  warnings.warn(
+02fb158a-a658-51ee-89cf-1e1dc2ebfde1 (861, 861) 861 epochs, invalid 0, scorer window (150, 1011), offset 0, match 1.0000 (second 0.0000), pad 0, excluded scorer 3
+files ['Y', 'consensus', 'hi', 'lo', 'pred', 'proba', 'valid', 'y'] Y (5, 861) y==consensus True
+YASA zero-shot acc vs h5 consensus (sanity only): 0.862

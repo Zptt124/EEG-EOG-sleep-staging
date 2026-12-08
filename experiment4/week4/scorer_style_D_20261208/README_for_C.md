@@ -40,7 +40,7 @@ python -u 05_dod_yasa_proba.py --h5-dir <local_h5> --scorers <dreem-learning-eva
 python -u 05_dod_yasa_proba.py --h5-dir <local_h5> --scorers <dreem-learning-evaluation>/scorers --out <work>/dod_yasa
 ```
 
-门槛（不过会报错退出）：proba 的 argmax 与 YASA `predict()` 一致；标签能居中对齐到信号；用 5 位专家重建的共识与 h5 内共识一致率 ≥ 99%。
+门槛（不过会报错退出）：proba 的 argmax 与 YASA `predict()` 一致；按官方规则（每晚去掉最不一致的一位专家，4 人多数票）重建的共识，能在专家标注窗口内找到与 h5 共识一致的偏移（每晚 ≥ 0.99，比次佳高 ≥ 0.02）；全部合计一致率 ≥ 99%。
 
 ## 第 3 步：适配（每次约 5–10 分钟）
 
@@ -55,7 +55,7 @@ python -u 06_adapt_k.py --proba-dir <work>/dod_yasa --pattern "dodo_*.npz" --exp
 ## 交回给 D
 
 - 三个 `adapt_summary.json`（只有汇总数字），以及第 2、3 步的日志。逐晚的 `scores.npz` 和 `dod_yasa/` 留在本地，不进 git。
-- 运行前后脚本的 sha256：`05_dod_yasa_proba.py` `78b7524f6e3837c68ff3bc32019b760b512a85a1cbe347a96d805c7c1938fdbb`，`06_adapt_k.py` `151733f05e637ad3e3fed43a76756487b9ae6837cc93b57573a5aa17ada63397`，`yasa_ext_common.py` `bca8571d53db023f2b68b9a10d5f8377d9ea4797ace613b5d8c4448ea1c761f5`。
+- 运行前后脚本的 sha256：`05_dod_yasa_proba.py` `1e1a9f74b51b95f2a89e4bad30139c40ad27bab2cbf5098e8c2419d8f84a7cb1`，`06_adapt_k.py` `151733f05e637ad3e3fed43a76756487b9ae6837cc93b57573a5aa17ada63397`，`yasa_ext_common.py` `bca8571d53db023f2b68b9a10d5f8377d9ea4797ace613b5d8c4448ea1c761f5`。
 - 与说明不同的地方，都写进 `prelock_scorer_style.md` 末尾的执行记录。
 
 ## 判读（已锁定）

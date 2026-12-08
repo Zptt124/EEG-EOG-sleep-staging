@@ -5,9 +5,13 @@
   （DOD-H：F4_M1；DOD-O：F4_O2 + O2_M1 = F4-M1；EOG = EOG1 − EOG2；250 Hz；µV → V）。
 - YASA：clf_eeg+eog_lgb_0.5.0（sha256 86d726a3…），整晚输入，无效段置 0；proba 的 argmax 必须与 predict() 一致。
 - 专家标签：dreem-learning-evaluation（commit 1e4c142d）scorers/<cohort>/scorer_{1..5}/<record>.json。
-  与信号对齐用作者的居中补齐规则（信号段数 − 标签长度为非负偶数时，两侧各补一半 −1；与 C 的 README 相同）。
-- 门槛（不过就 exit 1）：每晚 5 位专家长度相同；h5 内共识 hypnogram 与专家标签长度相同；
-  用 Dreem 规则（多数票，平票取本组 soft agreement 最高者）重建的共识与 h5 共识逐段一致率 ≥ 99%（全组合计）。
+  12-09 修订：Zenodo 版 h5 的 hypnogram 只覆盖专家标注中的一段（C 报告首晚：信号与 h5 共识 861 段，专家标注 1012 段；
+  D 取同一晚核对，h5 共识 = 专家标注第 150–1010 段的官方共识，100% 一致）。对齐分两步：
+  (1) 官方共识：照搬 evaluation.py::ResultsEvaluation，在“所有专家都 >= 0”的窗口内，本晚按 soft agreement 排名，
+      取前 4 位（去掉最不一致的一位）多数票，平票取排名第一者；
+  (2) 在窗口内滑动，找官方共识与 h5 hypnogram 最一致的偏移，再按作者的居中补齐规则对齐到信号段数（与 C 的 README 相同）。
+- 门槛（不过就 exit 1）：每晚 5 位专家长度相同；每晚最佳偏移的一致率 >= 0.99 且比次佳高 >= 0.02；
+  全部晚合计一致率 >= 99%。
 输出：<out>/<cohort>_<record>.npz，含 proba、pred、valid、Y [5,n]、consensus [n]、y [n]（= h5 共识，供 run_external.py 的
   DOD 锁定确认直接使用）、lo = 0、hi = n；另写 <out>/../dod_subgroups.csv（record,subgroup = DOD-H / DOD-O）。
 """
@@ -77,6 +81,51 @@ def soft_agreement(h, others):
     return prob[np.array(h) + 1, range(len(h))].mean()
 
 
+def dreem_window(Ysc):
+    # 照搬 evaluation.py::ResultsEvaluation 的裁剪：所有专家都 >= 0 的首末段之间
+    lo = max(int(np.flatnonzero(h >= 0)[0]) for h in Ysc)
+    hi = len(Ysc[0]) - max(int(np.flatnonzero(h[::-1] >= 0)[0]) for h in Ysc)
+    return lo, hi
+
+
+def official_consensus(Yw):
+    # 照搬 ResultsEvaluation：本晚按 soft agreement 给 5 位专家排名，取前 N−1 位（去掉最不一致的一位）建共识，平票取排名第一者
+    rank = sorted(range(len(Yw)), key=lambda s: -soft_agreement(Yw[s], [Yw[t] for t in range(len(Yw)) if t != s]))
+    return build_consensus([Yw[s] for s in rank[:-1]]), rank
+
+
+def align(Ysc, cons, n, rec):
+    """Zenodo 版 h5 的 hypnogram 只覆盖专家标注的一段（例：开头少 150 段）。在 Dreem 裁剪窗口内滑动，
+    找与 h5 共识最一致的偏移；要求最佳一致率 >= 0.99，且比次佳高 >= 0.02。之后再按作者的居中补齐规则对齐到信号段数 n。"""
+    lo, hi = dreem_window(Ysc)
+    Yw = Ysc[:, lo:hi]
+    oc, rank = official_consensus(Yw)
+    L = len(cons)
+    if L > Yw.shape[1]:
+        raise RuntimeError(f"{rec}: h5 hypnogram {L} longer than scorer window {Yw.shape[1]}")
+    scores = []
+    for o in range(Yw.shape[1] - L + 1):
+        m = (cons >= 0) & (oc[o:o + L] >= 0)
+        scores.append(float((oc[o:o + L][m] == cons[m]).mean()) if m.any() else 0.0)
+    order = np.argsort(scores)[::-1]
+    best, o = scores[order[0]], int(order[0])
+    second = scores[order[1]] if len(order) > 1 else 0.0
+    if best < 0.99 or best - second < 0.02:
+        raise RuntimeError(f"{rec}: label offset not identifiable (best {best:.4f} at {o}, second {second:.4f})")
+    Yc = Yw[:, o:o + L]
+    d = n - L
+    if d < 0 or d % 2:
+        raise RuntimeError(f"{rec}: signal epochs {n} vs hypnogram {L} cannot be centred")
+    Y = np.full((5, n), -1, dtype=np.int8)
+    Y[:, d // 2: d // 2 + L] = Yc
+    C = np.full(n, -1, dtype=np.int8)
+    C[d // 2: d // 2 + L] = cons
+    m = (cons >= 0) & (oc[o:o + L] >= 0)
+    agree = (int((oc[o:o + L][m] == cons[m]).sum()), int(m.sum()))
+    info = dict(window=(lo, hi), offset=o, best=best, second=second, pad=d, excluded_scorer=rank[-1] + 1)
+    return Y, C, agree, info
+
+
 def job(args):
     path, cohort, Ysc, rank, out = args
     rec = path.stem.removeprefix(cohort + "_")          # 本地文件名可能已带 dodo_/dodh_ 前缀（C 的 local_h5）
@@ -87,19 +136,7 @@ def job(args):
         n = samples // per
         ch = [record[k][:n * per].astype(np.float64) for k in paths]
         cons = np.array(record["hypnogram"][:], dtype=int)
-    def centre(x, rows):
-        d = n - x.shape[-1]
-        if d < 0 or d % 2:
-            raise RuntimeError(f"{rec}: signal epochs {n} vs label length {x.shape[-1]} cannot be centred")
-        z = np.full((rows, n), -1, dtype=np.int8)
-        z[:, d // 2: d // 2 + x.shape[-1]] = x
-        return z, d
-
-    Y, d = centre(Ysc, 5)
-    C = centre(cons[None], 1)[0][0]
-    rebuilt = build_consensus([Y[s].astype(int) for s in rank])
-    m = (C >= 0) & (rebuilt >= 0)
-    agree = (int((rebuilt[m] == C[m]).sum()), int(m.sum()))
+    Y, C, agree, info = align(Ysc, cons, n, rec)
     if target.exists():
         return rec, agree, "cached"
     volts = np.stack((sum(ch[:-2]), ch[-2] - ch[-1])) * 1e-6
@@ -119,7 +156,8 @@ def job(args):
     pred[~valid] = -1
     np.savez(target.with_suffix(".tmp.npz"), proba=P, pred=pred, valid=valid, Y=Y, consensus=C, y=C, lo=0, hi=n)
     target.with_suffix(".tmp.npz").replace(target)
-    return rec, agree, f"{n} epochs, invalid {int((~valid).sum())}, pad {d}"
+    return rec, agree, (f"{n} epochs, invalid {int((~valid).sum())}, scorer window {info['window']}, offset {info['offset']}, "
+                        f"match {info['best']:.4f} (second {info['second']:.4f}), pad {info['pad']}, excluded scorer {info['excluded_scorer']}")
 
 
 def main():
@@ -149,10 +187,7 @@ def main():
             if len({len(h) for h in hs}) != 1:
                 fail(f"{cohort}/{r}: scorer lengths differ")
             Ys[r] = np.stack(hs)
-        sa = {s: np.mean([soft_agreement(Y[s], [Y[t] for t in range(5) if t != s]) for Y in Ys.values()]) for s in range(5)}
-        rank = sorted(range(5), key=lambda s: -sa[s])
-        print(f"{cohort}: soft-agreement rank {[s + 1 for s in rank]}", flush=True)
-        jobs = [(p, cohort, Ys[r], rank, out) for r, p in sorted(recs.items())]
+        jobs = [(p, cohort, Ys[r], None, out) for r, p in sorted(recs.items())]
         sub_rows += [f"{cohort}_{r},{'DOD-H' if cohort == 'dodh' else 'DOD-O'}" for r in sorted(recs)]
         if a.records:
             jobs = jobs[: a.records]
